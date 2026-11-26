@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>并排比较曲线 - NexusDeck</title>
+<meta name="description" content="在 NexusDeck 中选取两条曲线，以叠加或并排方式比较，并提供逐频段差异表和差值条。比较是 Pro 功能。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hans/guide/compare-curves/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/compare-curves/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/compare-curves/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/compare-curves/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/compare-curves/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/compare-curves/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/compare-curves/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/compare-curves/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/compare-curves/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/compare-curves/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/compare-curves/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/compare-curves/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/compare-curves/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/compare-curves/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/compare-curves/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/compare-curves/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/compare-curves/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/compare-curves/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/compare-curves/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/compare-curves/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/compare-curves/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/compare-curves/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/compare-curves/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/compare-curves/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/compare-curves/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/compare-curves/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/compare-curves/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="并排比较曲线 - NexusDeck" />
+<meta property="og:description" content="在 NexusDeck 中选取两条曲线，以叠加或并排方式比较，并提供逐频段差异表和差值条。比较是 Pro 功能。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/compare-curves/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="并排比较曲线 - NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck 中选取两条曲线，以叠加或并排方式比较，并提供逐频段差异表和差值条。比较是 Pro 功能。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hans"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/compare-curves/#article",
+      "headline": "看清两条曲线究竟有何不同",
+      "description": "在 NexusDeck 中选取两条曲线，以叠加或并排方式比较，并提供逐频段差异表和差值条。比较是 Pro 功能。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/compare-curves/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hans",
+      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "比较是免费的吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。多曲线比较属于 Pro 版。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "比较会改变我的曲线吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会。它只读取两个文件并显示差异，两个文件都不会被更改。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以比较两条以上的曲线吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "比较针对一对曲线，即曲线 A 和曲线 B。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "摘要说明了什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "它给出最大差异（B 减 A）及其所在位置，以及采样频率上的平均差异。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "主页",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "用户指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "比较曲线",
+      "item": "https://nexusdeck.app/guide/compare-curves/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到内容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
+      <a href="/zh-hans/guide/supported-receivers/">接收机</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/" class="cta">下载</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 比较曲线</div>
+    <div class="eyebrow">比较</div>
+    <h1>看清两条曲线<span class="g">究竟有何不同</span></h1>
+    <p>比较把两条校准曲线放在同一屏幕上，并逐频段显示差异。它需要 Pro。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">打开它</div>
+      <h2>开始比较</h2>
+    </div>
+<p class="lead">在曲线页面点按<strong>比较</strong>，或打开“曲线”标签页上的<strong>比较和批量映射</strong>一行并选择比较。然后选取曲线 A 和曲线 B。差异始终按 B 减 A 计算，因此选取的顺序会影响正负号。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="桌面端上的 NexusDeck 比较界面" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>比较界面</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">视图</div>
+      <h2>叠加或并排</h2>
+    </div>
+<ul><li><strong>叠加</strong>把两条曲线画在同一张图上。</li><li><strong>并排</strong>把它们并列显示。</li><li>分析卡片列出每个频段的差异。如果某条曲线未覆盖某个频段，该频段显示<strong>无数据</strong>。</li><li>差值条显示每处差异的大小。</li><li>摘要指出最大差异（B 减 A）及其所在位置，以及 20 Hz 到 20 kHz 采样频率上的平均大小。</li><li><strong>CSV</strong> 导出比较结果。</li></ul><p class="lead">比较只做分析。它不会合并曲线，也不会生成新曲线。NexusDeck 绝不会创建存储文件中没有的滤波器。</p><p class="lead">两条曲线都必须已在你的资料库中，因此请先导入。请参阅<a href="/zh-hans/guide/library-and-import/">资料库与导入</a>。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">解读</div>
+      <h2>摘要告诉你什么</h2>
+    </div>
+<p class="lead">当两条曲线一致时，摘要会说明 A 和 B 在 20 Hz 到 20 kHz 的所有采样频率上相差都在 0.1 dB 以内。</p><p class="lead">当两者不同时，它会指出最大差异（B 减 A）和所在频率，然后给出平均差异大小。</p><p class="lead">如果某个文件只覆盖部分范围，摘要只统计两个文件都覆盖的频率，并说明有多少个。曲线未涉及的频段显示<strong>无数据</strong>，而不是零。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pro</div>
+      <h2>免费版和 Pro</h2>
+    </div>
+<p class="lead">多曲线比较是 Pro 功能。在免费版中它处于锁定状态。Pro 是一次性应用内购买，价格为 19.99。比较有自己的 <strong>CSV</strong> 按钮，因此你可以把数据带进电子表格。请参阅<a href="/zh-hans/guide/free-and-pro/">免费版与 Pro 版</a>。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常见问题</div>
+      <h2>常见问题解答</h2>
+    </div>
+    <details open><summary>比较是免费的吗？</summary><div class="body">不是。多曲线比较属于 Pro 版。</div></details>
+    <details><summary>比较会改变我的曲线吗？</summary><div class="body">不会。它只读取两个文件并显示差异，两个文件都不会被更改。</div></details>
+    <details><summary>可以比较两条以上的曲线吗？</summary><div class="body">比较针对一对曲线，即曲线 A 和曲线 B。</div></details>
+    <details><summary>摘要说明了什么？</summary><div class="body">它给出最大差异（B 减 A）及其所在位置，以及采样频率上的平均差异。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校准集中在一处</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即将登陆 Android、iPhone、iPad、Mac 和 Windows。查看各商店的进度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hans/download/#google-play" data-store="google-play"><span class="sk">即将登陆</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hans/download/#app-store" data-store="app-store"><span class="sk">即将登陆</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hans/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即将登陆</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hans/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即将登陆</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/">下载</a>
+      <a href="/zh-hans/guide/troubleshooting/">故障排除</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支持</a>
+      <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
+      <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用条款</a>
+      <a href="/zh-hans/legal/">法律与商标</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

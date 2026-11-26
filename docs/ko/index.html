@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusDeck - Denon 및 Marantz용 보정 라이브러리</title>
+<meta name="description" content=".ady와 .oca 보정 파일을 하나의 라이브러리에 보관하고, 곡선을 비교하고, 게인 감쇠를 적용하고, Denon 또는 Marantz 리시버의 스피커 프리셋으로 파일을 전송하세요." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="NexusDeck - Denon 및 Marantz용 보정 라이브러리" />
+<meta property="og:description" content=".ady와 .oca 보정 파일을 하나의 라이브러리에 보관하고, 곡선을 비교하고, 게인 감쇠를 적용하고, Denon 또는 Marantz 리시버의 스피커 프리셋으로 파일을 전송하세요." />
+<meta property="og:url" content="https://nexusdeck.app/ko/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NexusDeck - Denon 및 Marantz용 보정 라이브러리" />
+<meta name="twitter:description" content=".ady와 .oca 보정 파일을 하나의 라이브러리에 보관하고, 곡선을 비교하고, 게인 감쇠를 적용하고, Denon 또는 Marantz 리시버의 스피커 프리셋으로 파일을 전송하세요." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nexusdeck.app/#app",
+      "name": "NexusDeck",
+      "description": "NexusDeck는 .ady와 .oca 보정 파일을 하나의 라이브러리에 보관하고, 곡선을 비교하고, 게인 감쇠를 적용하고, Denon 또는 Marantz 리시버의 스피커 프리셋으로 파일을 전송하며, 직접 녹화한 Dirac Live 전송을 재생합니다.",
+      "url": "https://nexusdeck.app/",
+      "image": "https://nexusdeck.app/assets/nexusdeck-icon.png",
+      "screenshot": [
+        "https://nexusdeck.app/screenshots/phone-library.webp",
+        "https://nexusdeck.app/screenshots/phone-curve.webp",
+        "https://nexusdeck.app/screenshots/phone-send.webp",
+        "https://nexusdeck.app/screenshots/desktop-library.webp"
+      ],
+      "operatingSystem": [
+        "Android",
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Windows"
+      ],
+      "applicationCategory": "MultimediaApplication",
+      "softwareRequirements": "A networked Denon or Marantz AV receiver with Audyssey MultEQ XT or XT32 or Dirac Live, on the same local network",
+      "featureList": [
+        "Library for .ady and .oca calibration files",
+        "Folders, tags, ratings, notes and search",
+        "Channel charts with impulse response and group delay",
+        "Compare curves with a table of the difference",
+        "Gain cuts from 0 to -12 dB stored beside the file",
+        "Send to a speaker preset over your home network",
+        "Read and switch Dirac Live slots and replay your own recorded send",
+        "Demo receiver to try the whole flow without hardware"
+      ],
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NexusDeck 무료",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        },
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Pro, 앱 내 구매 한 번",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "NexusDeck는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Audyssey MultEQ XT 또는 XT32를 지원하는 Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다. .ady와 .oca 파일을 보관하고 비교하며, 선택한 파일을 홈 네트워크를 통해 스피커 프리셋으로 전송합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeck가 방을 측정하거나 곡선을 만드나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 이미 사용 중인 도구의 파일을 가져오세요. 앱이 하는 유일한 편집은 저장된 파일에 이미 있는 필터에 대한 게인 감쇠이며, 파일 옆에 보관됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dirac Live와 함께 사용할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "예, 제한된 범위에서 가능합니다. Dirac Live 슬롯을 읽고 전환하며 직접 녹화한 Dirac Live 전송을 재생합니다. Dirac 필터를 만들거나 편집하거나 변환하지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pro는 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro는 $19.99의 일회성 앱 내 구매입니다. 무료는 리시버 한 대와 데모, 곡선 파일 세 개와 샘플, 스피커 프리셋 1로의 전송 15회를 제공합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "리시버 없이도 사용해 볼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "예. 앱 안의 Marantz Cinema 30인 데모 리시버로 하드웨어 없이 전체 과정을 볼 수 있으며 전송 횟수는 차감되지 않습니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Denon &amp; Marantz를 위한</div>
+    <h1>모든 룸 보정을 <span class="g">하나의 라이브러리에.</span></h1>
+    <p>NexusDeck는 이미 사용 중인 도구의 .ady와 .oca 파일을 보관하고, 곡선을 비교하고, 게인 감쇠를 적용하며, 선택한 파일을 홈 네트워크를 통해 스피커 프리셋으로 전송합니다. 방을 측정하거나 곡선을 만들지 않습니다. 계정도 광고도 없습니다.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="gallery" style="grid-template-columns:repeat(4,1fr);max-width:1000px;margin:0 auto">
+      <figure><img alt="거실의 보정 곡선이 나열된 NexusDeck 라이브러리" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" fetchpriority="high" /><figcaption>전체 라이브러리</figcaption></figure>
+      <figure><img alt="채널 응답 차트가 있는 곡선 페이지" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>모든 채널을 한 차트에</figcaption></figure>
+      <figure><img alt="데모 리시버의 스피커 프리셋 전송 시트" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>스피커 프리셋으로 전송</figcaption></figure>
+      <figure><img alt="데모 리시버에서 읽은 스피커 설정" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>스피커 설정, 읽기 전용</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">기능</div>
+      <h2>보정 파일을 위한 공간</h2>
+    </div>
+    <p class="lead">룸 보정 도구는 파일을 만듭니다. NexusDeck는 그 파일을 정리해 보관하고, 안에 무엇이 있는지 보여 주며, 선택한 파일을 리시버에 적용합니다.</p>
+    <div class="grid">
+      <a class="gcard" href="/ko/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>라이브러리</h3><p>.ady와 .oca 파일을 가져오고, 폴더, 태그, 별점, 메모, 검색으로 정리하세요.</p></a>
+      <a class="gcard" href="/ko/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>차트</h3><p>모든 채널을 한 차트에 보여 주고, 임펄스 응답과 그룹 지연을 확인하며, 이미지나 CSV로 내보냅니다.</p></a>
+      <a class="gcard" href="/ko/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>비교</h3><p>곡선을 겹쳐 놓고 차이를 표로 확인하세요. Pro.</p></a>
+      <a class="gcard" href="/ko/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>게인 감쇠</h3><p>0에서 -12 dB까지 감쇠를 지정하고 결과를 먼저 확인하세요. 저장된 파일은 바뀌지 않습니다.</p></a>
+      <a class="gcard" href="/ko/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>전송</h3><p>리시버를 찾아 스피커 프리셋을 고르고 전송하세요. 먼저 파일이 리시버와 맞는지 검사합니다.</p></a>
+      <a class="gcard" href="/ko/guide/dirac-live/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2-6 4 12 3-9 2 3h6"/></svg></div><h3>Dirac Live</h3><p>슬롯을 읽고 전환하며, 직접 녹화한 Dirac Live 전송을 재생합니다.</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">솔직한 한계</div>
+      <h2>NexusDeck가 하지 않는 일</h2>
+    </div>
+    <ul class="lead">
+      <li>방을 측정하거나 곡선을 만들지 않습니다. MultEQ Editor, A1 Evo, AcoustiX, REW 또는 Dirac Live의 파일을 사용하세요.</li>
+      <li>게인 편집은 0에서 -12 dB까지 감쇠만 가능하며, 편집한 곡선은 스피커 프리셋 1에만 전송됩니다.</li>
+      <li>Dirac Live 필터를 만들거나 편집하거나 변환하지 않습니다. 직접 녹화한 전송을 재생합니다.</li>
+      <li>스피커 설정은 읽기 전용입니다. 레벨, 거리, 크로스오버는 <a href="https://avrmaestro.com">AVR Maestro</a>에서 변경합니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">가격</div>
+      <h2>무료로 시작하고, 더 필요하면 Pro</h2>
+    </div>
+    <p class="lead">무료는 리시버 한 대와 데모를 페어링하고, 곡선 파일 세 개와 샘플을 보관하며, 스피커 프리셋 1로 15회 전송할 수 있습니다. Pro는 $19.99의 일회성 앱 내 구매로 이러한 제한을 없앱니다. <a href="/ko/guide/free-and-pro/">전체 비교 보기</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>가장 먼저 묻는 질문</h2>
+    </div>
+    <details open><summary>NexusDeck는 무엇인가요?</summary><div class="body">Audyssey MultEQ XT 또는 XT32를 지원하는 Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다. .ady와 .oca 파일을 보관하고 비교하며, 선택한 파일을 홈 네트워크를 통해 스피커 프리셋으로 전송합니다.</div></details>
+    <details><summary>NexusDeck가 방을 측정하거나 곡선을 만드나요?</summary><div class="body">아니요. 이미 사용 중인 도구의 파일을 가져오세요. 앱이 하는 유일한 편집은 저장된 파일에 이미 있는 필터에 대한 게인 감쇠이며, 파일 옆에 보관됩니다.</div></details>
+    <details><summary>Dirac Live와 함께 사용할 수 있나요?</summary><div class="body">예, 제한된 범위에서 가능합니다. Dirac Live 슬롯을 읽고 전환하며 직접 녹화한 Dirac Live 전송을 재생합니다. Dirac 필터를 만들거나 편집하거나 변환하지 않습니다.</div></details>
+    <details><summary>Pro는 얼마인가요?</summary><div class="body">Pro는 $19.99의 일회성 앱 내 구매입니다. 무료는 리시버 한 대와 데모, 곡선 파일 세 개와 샘플, 스피커 프리셋 1로의 전송 15회를 제공합니다.</div></details>
+    <details><summary>리시버 없이도 사용해 볼 수 있나요?</summary><div class="body">예. 앱 안의 Marantz Cinema 30인 데모 리시버로 하드웨어 없이 전체 과정을 볼 수 있으며 전송 횟수는 차감되지 않습니다.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

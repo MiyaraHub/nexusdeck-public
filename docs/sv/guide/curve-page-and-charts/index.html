@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kurvsida, diagram och export - NexusDeck</title>
+<meta name="description" content="Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="sv_SE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kurvsida, diagram och export - NexusDeck" />
+<meta property="og:description" content="Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen." />
+<meta property="og:url" content="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kurvsida, diagram och export - NexusDeck" />
+<meta name="twitter:description" content="Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "sv"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
+      "headline": "Läs en kurva kanal för kanal",
+      "description": "Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-page-and-charts/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "sv",
+      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ändrar utjämning min fil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Utjämning påverkar bara visningen och sparas aldrig i den lagrade filen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Var ser jag impulssvar och gruppfördröjning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "På sidan Details för en .ady-kurva. De härleds från det lagrade svaret."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vad skickar Share file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Den ursprungliga lagrade filen, oförändrad."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jag exportera diagrammet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Exportera en PNG-bild av diagrammet, eller en CSV med det avgränsningstecken och den punktuppsättning du väljer."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hem",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Användarguide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kurvsida och diagram",
+      "item": "https://nexusdeck.app/guide/curve-page-and-charts/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/guide/">Användarguide</a>
+      <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
+      <a href="/sv/guide/supported-receivers/">Mottagare</a>
+      <a href="/sv/faq/">Vanliga frågor</a>
+      <a href="/sv/download/" class="cta">Ladda ner</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Kurvsida och diagram</div>
+    <div class="eyebrow">Biblioteket</div>
+    <h1>Läs en kurva <span class="g">kanal för kanal</span></h1>
+    <p>Tryck på en kurva så hamnar du på dess sida. Diagrammet, kanalchipsen och knapparna finns där.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Kurvsida</div>
+      <h2>Diagrammet och dess knappar</h2>
+    </div>
+<p class="lead">Kurvsidan ritar frekvenssvaret. Varje kanal har sitt eget chip. Tryck på ett chip för att slå på eller av den kanalen.</p><p class="lead">Redigeringar du gör med <strong>Edit gains</strong> lagras bredvid kurvan. Originalfilen ändras inte.</p><p class="lead">Knapparna är <strong>Send</strong>, <strong>Compare</strong>, <strong>Edit gains</strong> och <strong>Export</strong>. Två rader leder vidare: <strong>Edits</strong> och <strong>Details</strong>. För att skicka, se <a href="/sv/guide/send-to-receiver/">Skicka</a>. För redigeringar, se <a href="/sv/guide/edit-gains/">Redigera</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDecks kurvsida med ett diagram över frekvenssvaret och kanalchips" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Kurvsidan</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Details</div>
+      <h2>Vad sidan Details innehåller</h2>
+    </div>
+<ul><li>Namn, källverktyg, kanaler, importdatum och filinformation.</li><li>Ditt betyg, anteckningar, mapp och taggar. Se <a href="/sv/guide/folders-tags-search/">Mappar, taggar och sökning</a>.</li><li>Ett kort för varje kanal med dess statistik.</li><li><strong>Share file</strong> delar den ursprungliga lagrade filen.</li><li>Byt namn och ta bort. Borttagning ber dig bekräfta först.</li></ul><p class="lead">För en .ady-kurva erbjuder sidan också <strong>Impulse</strong> och <strong>Group delay</strong>. Båda beräknas från det lagrade svaret och är bara till för visning.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Studion</div>
+      <h2>Läs diagrammet noga</h2>
+    </div>
+<p class="lead">Curve Studio öppnas från raden <strong>Compare and Batch Map</strong> på fliken Kurvor. Det har en logaritmisk frekvensaxel och en dB-axel. Tryck eller dra över diagrammet för att placera en markör. Avläsningen visar frekvensen och nivån, eller <strong>no data</strong> där kurvan saknar punkt.</p><p class="lead">Utjämning erbjuder oktavbråk från 1 till 48, boxcar eller gaussisk, plus en omkopplare för råkurva. Utjämning ändrar bara det du ser på skärmen. Den sparas aldrig i filen.</p><p class="lead">Etiketter längs axeln markerar områdena: <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDRANGE</strong>, <strong>PRESENCE</strong> och <strong>BRILLIANCE</strong>.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Exportera</div>
+      <h2>Få ut diagrammet</h2>
+    </div>
+<ul><li><strong>Share chart as PNG</strong> skapar en bild av diagrammet.</li><li><strong>CSV</strong> frågar efter ett avgränsningstecken (<strong>Comma</strong>, <strong>Semicolon</strong> eller <strong>Tab</strong>) och punkterna: <strong>Every point</strong>, <strong>ISO 31 bands</strong> eller <strong>96 log steps</strong>.</li></ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Vanliga frågor</div>
+      <h2>Frågor och svar</h2>
+    </div>
+    <details open><summary>Ändrar utjämning min fil?</summary><div class="body">Nej. Utjämning påverkar bara visningen och sparas aldrig i den lagrade filen.</div></details>
+    <details><summary>Var ser jag impulssvar och gruppfördröjning?</summary><div class="body">På sidan Details för en .ady-kurva. De härleds från det lagrade svaret.</div></details>
+    <details><summary>Vad skickar Share file?</summary><div class="body">Den ursprungliga lagrade filen, oförändrad.</div></details>
+    <details><summary>Kan jag exportera diagrammet?</summary><div class="body">Ja. Exportera en PNG-bild av diagrammet, eller en CSV med det avgränsningstecken och den punktuppsättning du väljer.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ha alla kalibreringar på ett ställe</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommer till Android, iPhone, iPad, Mac och Windows. Se hur långt varje butik har kommit.</p>
+    <div class="badges">
+      <a class="store" href="/sv/download/#google-play" data-store="google-play"><span class="sk">Kommer snart till</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/sv/download/#app-store" data-store="app-store"><span class="sk">Kommer snart till</span><span class="sn">App Store</span></a>
+      <a class="store" href="/sv/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Kommer snart till</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/sv/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Kommer snart till</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/sv/guide/">Användarguide</a>
+      <a href="/sv/faq/">Vanliga frågor</a>
+      <a href="/sv/download/">Ladda ner</a>
+      <a href="/sv/guide/troubleshooting/">Felsökning</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
+      <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
+      <a href="/sv/legal/">Juridisk information och varumärken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

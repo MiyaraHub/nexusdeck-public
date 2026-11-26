@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kitaplık Yedekleme ve Geri Yükleme - NexusDeck</title>
+<meta name="description" content="NexusDeck kitaplığınızı tek bir .ndbackup dosyasına yedekleyin ve Merge veya Replace ile geri yükleyin. Yedekleme ve geri yükleme bir Pro özelliğidir." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-backup/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-backup/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-backup/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-backup/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-backup/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-backup/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-backup/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-backup/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-backup/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-backup/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-backup/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-backup/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-backup/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-backup/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-backup/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-backup/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-backup/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-backup/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-backup/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-backup/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-backup/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-backup/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-backup/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kitaplık Yedekleme ve Geri Yükleme - NexusDeck" />
+<meta property="og:description" content="NexusDeck kitaplığınızı tek bir .ndbackup dosyasına yedekleyin ve Merge veya Replace ile geri yükleyin. Yedekleme ve geri yükleme bir Pro özelliğidir." />
+<meta property="og:url" content="https://nexusdeck.app/tr/guide/library-backup/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kitaplık Yedekleme ve Geri Yükleme - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck kitaplığınızı tek bir .ndbackup dosyasına yedekleyin ve Merge veya Replace ile geri yükleyin. Yedekleme ve geri yükleme bir Pro özelliğidir." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon ve Marantz AV alıcıları için bir kalibrasyon dosyası kitaplığı.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-backup/#article",
+      "headline": "Kitaplığınızı tek bir dosyaya yedekleyin",
+      "description": "NexusDeck kitaplığınızı tek bir .ndbackup dosyasına yedekleyin ve Merge veya Replace ile geri yükleyin. Yedekleme ve geri yükleme bir Pro özelliğidir.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-backup/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "tr"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-backup/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Yedek hangi dosyayı oluşturur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dosyalarınızı, ölçümlerinizi, notlarınızı, klasörlerinizi ve etiketlerinizi tutan bir .ndbackup dosyası."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Merge ile Replace arasındaki fark nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Merge kitaplığınızı korur ve yenileri ekler. Replace önce kitaplığı siler, sonra yedekten yeniden kurar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Yedekleme ücretsiz mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. .ndbackup dosyalarını dışa aktarmak ve geri yüklemek Pro'nun bir parçasıdır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Yedek ölçümlerimi içerir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Evet, Dirac Live ve MultEQ-X projeleri dahil."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kullanım Kılavuzu",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kitaplık yedeği",
+      "item": "https://nexusdeck.app/guide/library-backup/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/tr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Kılavuzda ara..." data-i18n-empty="Eşleşme bulunamadı:" data-i18n-language="Dil">
+      <a href="/tr/guide/">Kullanım Kılavuzu</a>
+      <a href="/tr/guide/free-and-pro/">Ücretsiz ve Pro</a>
+      <a href="/tr/guide/supported-receivers/">Alıcılar</a>
+      <a href="/tr/faq/">SSS</a>
+      <a href="/tr/download/" class="cta">İndir</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/tr/">Ana sayfa</a> &rsaquo; <a href="/tr/guide/">Kullanım Kılavuzu</a> &rsaquo; Kitaplık yedeği</div>
+    <div class="eyebrow">Yedekleme</div>
+    <h1>Kitaplığınızı <span class="g">tek bir dosyaya</span> yedekleyin</h1>
+    <p>Tek bir .ndbackup dosyası eğrilerinizi, ölçümlerinizi, klasörlerinizi ve etiketlerinizi tutar. Yedekleme ve geri yükleme Pro'nun parçasıdır.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Yedekleyin</div>
+      <h2>Şimdi yedekle</h2>
+    </div>
+<p class="lead"><strong>Backup</strong> sekmesini açın ve <strong>Back up now</strong> düğmesine dokunun. Ayrıca <strong>Export library</strong> ve <strong>Export .ndbackup</strong> seçeneklerini kullanıp dosyayı bir sürücüye, e-postaya veya herhangi bir buluta paylaşabilirsiniz.</p><p class="lead">Dosyanın içerdikleri:</p><ul><li>İçe aktarılan her dosya, bayt bayt.</li><li>Dirac Live ve MultEQ-X projeleri dahil her ölçüm.</li><li>Görünen ad, kaynak araç ve notlar gibi kitaplık ayrıntıları.</li><li>Klasörleriniz ve etiketleriniz.</li><li>Daha sonraki bir uygulamanın geri yükleyebilmesi için bir biçim sürümü.</li><li>Alıcı ön ayar yedekleriniz.</li></ul><p class="lead"><strong>Saved backups</strong> cihazda tutulan yedekleri listeler. Dosya hazır olduğunda uygulama <strong>Backup ready at</strong> der ve ardından nerede olduğunu belirtir.</p><p class="lead">Dosya paylaşılmazsa uygulama bunu söyler ve dosyanın eksik olabileceği konusunda uyarır. Kitaplığınız her iki durumda da değişmez.</p><p class="lead">Settings içinde bir <strong>Delete all data</strong> seçeneği vardır. Kitaplığı, klasörleri, etiketleri, ölçümleri ve yedek dosyalarını kaldırır, bu yüzden önce .ndbackup kopyanızı bir sürücüde veya bulutta saklayın. Replace kullanmadan önce de yedekleyin.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Geri yükle</div>
+      <h2>Merge veya Replace</h2>
+    </div>
+<p class="lead"><strong>Pick .ndbackup</strong> düğmesine dokunun ve bir dosya seçin. Geri yükleme önce sorar ve nelerin değişeceğini gösterir. <strong>Restore this backup?</strong> istemi yedeğin ne zaman alındığını gösterir.</p><ul><li><strong>Merge from .ndbackup</strong> yerel kitaplığınızı korur ve yeni olan her şeyi ekler.</li><li><strong>Replace with .ndbackup</strong> önce her şeyi siler. <strong>Replace library?</strong> istemi bunun geri alınamayacağı konusunda uyarır.</li></ul><p class="lead">Bir geri yükleme tamamlanmazsa uygulama bunu söyler. Replace ile kitaplığınız zaten boşaltılmış veya yalnızca kısmen geri yüklenmiş olabilir.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Alıcı ön ayarları</div>
+      <h2>Ön ayar yedekleri</h2>
+    </div>
+<p class="lead">Bir alıcıdan alınan ön ayar yedekleri bu cihazda tutulur ve .ndbackup içinde taşınır. Geri yükleme, onları aynı modelden eşleşmiş bir alıcıya geri koyar.</p><p class="lead">Yedekleme ve geri yükleme bir Pro özelliğidir. Pro olmadan cihazınızdaki kitaplık değişmez. Bkz. <a href="/tr/guide/free-and-pro/">Ücretsiz ve Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Sık sorulan sorular</div>
+      <h2>Sorular ve yanıtlar</h2>
+    </div>
+    <details open><summary>Yedek hangi dosyayı oluşturur?</summary><div class="body">Dosyalarınızı, ölçümlerinizi, notlarınızı, klasörlerinizi ve etiketlerinizi tutan bir .ndbackup dosyası.</div></details>
+    <details><summary>Merge ile Replace arasındaki fark nedir?</summary><div class="body">Merge kitaplığınızı korur ve yenileri ekler. Replace önce kitaplığı siler, sonra yedekten yeniden kurar.</div></details>
+    <details><summary>Yedekleme ücretsiz mi?</summary><div class="body">Hayır. .ndbackup dosyalarını dışa aktarmak ve geri yüklemek Pro'nun bir parçasıdır.</div></details>
+    <details><summary>Yedek ölçümlerimi içerir mi?</summary><div class="body">Evet, Dirac Live ve MultEQ-X projeleri dahil.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Tüm kalibrasyonlarınızı tek yerde tutun</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck, Android, iPhone, iPad, Mac ve Windows için geliyor. Her mağazanın hangi aşamada olduğunu görün.</p>
+    <div class="badges">
+      <a class="store" href="/tr/download/#google-play" data-store="google-play"><span class="sk">Yakında</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/tr/download/#app-store" data-store="app-store"><span class="sk">Yakında</span><span class="sn">App Store</span></a>
+      <a class="store" href="/tr/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Yakında</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/tr/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Yakında</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/tr/guide/">Kullanım Kılavuzu</a>
+      <a href="/tr/faq/">SSS</a>
+      <a href="/tr/download/">İndir</a>
+      <a href="/tr/guide/troubleshooting/">Sorun Giderme</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Destek</a>
+      <a href="/tr/guide/privacy-and-data/">Gizlilik ve veriler</a>
+      <a href="https://www.miyarahub.com/privacy.html">Gizlilik politikası</a>
+      <a href="https://www.miyarahub.com/terms.html">Kullanım koşulları</a>
+      <a href="/tr/legal/">Yasal bilgiler ve ticari markalar</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck bağımsız bir uygulamadır; Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft veya bu sitede adı geçen başka herhangi bir şirket ya da geliştiriciyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ve Marantz, Sound United LLC'nin tescilli ticari markalarıdır. Dirac ve Dirac Live, Dirac Research AB'nin tescilli ticari markalarıdır. Apple, iPhone, iPad, Mac, macOS ve App Store, Apple Inc.'in ticari markalarıdır. Google Play, Android ve Firebase, Google LLC'nin ticari markalarıdır. Microsoft, Windows ve Microsoft Store, Microsoft şirketler grubunun ticari markalarıdır. A1 Evo, AcoustiX ve REW bağımsız geliştiricilerin araçlarıdır. Tüm adlar yalnızca NexusDeck'in okuduğu dosyaları ve birlikte çalıştığı alıcıları ve platformları belirtmek için kullanılmaktadır.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

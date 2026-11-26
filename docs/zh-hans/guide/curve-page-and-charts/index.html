@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>曲线页面、图表与导出 - NexusDeck</title>
+<meta name="description" content="在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="曲线页面、图表与导出 - NexusDeck" />
+<meta property="og:description" content="在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="曲线页面、图表与导出 - NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hans"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
+      "headline": "逐声道读取曲线",
+      "description": "在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-page-and-charts/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hans",
+      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "平滑会改变我的文件吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会。平滑仅用于显示，绝不会保存到存储的文件中。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在哪里可以看到脉冲响应和群延迟？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 .ady 曲线的“详情”页面。它们由存储的响应推导而来。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "分享文件会发送什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "原始的存储文件，不做任何改动。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以导出图表吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。可导出图表的 PNG 图像，或按你选择的分隔符和点集导出 CSV。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "主页",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "用户指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "曲线页面与图表",
+      "item": "https://nexusdeck.app/guide/curve-page-and-charts/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到内容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
+      <a href="/zh-hans/guide/supported-receivers/">接收机</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/" class="cta">下载</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 曲线页面与图表</div>
+    <div class="eyebrow">资料库</div>
+    <h1><span class="g">逐声道</span>读取曲线</h1>
+    <p>点按一条曲线即可进入它的页面。图表、声道标签和按钮都在这里。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">曲线页面</div>
+      <h2>图表及其按钮</h2>
+    </div>
+<p class="lead">曲线页面绘制频率响应。每个声道都有自己的标签。点按标签可打开或关闭该声道。</p><p class="lead">你用<strong>编辑增益</strong>所做的编辑保存在曲线旁边。原始文件不会改变。</p><p class="lead">按钮有<strong>发送</strong>、<strong>比较</strong>、<strong>编辑增益</strong>和<strong>导出</strong>。另有两行入口：<strong>编辑</strong>和<strong>详情</strong>。发送请参阅<a href="/zh-hans/guide/send-to-receiver/">发送</a>。编辑请参阅<a href="/zh-hans/guide/edit-gains/">编辑</a>。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="带有频率响应图表和声道标签的 NexusDeck 曲线页面" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>曲线页面</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">详情</div>
+      <h2>“详情”页面包含什么</h2>
+    </div>
+<ul><li>名称、来源工具、声道、导入日期和文件信息。</li><li>你的评分、备注、文件夹和标签。请参阅<a href="/zh-hans/guide/folders-tags-search/">文件夹、标签与搜索</a>。</li><li>每个声道一张卡片，附带其统计数据。</li><li><strong>分享文件</strong>会分享原始的存储文件。</li><li>重命名和删除。删除前会先要求你确认。</li></ul><p class="lead">对于 .ady 曲线，该页面还提供<strong>脉冲</strong>和<strong>群延迟</strong>。两者都由存储的响应计算得出，仅供查看。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">工作室</div>
+      <h2>细看图表</h2>
+    </div>
+<p class="lead">Curve Studio 从“曲线”标签页上的<strong>比较和批量映射</strong>一行打开。它有对数频率轴和 dB 轴。点按或在图表上拖动即可放置光标。读数显示频率和电平，曲线没有数据点的位置则显示<strong>无数据</strong>。</p><p class="lead">平滑提供 1 到 48 的倍频程分数，可选 boxcar 或 gaussian，另有原始曲线开关。平滑只改变屏幕上看到的内容，绝不会保存到文件。</p><p class="lead">坐标轴上的标签标出各个范围：<strong>SUB-BASS</strong>、<strong>BASS</strong>、<strong>MIDRANGE</strong>、<strong>PRESENCE</strong> 和 <strong>BRILLIANCE</strong>。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">导出</div>
+      <h2>导出图表</h2>
+    </div>
+<ul><li><strong>将图表分享为 PNG</strong> 会生成图表的图像。</li><li><strong>CSV</strong> 会询问分隔符（<strong>逗号</strong>、<strong>分号</strong>或<strong>制表符</strong>）和数据点：<strong>每个点</strong>、<strong>ISO 31 频段</strong>或 <strong>96 个对数步长</strong>。</li></ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常见问题</div>
+      <h2>常见问题解答</h2>
+    </div>
+    <details open><summary>平滑会改变我的文件吗？</summary><div class="body">不会。平滑仅用于显示，绝不会保存到存储的文件中。</div></details>
+    <details><summary>在哪里可以看到脉冲响应和群延迟？</summary><div class="body">在 .ady 曲线的“详情”页面。它们由存储的响应推导而来。</div></details>
+    <details><summary>分享文件会发送什么？</summary><div class="body">原始的存储文件，不做任何改动。</div></details>
+    <details><summary>可以导出图表吗？</summary><div class="body">可以。可导出图表的 PNG 图像，或按你选择的分隔符和点集导出 CSV。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校准集中在一处</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即将登陆 Android、iPhone、iPad、Mac 和 Windows。查看各商店的进度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hans/download/#google-play" data-store="google-play"><span class="sk">即将登陆</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hans/download/#app-store" data-store="app-store"><span class="sk">即将登陆</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hans/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即将登陆</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hans/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即将登陆</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/">下载</a>
+      <a href="/zh-hans/guide/troubleshooting/">故障排除</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支持</a>
+      <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
+      <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用条款</a>
+      <a href="/zh-hans/legal/">法律与商标</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

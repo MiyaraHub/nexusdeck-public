@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>揚聲器預設組與備份 - NexusDeck</title>
+<meta name="description" content="在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hant/guide/presets-and-backups/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:title" content="揚聲器預設組與備份 - NexusDeck" />
+<meta property="og:description" content="在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/presets-and-backups/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="揚聲器預設組與備份 - NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "專為 Denon 和 Marantz AV 接收器打造的校正檔案庫。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
+      "headline": "揚聲器預設組與備份",
+      "description": "在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/presets-and-backups/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hant",
+      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "備份包含什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目標預設組的揚聲器設定和接收器狀態。不包含校正濾波器。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以還原備份嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1.0.0 不行。所有接收器都無法還原，因此不會寫回任何內容。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何找回之前的曲線？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "從檔案庫將它儲存的檔案再次傳送到該預設組。這會算作一次傳送。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "重新命名預設組會更改接收器嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。暱稱只存在於此應用程式中。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "預設組與備份",
+      "item": "https://nexusdeck.app/guide/presets-and-backups/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
+      <a href="/zh-hant/guide/supported-receivers/">接收器</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/" class="cta">下載</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 預設組與備份</div>
+    <div class="eyebrow">「預設組」分頁</div>
+    <h1>揚聲器預設組與<span class="g">備份</span></h1>
+    <p>「預設組」分頁會顯示接收器的揚聲器預設組，以及每次傳送前所做的備份。備份保存的是設定，而非校正濾波器。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">「預設組」分頁</div><h2>你接收器的預設組一覽</h2></div>
+<p class="lead">「預設組」分頁會顯示接收器的揚聲器預設組、每次傳送前所做的備份，以及你儲存的 Quick 和 Smart Select 設定。尚未配對接收器時，它會請你到「連接」分頁新增。</p><p class="lead">你可以為預設組取一個暱稱。名稱只保存在此應用程式中，不會傳送給接收器，接收器仍以編號稱呼它。預設組會顯示「傳送前的最後備份」，或說明尚未傳送過任何內容。</p><p class="lead">比較顯示此應用程式最近完成傳送的曲線。它們不是從接收器讀取的。</p><div class="gallery"><figure><img alt="手機上的「預設組」分頁，顯示示範接收器的揚聲器預設組" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>手機上的「預設組」分頁。</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">備份</div><h2>每次傳送前儲存</h2></div>
+<p class="lead">每次傳送前，應用程式都會儲存目標預設組的設定。開啟<b>預設組備份</b>即可查看。每一列會列出預設組和時間，並說明取代它的是什麼：一個具名檔案、一個檔案庫檔案，或一個已不在檔案庫中的檔案。</p><p class="lead">不完整的備份會被保留，應用程式會詢問是否仍要傳送。備份保存在此裝置上，並包含在檔案庫匯出中。當備份來自另一個型號時，該列會顯示「{model}（不同型號）」，<b>刪除</b>可移除一個備份。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">備份包含什麼</div><h2>是設定，而非曲線</h2></div>
+<p class="lead">備份包含揚聲器設定和接收器狀態，不包含校正濾波器。應用程式會明確說明：它不會還原先前的校正曲線，因為那已被覆寫。若要找回曲線，請從檔案庫再次傳送它的來源檔案。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">還原</div><h2>1.0.0 無法使用</h2></div>
+<p class="lead">每個備份都顯示「無法還原」。還原意味著要寫入應用程式不憑空捏造數值就無法寫入的揚聲器設定，因此不會傳送任何內容。因此，傳送的確認按鈕顯示為「在沒有可還原備份的情況下傳送」。</p><p class="lead">揚聲器音量、距離和分頻在這裡僅供讀取。若要更改它們，請使用 AVR Maestro。傳送請參閱<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>。</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常見問題</div>
+      <h2>常見問題解答</h2>
+    </div>
+    <details open><summary>備份包含什麼？</summary><div class="body">目標預設組的揚聲器設定和接收器狀態。不包含校正濾波器。</div></details>
+    <details><summary>我可以還原備份嗎？</summary><div class="body">1.0.0 不行。所有接收器都無法還原，因此不會寫回任何內容。</div></details>
+    <details><summary>如何找回之前的曲線？</summary><div class="body">從檔案庫將它儲存的檔案再次傳送到該預設組。這會算作一次傳送。</div></details>
+    <details><summary>重新命名預設組會更改接收器嗎？</summary><div class="body">不會。暱稱只存在於此應用程式中。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校正集中在同一處</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即將登陸 Android、iPhone、iPad、Mac 和 Windows。請查看各商店的進度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hant/download/#google-play" data-store="google-play"><span class="sk">即將登陸</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hant/download/#app-store" data-store="app-store"><span class="sk">即將登陸</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hant/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即將登陸</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hant/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即將登陸</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/">下載</a>
+      <a href="/zh-hant/guide/troubleshooting/">疑難排解</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支援</a>
+      <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
+      <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用條款</a>
+      <a href="/zh-hant/legal/">法律與商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立應用程式，與 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本網站提及的任何其他公司或開發者均無關聯，也未獲得其認可或贊助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集團的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者製作的工具。所有名稱僅用於說明 NexusDeck 讀取哪些檔案，以及適用於哪些接收器和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

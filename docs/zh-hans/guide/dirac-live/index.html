@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dirac Live 槽位与发送 - NexusDeck</title>
+<meta name="description" content="NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/dirac-live/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/dirac-live/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/dirac-live/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/dirac-live/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/dirac-live/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/dirac-live/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/dirac-live/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/dirac-live/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/dirac-live/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/dirac-live/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/dirac-live/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/dirac-live/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/dirac-live/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/dirac-live/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/dirac-live/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/dirac-live/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/dirac-live/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/dirac-live/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/dirac-live/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/dirac-live/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/dirac-live/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/dirac-live/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/dirac-live/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/dirac-live/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/dirac-live/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/dirac-live/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Dirac Live 槽位与发送 - NexusDeck" />
+<meta property="og:description" content="NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Dirac Live 槽位与发送 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hans"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/dirac-live/#article",
+      "headline": "Dirac Live：读取、切换、重放你自己的发送",
+      "description": "NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/dirac-live/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hans"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "NexusDeck 能生成 Dirac Live 滤波器吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能。Dirac Live 滤波器来自 Dirac Live 程序。应用只读取槽位、在槽位之间切换，以及重放你自己录制的发送。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "进行 Dirac 发送需要什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一份你自己向接收机进行 Dirac Live 发送的 pcap 或 pcapng 录制文件。应用在发送任何内容之前会先检查它。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么发送的滤波器会消失？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "发送的滤波器集是暂存的，并未保存。扬声器预设变化时，接收机会丢弃它。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我发送曲线时会覆盖我的 Dirac 滤波器吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只有在你同意时才会。应用会先询问，选择取消则滤波器保持不变。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "主页",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "用户指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dirac Live",
+      "item": "https://nexusdeck.app/guide/dirac-live/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到内容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
+      <a href="/zh-hans/guide/supported-receivers/">接收机</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/" class="cta">下载</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; Dirac Live</div>
+    <div class="eyebrow">Dirac Live</div>
+    <h1>Dirac Live：读取、切换、<span class="g">重放你自己的发送</span></h1>
+    <p>NexusDeck 读取 Dirac Live 槽位、在槽位之间切换，并重放你自己录制的发送。它不构建任何 Dirac 滤波器，也不编辑任何滤波器。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">应用能做什么</div><h2>三件事，不构建滤波器</h2></div>
+<p class="lead">Dirac Live 滤波器由电脑上的 Dirac Live 程序生成。应用不会生成或更改它们。</p><table class="t"><thead><tr><th>操作</th><th>结果</th></tr></thead><tbody><tr><td>读取</td><td>显示接收机列出的槽位，以及槽位中是否有滤波器</td></tr><tr><td>切换</td><td><b>更改 Dirac Live</b> 会打开“选择 Dirac Live 使用的内容”。接收机的回应会被读回</td></tr><tr><td>重放</td><td><b>发送 Dirac 录制文件</b>会重放你录制的发送</td></tr></tbody></table><p class="lead">Dirac .liveproject 文件仅供查看。它的测量数据会被读取，滤波器不会。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">切换</div><h2>从接收机列出的内容中选择</h2></div>
+<p class="lead">面板上写着“这会从接收机列出的选项中选择一个。不会发送或更改任何 Dirac 滤波器。”按下<b>使用此项</b>。应用随后会报告“Dirac Live 现在是 {state}。接收机已确认。”如果接收机报告了别的结果，应用会如实说明。内容无法读取的槽位不会提供选择。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">重放你自己的发送</div><h2>你需要提供什么</h2></div>
+<p class="lead">用 Dirac Live 软件向接收机录制一次 Dirac Live 发送，并保存为 pcap 或 pcapng 数据包捕获文件。用<b>选择录制文件</b>来选取它。应用会把录制文件保存在你的设备上，并先进行检查。它必须包含一次完整的滤波器发送，否则不会发送任何内容。</p><p class="lead">面板标题为“发送 Dirac Live 录制文件”。在<b>发送到槽位</b>下选择一个槽位。它会发送到接收机当前所用的扬声器预设，并替换该槽位中的现有内容。应用按录制内容原样重放，只改写槽位字段。它会在运行时找到接收机的 Dirac Live 端口。</p><p class="lead">最后的提交步骤绝不会重试。如果发送在此处中断，请等待接收机稳定后再读取该槽位。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">暂存，未保存</div><h2>结果的含义</h2></div>
+<p class="lead">接收机暂时持有发送的滤波器集，但不会保存。扬声器预设变化时，它会丢弃该滤波器集。发送之后，应用会选中该槽位并读回，然后告诉你发生了下列哪种情况。</p><ul><li>“已发送并保留”：接收机在该槽位上读到 Dirac Live，且槽位仍保存着你的滤波器集。</li><li>“未保留”：该槽位未被选中，或已不再保存该滤波器集。</li><li>“不确定是否保留”：接收机没有回应。</li></ul><p class="lead">之后最长 2 分钟内，接收机可能会忽略扬声器预设的更改。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">擦除保护与免费版</div><h2>保护与限制</h2></div>
+<p class="lead">在任何曲线发送之前，应用会读取目标预设的 Dirac 槽位。如果某个槽位中有滤波器，它会询问“要擦除扬声器预设 {preset} 上的 Dirac Live 吗？”，你可以选择<b>取消</b>或<b>擦除并发送</b>。取消不会写入任何内容，也不计入次数。请参阅<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。</p><p class="lead">Dirac 发送遵循免费版规则：仅限预设 1，计入 15 次之内。</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常见问题</div>
+      <h2>常见问题解答</h2>
+    </div>
+    <details open><summary>NexusDeck 能生成 Dirac Live 滤波器吗？</summary><div class="body">不能。Dirac Live 滤波器来自 Dirac Live 程序。应用只读取槽位、在槽位之间切换，以及重放你自己录制的发送。</div></details>
+    <details><summary>进行 Dirac 发送需要什么？</summary><div class="body">一份你自己向接收机进行 Dirac Live 发送的 pcap 或 pcapng 录制文件。应用在发送任何内容之前会先检查它。</div></details>
+    <details><summary>为什么发送的滤波器会消失？</summary><div class="body">发送的滤波器集是暂存的，并未保存。扬声器预设变化时，接收机会丢弃它。</div></details>
+    <details><summary>我发送曲线时会覆盖我的 Dirac 滤波器吗？</summary><div class="body">只有在你同意时才会。应用会先询问，选择取消则滤波器保持不变。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校准集中在一处</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即将登陆 Android、iPhone、iPad、Mac 和 Windows。查看各商店的进度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hans/download/#google-play" data-store="google-play"><span class="sk">即将登陆</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hans/download/#app-store" data-store="app-store"><span class="sk">即将登陆</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hans/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即将登陆</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hans/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即将登陆</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/">下载</a>
+      <a href="/zh-hans/guide/troubleshooting/">故障排除</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支持</a>
+      <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
+      <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用条款</a>
+      <a href="/zh-hans/legal/">法律与商标</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

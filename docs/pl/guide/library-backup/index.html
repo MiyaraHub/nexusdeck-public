@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kopia zapasowa i przywracanie biblioteki - NexusDeck</title>
+<meta name="description" content="Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-backup/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-backup/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-backup/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-backup/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-backup/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-backup/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-backup/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-backup/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-backup/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-backup/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-backup/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-backup/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-backup/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-backup/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-backup/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-backup/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-backup/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-backup/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-backup/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-backup/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-backup/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-backup/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-backup/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="pl_PL" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kopia zapasowa i przywracanie biblioteki - NexusDeck" />
+<meta property="og:description" content="Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro." />
+<meta property="og:url" content="https://nexusdeck.app/pl/guide/library-backup/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kopia zapasowa i przywracanie biblioteki - NexusDeck" />
+<meta name="twitter:description" content="Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "pl"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-backup/#article",
+      "headline": "Zrób kopię biblioteki w jednym pliku",
+      "description": "Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-backup/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "pl"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-backup/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaki plik tworzy kopia zapasowa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plik .ndbackup zawierający Twoje pliki, pomiary, notatki, foldery i tagi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaka jest różnica między Merge a Replace?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Merge zachowuje bibliotekę i dodaje to, co nowe. Replace najpierw czyści bibliotekę, a potem odbudowuje ją z kopii."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy kopia zapasowa jest darmowa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Eksport i przywracanie plików .ndbackup należą do Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy kopia zawiera moje pomiary?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, łącznie z projektami Dirac Live i MultEQ-X."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Strona główna",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Przewodnik użytkownika",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kopia zapasowa biblioteki",
+      "item": "https://nexusdeck.app/guide/library-backup/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/guide/">Przewodnik użytkownika</a>
+      <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
+      <a href="/pl/guide/supported-receivers/">Amplitunery</a>
+      <a href="/pl/faq/">FAQ</a>
+      <a href="/pl/download/" class="cta">Pobierz</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Kopia zapasowa biblioteki</div>
+    <div class="eyebrow">Kopia zapasowa</div>
+    <h1>Zrób kopię biblioteki <span class="g">w jednym pliku</span></h1>
+    <p>Jeden plik .ndbackup zawiera krzywe, pomiary, foldery i tagi. Kopia zapasowa i przywracanie należą do Pro.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Kopia zapasowa</div>
+      <h2>Zrób kopię teraz</h2>
+    </div>
+<p class="lead">Otwórz kartę <strong>Backup</strong> i dotknij <strong>Back up now</strong>. Możesz też użyć <strong>Export library</strong> i <strong>Export .ndbackup</strong>, a potem udostępnić plik na dysk, e-mailem lub w dowolnej chmurze.</p><p class="lead">Plik zawiera:</p><ul><li>Każdy zaimportowany plik, bajt po bajcie.</li><li>Każdy pomiar, w tym projekty Dirac Live i MultEQ-X.</li><li>Szczegóły biblioteki, takie jak wyświetlana nazwa, narzędzie źródłowe i notatki.</li><li>Twoje foldery i tagi.</li><li>Wersję formatu, aby późniejsza aplikacja mogła go przywrócić.</li><li>Kopie zapasowe presetów amplitunera.</li></ul><p class="lead"><strong>Saved backups</strong> wymienia kopie przechowywane na urządzeniu. Gdy plik jest gotowy, aplikacja pokazuje <strong>Backup ready at</strong> i miejsce, w którym jest.</p><p class="lead">Jeśli plik nie został udostępniony, aplikacja o tym informuje i ostrzega, że plik może być niekompletny. W obu przypadkach biblioteka nie jest zmieniana.</p><p class="lead">Ustawienia mają opcję <strong>Delete all data</strong>. Usuwa bibliotekę, foldery, tagi, pomiary i pliki kopii zapasowych, więc najpierw zachowaj kopię .ndbackup na dysku lub w chmurze. Zrób kopię także przed użyciem Replace.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Przywracanie</div>
+      <h2>Merge lub Replace</h2>
+    </div>
+<p class="lead">Dotknij <strong>Pick .ndbackup</strong> i wybierz plik. Przywracanie najpierw pyta i pokazuje, co się zmieni. Komunikat <strong>Restore this backup?</strong> pokazuje, kiedy utworzono kopię.</p><ul><li><strong>Merge from .ndbackup</strong> zachowuje lokalną bibliotekę i dodaje wszystko, co nowe.</li><li><strong>Replace with .ndbackup</strong> najpierw czyści wszystko. Komunikat <strong>Replace library?</strong> ostrzega, że tego nie można cofnąć.</li></ul><p class="lead">Jeśli przywracanie się nie zakończy, aplikacja o tym informuje. Przy Replace biblioteka mogła już zostać opróżniona lub przywrócona tylko częściowo.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Presety amplitunera</div>
+      <h2>Kopie zapasowe presetów</h2>
+    </div>
+<p class="lead">Kopie presetów pobrane z amplitunera są przechowywane na tym urządzeniu i podróżują wewnątrz pliku .ndbackup. Przywrócenie umieszcza je z powrotem na sparowanym amplitunerze tego samego modelu.</p><p class="lead">Kopia zapasowa i przywracanie to funkcja Pro. Bez Pro biblioteka na urządzeniu nie jest zmieniana. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Częste pytania</div>
+      <h2>Pytania i odpowiedzi</h2>
+    </div>
+    <details open><summary>Jaki plik tworzy kopia zapasowa?</summary><div class="body">Plik .ndbackup zawierający Twoje pliki, pomiary, notatki, foldery i tagi.</div></details>
+    <details><summary>Jaka jest różnica między Merge a Replace?</summary><div class="body">Merge zachowuje bibliotekę i dodaje to, co nowe. Replace najpierw czyści bibliotekę, a potem odbudowuje ją z kopii.</div></details>
+    <details><summary>Czy kopia zapasowa jest darmowa?</summary><div class="body">Nie. Eksport i przywracanie plików .ndbackup należą do Pro.</div></details>
+    <details><summary>Czy kopia zawiera moje pomiary?</summary><div class="body">Tak, łącznie z projektami Dirac Live i MultEQ-X.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Wszystkie kalibracje w jednym miejscu</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck pojawi się na Androidzie, iPhonie, iPadzie, Macu i Windowsie. Sprawdź, na jakim etapie jest każdy sklep.</p>
+    <div class="badges">
+      <a class="store" href="/pl/download/#google-play" data-store="google-play"><span class="sk">Wkrótce w</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/pl/download/#app-store" data-store="app-store"><span class="sk">Wkrótce w</span><span class="sn">App Store</span></a>
+      <a class="store" href="/pl/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Wkrótce w</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/pl/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Wkrótce w</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/pl/guide/">Przewodnik użytkownika</a>
+      <a href="/pl/faq/">FAQ</a>
+      <a href="/pl/download/">Pobierz</a>
+      <a href="/pl/guide/troubleshooting/">Rozwiązywanie problemów</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Wsparcie</a>
+      <a href="/pl/guide/privacy-and-data/">Prywatność i dane</a>
+      <a href="https://www.miyarahub.com/privacy.html">Polityka prywatności</a>
+      <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
+      <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

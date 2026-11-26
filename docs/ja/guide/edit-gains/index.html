@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>カーブゲインを編集 - NexusDeck</title>
+<meta name="description" content="NexusDeckで、保存されたAudysseyカーブのゲインをカットします。0から-12dB、1チャンネルあたり最大16ポイントで、ファイルとは別に保存され、元のファイルは変更されません。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/edit-gains/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/edit-gains/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/edit-gains/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/edit-gains/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/edit-gains/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/edit-gains/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/edit-gains/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/edit-gains/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/edit-gains/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/edit-gains/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/edit-gains/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/edit-gains/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/edit-gains/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/edit-gains/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/edit-gains/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/edit-gains/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/edit-gains/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/edit-gains/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/edit-gains/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/edit-gains/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/edit-gains/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/edit-gains/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/edit-gains/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/edit-gains/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/edit-gains/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/edit-gains/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/edit-gains/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/edit-gains/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/edit-gains/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/edit-gains/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/edit-gains/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/edit-gains/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="カーブゲインを編集 - NexusDeck" />
+<meta property="og:description" content="NexusDeckで、保存されたAudysseyカーブのゲインをカットします。0から-12dB、1チャンネルあたり最大16ポイントで、ファイルとは別に保存され、元のファイルは変更されません。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/edit-gains/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="カーブゲインを編集 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeckで、保存されたAudysseyカーブのゲインをカットします。0から-12dB、1チャンネルあたり最大16ポイントで、ファイルとは別に保存され、元のファイルは変更されません。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/edit-gains/#article",
+      "headline": "保存されたカーブのゲインをカット、ファイルとは別に保存",
+      "description": "NexusDeckで、保存されたAudysseyカーブのゲインをカットします。0から-12dB、1チャンネルあたり最大16ポイントで、ファイルとは別に保存され、元のファイルは変更されません。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/edit-gains/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja",
+      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "編集すると元のファイルは変更されますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。編集内容はこのアプリ内でファイルとは別に保存され、保存されたファイルには手が加えられません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "特定の周波数をブーストできますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。編集はカットのみで、20Hzから20kHzの間で0dBから-12dBまでです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "エディターが「フィルターを構築できない」と表示するのはなぜですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "構築したフィルターは、指定したポイントに0.5dB以内で追従する必要があります。メッセージには理由が示されます。編集内容は引き続き保存できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "サブウーファーのチャンネルを編集できますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。このアプリはサブウーファーのフィルターを送信しないため、それらのチャンネルは編集できません。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "カーブゲインを編集",
+      "item": "https://nexusdeck.app/guide/edit-gains/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; カーブゲインを編集</div>
+    <div class="eyebrow">カーブエディター</div>
+    <h1>保存されたカーブのゲインをカット、<span class="g">ファイルとは別に</span></h1>
+    <p>カーブエディターでは、チャンネルの応答を最大12dB下げられます。編集内容はファイルの隣に保存され、ファイル自体は変更されません。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">エディターができること</div><h2>カットのみ、ファイルがすでに持っているフィルターに対して</h2></div>
+<p class="lead">NexusDeckはカーブを作成せず、測定も行いません。エディターは、保存されたファイルにすでに含まれているフィルターにゲインカットを適用します。測定値からカーブを作ったり、ファイルにないフィルターを追加したり、保存されたファイルを置き換えたりすることは一切ありません。</p><table class="t"><thead><tr><th>項目</th><th>値</th></tr></thead><tbody><tr><td>ゲイン</td><td>0dBから-12dBまで。凡例には「Allowed edits: 0 dB to -12 dB」と表示されます</td></tr><tr><td>周波数</td><td>20Hzから20kHzまで</td></tr><tr><td>チャンネルあたりのポイント数</td><td>最大16</td></tr><tr><td>間隔</td><td>ポイントは1/12オクターブ以上離れて配置されます</td></tr><tr><td>元に戻す</td><td>50ステップ</td></tr></tbody></table><p class="lead">ブーストしようとすると、エディターは「Boosts are not allowed」と表示し、ポイントを範囲の上端で止めます。ポイントを範囲の外までドラッグすると、最も近い許可された値に収まります。</p><div class="gallery"><figure><img alt="保存された応答のグラフと編集コントロールが表示された、スマートフォンのカーブ編集画面" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>スマートフォンのカーブエディター。</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">編集する</div><h2>ポイントを置いてカットを整える</h2></div>
+<ol><li>ライブラリからカーブを開き、編集を選びます。画面のタイトルは「Edit curve」です。</li><li>グラフをダブルタップするか、<b>ポイントを追加</b>を押してポイントを追加します。新しいポイントは、最も広い空きの間に-3dBで置かれます。</li><li>ポイントをドラッグするか、<b>0.5dB下げる</b>と<b>0.5dB上げる</b>を使います。微調整の刻みは0.1dBです。</li><li><b>ポイントを削除</b>で1つのポイントを削除するか、チャンネルの<b>クリア</b>でそのチャンネルを最初からやり直します。</li><li><b>編集名</b>に名前を入力して保存します。既定の名前は「{name} edit」です。</li></ol><p class="lead">グラフの凡例には「Stored in the file」「Your gain change」「Preview: stored response plus your points」が区別して表示されます。ピンチでズームし、ズーム中は何もない部分をドラッグして移動します。スマートフォンでは、横向きにするとグラフが全画面になります。</p><p class="lead"><b>コピー</b>ボタンは、チャンネルのポイントをグループまたは他のすべてのチャンネルにコピーします。<b>参照カーブ</b>の選択では、比較用にもう1つのカーブを描画します。これは編集内容とともに保存されません。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">保存場所</div><h2>ファイルの隣に保存し、ファイル内には書き込まない</h2></div>
+<p class="lead">編集内容は、このアプリ内でカーブの隣に、そのファイルそのものに紐づけて保存されます。変更されたバージョンのファイルを取り込むと、古い編集は適用されず、別のバージョンに対して作られたものだとアプリが知らせます。カーブを削除すると、その編集も削除されます。編集内容はライブラリのバックアップの書き出しに含まれます。</p><p class="lead">保存してもレシーバーには何も書き込まれません。通常の送信ボタンは、編集を加えず、保存されたままのカーブを使います。編集を送信するには、<a href="/ja/guide/send-an-edit/">編集を送信</a>をご覧ください。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ビルドチェック</div><h2>エディターは、編集を送信できるかどうかを知らせます</h2></div>
+<p class="lead">編集中、アプリは編集後のフィルターの構築を試み、結果を表示します。構築できる場合は、フィルターが指定のdB以内でポイントに追従していること、まだ送信されていないことが示されます。構築できない場合は理由が示され、編集内容は引き続き保存できます。</p><p class="lead">このチェックは厳格です。構築したフィルターが、どこか1か所でもポイントと0.5dBを超えて異なる場合、または保存されたフィルターより0.25dBを超えて大きい場合は、拒否されます。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">編集できないもの</div><h2>遭遇する可能性のあるロック</h2></div>
+<ul><li>サブウーファーのチャンネル。このアプリはサブウーファーのフィルターを送信しないため、編集できません。</li><li>アプリが認識しない構成のフィルター。</li><li>ライブラリの記録と一致しなくなったファイル。ファイルをもう一度取り込んでください。</li><li>内蔵のサンプルは編集して保存できますが、レシーバーには送信されません。</li></ul><p class="lead">未保存の変更がある状態で画面を離れると、先に「Discard changes?」と確認されます。</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>編集すると元のファイルは変更されますか?</summary><div class="body">いいえ。編集内容はこのアプリ内でファイルとは別に保存され、保存されたファイルには手が加えられません。</div></details>
+    <details><summary>特定の周波数をブーストできますか?</summary><div class="body">いいえ。編集はカットのみで、20Hzから20kHzの間で0dBから-12dBまでです。</div></details>
+    <details><summary>エディターが「フィルターを構築できない」と表示するのはなぜですか?</summary><div class="body">構築したフィルターは、指定したポイントに0.5dB以内で追従する必要があります。メッセージには理由が示されます。編集内容は引き続き保存できます。</div></details>
+    <details><summary>サブウーファーのチャンネルを編集できますか?</summary><div class="body">いいえ。このアプリはサブウーファーのフィルターを送信しないため、それらのチャンネルは編集できません。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ライブラリのバックアップと復元 - NexusDeck</title>
+<meta name="description" content="NexusDeckのライブラリを1つの.ndbackupファイルにバックアップし、統合または置き換えで復元します。バックアップと復元はPro機能です。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-backup/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-backup/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-backup/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-backup/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-backup/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-backup/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-backup/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-backup/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-backup/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-backup/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-backup/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-backup/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-backup/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-backup/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-backup/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-backup/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-backup/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-backup/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-backup/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-backup/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-backup/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-backup/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-backup/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="ライブラリのバックアップと復元 - NexusDeck" />
+<meta property="og:description" content="NexusDeckのライブラリを1つの.ndbackupファイルにバックアップし、統合または置き換えで復元します。バックアップと復元はPro機能です。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/library-backup/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ライブラリのバックアップと復元 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeckのライブラリを1つの.ndbackupファイルにバックアップし、統合または置き換えで復元します。バックアップと復元はPro機能です。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-backup/#article",
+      "headline": "ライブラリを1つのファイルにバックアップ",
+      "description": "NexusDeckのライブラリを1つの.ndbackupファイルにバックアップし、統合または置き換えで復元します。バックアップと復元はPro機能です。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-backup/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-backup/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "バックアップではどんなファイルが作られますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ファイル、測定データ、メモ、フォルダー、タグを含む.ndbackupファイルです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "統合と置き換えの違いは何ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "統合は現在のライブラリを残したまま、新しいものを追加します。置き換えは、先にライブラリを消去してから、バックアップをもとに再構築します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "バックアップは無料ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。.ndbackupファイルの書き出しと復元はProに含まれます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "バックアップに測定データは含まれますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。Dirac LiveとMultEQ-Xのプロジェクトも含まれます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ライブラリのバックアップ",
+      "item": "https://nexusdeck.app/guide/library-backup/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; ライブラリのバックアップ</div>
+    <div class="eyebrow">バックアップ</div>
+    <h1>ライブラリを<span class="g">1つのファイルに</span>バックアップ</h1>
+    <p>1つの.ndbackupファイルに、カーブ、測定データ、フォルダー、タグが入ります。バックアップと復元はProに含まれます。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">バックアップ</div>
+      <h2>今すぐバックアップ</h2>
+    </div>
+<p class="lead"><strong>バックアップ</strong>タブを開き、<strong>今すぐバックアップ</strong>をタップします。<strong>ライブラリを書き出す</strong>や<strong>.ndbackupを書き出す</strong>も使え、ファイルをドライブ、メール、任意のクラウドに共有できます。</p><p class="lead">ファイルに含まれるもの:</p><ul><li>取り込んだすべてのファイル(バイト単位で完全に同一)。</li><li>Dirac LiveやMultEQ-Xのプロジェクトを含む、すべての測定データ。</li><li>表示名、作成元のツール、メモなどのライブラリの詳細。</li><li>フォルダーとタグ。</li><li>将来のアプリでも復元できるようにするためのフォーマットバージョン。</li><li>レシーバーのプリセットのバックアップ。</li></ul><p class="lead"><strong>保存済みのバックアップ</strong>には、デバイスに保管されているバックアップが一覧表示されます。ファイルの準備ができると、アプリは<strong>Backup ready at</strong>に続けて保存先を表示します。</p><p class="lead">ファイルが共有されなかった場合は、その旨と、ファイルが不完全な可能性があることが表示されます。どちらの場合も、ライブラリは変更されません。</p><p class="lead">設定には<strong>すべてのデータを削除</strong>があります。ライブラリ、フォルダー、タグ、測定データ、バックアップファイルが削除されるため、先に.ndbackupのコピーをドライブやクラウドに保管してください。置き換えを使う前にもバックアップを取ってください。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">復元</div>
+      <h2>統合または置き換え</h2>
+    </div>
+<p class="lead"><strong>.ndbackupを選択</strong>をタップしてファイルを選びます。復元の前に確認が表示され、何が変わるかが示されます。<strong>Restore this backup?</strong>のメッセージには、バックアップが作成された日時が表示されます。</p><ul><li><strong>.ndbackupから統合</strong>は、ローカルのライブラリを残したまま、新しいものを追加します。</li><li><strong>.ndbackupで置き換え</strong>は、先にすべてを消去します。<strong>Replace library?</strong>のメッセージで、元に戻せないことが警告されます。</li></ul><p class="lead">復元が完了しなかった場合は、アプリがそのことを知らせます。置き換えでは、ライブラリがすでに空になっているか、一部しか復元されていない可能性があります。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">レシーバーのプリセット</div>
+      <h2>プリセットのバックアップ</h2>
+    </div>
+<p class="lead">レシーバーから取得したプリセットのバックアップは、このデバイスに保管され、.ndbackupにも含まれます。復元すると、同じモデルのペアリング済みレシーバーに書き戻されます。</p><p class="lead">バックアップと復元はPro機能です。Proでない場合、デバイス上のライブラリは変更されません。<a href="/ja/guide/free-and-pro/">FreeとPro</a>をご覧ください。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>バックアップではどんなファイルが作られますか?</summary><div class="body">ファイル、測定データ、メモ、フォルダー、タグを含む.ndbackupファイルです。</div></details>
+    <details><summary>統合と置き換えの違いは何ですか?</summary><div class="body">統合は現在のライブラリを残したまま、新しいものを追加します。置き換えは、先にライブラリを消去してから、バックアップをもとに再構築します。</div></details>
+    <details><summary>バックアップは無料ですか?</summary><div class="body">いいえ。.ndbackupファイルの書き出しと復元はProに含まれます。</div></details>
+    <details><summary>バックアップに測定データは含まれますか?</summary><div class="body">はい。Dirac LiveとMultEQ-Xのプロジェクトも含まれます。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

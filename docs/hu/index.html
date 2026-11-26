@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusDeck - kalibrációs könyvtár Denon és Marantz készülékekhez</title>
+<meta name="description" content="Tartsa az .ady és .oca kalibrációs fájlokat egy könyvtárban, hasonlítsa össze a görbéket, helyezzen el erősítéscsökkentéseket, és küldjön fájlt Denon vagy Marantz vevője egy hangszóró-előbeállítására." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/hu/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="hu_HU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="NexusDeck - kalibrációs könyvtár Denon és Marantz készülékekhez" />
+<meta property="og:description" content="Tartsa az .ady és .oca kalibrációs fájlokat egy könyvtárban, hasonlítsa össze a görbéket, helyezzen el erősítéscsökkentéseket, és küldjön fájlt Denon vagy Marantz vevője egy hangszóró-előbeállítására." />
+<meta property="og:url" content="https://nexusdeck.app/hu/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NexusDeck - kalibrációs könyvtár Denon és Marantz készülékekhez" />
+<meta name="twitter:description" content="Tartsa az .ady és .oca kalibrációs fájlokat egy könyvtárban, hasonlítsa össze a görbéket, helyezzen el erősítéscsökkentéseket, és küldjön fájlt Denon vagy Marantz vevője egy hangszóró-előbeállítására." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "hu"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nexusdeck.app/#app",
+      "name": "NexusDeck",
+      "description": "A NexusDeck egy könyvtárban tartja az .ady és .oca kalibrációs fájlokat, összehasonlítja a görbéket, erősítéscsökkentéseket helyez el, fájlt küld Denon vagy Marantz vevő egy hangszóró-előbeállítására, és visszajátssza az Ön által rögzített Dirac Live küldést.",
+      "url": "https://nexusdeck.app/",
+      "image": "https://nexusdeck.app/assets/nexusdeck-icon.png",
+      "screenshot": [
+        "https://nexusdeck.app/screenshots/phone-library.webp",
+        "https://nexusdeck.app/screenshots/phone-curve.webp",
+        "https://nexusdeck.app/screenshots/phone-send.webp",
+        "https://nexusdeck.app/screenshots/desktop-library.webp"
+      ],
+      "operatingSystem": [
+        "Android",
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Windows"
+      ],
+      "applicationCategory": "MultimediaApplication",
+      "softwareRequirements": "A networked Denon or Marantz AV receiver with Audyssey MultEQ XT or XT32 or Dirac Live, on the same local network",
+      "featureList": [
+        "Library for .ady and .oca calibration files",
+        "Folders, tags, ratings, notes and search",
+        "Channel charts with impulse response and group delay",
+        "Compare curves with a table of the difference",
+        "Gain cuts from 0 to -12 dB stored beside the file",
+        "Send to a speaker preset over your home network",
+        "Read and switch Dirac Live slots and replay your own recorded send",
+        "Demo receiver to try the whole flow without hardware"
+      ],
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        },
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Pro, egyetlen alkalmazáson belüli vásárlás",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mi a NexusDeck?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz Audyssey MultEQ XT vagy XT32 funkcióval. Tartja az .ady és .oca fájljait, összehasonlítja őket, és az Ön által választottat otthoni hálózaton át elküldi egy hangszóró-előbeállításra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Megméri a NexusDeck a szobámat, vagy készít görbéket?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem. Hozza a fájlokat a már használt eszközökből. Az egyetlen szerkesztés, amit végez, egy erősítéscsökkentés egy olyan szűrőn, amelyet a tárolt fájl már tartalmaz, a fájl mellett tárolva."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Működik a Dirac Live-val?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen, korlátokkal. Dirac Live tárolóhelyeket olvas és vált, és visszajátssza az Ön saját rögzített Dirac Live küldését. Nem épít, nem szerkeszt és nem alakít át Dirac szűrőt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mennyibe kerül a Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Pro egyszeri, 19,99 dolláros alkalmazáson belüli vásárlás. A Free egy vevőt plusz a demót, három görbefájlt plusz a mintát és 15 küldést fed le az 1. hangszóró-előbeállításra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kipróbálhatom vevő nélkül?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen. A demó vevő, egy Marantz Cinema 30 az alkalmazáson belül, hardver nélkül megmutatja a teljes folyamatot, és soha nem használ el küldést."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nexusdeck.app/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomhoz</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
+      <a href="/hu/guide/supported-receivers/">Készülékek</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/" class="cta">Letöltés</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Denon &amp; Marantz készülékekhez</div>
+    <h1>Minden szobakalibráció, <span class="g">egy könyvtárban.</span></h1>
+    <p>A NexusDeck tartja a már használt eszközökből származó .ady és .oca fájlokat, összehasonlítja a görbéket, erősítéscsökkentéseket helyez el, és az Ön által választottat otthoni hálózaton át elküldi egy hangszóró-előbeállításra. Nem méri meg a szobáját, és nem készít görbéket. Nincs fiók és nincs hirdetés.</p>
+    <div class="badges">
+      <a class="store" href="/hu/download/#google-play" data-store="google-play"><span class="sk">Hamarosan itt:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hu/download/#app-store" data-store="app-store"><span class="sk">Hamarosan itt:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hu/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Hamarosan itt:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hu/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Hamarosan itt:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="gallery" style="grid-template-columns:repeat(4,1fr);max-width:1000px;margin:0 auto">
+      <figure><img alt="A NexusDeck könyvtár egy nappali kalibrációs görbéivel" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" fetchpriority="high" /><figcaption>A teljes könyvtára</figcaption></figure>
+      <figure><img alt="Görbeoldal a csatornaválasz-diagrammal" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Minden csatorna egy diagramon</figcaption></figure>
+      <figure><img alt="A hangszóró-előbeállítás küldőlapja a demó vevőn" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Küldés hangszóró-előbeállításra</figcaption></figure>
+      <figure><img alt="A demó vevőről beolvasott hangszóróbeállítások" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Hangszóróbeállítások, csak olvasható</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Mit csinál</div>
+      <h2>Otthon a kalibrációs fájljainak</h2>
+    </div>
+    <p class="lead">A szobakorrekciós eszközök fájlokat állítanak elő. A NexusDeck rendszerezve tartja őket, megmutatja, mi van bennük, és a kiválasztottat a vevőjére teszi.</p>
+    <div class="grid">
+      <a class="gcard" href="/hu/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Könyvtár</h3><p>Importáljon .ady és .oca fájlokat, mappákkal, címkékkel, értékelésekkel, jegyzetekkel és kereséssel.</p></a>
+      <a class="gcard" href="/hu/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Diagramok</h3><p>Minden csatorna egy diagramon, impulzusválasszal és csoportkésleltetéssel, képként vagy CSV-ként exportálva.</p></a>
+      <a class="gcard" href="/hu/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Összehasonlítás</h3><p>Rakjon görbéket egymásra, és olvassa le a különbséget egy táblázatban. Pro.</p></a>
+      <a class="gcard" href="/hu/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Erősítéscsökkentések</h3><p>Helyezzen el 0 és -12 dB közötti csökkentéseket, és előbb nézze meg az eredményt. A tárolt fájl soha nem változik.</p></a>
+      <a class="gcard" href="/hu/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Küldés</h3><p>Keresse meg a vevőjét, válasszon hangszóró-előbeállítást, és küldjön. Előbb ellenőrzi a fájlt a vevőhöz képest.</p></a>
+      <a class="gcard" href="/hu/guide/dirac-live/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2-6 4 12 3-9 2 3h6"/></svg></div><h3>Dirac Live</h3><p>Tárolóhelyek olvasása és váltása, valamint az Ön által rögzített Dirac Live küldés visszajátszása.</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Őszinte korlátok</div>
+      <h2>Amit a NexusDeck nem csinál</h2>
+    </div>
+    <ul class="lead">
+      <li>Nem méri meg a szobáját, és nem készít görbét. Hozza a fájlokat a MultEQ Editorból, A1 Evóból, AcoustiX-ből, REW-ből vagy Dirac Live-ból.</li>
+      <li>Az erősítésszerkesztések csak csökkentenek, 0-tól -12 dB-ig, és a szerkesztett görbe csak az 1. hangszóró-előbeállításra megy.</li>
+      <li>Nem épít, nem szerkeszt és nem alakít át Dirac Live szűrőt. Visszajátssza az Ön által rögzített küldést.</li>
+      <li>A hangszóróbeállítások csak olvashatók. A szinteket, távolságokat és crossovereket az <a href="https://avrmaestro.com">AVR Maestro</a> alkalmazásban módosíthatja.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Árak</div>
+      <h2>Ingyenes az induláshoz, Pro, ha többre van szüksége</h2>
+    </div>
+    <p class="lead">A Free egy vevőt párosít plusz a demót, három görbefájlt tart plusz a mintát, és 15 alkalommal küld az 1. hangszóró-előbeállításra. A Pro egyszeri, 19,99 dolláros alkalmazáson belüli vásárlás, és megszünteti ezeket a korlátokat. <a href="/hu/guide/free-and-pro/">Nézze meg a teljes összehasonlítást</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Gyakori kérdések</div>
+      <h2>Amit először kérdeznek</h2>
+    </div>
+    <details open><summary>Mi a NexusDeck?</summary><div class="body">Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz Audyssey MultEQ XT vagy XT32 funkcióval. Tartja az .ady és .oca fájljait, összehasonlítja őket, és az Ön által választottat otthoni hálózaton át elküldi egy hangszóró-előbeállításra.</div></details>
+    <details><summary>Megméri a NexusDeck a szobámat, vagy készít görbéket?</summary><div class="body">Nem. Hozza a fájlokat a már használt eszközökből. Az egyetlen szerkesztés, amit végez, egy erősítéscsökkentés egy olyan szűrőn, amelyet a tárolt fájl már tartalmaz, a fájl mellett tárolva.</div></details>
+    <details><summary>Működik a Dirac Live-val?</summary><div class="body">Igen, korlátokkal. Dirac Live tárolóhelyeket olvas és vált, és visszajátssza az Ön saját rögzített Dirac Live küldését. Nem épít, nem szerkeszt és nem alakít át Dirac szűrőt.</div></details>
+    <details><summary>Mennyibe kerül a Pro?</summary><div class="body">A Pro egyszeri, 19,99 dolláros alkalmazáson belüli vásárlás. A Free egy vevőt plusz a demót, három görbefájlt plusz a mintát és 15 küldést fed le az 1. hangszóró-előbeállításra.</div></details>
+    <details><summary>Kipróbálhatom vevő nélkül?</summary><div class="body">Igen. A demó vevő, egy Marantz Cinema 30 az alkalmazáson belül, hardver nélkül megmutatja a teljes folyamatot, és soha nem használ el küldést.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Minden kalibráció egy helyen</h2>
+    <p class="lead" style="margin:0 auto 26px">A NexusDeck Androidra, iPhone-ra, iPadre, Macre és Windowsra érkezik. Nézze meg, hol tart az egyes áruház.</p>
+    <div class="badges">
+      <a class="store" href="/hu/download/#google-play" data-store="google-play"><span class="sk">Hamarosan itt:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hu/download/#app-store" data-store="app-store"><span class="sk">Hamarosan itt:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hu/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Hamarosan itt:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hu/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Hamarosan itt:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/">Letöltés</a>
+      <a href="/hu/guide/troubleshooting/">Hibaelhárítás</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Támogatás</a>
+      <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
+      <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
+      <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
+      <a href="/hu/legal/">Jogi nyilatkozat és védjegyek</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy bármely más, ezen az oldalon megnevezett céggel vagy fejlesztővel, azok nem támogatják, nem hagyták jóvá és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag annak azonosítására szolgál, hogy a NexusDeck mely fájlokat olvassa, és mely vevőkészülékekkel és platformokkal működik.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

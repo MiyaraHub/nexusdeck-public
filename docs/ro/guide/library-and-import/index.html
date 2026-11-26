@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Importă curbe și răsfoiește biblioteca - NexusDeck</title>
+<meta name="description" content="Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ro/guide/library-and-import/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-and-import/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-and-import/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-and-import/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-and-import/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-and-import/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-and-import/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-and-import/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-and-import/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-and-import/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-and-import/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-and-import/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-and-import/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-and-import/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-and-import/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-and-import/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-and-import/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-and-import/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-and-import/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-and-import/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-and-import/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-and-import/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-and-import/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-and-import/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-and-import/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-and-import/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ro_RO" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Importă curbe și răsfoiește biblioteca - NexusDeck" />
+<meta property="og:description" content="Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo." />
+<meta property="og:url" content="https://nexusdeck.app/ro/guide/library-and-import/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Importă curbe și răsfoiește biblioteca - NexusDeck" />
+<meta name="twitter:description" content="Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "O bibliotecă de fișiere de calibrare pentru receivere AV Denon și Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ro"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-and-import/#article",
+      "headline": "Importă fișiere și răsfoiește-ți curbele",
+      "description": "Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-and-import/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ro",
+      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ce fișiere pot importa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Curbe în .ady și .oca și măsurători doar pentru vizualizare în .frd, REW .txt, Dirac .liveproject și MultEQ-X .mqx. Un fișier .mdat este refuzat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Creează NexusDeck curbe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nu. Stochează, vizualizează, compară și trimite fișiere create de alte instrumente, precum MultEQ Editor, A1 Evo și AcoustiX."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ce se întâmplă dacă import un fișier de două ori?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck compară conținutul fișierelor și spune \"This curve is already in your library.\" Nu adaugă o a doua copie."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pot încerca fără receiver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Try a demo receiver adaugă un Marantz CINEMA 30 simulat care nu atinge rețeaua."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Acasă",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ghid de utilizare",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Biblioteca și importul",
+      "item": "https://nexusdeck.app/guide/library-and-import/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Salt la conținut</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ro/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Meniu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Căutați în ghid..." data-i18n-empty="Niciun rezultat pentru" data-i18n-language="Limbă">
+      <a href="/ro/guide/">Ghidul utilizatorului</a>
+      <a href="/ro/guide/free-and-pro/">Gratuit și Pro</a>
+      <a href="/ro/guide/supported-receivers/">Receivere</a>
+      <a href="/ro/faq/">Întrebări frecvente</a>
+      <a href="/ro/download/" class="cta">Descarcă</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Biblioteca și importul</div>
+    <div class="eyebrow">Biblioteca</div>
+    <h1>Importă fișiere și <span class="g">răsfoiește-ți curbele</span></h1>
+    <p>Fila Curves este biblioteca ta. Aduci fișiere create de alte instrumente, iar NexusDeck le păstrează într-o singură listă.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Fila Curves</div>
+      <h2>Lista ta de curbe</h2>
+    </div>
+<p class="lead">Deschide fila <strong>Curves</strong>. Fiecare rând arată numele curbei, apoi instrumentul sursă, numărul de canale și data importului. Pe rând apare o stea când ai evaluat curba. Atinge un rând ca să îi deschizi <a href="/ro/guide/curve-page-and-charts/">pagina curbei</a>.</p><p class="lead">Ține apăsat pe un rând ca să selectezi mai multe curbe și să acționezi asupra lor împreună.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Fila Curves din NexusDeck cu lista bibliotecii" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Fila Curves</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Import</div>
+      <h2>Adu un fișier</h2>
+    </div>
+<p class="lead">Atinge <strong>Import</strong> și alege un fișier. NexusDeck îl sortează după extensie și după ce conține fișierul.</p><table class="t" style="margin-top:14px"><thead><tr><th>Fișier</th><th>Ce este</th><th>Ce face NexusDeck</th></tr></thead><tbody><tr><td>.ady</td><td>Curbă Audyssey</td><td>O stochează ca pe o curbă</td></tr><tr><td>.oca</td><td>Curbă A1 Evo sau AcoustiX</td><td>O stochează ca pe o curbă</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Măsurători</td><td>Le păstrează doar pentru vizualizare. Vezi <a href="/ro/guide/measurements/">Măsurători</a></td></tr><tr><td>.mdat</td><td>Neacceptat</td><td>Refuzat la import</td></tr></tbody></table><ul><li>Limita este de 100 MB pe fișier. Un fișier mai mare este refuzat, cu un mesaj care spune asta.</li><li>Importă același fișier de două ori și NexusDeck îți spune că este deja acolo. Verifică octeții fișierului, nu numele.</li><li>NexusDeck arată ce instrument a creat fișierul: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica sau REW.</li><li>Pe Android poți partaja un fișier .ady, .oca, .liveproject sau .mqx către aplicație. Pe Windows poți deschide un fișier cu NexusDeck sau îl poți trage pe fereastră.</li></ul><p class="lead">Un fișier refuzat spune de ce, și nu se adaugă nimic în biblioteca ta.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Prima pornire</div>
+      <h2>Curba exemplu și receiverul demo</h2>
+    </div>
+<p class="lead">La prima pornire biblioteca conține o curbă marcată <strong>Sample</strong>. Este inventată ca să arate cum funcționează aplicația, nu este o măsurătoare. Nu poate fi trimisă, o poți șterge și nu se numără în limita Free de trei fișiere de curbe.</p><p class="lead">Cardul <strong>Get started</strong> te ghidează prin trei pași: <strong>Add a curve</strong>, <strong>Connect your receiver</strong> și <strong>Send it to a Speaker Preset</strong>. Atinge <strong>Got it</strong> ca să îl ascunzi.</p><p class="lead">Nu ai un receiver la îndemână? Alege <strong>Try a demo receiver</strong>. Este un Marantz CINEMA 30 simulat care trăiește în interiorul aplicației. Nu folosește rețeaua, nimic nu ajunge la un receiver real, iar modificările lui se uită când aplicația se închide. Nu folosește locul tău de receiver din Free. Vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Întrebări frecvente</div>
+      <h2>Întrebări și răspunsuri</h2>
+    </div>
+    <details open><summary>Ce fișiere pot importa?</summary><div class="body">Curbe în .ady și .oca și măsurători doar pentru vizualizare în .frd, REW .txt, Dirac .liveproject și MultEQ-X .mqx. Un fișier .mdat este refuzat.</div></details>
+    <details><summary>Creează NexusDeck curbe?</summary><div class="body">Nu. Stochează, vizualizează, compară și trimite fișiere create de alte instrumente, precum MultEQ Editor, A1 Evo și AcoustiX.</div></details>
+    <details><summary>Ce se întâmplă dacă import un fișier de două ori?</summary><div class="body">NexusDeck compară conținutul fișierelor și spune "This curve is already in your library." Nu adaugă o a doua copie.</div></details>
+    <details><summary>Pot încerca fără receiver?</summary><div class="body">Da. <strong>Try a demo receiver</strong> adaugă un Marantz CINEMA 30 simulat care nu atinge rețeaua.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Păstrează toate calibrările într-un singur loc</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck vine pe Android, iPhone, iPad, Mac și Windows. Vezi în ce stadiu este fiecare magazin.</p>
+    <div class="badges">
+      <a class="store" href="/ro/download/#google-play" data-store="google-play"><span class="sk">În curând pe</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ro/download/#app-store" data-store="app-store"><span class="sk">În curând pe</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ro/download/#mac-app-store" data-store="mac-app-store"><span class="sk">În curând pe</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ro/download/#microsoft-store" data-store="microsoft-store"><span class="sk">În curând pe</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ro/guide/">Ghidul utilizatorului</a>
+      <a href="/ro/faq/">Întrebări frecvente</a>
+      <a href="/ro/download/">Descarcă</a>
+      <a href="/ro/guide/troubleshooting/">Depanare</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Asistență</a>
+      <a href="/ro/guide/privacy-and-data/">Confidențialitate și date</a>
+      <a href="https://www.miyarahub.com/privacy.html">Politica de confidențialitate</a>
+      <a href="https://www.miyarahub.com/terms.html">Termenii de utilizare</a>
+      <a href="/ro/legal/">Informații juridice și mărci comerciale</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată, aprobată sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau de orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate denumirile sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck și receiverele și platformele cu care funcționează.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

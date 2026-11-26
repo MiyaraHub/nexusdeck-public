@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>カーブを並べて比較 - NexusDeck</title>
+<meta name="description" content="NexusDeckで2つのカーブを選び、重ね表示または並列表示で比較できます。帯域ごとの差分表とデルタバーも表示されます。比較はPro機能です。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/compare-curves/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/compare-curves/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/compare-curves/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/compare-curves/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/compare-curves/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/compare-curves/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/compare-curves/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/compare-curves/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/compare-curves/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/compare-curves/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/compare-curves/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/compare-curves/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/compare-curves/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/compare-curves/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/compare-curves/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/compare-curves/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/compare-curves/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/compare-curves/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/compare-curves/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/compare-curves/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/compare-curves/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/compare-curves/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/compare-curves/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/compare-curves/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/compare-curves/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/compare-curves/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/compare-curves/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="カーブを並べて比較 - NexusDeck" />
+<meta property="og:description" content="NexusDeckで2つのカーブを選び、重ね表示または並列表示で比較できます。帯域ごとの差分表とデルタバーも表示されます。比較はPro機能です。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/compare-curves/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="カーブを並べて比較 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeckで2つのカーブを選び、重ね表示または並列表示で比較できます。帯域ごとの差分表とデルタバーも表示されます。比較はPro機能です。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/compare-curves/#article",
+      "headline": "2つのカーブの本当の違いを確認",
+      "description": "NexusDeckで2つのカーブを選び、重ね表示または並列表示で比較できます。帯域ごとの差分表とデルタバーも表示されます。比較はPro機能です。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/compare-curves/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja",
+      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "比較は無料ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。複数カーブの比較はProに含まれます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "比較するとカーブが変更されますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。両方のファイルを読み取って差を表示するだけで、どちらのファイルも変更されません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3つ以上のカーブを比較できますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "比較は、カーブAとカーブBの2つ1組で行います。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "サマリーには何が表示されますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最大の差(B引くA)とその発生位置、およびサンプリングした周波数全体の平均差が表示されます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "カーブを比較",
+      "item": "https://nexusdeck.app/guide/compare-curves/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; カーブを比較</div>
+    <div class="eyebrow">比較</div>
+    <h1>2つのカーブの<span class="g">本当の違い</span>を確認</h1>
+    <p>比較では、2つのキャリブレーションカーブを1つの画面に表示し、帯域ごとの差を示します。Proが必要です。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">開く</div>
+      <h2>比較を始める</h2>
+    </div>
+<p class="lead">カーブのページで<strong>比較</strong>をタップするか、カーブタブの<strong>比較と一括マップ</strong>の行を開いて比較を選びます。続いてカーブAとカーブBを選びます。差は常にB引くAで求められるため、選ぶ順番によって符号が変わります。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="デスクトップでのNexusDeckの比較画面" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>比較画面</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">表示</div>
+      <h2>重ね表示または並列表示</h2>
+    </div>
+<ul><li><strong>重ね表示</strong>では、両方のカーブを1つのグラフに描画します。</li><li><strong>並列表示</strong>では、2つを横に並べて表示します。</li><li>分析カードには帯域ごとの差が一覧表示されます。カーブが対象としていない帯域は<strong>データなし</strong>と表示されます。</li><li>デルタバーで、各差の大きさを示します。</li><li>サマリーには、最大の差(B引くA)とその発生位置、そして20Hzから20kHzまでのサンプリングした周波数全体の平均の大きさが示されます。</li><li><strong>CSV</strong>で比較結果を書き出せます。</li></ul><p class="lead">比較は分析専用です。カーブを統合したり、新しいカーブを作ったりはしません。NexusDeckは、保存されたファイルにないフィルターを作成することはありません。</p><p class="lead">両方のカーブがすでにライブラリに入っている必要があるため、先に取り込んでください。<a href="/ja/guide/library-and-import/">ライブラリと取り込み</a>をご覧ください。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">読み方</div>
+      <h2>サマリーが示すこと</h2>
+    </div>
+<p class="lead">2つのカーブが一致する場合、サマリーには、20Hzから20kHzまでのサンプリングしたすべての周波数でAとBの差が0.1dB以内であることが示されます。</p><p class="lead">差がある場合は、最大の差をB引くAとして、その発生周波数とともに示し、続いて差の平均の大きさを示します。</p><p class="lead">ファイルが範囲の一部しか含まない場合、サマリーは両方のファイルが対象とする周波数だけを数え、その数を示します。カーブが届かない帯域は、ゼロではなく<strong>データなし</strong>と表示されます。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pro</div>
+      <h2>無料とPro</h2>
+    </div>
+<p class="lead">複数カーブの比較はPro機能で、Freeではロックされています。Proは19.99の買い切りアプリ内課金です。比較には専用の<strong>CSV</strong>ボタンがあり、数値を表計算ソフトに取り込めます。<a href="/ja/guide/free-and-pro/">FreeとPro</a>をご覧ください。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>比較は無料ですか?</summary><div class="body">いいえ。複数カーブの比較はProに含まれます。</div></details>
+    <details><summary>比較するとカーブが変更されますか?</summary><div class="body">いいえ。両方のファイルを読み取って差を表示するだけで、どちらのファイルも変更されません。</div></details>
+    <details><summary>3つ以上のカーブを比較できますか?</summary><div class="body">比較は、カーブAとカーブBの2つ1組で行います。</div></details>
+    <details><summary>サマリーには何が表示されますか?</summary><div class="body">最大の差(B引くA)とその発生位置、およびサンプリングした周波数全体の平均差が表示されます。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

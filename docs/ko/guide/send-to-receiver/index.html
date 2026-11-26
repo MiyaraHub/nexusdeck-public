@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>곡선을 리시버로 전송 - NexusDeck</title>
+<meta name="description" content="NexusDeck에서 전송이 작동하는 방식: 프리셋으로 전송 시트, 호환성 검사, 교체 확인, 진행 상황, 실패, 무료 전송 15회." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/guide/send-to-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="곡선을 리시버로 전송 - NexusDeck" />
+<meta property="og:description" content="NexusDeck에서 전송이 작동하는 방식: 프리셋으로 전송 시트, 호환성 검사, 교체 확인, 진행 상황, 실패, 무료 전송 15회." />
+<meta property="og:url" content="https://nexusdeck.app/ko/guide/send-to-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="곡선을 리시버로 전송 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck에서 전송이 작동하는 방식: 프리셋으로 전송 시트, 호환성 검사, 교체 확인, 진행 상황, 실패, 무료 전송 15회." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/send-to-receiver/#article",
+      "headline": "곡선을 리시버로 전송하며, 먼저 검사합니다",
+      "description": "NexusDeck에서 전송이 작동하는 방식: 프리셋으로 전송 시트, 호환성 검사, 교체 확인, 진행 상황, 실패, 무료 전송 15회.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/send-to-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ko",
+      "image": "https://nexusdeck.app/screenshots/desktop-send.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/send-to-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "무료에서는 몇 번 전송할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "총 15회이며 스피커 프리셋 1에만 가능합니다. Dirac 전송도 횟수에 포함되고 데모 리시버는 포함되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "내 파일이 차단되는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "파일의 티어 또는 모델이 리시버와 맞지 않거나, MultEQ XT32가 아닌 리시버용 .oca 파일입니다. 해당 리시버용으로 새로 보정하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "필터가 제대로 적용되었는지 앱이 확인하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "활성 프리셋만 다시 읽습니다. 리시버는 필터를 다시 보고할 수 없으므로 이 확인으로 필터를 증명할 수는 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "전송에는 얼마나 걸리나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "몇 분이 걸릴 수 있습니다. 끝날 때까지 진행 화면을 열어 두세요."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "사용 설명서",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "리시버로 전송",
+      "item": "https://nexusdeck.app/guide/send-to-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 리시버로 전송</div>
+    <div class="eyebrow">전송</div>
+    <h1>곡선을 리시버로 전송, <span class="g">먼저 검사</span></h1>
+    <p>전송 시트는 리시버와 스피커 프리셋을 고르고, 파일이 맞는지 검사하며, 무엇이든 교체하기 전에 먼저 묻습니다. 전송에는 몇 분이 걸릴 수 있습니다.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">시트 열기</div><h2>리시버와 프리셋 선택</h2></div>
+<p class="lead">곡선에서 <b>리시버로 전송</b> 카드를 찾아 원하는 번호의 <b>프리셋으로 전송</b>을 누르세요. 페어링된 리시버가 없으면 카드가 먼저 연결 탭에서 페어링하라고 안내합니다. 시트의 제목은 "프리셋 {n}으로 전송"입니다.</p><table class="t"><thead><tr><th>항목</th><th>기능</th></tr></thead><tbody><tr><td>리시버</td><td>각각 DEMO 또는 LIVE로 표시된 라디오 타일. 데모가 먼저 나열됩니다</td></tr><tr><td>Speaker Preset</td><td>프리셋 1 또는 2를 선택하세요. 활성 프리셋이 표시됩니다. 무료 사용자에게는 프리셋 2에 잠금 표시가 나타납니다</td></tr><tr><td>타깃 곡선</td><td>.ady 파일의 경우: Flat, Reference 또는 Off (바이패스). .oca 파일에는 "이 파일에 저장되어 있지 않음"이 표시됩니다</td></tr></tbody></table><p class="lead">시트는 바꾸지 않는 한 활성 상태가 아닌 프리셋을 대상으로 합니다. 프리셋 수를 보고하지 않은 리시버에는 프리셋 1만 제공됩니다. 연결에서 새로 고쳐 다시 읽으세요.</p><div class="gallery"><figure><img alt="데모 리시버와 스피커 프리셋 선택지를 보여 주는 데스크톱 창의 전송 시트" srcset="/screenshots/desktop-send-800.webp 800w, /screenshots/desktop-send.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-send.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>데모 리시버가 있는 전송 시트.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">호환성</div><h2>앱은 맞지 않는 파일을 차단합니다</h2></div>
+<p class="lead">아무것도 기록하기 전에 파일을 리시버와 대조해 검사합니다. 처음 발견된 문제가 전송을 차단합니다.</p><table class="t"><thead><tr><th>판정</th><th>의미</th></tr></thead><tbody><tr><td>호환됨</td><td>"{receiver}와(과) 호환됨". 티어와 모델이 일치합니다</td></tr><tr><td>차단됨, 티어</td><td>파일은 한 티어를 대상으로 하는데 리시버는 다른 티어를 보고합니다</td></tr><tr><td>차단됨, 모델</td><td>파일이 다른 모델용으로 만들어졌습니다. 보정 도구를 이 리시버에 대해 실행하고 새로 내보내세요</td></tr><tr><td>차단됨, .oca</td><td>.oca 파일은 MultEQ XT32 리시버로만 보낼 수 있습니다</td></tr><tr><td>차단됨, 기타</td><td>샘플 파일이거나, 앱이 읽을 수 없는 티어 또는 모델입니다</td></tr><tr><td>경고</td><td>인터페이스 버전 불일치. "그래도 전송하시겠습니까?" 대화상자가 열립니다</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">확인과 진행 상황</div><h2>먼저 묻고, 계속 알려 줍니다</h2></div>
+<p class="lead">확인 대화상자의 제목은 "{preset}을(를) 교체하시겠습니까?"입니다. 리시버가 대기 모드이면 앱이 전원을 켜겠냐고 제안합니다. 기록하기 전에 앱은 해당 프리셋 설정의 백업을 저장합니다. <a href="/ko/guide/presets-and-backups/">프리셋과 백업</a>을 참고하세요.</p><p class="lead">진행 상황에는 "{total}단계 중 {step}단계"와 함께 단계명, 전송한 필터 수, 경과 시간이 표시됩니다. 끝날 때까지 화면을 열어 두세요. 끝나면 "전송 완료" 또는 "전송 실패"가 표시되고, 리시버는 원래 사용하던 프리셋으로 돌아갑니다.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">검증과 실패</div><h2>검사로 증명할 수 있는 것과 없는 것</h2></div>
+<p class="lead">전송 후 앱은 어느 프리셋이 활성 상태인지 다시 읽습니다. 필터를 다시 읽을 수 없으므로 검증됨 결과가 계수를 증명하지는 않습니다. 검사에서 문제를 표시하면 메시지가 이유를 알려 줍니다.</p><p class="lead">실패 시에는 프리셋이 바뀌었을 수 있는지 알려 줍니다. 프리셋에 Dirac Live 필터가 있으면 앱이 지우기 전에 먼저 묻습니다. <a href="/ko/guide/dirac-live/">Dirac Live</a>를 참고하세요.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">무료 전송</div><h2>평생 15회, 프리셋 1</h2></div>
+<p class="lead">무료 전송은 스피커 프리셋 1에만 갈 수 있으며 총 15회이고 Dirac 전송도 포함됩니다. 데모 리시버는 제외됩니다. 시트에는 "무료: 전송 {x}/15회 사용"이 표시됩니다. 횟수를 읽을 수 없으면 0이라고 가정하지 않고 전송을 중지합니다. Pro는 제한을 없애고 프리셋 2를 잠금 해제합니다.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>궁금한 점과 답변</h2>
+    </div>
+    <details open><summary>무료에서는 몇 번 전송할 수 있나요?</summary><div class="body">총 15회이며 스피커 프리셋 1에만 가능합니다. Dirac 전송도 횟수에 포함되고 데모 리시버는 포함되지 않습니다.</div></details>
+    <details><summary>내 파일이 차단되는 이유는 무엇인가요?</summary><div class="body">파일의 티어 또는 모델이 리시버와 맞지 않거나, MultEQ XT32가 아닌 리시버용 .oca 파일입니다. 해당 리시버용으로 새로 보정하세요.</div></details>
+    <details><summary>필터가 제대로 적용되었는지 앱이 확인하나요?</summary><div class="body">활성 프리셋만 다시 읽습니다. 리시버는 필터를 다시 보고할 수 없으므로 이 확인으로 필터를 증명할 수는 없습니다.</div></details>
+    <details><summary>전송에는 얼마나 걸리나요?</summary><div class="body">몇 분이 걸릴 수 있습니다. 끝날 때까지 진행 화면을 열어 두세요.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

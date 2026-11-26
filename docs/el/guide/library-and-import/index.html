@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Εισαγωγή καμπυλών και περιήγηση στη βιβλιοθήκη - NexusDeck</title>
+<meta name="description" content="Εισαγάγετε αρχεία βαθμονόμησης .ady και .oca στην καρτέλα Καμπύλες του NexusDeck, δείτε ποια αρχεία γίνονται δεκτά και δοκιμάστε πρώτα την καμπύλη δείγμα και τον δοκιμαστικό δέκτη." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/el/guide/library-and-import/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-and-import/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-and-import/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-and-import/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-and-import/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-and-import/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-and-import/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-and-import/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-and-import/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-and-import/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-and-import/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-and-import/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-and-import/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-and-import/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-and-import/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-and-import/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-and-import/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-and-import/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-and-import/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-and-import/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-and-import/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-and-import/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-and-import/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-and-import/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-and-import/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-and-import/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="el_GR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Εισαγωγή καμπυλών και περιήγηση στη βιβλιοθήκη - NexusDeck" />
+<meta property="og:description" content="Εισαγάγετε αρχεία βαθμονόμησης .ady και .oca στην καρτέλα Καμπύλες του NexusDeck, δείτε ποια αρχεία γίνονται δεκτά και δοκιμάστε πρώτα την καμπύλη δείγμα και τον δοκιμαστικό δέκτη." />
+<meta property="og:url" content="https://nexusdeck.app/el/guide/library-and-import/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Εισαγωγή καμπυλών και περιήγηση στη βιβλιοθήκη - NexusDeck" />
+<meta name="twitter:description" content="Εισαγάγετε αρχεία βαθμονόμησης .ady και .oca στην καρτέλα Καμπύλες του NexusDeck, δείτε ποια αρχεία γίνονται δεκτά και δοκιμάστε πρώτα την καμπύλη δείγμα και τον δοκιμαστικό δέκτη." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Μια βιβλιοθήκη αρχείων βαθμονόμησης για δέκτες AV Denon και Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "el"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-and-import/#article",
+      "headline": "Εισαγάγετε αρχεία και περιηγηθείτε στις καμπύλες σας",
+      "description": "Εισαγάγετε αρχεία βαθμονόμησης .ady και .oca στην καρτέλα Καμπύλες του NexusDeck, δείτε ποια αρχεία γίνονται δεκτά και δοκιμάστε πρώτα την καμπύλη δείγμα και τον δοκιμαστικό δέκτη.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-and-import/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "el",
+      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ποια αρχεία μπορώ να εισαγάγω;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Καμπύλες σε .ady και .oca και μετρήσεις μόνο για προβολή σε .frd, REW .txt, Dirac .liveproject και MultEQ-X .mqx. Ένα αρχείο .mdat απορρίπτεται."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Δημιουργεί το NexusDeck καμπύλες;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Αποθηκεύει, προβάλλει, συγκρίνει και στέλνει αρχεία που έχουν φτιαχτεί από άλλα εργαλεία, όπως το MultEQ Editor, το A1 Evo και το AcoustiX."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Τι γίνεται αν εισαγάγω ένα αρχείο δύο φορές;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Το NexusDeck συγκρίνει τα περιεχόμενα του αρχείου και λέει «Αυτή η καμπύλη υπάρχει ήδη στη βιβλιοθήκη σας.» Δεν προσθέτει δεύτερο αντίγραφο."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Μπορώ να το δοκιμάσω χωρίς δέκτη;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ναι. Το Δοκιμή δοκιμαστικού δέκτη προσθέτει έναν προσομοιωμένο Marantz CINEMA 30 που δεν αγγίζει κανένα δίκτυο."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Αρχική",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Οδηγός Χρήσης",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Βιβλιοθήκη και εισαγωγή",
+      "item": "https://nexusdeck.app/guide/library-and-import/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/el/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Μενού" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Αναζήτηση στον οδηγό..." data-i18n-empty="Δεν βρέθηκαν αποτελέσματα για" data-i18n-language="Γλώσσα">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/guide/free-and-pro/">Δωρεάν και Pro</a>
+      <a href="/el/guide/supported-receivers/">Δέκτες</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/" class="cta">Λήψη</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/el/">Αρχική</a> &rsaquo; <a href="/el/guide/">Οδηγός χρήσης</a> &rsaquo; Βιβλιοθήκη και εισαγωγή</div>
+    <div class="eyebrow">Η βιβλιοθήκη</div>
+    <h1>Εισαγάγετε αρχεία και <span class="g">περιηγηθείτε στις καμπύλες σας</span></h1>
+    <p>Η καρτέλα Καμπύλες είναι η βιβλιοθήκη σας. Φέρνετε αρχεία που έχουν φτιαχτεί από άλλα εργαλεία και το NexusDeck τα κρατά σε μία λίστα.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Καρτέλα Καμπύλες</div>
+      <h2>Η λίστα των καμπυλών σας</h2>
+    </div>
+<p class="lead">Ανοίξτε την καρτέλα <strong>Καμπύλες</strong>. Κάθε γραμμή δείχνει το όνομα της καμπύλης και μετά το εργαλείο προέλευσης, τον αριθμό καναλιών και την ημερομηνία εισαγωγής. Ένα αστέρι εμφανίζεται στη γραμμή όταν έχετε βαθμολογήσει την καμπύλη. Πατήστε μια γραμμή για να ανοίξετε τη <a href="/el/guide/curve-page-and-charts/">σελίδα καμπύλης</a>.</p><p class="lead">Πατήστε παρατεταμένα μια γραμμή για να επιλέξετε πολλές καμπύλες και να ενεργήσετε σε αυτές μαζί.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Η καρτέλα Καμπύλες του NexusDeck με τη λίστα της βιβλιοθήκης" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Η καρτέλα Καμπύλες</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Εισαγωγή</div>
+      <h2>Φέρτε ένα αρχείο</h2>
+    </div>
+<p class="lead">Πατήστε <strong>Εισαγωγή</strong> και επιλέξτε ένα αρχείο. Το NexusDeck το ταξινομεί βάσει της επέκτασης και του περιεχομένου του αρχείου.</p><table class="t" style="margin-top:14px"><thead><tr><th>Αρχείο</th><th>Τι είναι</th><th>Τι κάνει το NexusDeck</th></tr></thead><tbody><tr><td>.ady</td><td>Καμπύλη Audyssey</td><td>Την αποθηκεύει ως καμπύλη</td></tr><tr><td>.oca</td><td>Καμπύλη A1 Evo ή AcoustiX</td><td>Την αποθηκεύει ως καμπύλη</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Μετρήσεις</td><td>Τα κρατά μόνο για προβολή. Δείτε <a href="/el/guide/measurements/">Μετρήσεις</a></td></tr><tr><td>.mdat</td><td>Δεν υποστηρίζεται</td><td>Απορρίπτεται κατά την εισαγωγή</td></tr></tbody></table><ul><li>Το όριο είναι 100 MB ανά αρχείο. Ένα μεγαλύτερο αρχείο απορρίπτεται με μήνυμα που το αναφέρει.</li><li>Αν εισαγάγετε το ίδιο αρχείο δύο φορές, το NexusDeck σάς λέει ότι υπάρχει ήδη. Ελέγχει τα byte του αρχείου και όχι το όνομα.</li><li>Το NexusDeck δείχνει ποιο εργαλείο έφτιαξε το αρχείο: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica ή REW.</li><li>Στο Android μπορείτε να μοιραστείτε ένα αρχείο .ady, .oca, .liveproject ή .mqx με την εφαρμογή. Στα Windows μπορείτε να ανοίξετε ένα αρχείο με το NexusDeck ή να το αφήσετε πάνω στο παράθυρο.</li></ul><p class="lead">Ένα αρχείο που απορρίπτεται λέει γιατί και τίποτα δεν προστίθεται στη βιβλιοθήκη σας.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Πρώτη εκτέλεση</div>
+      <h2>Η καμπύλη δείγμα και ο δοκιμαστικός δέκτης</h2>
+    </div>
+<p class="lead">Στην πρώτη εκτέλεση η βιβλιοθήκη περιέχει μία καμπύλη με την ένδειξη <strong>Δείγμα</strong>. Είναι κατασκευασμένη για να δείξει πώς λειτουργεί η εφαρμογή και δεν είναι μέτρηση. Δεν μπορεί να σταλεί, μπορείτε να τη διαγράψετε και δεν προσμετράται στο όριο των τριών αρχείων καμπυλών του Free.</p><p class="lead">Η κάρτα <strong>Ξεκινήστε</strong> σάς καθοδηγεί σε τρία βήματα: <strong>Προσθέστε μια καμπύλη</strong>, <strong>Συνδέστε τον δέκτη σας</strong> και <strong>Στείλτε την σε Προρύθμιση ηχείων</strong>. Πατήστε <strong>Το κατάλαβα</strong> για να την κρύψετε.</p><p class="lead">Δεν έχετε δέκτη διαθέσιμο; Επιλέξτε <strong>Δοκιμή δοκιμαστικού δέκτη</strong>. Είναι ένας προσομοιωμένος Marantz CINEMA 30 που ζει μέσα στην εφαρμογή. Δεν χρησιμοποιεί δίκτυο, τίποτα δεν φτάνει σε πραγματικό δέκτη και οι αλλαγές του ξεχνιούνται όταν κλείσει η εφαρμογή. Δεν χρησιμοποιεί τη θέση δέκτη του Free. Δείτε <a href="/el/guide/free-and-pro/">Free και Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Συχνές ερωτήσεις</div>
+      <h2>Ερωτήσεις και απαντήσεις</h2>
+    </div>
+    <details open><summary>Ποια αρχεία μπορώ να εισαγάγω;</summary><div class="body">Καμπύλες σε .ady και .oca και μετρήσεις μόνο για προβολή σε .frd, REW .txt, Dirac .liveproject και MultEQ-X .mqx. Ένα αρχείο .mdat απορρίπτεται.</div></details>
+    <details><summary>Δημιουργεί το NexusDeck καμπύλες;</summary><div class="body">Όχι. Αποθηκεύει, προβάλλει, συγκρίνει και στέλνει αρχεία που έχουν φτιαχτεί από άλλα εργαλεία, όπως το MultEQ Editor, το A1 Evo και το AcoustiX.</div></details>
+    <details><summary>Τι γίνεται αν εισαγάγω ένα αρχείο δύο φορές;</summary><div class="body">Το NexusDeck συγκρίνει τα περιεχόμενα του αρχείου και λέει «Αυτή η καμπύλη υπάρχει ήδη στη βιβλιοθήκη σας.» Δεν προσθέτει δεύτερο αντίγραφο.</div></details>
+    <details><summary>Μπορώ να το δοκιμάσω χωρίς δέκτη;</summary><div class="body">Ναι. Το <strong>Δοκιμή δοκιμαστικού δέκτη</strong> προσθέτει έναν προσομοιωμένο Marantz CINEMA 30 που δεν αγγίζει κανένα δίκτυο.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Κρατήστε κάθε βαθμονόμηση σε ένα μέρος</h2>
+    <p class="lead" style="margin:0 auto 26px">Το NexusDeck έρχεται σε Android, iPhone, iPad, Mac και Windows. Δείτε σε ποιο σημείο βρίσκεται κάθε κατάστημα.</p>
+    <div class="badges">
+      <a class="store" href="/el/download/#google-play" data-store="google-play"><span class="sk">Σύντομα στο</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/el/download/#app-store" data-store="app-store"><span class="sk">Σύντομα στο</span><span class="sn">App Store</span></a>
+      <a class="store" href="/el/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Σύντομα στο</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/el/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Σύντομα στο</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/">Λήψη</a>
+      <a href="/el/guide/troubleshooting/">Αντιμετώπιση προβλημάτων</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Υποστήριξη</a>
+      <a href="/el/guide/privacy-and-data/">Απόρρητο και δεδομένα</a>
+      <a href="https://www.miyarahub.com/privacy.html">Πολιτική απορρήτου</a>
+      <a href="https://www.miyarahub.com/terms.html">Όροι χρήσης</a>
+      <a href="/el/legal/">Νομικά και εμπορικά σήματα</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. Το NexusDeck είναι μια ανεξάρτητη εφαρμογή και δεν συνδέεται με τις Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ή οποιαδήποτε άλλη εταιρεία ή προγραμματιστή αναφέρεται σε αυτόν τον ιστότοπο, ούτε εγκρίνεται ή χορηγείται από αυτούς. Τα Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon και Marantz είναι σήματα κατατεθέντα της Sound United LLC. Τα Dirac και Dirac Live είναι σήματα κατατεθέντα της Dirac Research AB. Τα Apple, iPhone, iPad, Mac, macOS και App Store είναι εμπορικά σήματα της Apple Inc. Τα Google Play, Android και Firebase είναι εμπορικά σήματα της Google LLC. Τα Microsoft, Windows και Microsoft Store είναι εμπορικά σήματα του ομίλου εταιρειών Microsoft. Τα A1 Evo, AcoustiX και REW είναι εργαλεία ανεξάρτητων προγραμματιστών. Όλα τα ονόματα χρησιμοποιούνται μόνο για να προσδιορίσουν τα αρχεία που διαβάζει το NexusDeck και τους δέκτες και τις πλατφόρμες με τις οποίες λειτουργεί.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

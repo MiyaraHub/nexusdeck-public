@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>문제 해결 - NexusDeck</title>
+<meta name="description" content="NexusDeck의 일반적인 문제를 해결하세요: 리시버를 찾지 못함, 전송 차단, 리시버 대기 모드, 무료 전송 소진, 읽을 수 없는 리시버 정보." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/guide/troubleshooting/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/troubleshooting/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/troubleshooting/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/troubleshooting/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/troubleshooting/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/troubleshooting/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/troubleshooting/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/troubleshooting/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/troubleshooting/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/troubleshooting/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/troubleshooting/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/troubleshooting/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/troubleshooting/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/troubleshooting/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="문제 해결 - NexusDeck" />
+<meta property="og:description" content="NexusDeck의 일반적인 문제를 해결하세요: 리시버를 찾지 못함, 전송 차단, 리시버 대기 모드, 무료 전송 소진, 읽을 수 없는 리시버 정보." />
+<meta property="og:url" content="https://nexusdeck.app/ko/guide/troubleshooting/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="문제 해결 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck의 일반적인 문제를 해결하세요: 리시버를 찾지 못함, 전송 차단, 리시버 대기 모드, 무료 전송 소진, 읽을 수 없는 리시버 정보." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
+      "headline": "문제 해결",
+      "description": "NexusDeck의 일반적인 문제를 해결하세요: 리시버를 찾지 못함, 전송 차단, 리시버 대기 모드, 무료 전송 소진, 읽을 수 없는 리시버 정보.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/troubleshooting/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ko"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "전송했는데 아무것도 전송되지 않았다고 나오는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "앱은 안전한지 확신할 수 없을 때, 예를 들어 리시버가 대기 모드이거나 모델을 보고하지 않았을 때 전송을 거부합니다. 메시지를 읽고 원인을 해결한 다음 다시 시도하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "스피커 프리셋 2가 잠겨 있는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "무료에서는 전송이 스피커 프리셋 1에만 가능하며 편집한 곡선도 프리셋 1에만 갈 수 있습니다. Pro는 파일 전송에서 모든 스피커 프리셋을 잠금 해제합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무료 전송 15회를 모두 사용했습니다. 더 받을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "횟수는 평생 합계이며 다시 설치해도 유지됩니다. Pro는 제한을 없앱니다. 무료와 Pro를 참고하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "도움은 어디에서 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "설정 > 정보 > 지원 및 커뮤니티에 Discord 커뮤니티와 공유할 수 있는 로그 zip이 있습니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "사용 설명서",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "문제 해결",
+      "item": "https://nexusdeck.app/guide/troubleshooting/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 문제 해결</div>
+    <div class="eyebrow">설정과 도움말</div>
+    <h1>문제<span class="g">해결</span></h1>
+    <p>표시되는 메시지를 찾아 무슨 뜻인지, 무엇을 해야 하는지 읽어 보세요. 여기 있는 모든 문구는 앱이 실제로 사용하는 표현입니다.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">리시버 찾기</div><h2>검색과 페어링 문제</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>표시되는 내용</th><th>해야 할 일</th></tr></thead>
+      <tbody>
+        <tr><td>검색에 응답한 리시버가 없습니다</td><td>IP 주소로 추가하세요. 다른 네트워크에 있거나 스스로를 알리지 않을 수 있습니다.</td></tr>
+        <tr><td>해당 주소에서 Denon 또는 Marantz 리시버로 응답한 기기가 없습니다</td><td>주소를 확인하고 이 기기가 같은 네트워크에 있는지 확인하세요.</td></tr>
+        <tr><td>iOS에서 검색과 IP 입력이 모두 실패합니다</td><td>iOS 설정 > 개인정보 보호 및 보안 > 로컬 네트워크에서 로컬 네트워크를 허용하세요.</td></tr>
+        <tr><td>두 검색 중 하나만 실행될 수 있었습니다</td><td>Android가 멀티캐스트 응답을 차단하고 있을 수 있습니다. IP 주소로 리시버를 추가하세요.</td></tr>
+        <tr><td>NexusDeck 무료는 리시버 한 대와 데모를 페어링합니다</td><td>더 많이 페어링하려면 Pro를 잠금 해제하세요.</td></tr>
+        <tr><td>리시버가 응답하지 않습니다</td><td>리시버 메뉴에서 리시버 세부 정보 새로 고침 또는 이 리시버 찾기를 사용하세요. 네트워크 대기 모드가 켜져 있는지 확인하세요.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">전송</div><h2>아무것도 전송되지 않은 이유</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>표시되는 내용</th><th>해야 할 일</th></tr></thead>
+      <tbody>
+        <tr><td>리시버가 대기 모드입니다. 아무것도 전송되지 않았습니다.</td><td>전원을 켠 뒤 다시 시도하세요. NexusDeck는 리시버를 깨우지 않습니다.</td></tr>
+        <tr><td>설정에서 리시버 쓰기가 꺼져 있어 아무것도 전송되지 않았습니다.</td><td>쓰기는 기본적으로 켜져 있습니다. 스위치는 정보의 디버그 메뉴에 있습니다.</td></tr>
+        <tr><td>리시버가 MultEQ 버전을 보고하지 않았습니다</td><td>연결에서 리시버를 새로 고친 뒤 다시 시도하세요.</td></tr>
+        <tr><td>모델을 읽지 못해 서로 일치하는지 알 수 없습니다</td><td>리시버를 새로 고친 뒤 다시 시도하세요.</td></tr>
+        <tr><td>.oca 파일이 차단되었습니다</td><td>리시버의 필터 구조를 알 수 없습니다. 대신 .ady 파일을 전송하세요.</td></tr>
+        <tr><td>스피커 프리셋 2로 전송은 Pro 기능입니다</td><td>스피커 프리셋 1로 전송하거나 Pro를 잠금 해제하세요.</td></tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:18px">전체 과정은 <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>을 참고하세요.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">제한</div><h2>무료 전송과 횟수</h2></div>
+    <p class="lead">무료는 앱 수명 동안 스피커 프리셋 1에만 15회 전송할 수 있습니다. Dirac Live 전송도 포함됩니다. 데모 리시버는 횟수를 사용하지 않습니다. 횟수를 읽을 수 없으면 전송이 중지되며 0이라고 가정하지 않습니다. Pro 상태가 이상해 보이면 설정에서 다시 확인 또는 구매 복원을 누르세요.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">여전히 해결되지 않음</div><h2>지원받기</h2></div>
+    <p class="lead">설정 > 정보 > 지원 및 커뮤니티를 열고 <b>관련 로그 전체</b>를 내보내세요. 네트워크 주소, MAC 주소, 일련번호, 네트워크 이름은 zip에서 항상 가려집니다. 리시버 메뉴에는 <b>진단 프로브</b>도 있습니다. 전원과 연결 가능 여부를 확인하며, 보고서를 보낼 곳은 직접 선택합니다.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>궁금한 점과 답변</h2>
+    </div>
+    <details open><summary>전송했는데 아무것도 전송되지 않았다고 나오는 이유는 무엇인가요?</summary><div class="body">앱은 안전한지 확신할 수 없을 때, 예를 들어 리시버가 대기 모드이거나 모델을 보고하지 않았을 때 전송을 거부합니다. 메시지를 읽고 원인을 해결한 다음 다시 시도하세요.</div></details>
+    <details><summary>스피커 프리셋 2가 잠겨 있는 이유는 무엇인가요?</summary><div class="body">무료에서는 전송이 스피커 프리셋 1에만 가능하며 편집한 곡선도 프리셋 1에만 갈 수 있습니다. Pro는 파일 전송에서 모든 스피커 프리셋을 잠금 해제합니다.</div></details>
+    <details><summary>무료 전송 15회를 모두 사용했습니다. 더 받을 수 있나요?</summary><div class="body">횟수는 평생 합계이며 다시 설치해도 유지됩니다. Pro는 제한을 없앱니다. <a href="/ko/guide/free-and-pro/">무료와 Pro</a>를 참고하세요.</div></details>
+    <details><summary>도움은 어디에서 받나요?</summary><div class="body">설정 > 정보 > 지원 및 커뮤니티에 Discord 커뮤니티와 공유할 수 있는 로그 zip이 있습니다.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

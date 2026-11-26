@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Імпорт кривих і перегляд бібліотеки - NexusDeck</title>
+<meta name="description" content="Імпортуйте файли калібрування .ady і .oca на вкладку Криві NexusDeck, дізнайтеся, які файли приймаються, і спершу спробуйте зразкову криву та демонстраційний ресивер." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/uk/guide/library-and-import/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-and-import/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-and-import/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-and-import/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-and-import/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-and-import/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-and-import/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-and-import/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-and-import/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-and-import/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-and-import/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-and-import/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-and-import/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-and-import/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-and-import/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-and-import/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-and-import/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-and-import/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-and-import/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-and-import/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-and-import/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-and-import/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-and-import/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-and-import/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-and-import/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-and-import/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="uk_UA" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Імпорт кривих і перегляд бібліотеки - NexusDeck" />
+<meta property="og:description" content="Імпортуйте файли калібрування .ady і .oca на вкладку Криві NexusDeck, дізнайтеся, які файли приймаються, і спершу спробуйте зразкову криву та демонстраційний ресивер." />
+<meta property="og:url" content="https://nexusdeck.app/uk/guide/library-and-import/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Імпорт кривих і перегляд бібліотеки - NexusDeck" />
+<meta name="twitter:description" content="Імпортуйте файли калібрування .ady і .oca на вкладку Криві NexusDeck, дізнайтеся, які файли приймаються, і спершу спробуйте зразкову криву та демонстраційний ресивер." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Бібліотека файлів калібрування для AV-ресиверів Denon і Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "uk"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-and-import/#article",
+      "headline": "Імпортуйте файли й переглядайте свої криві",
+      "description": "Імпортуйте файли калібрування .ady і .oca на вкладку Криві NexusDeck, дізнайтеся, які файли приймаються, і спершу спробуйте зразкову криву та демонстраційний ресивер.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-and-import/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "uk",
+      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Які файли можна імпортувати?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Криві .ady і .oca та вимірювання лише для перегляду у форматах .frd, REW .txt, Dirac .liveproject і MultEQ-X .mqx. Файл .mdat відхиляється."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи створює NexusDeck криві?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Він зберігає, переглядає, порівнює й надсилає файли, створені іншими інструментами, як-от MultEQ Editor, A1 Evo і AcoustiX."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Що, якщо імпортувати файл двічі?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck порівнює вміст файлів і каже \"Ця крива вже є у вашій бібліотеці.\" Другу копію він не додає."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна спробувати без ресивера?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. Спробувати демонстраційний ресивер додає змодельований Marantz CINEMA 30, який не торкається мережі."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Головна",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Посібник користувача",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Бібліотека та імпорт",
+      "item": "https://nexusdeck.app/guide/library-and-import/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти до вмісту</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/uk/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Меню" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Пошук у посібнику..." data-i18n-empty="Немає збігів для" data-i18n-language="Мова">
+      <a href="/uk/guide/">Посібник користувача</a>
+      <a href="/uk/guide/free-and-pro/">Безкоштовно та Pro</a>
+      <a href="/uk/guide/supported-receivers/">Ресивери</a>
+      <a href="/uk/faq/">FAQ</a>
+      <a href="/uk/download/" class="cta">Завантажити</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/uk/">Головна</a> &rsaquo; <a href="/uk/guide/">Посібник користувача</a> &rsaquo; Бібліотека та імпорт</div>
+    <div class="eyebrow">Бібліотека</div>
+    <h1>Імпортуйте файли й <span class="g">переглядайте свої криві</span></h1>
+    <p>Вкладка Криві - це ваша бібліотека. Ви приносите файли, створені іншими інструментами, а NexusDeck зберігає їх в одному списку.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Вкладка Криві</div>
+      <h2>Ваш список кривих</h2>
+    </div>
+<p class="lead">Відкрийте вкладку <strong>Криві</strong>. Кожен рядок показує назву кривої, потім інструмент-джерело, кількість каналів і дату імпорту. Зірка з'являється в рядку, коли ви оцінили криву. Торкніться рядка, щоб відкрити її <a href="/uk/guide/curve-page-and-charts/">сторінку кривої</a>.</p><p class="lead">Довго натисніть рядок, щоб вибрати кілька кривих і виконати над ними дію разом.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Вкладка Криві NexusDeck зі списком бібліотеки" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Вкладка Криві</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Імпорт</div>
+      <h2>Додайте файл</h2>
+    </div>
+<p class="lead">Торкніться <strong>Імпорт</strong> і виберіть файл. NexusDeck сортує його за розширенням і за вмістом файлу.</p><table class="t" style="margin-top:14px"><thead><tr><th>Файл</th><th>Що це</th><th>Що робить NexusDeck</th></tr></thead><tbody><tr><td>.ady</td><td>Крива Audyssey</td><td>Зберігає як криву</td></tr><tr><td>.oca</td><td>Крива A1 Evo або AcoustiX</td><td>Зберігає як криву</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Вимірювання</td><td>Зберігає лише для перегляду. Див. <a href="/uk/guide/measurements/">Вимірювання</a></td></tr><tr><td>.mdat</td><td>Не підтримується</td><td>Відхиляється під час імпорту</td></tr></tbody></table><ul><li>Ліміт - 100 MB на файл. Більший файл відхиляється з повідомленням про це.</li><li>Імпортуйте той самий файл двічі, і NexusDeck скаже, що він уже є. Він перевіряє байти файлу, а не назву.</li><li>NexusDeck показує, який інструмент створив файл: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica або REW.</li><li>На Android можна поділитися файлом .ady, .oca, .liveproject або .mqx із застосунком. На Windows можна відкрити файл через NexusDeck або перетягнути його на вікно.</li></ul><p class="lead">Відхилений файл пояснює причину, і до вашої бібліотеки нічого не додається.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Перший запуск</div>
+      <h2>Зразкова крива та демонстраційний ресивер</h2>
+    </div>
+<p class="lead">Під час першого запуску бібліотека містить одну криву з позначкою <strong>Зразок</strong>. Вона вигадана, щоб показати, як працює застосунок, і не є вимірюванням. Її не можна надіслати, її можна видалити, і вона не рахується до ліміту Free у три файли кривих.</p><p class="lead">Картка <strong>Початок роботи</strong> проводить вас трьома кроками: <strong>Додайте криву</strong>, <strong>Підключіть ресивер</strong> і <strong>Надішліть її на Speaker Preset</strong>. Торкніться <strong>Зрозуміло</strong>, щоб сховати її.</p><p class="lead">Немає ресивера під рукою? Виберіть <strong>Спробувати демонстраційний ресивер</strong>. Це змодельований Marantz CINEMA 30, що живе всередині застосунку. Він не використовує мережу, нічого не доходить до справжнього ресивера, а його зміни забуваються при закритті застосунку. Він не займає ваш слот ресивера Free. Див. <a href="/uk/guide/free-and-pro/">Free і Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Поширені запитання</div>
+      <h2>Питання і відповіді</h2>
+    </div>
+    <details open><summary>Які файли можна імпортувати?</summary><div class="body">Криві .ady і .oca та вимірювання лише для перегляду у форматах .frd, REW .txt, Dirac .liveproject і MultEQ-X .mqx. Файл .mdat відхиляється.</div></details>
+    <details><summary>Чи створює NexusDeck криві?</summary><div class="body">Ні. Він зберігає, переглядає, порівнює й надсилає файли, створені іншими інструментами, як-от MultEQ Editor, A1 Evo і AcoustiX.</div></details>
+    <details><summary>Що, якщо імпортувати файл двічі?</summary><div class="body">NexusDeck порівнює вміст файлів і каже "Ця крива вже є у вашій бібліотеці." Другу копію він не додає.</div></details>
+    <details><summary>Чи можна спробувати без ресивера?</summary><div class="body">Так. <strong>Спробувати демонстраційний ресивер</strong> додає змодельований Marantz CINEMA 30, який не торкається мережі.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Усі калібрування в одному місці</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck незабаром з'явиться на Android, iPhone, iPad, Mac і Windows. Дізнайтеся, на якому етапі кожен магазин.</p>
+    <div class="badges">
+      <a class="store" href="/uk/download/#google-play" data-store="google-play"><span class="sk">Незабаром у</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/uk/download/#app-store" data-store="app-store"><span class="sk">Незабаром в</span><span class="sn">App Store</span></a>
+      <a class="store" href="/uk/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Незабаром в</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/uk/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Незабаром у</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/uk/guide/">Посібник користувача</a>
+      <a href="/uk/faq/">FAQ</a>
+      <a href="/uk/download/">Завантажити</a>
+      <a href="/uk/guide/troubleshooting/">Усунення несправностей</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Підтримка</a>
+      <a href="/uk/guide/privacy-and-data/">Конфіденційність і дані</a>
+      <a href="https://www.miyarahub.com/privacy.html">Політика конфіденційності</a>
+      <a href="https://www.miyarahub.com/terms.html">Умови використання</a>
+      <a href="/uk/legal/">Правова інформація і торговельні марки</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - це незалежний застосунок, не пов'язаний з Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft чи будь-якою іншою компанією або розробником, згаданими на цьому сайті, не схвалений і не спонсорований ними. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon і Marantz є зареєстрованими торговельними марками Sound United LLC. Dirac і Dirac Live є зареєстрованими торговельними марками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS і App Store є торговельними марками Apple Inc. Google Play, Android і Firebase є торговельними марками Google LLC. Microsoft, Windows і Microsoft Store є торговельними марками групи компаній Microsoft. A1 Evo, AcoustiX і REW - інструменти незалежних розробників. Усі назви використовуються лише для того, щоб указати, які файли читає NexusDeck та з якими ресиверами й платформами він працює.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

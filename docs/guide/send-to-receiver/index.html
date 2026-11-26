@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Send a Curve to a Receiver - NexusDeck</title>
+<meta name="description" content="How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Send a Curve to a Receiver - NexusDeck" />
+<meta property="og:description" content="How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends." />
+<meta property="og:url" content="https://nexusdeck.app/guide/send-to-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Send a Curve to a Receiver - NexusDeck" />
+<meta name="twitter:description" content="How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="../../assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../../assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/send-to-receiver/#article",
+      "headline": "Send a curve to your receiver, checked first",
+      "description": "How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/send-to-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "en",
+      "image": "https://nexusdeck.app/screenshots/desktop-send.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/send-to-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many sends does Free give?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fifteen in total, to Speaker Preset 1 only. Dirac sends count toward them and the demo receiver does not."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my file blocked?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The file's tier or model does not match the receiver, or it is an .oca for a receiver other than MultEQ XT32. Make a new calibration for that receiver."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the app confirm the filters landed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It re-reads the active preset only. The receiver cannot report its filters back, so the check never proves them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a send take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can take several minutes. Keep the progress screen open until it finishes."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "User Guide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Send to receiver",
+      "item": "https://nexusdeck.app/guide/send-to-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/guide/">User Guide</a>
+      <a href="/guide/free-and-pro/">Free and Pro</a>
+      <a href="/guide/supported-receivers/">Receivers</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/download/" class="cta">Download</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Send to receiver</div>
+    <div class="eyebrow">Sending</div>
+    <h1>Send a curve to your receiver, <span class="g">checked first</span></h1>
+    <p>The send sheet picks the receiver and speaker preset, checks that the file fits, and asks before it replaces anything. A send can take several minutes.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Open the sheet</div><h2>Pick a receiver and a preset</h2></div>
+<p class="lead">On a curve, find the <b>Send to receiver</b> card and press <b>Send to Preset</b> with the number you want. If no receiver is paired, the card tells you to pair one on the Connect tab first. The sheet is titled "Send to Preset {n}".</p><table class="t"><thead><tr><th>Field</th><th>What it does</th></tr></thead><tbody><tr><td>Receiver</td><td>Radio tiles, each marked DEMO or LIVE. The demo is listed first</td></tr><tr><td>Speaker Preset</td><td>Choose Preset 1 or 2. The active preset is marked. A lock shows on Preset 2 for Free users</td></tr><tr><td>Target curve</td><td>For .ady files: Flat, Reference or Off (bypass). An .oca file shows "Not stored in this file"</td></tr></tbody></table><p class="lead">The sheet aims at the preset that is not active, unless you change it. A receiver that has not reported how many presets it has is offered Preset 1 only. Refresh it on Connect to read that again.</p><div class="gallery"><figure><img alt="The send sheet on a desktop window showing the demo receiver and a speaker preset choice" srcset="/screenshots/desktop-send-800.webp 800w, /screenshots/desktop-send.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-send.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>The send sheet with the demo receiver.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compatibility</div><h2>The app blocks files that do not fit</h2></div>
+<p class="lead">Before anything is written, the file is checked against the receiver. The first problem found blocks the send.</p><table class="t"><thead><tr><th>Verdict</th><th>Meaning</th></tr></thead><tbody><tr><td>Compatible</td><td>"Compatible with {receiver}". The tier and model match</td></tr><tr><td>Blocked, tier</td><td>The file targets one tier and the receiver reports another</td></tr><tr><td>Blocked, model</td><td>The file was made for a different model. Run your calibration tool against this receiver and export a new one</td></tr><tr><td>Blocked, .oca</td><td>An .oca file can be sent only to a MultEQ XT32 receiver</td></tr><tr><td>Blocked, other</td><td>A sample file, or a tier or model the app could not read</td></tr><tr><td>Warning</td><td>Interface version drift. A "Send anyway?" dialog opens</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirm and progress</div><h2>It asks, then it keeps you informed</h2></div>
+<p class="lead">The confirm dialog is titled "Replace {preset}?". If the receiver is in standby, the app offers to power it on. Before it writes, the app saves a backup of that preset's settings. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p><p class="lead">Progress shows "Step {step} of {total}" with the phase, the count of filters sent, and elapsed time. Keep the screen open until it finishes. When it ends you see "Send complete" or "Send failed", and the receiver is put back on the preset it was on.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verification and failures</div><h2>What the check can and cannot prove</h2></div>
+<p class="lead">After a send the app re-reads which preset is active. It cannot read the filters back, so a verified result never proves the coefficients. If the check flags a problem, the message says why.</p><p class="lead">A failure says whether the preset may have been changed. If the preset holds Dirac Live filters, the app asks before it erases them. See <a href="/guide/dirac-live/">Dirac Live</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free sends</div><h2>15 for life, Preset 1</h2></div>
+<p class="lead">Free sends go to Speaker Preset 1 only, 15 times in total, and Dirac sends count. The demo receiver is exempt. The sheet shows "Free: x of 15 sends used". If the count cannot be read, sending pauses rather than assuming zero. Pro lifts the limit and unlocks Preset 2.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Common questions</div>
+      <h2>Questions, answered</h2>
+    </div>
+    <details open><summary>How many sends does Free give?</summary><div class="body">Fifteen in total, to Speaker Preset 1 only. Dirac sends count toward them and the demo receiver does not.</div></details>
+    <details><summary>Why is my file blocked?</summary><div class="body">The file's tier or model does not match the receiver, or it is an .oca for a receiver other than MultEQ XT32. Make a new calibration for that receiver.</div></details>
+    <details><summary>Does the app confirm the filters landed?</summary><div class="body">It re-reads the active preset only. The receiver cannot report its filters back, so the check never proves them.</div></details>
+    <details><summary>How long does a send take?</summary><div class="body">It can take several minutes. Keep the progress screen open until it finishes.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Keep every calibration in one place</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck is coming to Android, iPhone, iPad, Mac and Windows. See where each store stands.</p>
+    <div class="badges">
+      <a class="store" href="/download/#google-play" data-store="google-play"><span class="sk">Coming soon to</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/download/#app-store" data-store="app-store"><span class="sk">Coming soon to</span><span class="sn">App Store</span></a>
+      <a class="store" href="/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Coming soon to</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Coming soon to</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/guide/">User Guide</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/guide/troubleshooting/">Troubleshooting</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/guide/privacy-and-data/">Privacy and data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Privacy policy</a>
+      <a href="https://www.miyarahub.com/terms.html">Terms of use</a>
+      <a href="/legal/">Legal and trademarks</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck is an independent app and is not affiliated with, endorsed by or sponsored by Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft or any other company or developer named on this site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon and Marantz are registered trademarks of Sound United LLC. Dirac and Dirac Live are registered trademarks of Dirac Research AB. Apple, iPhone, iPad, Mac, macOS and App Store are trademarks of Apple Inc. Google Play, Android and Firebase are trademarks of Google LLC. Microsoft, Windows and Microsoft Store are trademarks of the Microsoft group of companies. A1 Evo, AcoustiX and REW are tools by independent developers. All names are used only to identify the files NexusDeck reads and the receivers and platforms it works with.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

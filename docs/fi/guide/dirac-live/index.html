@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dirac Live -paikat ja lähetykset - NexusDeck</title>
+<meta name="description" content="Mitä NexusDeck tekee Dirac Liven kanssa: lukee paikat, vaihtaa lukemalla takaisin ja toistaa oman tallennetun lähetyksesi. Lähetetty joukko on välivaiheessa, ei tallennettuna." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/fi/guide/dirac-live/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/dirac-live/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/dirac-live/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/dirac-live/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/dirac-live/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/dirac-live/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/dirac-live/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/dirac-live/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/dirac-live/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/dirac-live/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/dirac-live/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/dirac-live/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/dirac-live/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/dirac-live/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/dirac-live/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/dirac-live/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/dirac-live/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/dirac-live/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/dirac-live/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/dirac-live/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/dirac-live/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/dirac-live/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/dirac-live/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/dirac-live/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/dirac-live/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/dirac-live/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/dirac-live/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="fi_FI" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Dirac Live -paikat ja lähetykset - NexusDeck" />
+<meta property="og:description" content="Mitä NexusDeck tekee Dirac Liven kanssa: lukee paikat, vaihtaa lukemalla takaisin ja toistaa oman tallennetun lähetyksesi. Lähetetty joukko on välivaiheessa, ei tallennettuna." />
+<meta property="og:url" content="https://nexusdeck.app/fi/guide/dirac-live/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Dirac Live -paikat ja lähetykset - NexusDeck" />
+<meta name="twitter:description" content="Mitä NexusDeck tekee Dirac Liven kanssa: lukee paikat, vaihtaa lukemalla takaisin ja toistaa oman tallennetun lähetyksesi. Lähetetty joukko on välivaiheessa, ei tallennettuna." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrointitiedostojen kirjasto Denon- ja Marantz-AV-vastaanottimille.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "fi"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/dirac-live/#article",
+      "headline": "Dirac Live: lue, vaihda, toista oma lähetyksesi",
+      "description": "Mitä NexusDeck tekee Dirac Liven kanssa: lukee paikat, vaihtaa lukemalla takaisin ja toistaa oman tallennetun lähetyksesi. Lähetetty joukko on välivaiheessa, ei tallennettuna.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/dirac-live/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "fi"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Voiko NexusDeck tehdä Dirac Live -suodattimen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. Dirac Live -suodattimet tulevat Dirac Live -ohjelmasta. Sovellus vain lukee paikat, vaihtaa niiden välillä ja toistaa oman tallennetun lähetyksesi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mitä tarvitsen Dirac-lähetykseen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pcap- tai pcapng-tallenteen omasta Dirac Live -lähetyksestäsi vastaanottimeen. Sovellus tarkistaa sen ennen kuin lähettää mitään."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miksi lähetetty suodatin katoaa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lähetetty joukko on välivaiheessa, ei tallennettuna. Vastaanotin hylkää sen, kun kaiutinesiasetus vaihtuu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ylikirjoittaako se Dirac-suodattimeni, kun lähetän käyrän?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vain jos suostut. Sovellus kysyy ensin, ja Peruuta jättää suodattimet koskemattomiksi."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Etusivu",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Käyttöopas",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dirac Live",
+      "item": "https://nexusdeck.app/guide/dirac-live/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Siirry sisältöön</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/fi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Valikko" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hae oppaasta..." data-i18n-empty="Ei osumia haulle" data-i18n-language="Kieli">
+      <a href="/fi/guide/">Käyttöopas</a>
+      <a href="/fi/guide/free-and-pro/">Ilmainen ja Pro</a>
+      <a href="/fi/guide/supported-receivers/">Vastaanottimet</a>
+      <a href="/fi/faq/">FAQ</a>
+      <a href="/fi/download/" class="cta">Lataa</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/fi/">Etusivu</a> &rsaquo; <a href="/fi/guide/">Käyttöopas</a> &rsaquo; Dirac Live</div>
+    <div class="eyebrow">Dirac Live</div>
+    <h1>Dirac Live: lue, vaihda, <span class="g">toista oma lähetyksesi</span></h1>
+    <p>NexusDeck lukee Dirac Live -paikat, vaihtaa niiden välillä ja toistaa itse tallentamasi lähetyksen. Se ei rakenna eikä muokkaa Dirac-suodattimia.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mitä sovellus tekee</div><h2>Kolme asiaa, ei suodattimien rakentamista</h2></div>
+<p class="lead">Dirac Live -suodattimet tekee Dirac Live -ohjelma tietokoneella. Sovellus ei tee niitä eikä muuta niitä.</p><table class="t"><thead><tr><th>Toiminto</th><th>Mitä tapahtuu</th></tr></thead><tbody><tr><td>Lue</td><td>Näyttää vastaanottimen luettelemat paikat ja sen, sisältääkö paikka suodattimen</td></tr><tr><td>Vaihda</td><td><b>Vaihda Dirac Live</b> avaa näkymän "Valitse, mitä Dirac Live käyttää". Vastaanottimen vastaus luetaan takaisin</td></tr><tr><td>Toista</td><td><b>Lähetä Dirac-tallenne</b> toistaa tallentamasi lähetyksen</td></tr></tbody></table><p class="lead">Dirac .liveproject -tiedosto on vain katsottava. Sen mittaukset luetaan, sen suodattimia ei.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vaihtaminen</div><h2>Valitse vastaanottimen luettelemista</h2></div>
+<p class="lead">Näkymässä lukee "Tämä valitsee yhden vastaanottimen luettelemista vaihtoehdoista. Mitään Dirac-suodatinta ei lähetetä tai muuteta." Paina <b>Käytä tätä</b>. Sovellus ilmoittaa sitten "Dirac Live on nyt {state}. Vastaanotin vahvisti sen." Jos vastaanotin ilmoittaa jotain muuta, sovellus kertoo sen. Paikkaa, jonka sisältöä ei voitu lukea, ei tarjota.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Toista oma lähetyksesi</div><h2>Mitä sinä annat</h2></div>
+<p class="lead">Tallenna Dirac Live -lähetys Dirac Live -ohjelmistosta vastaanottimeesi ja tallenna se pcap- tai pcapng-pakettitallenteena. Valitse se toiminnolla <b>Valitse tallennetiedosto</b>. Sovellus säilyttää tallenteen laitteellasi ja tarkistaa sen ensin. Siinä on oltava yksi täydellinen suodatinlähetys, tai mitään ei lähetetä.</p><p class="lead">Näkymän otsikko on "Lähetä Dirac Live -tallenne". Valitse paikka kohdasta <b>Lähetä paikkaan</b>. Se lähettää kaiutinesiasetukseen, jolla vastaanotin on, ja korvaa sen, mitä paikassa on. Sovellus toistaa tallenteen sellaisenaan ja kirjoittaa uudelleen vain paikkakentät. Se löytää vastaanottimen Dirac Live -portin ajon aikana.</p><p class="lead">Viimeistä vahvistusvaihetta ei koskaan yritetä uudelleen. Jos lähetys pysähtyy siihen, odota vastaanottimen rauhoittumista ja lue paikka.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Välivaiheessa, ei tallennettuna</div><h2>Mitä tulos tarkoittaa</h2></div>
+<p class="lead">Vastaanotin pitää lähetetyn suodatinjoukon toistaiseksi mutta ei tallenna sitä. Se hylkää joukon, kun kaiutinesiasetus vaihtuu. Lähetyksen jälkeen sovellus valitsee paikan ja lukee sen takaisin ja kertoo sitten, mikä näistä tapahtui.</p><ul><li>"Lähetetty ja säilytetty": vastaanotin lukee Dirac Liven kyseisessä paikassa ja paikka sisältää yhä joukkosi.</li><li>"Ei säilytetty": paikkaa ei valittu tai se ei enää sisällä joukkoa.</li><li>"Ei tiedetä, säilytettiinkö": vastaanotin ei vastannut.</li></ul><p class="lead">Vastaanotin voi sivuuttaa kaiutinesiasetuksen vaihdon enintään 2 minuutin ajan sen jälkeen.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pyyhintäsuoja ja Free</div><h2>Suojaus ja rajoitukset</h2></div>
+<p class="lead">Ennen jokaista käyrälähetystä sovellus lukee kohde-esiasetuksen Dirac-paikat. Jos jokin sisältää suodattimen, se kysyy "Pyyhitäänkö Dirac Live kaiutinesiasetuksesta {preset}?" ja valitset <b>Peruuta</b> tai <b>Pyyhi ja lähetä</b>. Peruuta ei kirjoita eikä laske mitään. Katso <a href="/fi/guide/send-to-receiver/">Lähetä vastaanottimeen</a>.</p><p class="lead">Dirac-lähetys noudattaa Free-sääntöjä: vain esiasetus 1, lasketaan niihin 15:een.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Usein kysyttyä</div>
+      <h2>Kysymyksiä ja vastauksia</h2>
+    </div>
+    <details open><summary>Voiko NexusDeck tehdä Dirac Live -suodattimen?</summary><div class="body">Ei. Dirac Live -suodattimet tulevat Dirac Live -ohjelmasta. Sovellus vain lukee paikat, vaihtaa niiden välillä ja toistaa oman tallennetun lähetyksesi.</div></details>
+    <details><summary>Mitä tarvitsen Dirac-lähetykseen?</summary><div class="body">Pcap- tai pcapng-tallenteen omasta Dirac Live -lähetyksestäsi vastaanottimeen. Sovellus tarkistaa sen ennen kuin lähettää mitään.</div></details>
+    <details><summary>Miksi lähetetty suodatin katoaa?</summary><div class="body">Lähetetty joukko on välivaiheessa, ei tallennettuna. Vastaanotin hylkää sen, kun kaiutinesiasetus vaihtuu.</div></details>
+    <details><summary>Ylikirjoittaako se Dirac-suodattimeni, kun lähetän käyrän?</summary><div class="body">Vain jos suostut. Sovellus kysyy ensin, ja Peruuta jättää suodattimet koskemattomiksi.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Kaikki kalibroinnit yhdessä paikassa</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck on tulossa Androidille, iPhonelle, iPadille, Macille ja Windowsille. Katso, missä vaiheessa kukin kauppa on.</p>
+    <div class="badges">
+      <a class="store" href="/fi/download/#google-play" data-store="google-play"><span class="sk">Tulossa pian</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/fi/download/#app-store" data-store="app-store"><span class="sk">Tulossa pian</span><span class="sn">App Store</span></a>
+      <a class="store" href="/fi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Tulossa pian</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/fi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Tulossa pian</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/fi/guide/">Käyttöopas</a>
+      <a href="/fi/faq/">FAQ</a>
+      <a href="/fi/download/">Lataa</a>
+      <a href="/fi/guide/troubleshooting/">Vianmääritys</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Tuki</a>
+      <a href="/fi/guide/privacy-and-data/">Tietosuoja ja tiedot</a>
+      <a href="https://www.miyarahub.com/privacy.html">Tietosuojakäytäntö</a>
+      <a href="https://www.miyarahub.com/terms.html">Käyttöehdot</a>
+      <a href="/fi/legal/">Oikeudelliset tiedot ja tavaramerkit</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck on itsenäinen sovellus, eikä se ole sidoksissa Denoniin, Marantziin, Sound Unitediin, Audysseyyn, Dirac Researchiin, Appleen, Googleen, Microsoftiin tai mihinkään muuhun tällä sivustolla mainittuun yritykseen tai kehittäjään, eikä kukaan niistä tue tai sponsoroi sitä. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ja Marantz ovat Sound United LLC:n rekisteröityjä tavaramerkkejä. Dirac ja Dirac Live ovat Dirac Research AB:n rekisteröityjä tavaramerkkejä. Apple, iPhone, iPad, Mac, macOS ja App Store ovat Apple Inc.:n tavaramerkkejä. Google Play, Android ja Firebase ovat Google LLC:n tavaramerkkejä. Microsoft, Windows ja Microsoft Store ovat Microsoft-yhtiöryhmän tavaramerkkejä. A1 Evo, AcoustiX ja REW ovat riippumattomien kehittäjien työkaluja. Kaikkia nimiä käytetään vain tunnistamaan tiedostot, joita NexusDeck lukee, sekä vastaanottimet ja alustat, joiden kanssa se toimii.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

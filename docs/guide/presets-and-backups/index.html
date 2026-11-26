@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Speaker Presets and Backups - NexusDeck</title>
+<meta name="description" content="See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Speaker Presets and Backups - NexusDeck" />
+<meta property="og:description" content="See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0." />
+<meta property="og:url" content="https://nexusdeck.app/guide/presets-and-backups/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Speaker Presets and Backups - NexusDeck" />
+<meta name="twitter:description" content="See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="../../assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../../assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
+      "headline": "Speaker presets and backups",
+      "description": "See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/presets-and-backups/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "en",
+      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does a backup contain?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The target preset's speaker settings and receiver status. It does not contain the calibration filters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I restore a backup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not in 1.0.0. Restore is unavailable on every receiver, so nothing is written back."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get an earlier curve back?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send its stored file to the preset again from the library. That counts as a send."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does renaming a preset change the receiver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The nickname lives in this app only."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "User Guide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Presets and backups",
+      "item": "https://nexusdeck.app/guide/presets-and-backups/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/guide/">User Guide</a>
+      <a href="/guide/free-and-pro/">Free and Pro</a>
+      <a href="/guide/supported-receivers/">Receivers</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/download/" class="cta">Download</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Presets and backups</div>
+    <div class="eyebrow">Presets tab</div>
+    <h1>Speaker presets and <span class="g">backups</span></h1>
+    <p>The Presets tab shows your receiver's speaker presets and the backup taken before every send. A backup holds settings, not the calibration filters.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">The Presets tab</div><h2>Your receiver's presets in one place</h2></div>
+<p class="lead">The Presets tab shows the receiver's speaker presets, the backup taken before every send, and your saved Quick and Smart Select setups. With no receiver paired it asks you to add one on the Connect tab.</p><p class="lead">You can give a preset a nickname. The name is kept in this app only. Nothing is sent to the receiver, and the receiver keeps calling it by its number. A preset shows "Last backup before a send", or says nothing was sent to it yet.</p><p class="lead">Compare shows the last curves this app finished sending. They are not read from the receiver.</p><div class="gallery"><figure><img alt="The Presets tab on a phone showing the demo receiver's speaker presets" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>The Presets tab on a phone.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups</div><h2>Saved before every send</h2></div>
+<p class="lead">Before each send the app saves the target preset's settings. Open <b>Preset backups</b> to see them. Each row names the preset and time, and says what replaced it: a named file, a library file, or a file no longer in the library.</p><p class="lead">A backup that is incomplete is kept, and the app asks whether to send anyway. The backups are kept on this device and are included in the library export. A row shows "{model} (different model)" when it came from another model, and <b>Delete</b> removes one.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">What a backup holds</div><h2>Settings, not the curve</h2></div>
+<p class="lead">A backup holds speaker settings and receiver status. It does not hold the calibration filters. The app says so plainly: it does not restore the previous calibration curve, because that was overwritten. To get a curve back, send its source file again from the library.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restore</div><h2>Unavailable in 1.0.0</h2></div>
+<p class="lead">Every backup shows "Restore unavailable". Restoring would mean writing speaker settings the app cannot write without inventing values, so nothing is sent. For that reason the confirm button on a send reads "Send without a restorable backup".</p><p class="lead">Speaker levels, distances and crossovers are read only here. To change them, use AVR Maestro. For sending, see <a href="/guide/send-to-receiver/">Send to receiver</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Common questions</div>
+      <h2>Questions, answered</h2>
+    </div>
+    <details open><summary>What does a backup contain?</summary><div class="body">The target preset's speaker settings and receiver status. It does not contain the calibration filters.</div></details>
+    <details><summary>Can I restore a backup?</summary><div class="body">Not in 1.0.0. Restore is unavailable on every receiver, so nothing is written back.</div></details>
+    <details><summary>How do I get an earlier curve back?</summary><div class="body">Send its stored file to the preset again from the library. That counts as a send.</div></details>
+    <details><summary>Does renaming a preset change the receiver?</summary><div class="body">No. The nickname lives in this app only.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Keep every calibration in one place</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck is coming to Android, iPhone, iPad, Mac and Windows. See where each store stands.</p>
+    <div class="badges">
+      <a class="store" href="/download/#google-play" data-store="google-play"><span class="sk">Coming soon to</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/download/#app-store" data-store="app-store"><span class="sk">Coming soon to</span><span class="sn">App Store</span></a>
+      <a class="store" href="/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Coming soon to</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Coming soon to</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/guide/">User Guide</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/guide/troubleshooting/">Troubleshooting</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/guide/privacy-and-data/">Privacy and data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Privacy policy</a>
+      <a href="https://www.miyarahub.com/terms.html">Terms of use</a>
+      <a href="/legal/">Legal and trademarks</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck is an independent app and is not affiliated with, endorsed by or sponsored by Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft or any other company or developer named on this site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon and Marantz are registered trademarks of Sound United LLC. Dirac and Dirac Live are registered trademarks of Dirac Research AB. Apple, iPhone, iPad, Mac, macOS and App Store are trademarks of Apple Inc. Google Play, Android and Firebase are trademarks of Google LLC. Microsoft, Windows and Microsoft Store are trademarks of the Microsoft group of companies. A1 Evo, AcoustiX and REW are tools by independent developers. All names are used only to identify the files NexusDeck reads and the receivers and platforms it works with.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

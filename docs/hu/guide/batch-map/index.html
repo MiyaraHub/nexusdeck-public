@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kötegelt hozzárendelés - NexusDeck</title>
+<meta name="description" content="A NexusDeck Batch Map funkciója egyetlen megerősítéssel egy-egy fájlt ír minden hangszóró-előbeállításba. Pro funkció. Előbb mentések készülnek, utána a vevő visszaáll." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/hu/guide/batch-map/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/batch-map/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/batch-map/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/batch-map/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/batch-map/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/batch-map/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/batch-map/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/batch-map/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/batch-map/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/batch-map/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/batch-map/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/batch-map/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/batch-map/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/batch-map/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/batch-map/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/batch-map/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/batch-map/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/batch-map/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/batch-map/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/batch-map/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/batch-map/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/batch-map/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/batch-map/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/batch-map/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/batch-map/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/batch-map/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/batch-map/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/batch-map/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/batch-map/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/batch-map/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="hu_HU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kötegelt hozzárendelés - NexusDeck" />
+<meta property="og:description" content="A NexusDeck Batch Map funkciója egyetlen megerősítéssel egy-egy fájlt ír minden hangszóró-előbeállításba. Pro funkció. Előbb mentések készülnek, utána a vevő visszaáll." />
+<meta property="og:url" content="https://nexusdeck.app/hu/guide/batch-map/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kötegelt hozzárendelés - NexusDeck" />
+<meta name="twitter:description" content="A NexusDeck Batch Map funkciója egyetlen megerősítéssel egy-egy fájlt ír minden hangszóró-előbeállításba. Pro funkció. Előbb mentések készülnek, utána a vevő visszaáll." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "hu"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/batch-map/#article",
+      "headline": "Batch Map: előbeállításonként egy fájl, egyetlen megerősítés",
+      "description": "A NexusDeck Batch Map funkciója egyetlen megerősítéssel egy-egy fájlt ír minden hangszóró-előbeállításba. Pro funkció. Előbb mentések készülnek, utána a vevő visszaáll.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/batch-map/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "hu"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/batch-map/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ingyenes a Batch Map?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem. Pro funkció."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Készít előbb mentést az előbeállításaimról?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen. Előbb minden előbeállítás beállításairól másolat készül. Az alkalmazás még nem tud másolatot visszaírni a vevőre."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi van, ha az egyik írás sikertelen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A köteg leáll. A még el nem ért előbeállítások meg nem kísérelt állapotúként jelennek meg, és az alkalmazás megmondja, hogy a vevő visszaállt-e az eredeti előbeállításra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miért nem érhető el a Batch Map a vevőmön?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Párosított vevő kell hozzá, amely egynél több hangszóró-előbeállítást jelent, bekapcsolt írással, és a könyvtárban küldhető fájllal."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Felhasználói útmutató",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Batch Map",
+      "item": "https://nexusdeck.app/guide/batch-map/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomhoz</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
+      <a href="/hu/guide/supported-receivers/">Készülékek</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/" class="cta">Letöltés</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/hu/">Főoldal</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; Batch Map</div>
+    <div class="eyebrow">Pro</div>
+    <h1>Batch Map: előbeállításonként egy fájl, <span class="g">egyetlen megerősítés</span></h1>
+    <p>A Batch Map egyetlen megerősítés után egy-egy fájlt ír minden hangszóró-előbeállításba. Pro funkció.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mit csinál</div><h2>Több előbeállítás kitöltése egyszerre</h2></div>
+<p class="lead">A Batch Map egy-egy fájlt ír minden hangszóró-előbeállításba, az 1. hangszóró-előbeállítással kezdve. Minden írás felülírja az adott előbeállítás kalibrációját. Előbb az előbeállításról másolat készül a Presets fül Backups részében. Utána a vevő visszaáll arra az előbeállításra, amelyen most van.</p><p class="lead">Pro nélkül a lap címe "Batch Map is Pro".</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Használat</div><h2>Válasszon fájlokat, majd írjon</h2></div>
+<ol><li>Nyissa meg a Batch Mapet a könyvtárból.</li><li>Minden előbeállításnál válassza a <b>Leave this preset alone</b> lehetőséget, vagy válasszon egy görbét. Legfeljebb annyit választhat, ahány előbeállítása a vevőnek van.</li><li>A gyors elrendezésekhez használja a <b>Fill the presets in order</b> vagy a <b>Swap the files between presets</b> lehetőséget. Az <b>Inspect the programmed presets</b> megmutatja, mi van bennük.</li><li>Nyomja meg a futtatás gombot: <b>Write Speaker Preset {preset}</b> vagy <b>Write Speaker Presets {first} and {last}</b>.</li><li>Olvassa el a megerősítést, és fogadja el. Tartsa nyitva az alkalmazást, amíg befejeződik.</li></ol><p class="lead">Legalább egy előbeállításhoz válasszon fájlt, különben nem fut le semmi. Az olvashatatlan fájl nem írható.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A megerősítés</div><h2>Olvassa el, mielőtt elfogadja</h2></div>
+<p class="lead">A megerősítés címe "Write Speaker Preset {preset}?", és megnevezi a vevőt. Közli, hogy minden előbeállítás kalibrációja felülíródik, és hogy előbb mindegyikről másolat készül. Azt is közli, hogy ez az alkalmazás még nem tud másolatot visszaírni a vevőre. Lásd: <a href="/hu/guide/presets-and-backups/">Előbeállítások és mentések</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eredmények és korlátok</div><h2>Mit lát utána</h2></div>
+<p class="lead">Minden előbeállítás megírtként, részben megírtként, meg nem írtként vagy meg nem kíséreltként jelenik meg. Egy sikertelen írás leállítja a köteget, így a későbbi előbeállítások meg nem kísérelt állapotúak. Előfordulhat, hogy néhány előbeállítás addigra már megíródott, és az alkalmazás jelzi, hogy a vevő esetleg nem az induló előbeállításon van. Egy sor megmondja, hogy a vevő visszaállt-e.</p><p class="lead">A Batch Map nem érhető el, ha nincs használatban vevő, ha a vevő egy előbeállítást jelent vagy még nem jelezte a számukat, ha az írás ki van kapcsolva ezen az eszközön, vagy ha a könyvtárban nincs küldhető .ady vagy .oca fájl. A minta nem küldhető. Egyetlen íráshoz használja a <a href="/hu/guide/send-to-receiver/">Küldés vevőre</a> funkciót.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Gyakori kérdések</div>
+      <h2>Kérdések és válaszok</h2>
+    </div>
+    <details open><summary>Ingyenes a Batch Map?</summary><div class="body">Nem. Pro funkció.</div></details>
+    <details><summary>Készít előbb mentést az előbeállításaimról?</summary><div class="body">Igen. Előbb minden előbeállítás beállításairól másolat készül. Az alkalmazás még nem tud másolatot visszaírni a vevőre.</div></details>
+    <details><summary>Mi van, ha az egyik írás sikertelen?</summary><div class="body">A köteg leáll. A még el nem ért előbeállítások meg nem kísérelt állapotúként jelennek meg, és az alkalmazás megmondja, hogy a vevő visszaállt-e az eredeti előbeállításra.</div></details>
+    <details><summary>Miért nem érhető el a Batch Map a vevőmön?</summary><div class="body">Párosított vevő kell hozzá, amely egynél több hangszóró-előbeállítást jelent, bekapcsolt írással, és a könyvtárban küldhető fájllal.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Minden kalibráció egy helyen</h2>
+    <p class="lead" style="margin:0 auto 26px">A NexusDeck Androidra, iPhone-ra, iPadre, Macre és Windowsra érkezik. Nézze meg, hol tart az egyes áruház.</p>
+    <div class="badges">
+      <a class="store" href="/hu/download/#google-play" data-store="google-play"><span class="sk">Hamarosan itt:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hu/download/#app-store" data-store="app-store"><span class="sk">Hamarosan itt:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hu/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Hamarosan itt:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hu/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Hamarosan itt:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/">Letöltés</a>
+      <a href="/hu/guide/troubleshooting/">Hibaelhárítás</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Támogatás</a>
+      <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
+      <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
+      <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
+      <a href="/hu/legal/">Jogi nyilatkozat és védjegyek</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy bármely más, ezen az oldalon megnevezett céggel vagy fejlesztővel, azok nem támogatják, nem hagyták jóvá és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag annak azonosítására szolgál, hogy a NexusDeck mely fájlokat olvassa, és mely vevőkészülékekkel és platformokkal működik.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

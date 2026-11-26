@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stapelzuordnung - NexusDeck</title>
+<meta name="description" content="Batch Map in NexusDeck schreibt mit einer einzigen Bestätigung je eine Datei in jedes Speaker-Preset. Eine Pro-Funktion. Zuerst werden Backups angelegt, und danach wird der Receiver zurückgesetzt." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/de/guide/batch-map/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/batch-map/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/batch-map/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/batch-map/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/batch-map/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/batch-map/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/batch-map/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/batch-map/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/batch-map/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/batch-map/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/batch-map/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/batch-map/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/batch-map/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/batch-map/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/batch-map/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/batch-map/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/batch-map/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/batch-map/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/batch-map/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/batch-map/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/batch-map/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/batch-map/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/batch-map/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/batch-map/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/batch-map/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/batch-map/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/batch-map/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/batch-map/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/batch-map/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/batch-map/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Stapelzuordnung - NexusDeck" />
+<meta property="og:description" content="Batch Map in NexusDeck schreibt mit einer einzigen Bestätigung je eine Datei in jedes Speaker-Preset. Eine Pro-Funktion. Zuerst werden Backups angelegt, und danach wird der Receiver zurückgesetzt." />
+<meta property="og:url" content="https://nexusdeck.app/de/guide/batch-map/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Stapelzuordnung - NexusDeck" />
+<meta name="twitter:description" content="Batch Map in NexusDeck schreibt mit einer einzigen Bestätigung je eine Datei in jedes Speaker-Preset. Eine Pro-Funktion. Zuerst werden Backups angelegt, und danach wird der Receiver zurückgesetzt." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "de"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/batch-map/#article",
+      "headline": "Batch Map: eine Datei pro Preset, eine Bestätigung",
+      "description": "Batch Map in NexusDeck schreibt mit einer einzigen Bestätigung je eine Datei in jedes Speaker-Preset. Eine Pro-Funktion. Zuerst werden Backups angelegt, und danach wird der Receiver zurückgesetzt.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/batch-map/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "de"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/batch-map/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ist Batch Map kostenlos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Es ist eine Pro-Funktion."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sichert es zuerst meine Presets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Zuerst wird eine Kopie der Einstellungen jedes Presets gespeichert. Die App kann eine Kopie noch nicht auf einen Receiver zurückschreiben."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was, wenn ein Schreibvorgang fehlschlägt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der Stapel stoppt. Noch nicht erreichte Presets werden als nicht versucht gemeldet, und die App sagt, ob der Receiver wieder auf sein ursprüngliches Preset gesetzt wurde."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum ist Batch Map für meinen Receiver deaktiviert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Es braucht einen gekoppelten Receiver, der mehr als ein Speaker-Preset meldet, bei aktiviertem Schreiben und mit einer sendbaren Datei in der Bibliothek."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Benutzerhandbuch",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Batch Map",
+      "item": "https://nexusdeck.app/guide/batch-map/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/guide/">Benutzerhandbuch</a>
+      <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
+      <a href="/de/guide/supported-receivers/">Receiver</a>
+      <a href="/de/faq/">FAQ</a>
+      <a href="/de/download/" class="cta">Herunterladen</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Batch Map</div>
+    <div class="eyebrow">Pro</div>
+    <h1>Batch Map: eine Datei pro Preset, <span class="g">eine Bestätigung</span></h1>
+    <p>Batch Map schreibt nach einer einzigen Bestätigung je eine Datei in jedes Speaker-Preset. Es ist eine Pro-Funktion.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Was es tut</div><h2>Mehrere Presets auf einmal füllen</h2></div>
+<p class="lead">Batch Map schreibt je eine Datei in jedes Speaker-Preset, beginnend mit Speaker-Preset 1. Jeder Schreibvorgang ersetzt die Kalibrierung in diesem Preset. Zuerst wird eine Kopie des Presets unter Backups auf dem Tab Presets gespeichert. Danach wird der Receiver wieder auf das Preset gesetzt, auf dem er jetzt steht.</p><p class="lead">Ohne Pro trägt das Blatt den Titel "Batch Map ist Pro".</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Anwendung</div><h2>Dateien wählen, dann schreiben</h2></div>
+<ol><li>Öffnen Sie Batch Map aus Ihrer Bibliothek.</li><li>Wählen Sie für jedes Preset <b>Dieses Preset unverändert lassen</b> oder eine Kurve. Sie können bis zur Anzahl der Presets des Receivers wählen.</li><li>Nutzen Sie <b>Presets der Reihe nach füllen</b> oder <b>Dateien zwischen Presets tauschen</b> für schnelle Belegungen. <b>Programmierte Presets ansehen</b> zeigt, was dort liegt.</li><li>Drücken Sie die Ausführen-Taste, <b>Speaker-Preset {preset} schreiben</b> oder <b>Speaker-Presets {first} und {last} schreiben</b>.</li><li>Lesen Sie die Bestätigung und stimmen Sie zu. Lassen Sie die App geöffnet, bis der Vorgang fertig ist.</li></ol><p class="lead">Wählen Sie für mindestens ein Preset eine Datei, sonst läuft nichts. Eine Datei, die sich nicht lesen lässt, lässt sich auch nicht schreiben.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Die Bestätigung</div><h2>Lesen Sie sie, bevor Sie zustimmen</h2></div>
+<p class="lead">Die Bestätigung trägt den Titel "Speaker-Preset {preset} schreiben?" und nennt den Receiver. Sie sagt, dass die Kalibrierung in jedem Preset ersetzt wird und dass zuerst eine Kopie davon gespeichert wird. Außerdem sagt sie, dass diese App eine Kopie noch nicht auf einen Receiver zurückschreiben kann. Siehe <a href="/de/guide/presets-and-backups/">Presets und Backups</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ergebnisse und Grenzen</div><h2>Was Sie danach sehen</h2></div>
+<p class="lead">Jedes Preset wird als geschrieben, teilweise geschrieben, nicht geschrieben oder nicht versucht gemeldet. Ein fehlgeschlagener Schreibvorgang stoppt den Stapel, spätere Presets werden also nicht versucht. Einige Presets können dann bereits geschrieben sein, und die App sagt, dass der Receiver womöglich nicht auf sein Ausgangspreset zurückgesetzt ist. Eine Zeile zeigt, ob der Receiver zurückgesetzt wurde.</p><p class="lead">Batch Map ist deaktiviert, wenn kein Receiver in Benutzung ist, wenn der Receiver ein Preset meldet oder nicht gemeldet hat, wie viele er hat, wenn das Schreiben auf diesem Gerät ausgeschaltet ist oder wenn die Bibliothek keine sendbare .ady- oder .oca-Datei enthält. Ein Beispiel ist nicht sendbar. Für einen einzelnen Schreibvorgang nutzen Sie <a href="/de/guide/send-to-receiver/">An Receiver senden</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2>Fragen und Antworten</h2>
+    </div>
+    <details open><summary>Ist Batch Map kostenlos?</summary><div class="body">Nein. Es ist eine Pro-Funktion.</div></details>
+    <details><summary>Sichert es zuerst meine Presets?</summary><div class="body">Ja. Zuerst wird eine Kopie der Einstellungen jedes Presets gespeichert. Die App kann eine Kopie noch nicht auf einen Receiver zurückschreiben.</div></details>
+    <details><summary>Was, wenn ein Schreibvorgang fehlschlägt?</summary><div class="body">Der Stapel stoppt. Noch nicht erreichte Presets werden als nicht versucht gemeldet, und die App sagt, ob der Receiver wieder auf sein ursprüngliches Preset gesetzt wurde.</div></details>
+    <details><summary>Warum ist Batch Map für meinen Receiver deaktiviert?</summary><div class="body">Es braucht einen gekoppelten Receiver, der mehr als ein Speaker-Preset meldet, bei aktiviertem Schreiben und mit einer sendbaren Datei in der Bibliothek.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Alle Kalibrierungen an einem Ort</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommt für Android, iPhone, iPad, Mac und Windows. Hier sehen Sie, wie weit jeder Store ist.</p>
+    <div class="badges">
+      <a class="store" href="/de/download/#google-play" data-store="google-play"><span class="sk">Demnächst bei</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/de/download/#app-store" data-store="app-store"><span class="sk">Demnächst im</span><span class="sn">App Store</span></a>
+      <a class="store" href="/de/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Demnächst im</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/de/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Demnächst im</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/de/guide/">Benutzerhandbuch</a>
+      <a href="/de/faq/">FAQ</a>
+      <a href="/de/download/">Herunterladen</a>
+      <a href="/de/guide/troubleshooting/">Fehlerbehebung</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/de/guide/privacy-and-data/">Datenschutz und Daten</a>
+      <a href="https://www.miyarahub.com/privacy.html">Datenschutzerklärung</a>
+      <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
+      <a href="/de/legal/">Rechtliches und Marken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

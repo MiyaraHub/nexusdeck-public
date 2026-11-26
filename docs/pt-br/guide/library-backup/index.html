@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Backup e restauração da biblioteca - NexusDeck</title>
+<meta name="description" content="Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-backup/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-backup/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-backup/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-backup/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-backup/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-backup/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-backup/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-backup/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-backup/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-backup/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-backup/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-backup/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-backup/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-backup/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-backup/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-backup/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-backup/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-backup/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-backup/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-backup/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-backup/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-backup/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-backup/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Backup e restauração da biblioteca - NexusDeck" />
+<meta property="og:description" content="Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro." />
+<meta property="og:url" content="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Backup e restauração da biblioteca - NexusDeck" />
+<meta name="twitter:description" content="Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Uma biblioteca de arquivos de calibração para receivers AV Denon e Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-backup/#article",
+      "headline": "Faça backup da sua biblioteca em um único arquivo",
+      "description": "Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-backup/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "pt-BR"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-backup/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que arquivo um backup cria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Um arquivo .ndbackup que contém seus arquivos, medições, anotações, pastas e tags."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre Mesclar e Substituir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mesclar mantém a sua biblioteca e adiciona o que é novo. Substituir apaga a biblioteca primeiro e a reconstrói a partir do backup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O backup é gratuito?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Exportar e restaurar arquivos .ndbackup faz parte do Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Um backup inclui as minhas medições?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, incluindo projetos do Dirac Live e do MultEQ-X."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guia do Usuário",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Backup da biblioteca",
+      "item": "https://nexusdeck.app/guide/library-backup/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/pt-br/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Nenhum resultado para" data-i18n-language="Idioma">
+      <a href="/pt-br/guide/">Guia do Usuário</a>
+      <a href="/pt-br/guide/free-and-pro/">Grátis e Pro</a>
+      <a href="/pt-br/guide/supported-receivers/">Receptores</a>
+      <a href="/pt-br/faq/">FAQ</a>
+      <a href="/pt-br/download/" class="cta">Baixar</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/pt-br/">Início</a> &rsaquo; <a href="/pt-br/guide/">Guia do usuário</a> &rsaquo; Backup da biblioteca</div>
+    <div class="eyebrow">Backup</div>
+    <h1>Faça backup da sua biblioteca <span class="g">em um único arquivo</span></h1>
+    <p>Um arquivo .ndbackup contém suas curvas, medições, pastas e tags. Backup e restauração fazem parte do Pro.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Fazer backup</div>
+      <h2>Fazer backup agora</h2>
+    </div>
+<p class="lead">Abra a aba <strong>Backup</strong> e toque em <strong>Fazer backup agora</strong>. Você também pode usar <strong>Exportar biblioteca</strong> e <strong>Exportar .ndbackup</strong> e depois compartilhar o arquivo com um drive, e-mail ou qualquer nuvem.</p><p class="lead">O arquivo inclui:</p><ul><li>Todos os arquivos importados, byte a byte.</li><li>Todas as medições, incluindo projetos do Dirac Live e do MultEQ-X.</li><li>Detalhes da biblioteca, como nome de exibição, ferramenta de origem e anotações.</li><li>Suas pastas e tags.</li><li>Uma versão de formato, para que um app mais novo possa restaurá-lo.</li><li>Os backups de presets do seu receiver.</li></ul><p class="lead"><strong>Backups salvos</strong> lista os backups mantidos no dispositivo. Quando o arquivo está pronto, o app diz <strong>Backup pronto em</strong> seguido de onde ele está.</p><p class="lead">Se o arquivo não for compartilhado, o app avisa e alerta que o arquivo pode estar incompleto. Sua biblioteca não é alterada em nenhum dos casos.</p><p class="lead">Ajustes tem uma opção <strong>Excluir todos os dados</strong>. Ela remove a biblioteca, as pastas, as tags, as medições e os arquivos de backup, então guarde antes uma cópia do seu .ndbackup em um drive ou na nuvem. Faça backup também antes de usar Substituir.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Restaurar</div>
+      <h2>Mesclar ou Substituir</h2>
+    </div>
+<p class="lead">Toque em <strong>Escolher .ndbackup</strong> e escolha um arquivo. A restauração pergunta antes e mostra o que vai mudar. O aviso <strong>Restaurar este backup?</strong> mostra quando o backup foi feito.</p><ul><li><strong>Mesclar do .ndbackup</strong> mantém a sua biblioteca local e adiciona tudo o que é novo.</li><li><strong>Substituir pelo .ndbackup</strong> apaga tudo primeiro. Um aviso <strong>Substituir a biblioteca?</strong> alerta que isso não pode ser desfeito.</li></ul><p class="lead">Se uma restauração não terminar, o app informa. Com Substituir, sua biblioteca pode já ter sido esvaziada ou restaurada apenas em parte.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Presets do receiver</div>
+      <h2>Backups de presets</h2>
+    </div>
+<p class="lead">Os backups de presets feitos a partir de um receiver ficam neste dispositivo e seguem dentro do .ndbackup. Uma restauração os coloca de volta em um receiver pareado do mesmo modelo.</p><p class="lead">Backup e restauração são um recurso Pro. Sem o Pro, a sua biblioteca no dispositivo não é alterada. Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Perguntas e respostas</h2>
+    </div>
+    <details open><summary>Que arquivo um backup cria?</summary><div class="body">Um arquivo .ndbackup que contém seus arquivos, medições, anotações, pastas e tags.</div></details>
+    <details><summary>Qual é a diferença entre Mesclar e Substituir?</summary><div class="body">Mesclar mantém a sua biblioteca e adiciona o que é novo. Substituir apaga a biblioteca primeiro e a reconstrói a partir do backup.</div></details>
+    <details><summary>O backup é gratuito?</summary><div class="body">Não. Exportar e restaurar arquivos .ndbackup faz parte do Pro.</div></details>
+    <details><summary>Um backup inclui as minhas medições?</summary><div class="body">Sim, incluindo projetos do Dirac Live e do MultEQ-X.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Mantenha todas as calibrações em um só lugar</h2>
+    <p class="lead" style="margin:0 auto 26px">O NexusDeck está chegando ao Android, iPhone, iPad, Mac e Windows. Veja em que pé está cada loja.</p>
+    <div class="badges">
+      <a class="store" href="/pt-br/download/#google-play" data-store="google-play"><span class="sk">Em breve no</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/pt-br/download/#app-store" data-store="app-store"><span class="sk">Em breve na</span><span class="sn">App Store</span></a>
+      <a class="store" href="/pt-br/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Em breve na</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/pt-br/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Em breve na</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/pt-br/guide/">Guia do Usuário</a>
+      <a href="/pt-br/faq/">FAQ</a>
+      <a href="/pt-br/download/">Baixar</a>
+      <a href="/pt-br/guide/troubleshooting/">Solução de problemas</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Suporte</a>
+      <a href="/pt-br/guide/privacy-and-data/">Privacidade e dados</a>
+      <a href="https://www.miyarahub.com/privacy.html">Política de privacidade</a>
+      <a href="https://www.miyarahub.com/terms.html">Termos de uso</a>
+      <a href="/pt-br/legal/">Aviso legal e marcas registradas</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um aplicativo independente e não é afiliado, endossado nem patrocinado pela Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft nem por qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receivers e plataformas com os quais funciona.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

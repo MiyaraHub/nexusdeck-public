@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>곡선 페이지, 차트, 내보내기 - NexusDeck</title>
+<meta name="description" content="NexusDeck에서 곡선을 열어 주파수 응답을 읽고, 채널을 전환하고, 임펄스 응답과 그룹 지연을 확인하고, PNG 또는 CSV로 내보내고, 파일을 공유하세요." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="곡선 페이지, 차트, 내보내기 - NexusDeck" />
+<meta property="og:description" content="NexusDeck에서 곡선을 열어 주파수 응답을 읽고, 채널을 전환하고, 임펄스 응답과 그룹 지연을 확인하고, PNG 또는 CSV로 내보내고, 파일을 공유하세요." />
+<meta property="og:url" content="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="곡선 페이지, 차트, 내보내기 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck에서 곡선을 열어 주파수 응답을 읽고, 채널을 전환하고, 임펄스 응답과 그룹 지연을 확인하고, PNG 또는 CSV로 내보내고, 파일을 공유하세요." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
+      "headline": "곡선을 채널별로 읽기",
+      "description": "NexusDeck에서 곡선을 열어 주파수 응답을 읽고, 채널을 전환하고, 임펄스 응답과 그룹 지연을 확인하고, PNG 또는 CSV로 내보내고, 파일을 공유하세요.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-page-and-charts/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ko",
+      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "스무딩이 내 파일을 바꾸나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 스무딩은 화면 표시용일 뿐이며 저장된 파일에는 저장되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "임펄스 응답과 그룹 지연은 어디에서 보나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": ".ady 곡선의 세부 정보 페이지에서 볼 수 있습니다. 저장된 응답에서 계산한 값입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "파일 공유는 무엇을 보내나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "저장된 원본 파일을 그대로 보냅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "차트를 내보낼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "예. 차트를 PNG 이미지로 내보내거나, 구분자와 점 집합을 직접 선택해 CSV로 내보낼 수 있습니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "사용 설명서",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "곡선 페이지와 차트",
+      "item": "https://nexusdeck.app/guide/curve-page-and-charts/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 곡선 페이지와 차트</div>
+    <div class="eyebrow">라이브러리</div>
+    <h1>곡선을 <span class="g">채널별로</span> 읽기</h1>
+    <p>곡선을 누르면 해당 곡선의 페이지로 이동합니다. 차트, 채널 칩, 버튼이 모두 그곳에 있습니다.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">곡선 페이지</div>
+      <h2>차트와 버튼</h2>
+    </div>
+<p class="lead">곡선 페이지는 주파수 응답을 그립니다. 각 채널에는 자체 칩이 있습니다. 칩을 누르면 해당 채널을 켜거나 끌 수 있습니다.</p><p class="lead"><strong>게인 편집</strong>으로 한 편집은 곡선 옆에 저장됩니다. 원본 파일은 바뀌지 않습니다.</p><p class="lead">버튼은 <strong>전송</strong>, <strong>비교</strong>, <strong>게인 편집</strong>, <strong>내보내기</strong>입니다. 이어지는 행은 두 개로 <strong>편집 내역</strong>과 <strong>세부 정보</strong>입니다. 전송은 <a href="/ko/guide/send-to-receiver/">전송</a>을, 편집은 <a href="/ko/guide/edit-gains/">편집</a>을 참고하세요.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="주파수 응답 차트와 채널 칩이 있는 NexusDeck 곡선 페이지" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>곡선 페이지</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">세부 정보</div>
+      <h2>세부 정보 페이지의 내용</h2>
+    </div>
+<ul><li>이름, 원본 도구, 채널, 가져온 날짜, 파일 정보.</li><li>별점, 메모, 폴더, 태그. <a href="/ko/guide/folders-tags-search/">폴더, 태그, 검색</a>을 참고하세요.</li><li>각 채널의 통계가 담긴 카드.</li><li><strong>파일 공유</strong>는 저장된 원본 파일을 공유합니다.</li><li>이름 변경과 삭제. 삭제는 먼저 확인을 요청합니다.</li></ul><p class="lead">.ady 곡선에는 <strong>임펄스</strong>와 <strong>그룹 지연</strong>도 제공됩니다. 둘 다 저장된 응답에서 계산한 값이며 보기 전용입니다.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">스튜디오</div>
+      <h2>차트를 자세히 읽기</h2>
+    </div>
+<p class="lead">Curve Studio는 곡선 탭의 <strong>비교 및 일괄 매핑</strong> 행에서 열립니다. 로그 주파수 축과 dB 축이 있습니다. 차트를 누르거나 드래그하면 커서가 놓입니다. 판독값에는 주파수와 레벨이 표시되며, 곡선에 점이 없는 곳에는 <strong>데이터 없음</strong>이 표시됩니다.</p><p class="lead">스무딩은 1에서 48까지의 옥타브 분수, 박스카 또는 가우시안, 그리고 원본 트레이스 스위치를 제공합니다. 스무딩은 화면에 보이는 것만 바꿉니다. 파일에는 저장되지 않습니다.</p><p class="lead">축을 따라 표시된 레이블은 대역을 나타냅니다. <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDRANGE</strong>, <strong>PRESENCE</strong>, <strong>BRILLIANCE</strong>.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">내보내기</div>
+      <h2>차트 내보내기</h2>
+    </div>
+<ul><li><strong>차트를 PNG로 공유</strong>는 차트 이미지를 만듭니다.</li><li><strong>CSV</strong>는 구분자(<strong>쉼표</strong>, <strong>세미콜론</strong>, <strong>탭</strong>)와 점 집합(<strong>모든 점</strong>, <strong>ISO 31 대역</strong>, <strong>96 로그 단계</strong>)을 묻습니다.</li></ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>궁금한 점과 답변</h2>
+    </div>
+    <details open><summary>스무딩이 내 파일을 바꾸나요?</summary><div class="body">아니요. 스무딩은 화면 표시용일 뿐이며 저장된 파일에는 저장되지 않습니다.</div></details>
+    <details><summary>임펄스 응답과 그룹 지연은 어디에서 보나요?</summary><div class="body">.ady 곡선의 세부 정보 페이지에서 볼 수 있습니다. 저장된 응답에서 계산한 값입니다.</div></details>
+    <details><summary>파일 공유는 무엇을 보내나요?</summary><div class="body">저장된 원본 파일을 그대로 보냅니다.</div></details>
+    <details><summary>차트를 내보낼 수 있나요?</summary><div class="body">예. 차트를 PNG 이미지로 내보내거나, 구분자와 점 집합을 직접 선택해 CSV로 내보낼 수 있습니다.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

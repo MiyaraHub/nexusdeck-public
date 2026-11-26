@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Пакетное назначение - NexusDeck</title>
+<meta name="description" content="Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ru/guide/batch-map/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/batch-map/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/batch-map/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/batch-map/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/batch-map/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/batch-map/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/batch-map/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/batch-map/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/batch-map/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/batch-map/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/batch-map/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/batch-map/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/batch-map/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/batch-map/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/batch-map/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/batch-map/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/batch-map/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/batch-map/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/batch-map/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/batch-map/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/batch-map/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/batch-map/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/batch-map/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/batch-map/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/batch-map/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/batch-map/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/batch-map/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/batch-map/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/batch-map/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/batch-map/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Пакетное назначение - NexusDeck" />
+<meta property="og:description" content="Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние." />
+<meta property="og:url" content="https://nexusdeck.app/ru/guide/batch-map/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Пакетное назначение - NexusDeck" />
+<meta name="twitter:description" content="Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Библиотека файлов калибровки для AV-ресиверов Denon и Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/batch-map/#article",
+      "headline": "Batch Map: один файл на пресет, одно подтверждение",
+      "description": "Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/batch-map/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ru"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/batch-map/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Batch Map бесплатен?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Это функция Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Создаёт ли он сначала резервные копии пресетов?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Сначала сохраняется копия настроек каждого пресета. Записать копию обратно на ресивер приложение пока не может."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что, если одна из записей не удалась?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Пакет останавливается. Пресеты, до которых дело не дошло, отмечаются как не затронутые, а приложение сообщает, вернулся ли ресивер на исходный пресет."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Почему Batch Map отключён для моего ресивера?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нужен подключённый ресивер, который сообщает больше одного пресета акустики, с включённой записью и пригодным для отправки файлом в библиотеке."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Руководство пользователя",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Batch Map",
+      "item": "https://nexusdeck.app/guide/batch-map/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ru/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Меню" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Поиск по руководству..." data-i18n-empty="Нет совпадений для" data-i18n-language="Язык">
+      <a href="/ru/guide/">Руководство пользователя</a>
+      <a href="/ru/guide/free-and-pro/">Бесплатно и Pro</a>
+      <a href="/ru/guide/supported-receivers/">Ресиверы</a>
+      <a href="/ru/faq/">FAQ</a>
+      <a href="/ru/download/" class="cta">Скачать</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ru/">Главная</a> &rsaquo; <a href="/ru/guide/">Руководство пользователя</a> &rsaquo; Batch Map</div>
+    <div class="eyebrow">Pro</div>
+    <h1>Batch Map: один файл на пресет, <span class="g">одно подтверждение</span></h1>
+    <p>Batch Map записывает по одному файлу в каждый пресет акустики после единственного подтверждения. Это функция Pro.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Что делает</div><h2>Заполните несколько пресетов сразу</h2></div>
+<p class="lead">Batch Map записывает по одному файлу в каждый пресет акустики, начиная со Speaker Preset 1. Каждая запись заменяет калибровку в этом пресете. Копия пресета сначала сохраняется в разделе «Резервные копии» на вкладке «Пресеты». После записи ресивер возвращается на тот пресет, на котором он находится сейчас.</p><p class="lead">Без Pro окно называется «Batch Map - только в Pro».</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Как пользоваться</div><h2>Выберите файлы, затем запишите</h2></div>
+<ol><li>Откройте Batch Map из библиотеки.</li><li>Для каждого пресета выберите <b>Не трогать этот пресет</b> или укажите кривую. Выбрать можно не больше пресетов, чем есть на ресивере.</li><li>Для быстрых раскладок используйте <b>Заполнить пресеты по порядку</b> или <b>Поменять файлы между пресетами</b>. <b>Просмотр запрограммированных пресетов</b> показывает, что в них записано.</li><li>Нажмите кнопку запуска: <b>Записать Speaker Preset {preset}</b> или <b>Записать Speaker Presets {first} и {last}</b>.</li><li>Прочитайте подтверждение и согласитесь. Не закрывайте приложение, пока запись не завершится.</li></ol><p class="lead">Выберите файл хотя бы для одного пресета, иначе ничего не запустится. Файл, который нельзя прочитать, нельзя и записать.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Подтверждение</div><h2>Прочитайте его, прежде чем согласиться</h2></div>
+<p class="lead">Подтверждение называется «Записать Speaker Preset {preset}?» и указывает ресивер. В нём сказано, что калибровка в каждом пресете заменяется и что сначала сохраняется копия каждого. Также сказано, что это приложение пока не может записать копию обратно на ресивер. См. раздел <a href="/ru/guide/presets-and-backups/">«Пресеты и резервные копии»</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Результаты и ограничения</div><h2>Что вы увидите после записи</h2></div>
+<p class="lead">Каждый пресет отмечается как записанный, записанный частично, не записанный или не затронутый. Неудачная запись останавливает пакет, поэтому последующие пресеты не затрагиваются. К этому моменту часть пресетов уже может быть записана, и приложение сообщит, что ресивер мог не вернуться на исходный пресет. Отдельная строка сообщает, вернулся ли ресивер на прежний пресет.</p><p class="lead">Batch Map отключён, если ресивер не используется, если ресивер сообщает об одном пресете или не сообщил их число, если запись выключена на этом устройстве или если в библиотеке нет пригодного для отправки файла .ady или .oca. Образец для отправки не годится. Для одиночной записи используйте <a href="/ru/guide/send-to-receiver/">«Отправить на ресивер»</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Частые вопросы</div>
+      <h2>Вопросы и ответы</h2>
+    </div>
+    <details open><summary>Batch Map бесплатен?</summary><div class="body">Нет. Это функция Pro.</div></details>
+    <details><summary>Создаёт ли он сначала резервные копии пресетов?</summary><div class="body">Да. Сначала сохраняется копия настроек каждого пресета. Записать копию обратно на ресивер приложение пока не может.</div></details>
+    <details><summary>Что, если одна из записей не удалась?</summary><div class="body">Пакет останавливается. Пресеты, до которых дело не дошло, отмечаются как не затронутые, а приложение сообщает, вернулся ли ресивер на исходный пресет.</div></details>
+    <details><summary>Почему Batch Map отключён для моего ресивера?</summary><div class="body">Нужен подключённый ресивер, который сообщает больше одного пресета акустики, с включённой записью и пригодным для отправки файлом в библиотеке.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Все калибровки в одном месте</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck скоро появится на Android, iPhone, iPad, Mac и Windows. Узнайте, на каком этапе каждый магазин.</p>
+    <div class="badges">
+      <a class="store" href="/ru/download/#google-play" data-store="google-play"><span class="sk">Скоро в</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ru/download/#app-store" data-store="app-store"><span class="sk">Скоро в</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ru/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Скоро в</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ru/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Скоро в</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ru/guide/">Руководство пользователя</a>
+      <a href="/ru/faq/">FAQ</a>
+      <a href="/ru/download/">Скачать</a>
+      <a href="/ru/guide/troubleshooting/">Устранение неполадок</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Поддержка</a>
+      <a href="/ru/guide/privacy-and-data/">Конфиденциальность и данные</a>
+      <a href="https://www.miyarahub.com/privacy.html">Политика конфиденциальности</a>
+      <a href="https://www.miyarahub.com/terms.html">Условия использования</a>
+      <a href="/ru/legal/">Правовая информация и товарные знаки</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - независимое приложение, не связанное с Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft и любой другой компанией или разработчиком, упомянутыми на этом сайте, не одобренное и не спонсируемое ими. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon и Marantz являются зарегистрированными товарными знаками Sound United LLC. Dirac и Dirac Live являются зарегистрированными товарными знаками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS и App Store являются товарными знаками Apple Inc. Google Play, Android и Firebase являются товарными знаками Google LLC. Microsoft, Windows и Microsoft Store являются товарными знаками группы компаний Microsoft. A1 Evo, AcoustiX и REW - инструменты независимых разработчиков. Все названия используются только для обозначения файлов, которые читает NexusDeck, а также ресиверов и платформ, с которыми он работает.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

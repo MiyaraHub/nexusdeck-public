@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>カーブページ、グラフ、書き出し - NexusDeck</title>
+<meta name="description" content="NexusDeckでカーブを開くと、周波数特性の確認、チャンネルの切り替え、インパルス応答と群遅延の表示、PNGまたはCSVの書き出し、ファイルの共有ができます。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="カーブページ、グラフ、書き出し - NexusDeck" />
+<meta property="og:description" content="NexusDeckでカーブを開くと、周波数特性の確認、チャンネルの切り替え、インパルス応答と群遅延の表示、PNGまたはCSVの書き出し、ファイルの共有ができます。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="カーブページ、グラフ、書き出し - NexusDeck" />
+<meta name="twitter:description" content="NexusDeckでカーブを開くと、周波数特性の確認、チャンネルの切り替え、インパルス応答と群遅延の表示、PNGまたはCSVの書き出し、ファイルの共有ができます。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
+      "headline": "カーブをチャンネルごとに読み取る",
+      "description": "NexusDeckでカーブを開くと、周波数特性の確認、チャンネルの切り替え、インパルス応答と群遅延の表示、PNGまたはCSVの書き出し、ファイルの共有ができます。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-page-and-charts/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja",
+      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "スムージングでファイルは変更されますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。スムージングは表示専用で、保存されたファイルには反映されません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "インパルス応答と群遅延はどこで見られますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": ".adyカーブの詳細ページです。保存された応答から算出されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ファイルを共有すると何が送られますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "保存されている元のファイルが、そのまま送られます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "グラフを書き出せますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。グラフのPNG画像、または選択した区切り文字とポイントセットのCSVを書き出せます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "カーブページとグラフ",
+      "item": "https://nexusdeck.app/guide/curve-page-and-charts/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; カーブページとグラフ</div>
+    <div class="eyebrow">ライブラリ</div>
+    <h1>カーブを<span class="g">チャンネルごと</span>に読み取る</h1>
+    <p>カーブをタップすると、そのページが開きます。グラフ、チャンネルチップ、ボタンがすべてここにあります。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">カーブページ</div>
+      <h2>グラフとボタン</h2>
+    </div>
+<p class="lead">カーブページには周波数特性が描画されます。各チャンネルには専用のチップがあり、チップをタップするとそのチャンネルのオンとオフを切り替えられます。</p><p class="lead"><strong>ゲインを編集</strong>で行った編集は、カーブとは別に保存されます。元のファイルは変更されません。</p><p class="lead">ボタンは<strong>送信</strong>、<strong>比較</strong>、<strong>ゲインを編集</strong>、<strong>書き出し</strong>です。さらに2つの行、<strong>編集</strong>と<strong>詳細</strong>から先へ進めます。送信については<a href="/ja/guide/send-to-receiver/">送信</a>、編集については<a href="/ja/guide/edit-gains/">編集</a>をご覧ください。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="周波数特性のグラフとチャンネルチップが表示されたNexusDeckのカーブページ" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>カーブページ</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">詳細</div>
+      <h2>詳細ページの内容</h2>
+    </div>
+<ul><li>名前、作成元のツール、チャンネル、取り込み日、ファイル情報。</li><li>評価、メモ、フォルダー、タグ。<a href="/ja/guide/folders-tags-search/">フォルダー、タグ、検索</a>をご覧ください。</li><li>各チャンネルの統計を示すカード。</li><li><strong>ファイルを共有</strong>では、保存されている元のファイルを共有します。</li><li>名前の変更と削除。削除する前に確認が表示されます。</li></ul><p class="lead">.adyカーブの場合、ページには<strong>インパルス</strong>と<strong>群遅延</strong>も表示されます。どちらも保存された応答から算出され、表示専用です。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">スタジオ</div>
+      <h2>グラフを詳しく読む</h2>
+    </div>
+<p class="lead">Curve Studioは、カーブタブの<strong>比較と一括マップ</strong>の行から開きます。周波数軸は対数、もう一方の軸はdBです。グラフ上をタップまたはドラッグするとカーソルが置かれます。読み出しには周波数とレベルが表示され、カーブに点がない場所では<strong>データなし</strong>と表示されます。</p><p class="lead">スムージングでは、1から48までのオクターブの分数、ボックスカーまたはガウシアン、そして生トレースのスイッチを選べます。スムージングが変えるのは画面上の表示だけで、ファイルには保存されません。</p><p class="lead">軸沿いのラベルは帯域を示します: <strong>SUB-BASS</strong>、<strong>BASS</strong>、<strong>MIDRANGE</strong>、<strong>PRESENCE</strong>、<strong>BRILLIANCE</strong>。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">エクスポート</div>
+      <h2>グラフを書き出す</h2>
+    </div>
+<ul><li><strong>グラフをPNGで共有</strong>は、グラフの画像を作成します。</li><li><strong>CSV</strong>では、区切り文字(<strong>カンマ</strong>、<strong>セミコロン</strong>、<strong>タブ</strong>)と、ポイント(<strong>すべてのポイント</strong>、<strong>ISO 31バンド</strong>、<strong>96ログステップ</strong>)を指定します。</li></ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>スムージングでファイルは変更されますか?</summary><div class="body">いいえ。スムージングは表示専用で、保存されたファイルには反映されません。</div></details>
+    <details><summary>インパルス応答と群遅延はどこで見られますか?</summary><div class="body">.adyカーブの詳細ページです。保存された応答から算出されます。</div></details>
+    <details><summary>ファイルを共有すると何が送られますか?</summary><div class="body">保存されている元のファイルが、そのまま送られます。</div></details>
+    <details><summary>グラフを書き出せますか?</summary><div class="body">はい。グラフのPNG画像、または選択した区切り文字とポイントセットのCSVを書き出せます。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

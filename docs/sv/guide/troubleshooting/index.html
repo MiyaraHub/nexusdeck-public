@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Felsökning - NexusDeck</title>
+<meta name="description" content="Åtgärda vanliga problem i NexusDeck: en mottagare som inte hittas, en blockerad sändning, en mottagare i standby, förbrukade gratis sändningar och oläsbara mottagaruppgifter." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/sv/guide/troubleshooting/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/troubleshooting/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/troubleshooting/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/troubleshooting/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/troubleshooting/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/troubleshooting/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/troubleshooting/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/troubleshooting/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/troubleshooting/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/troubleshooting/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/troubleshooting/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/troubleshooting/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/troubleshooting/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/troubleshooting/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="sv_SE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Felsökning - NexusDeck" />
+<meta property="og:description" content="Åtgärda vanliga problem i NexusDeck: en mottagare som inte hittas, en blockerad sändning, en mottagare i standby, förbrukade gratis sändningar och oläsbara mottagaruppgifter." />
+<meta property="og:url" content="https://nexusdeck.app/sv/guide/troubleshooting/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Felsökning - NexusDeck" />
+<meta name="twitter:description" content="Åtgärda vanliga problem i NexusDeck: en mottagare som inte hittas, en blockerad sändning, en mottagare i standby, förbrukade gratis sändningar och oläsbara mottagaruppgifter." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "sv"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
+      "headline": "Felsökning",
+      "description": "Åtgärda vanliga problem i NexusDeck: en mottagare som inte hittas, en blockerad sändning, en mottagare i standby, förbrukade gratis sändningar och oläsbara mottagaruppgifter.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/troubleshooting/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "sv"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Varför sa en sändning att ingenting skickades?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appen vägrar skicka när den inte kan vara säker på att det är säkert, till exempel när mottagaren står i standby eller inte har rapporterat sin modell. Läs meddelandet, åtgärda orsaken och försök igen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varför är högtalarpreset 2 låst?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "På Free går sändningar endast till högtalarpreset 1, och redigerade kurvor går endast till preset 1. Pro låser upp valfri högtalarpreset för filsändningar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jag har använt alla 15 gratis sändningar. Kan jag få fler?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Antalet är en totalsumma för hela livstiden och finns kvar efter en ominstallation. Pro tar bort gränsen. Se Free och Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Var får jag hjälp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Settings > About > Support and Community har Discord Community och en zip-fil med loggar som du kan dela."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hem",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Användarguide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Felsökning",
+      "item": "https://nexusdeck.app/guide/troubleshooting/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/guide/">Användarguide</a>
+      <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
+      <a href="/sv/guide/supported-receivers/">Mottagare</a>
+      <a href="/sv/faq/">Vanliga frågor</a>
+      <a href="/sv/download/" class="cta">Ladda ner</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Felsökning</div>
+    <div class="eyebrow">Inställningar och hjälp</div>
+    <h1>Fel<span class="g">sökning</span></h1>
+    <p>Hitta meddelandet du ser och läs sedan vad det betyder och vad du ska göra. Varje rad här kommer från appens egen formulering.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Hitta mottagaren</div><h2>Problem med sökning och parkoppling</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>Vad du ser</th><th>Vad du ska göra</th></tr></thead>
+      <tbody>
+        <tr><td>No receiver answered the scan</td><td>Lägg till den med IP-adress. Den kan finnas i ett annat nätverk eller inte annonsera sig själv.</td></tr>
+        <tr><td>Nothing at the address answered as a Denon or Marantz receiver</td><td>Kontrollera adressen och att den här enheten är i samma nätverk.</td></tr>
+        <tr><td>Både sökning och IP-inmatning misslyckas på iOS</td><td>Tillåt Local Network i iOS Settings > Privacy & Security > Local Network.</td></tr>
+        <tr><td>Bara en av de två sökningarna kunde köras</td><td>Android kanske blockerar multicast-svar. Lägg till mottagaren med IP-adress.</td></tr>
+        <tr><td>NexusDeck Free parkopplar en mottagare, plus demon</td><td>Lås upp Pro för att parkoppla fler.</td></tr>
+        <tr><td>Mottagaren slutade svara</td><td>Använd Refresh receiver details, eller Find this receiver i mottagarmenyn. Kontrollera att nätverksstandby är på.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sändningar</div><h2>Varför ingenting skickades</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>Vad du ser</th><th>Vad du ska göra</th></tr></thead>
+      <tbody>
+        <tr><td>The receiver is in standby. Nothing was sent.</td><td>Slå på den och försök igen. NexusDeck väcker inte en mottagare.</td></tr>
+        <tr><td>Receiver writes are turned off in Settings, so nothing was sent.</td><td>Skrivning är på som standard. Omkopplaren finns i felsökningsmenyn i About.</td></tr>
+        <tr><td>The receiver did not report its MultEQ version</td><td>Uppdatera mottagaren på Connect och försök sedan igen.</td></tr>
+        <tr><td>The model was not read, so it is not known whether they match</td><td>Uppdatera mottagaren och försök sedan igen.</td></tr>
+        <tr><td>En .oca-fil är blockerad</td><td>Mottagaren har ingen känd filterlayout. Skicka en .ady-fil i stället.</td></tr>
+        <tr><td>Att skicka till högtalarpreset 2 är en Pro-funktion</td><td>Skicka till högtalarpreset 1, eller lås upp Pro.</td></tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:18px">Se <a href="/sv/guide/send-to-receiver/">Skicka till din mottagare</a> för hela flödet.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Begränsningar</div><h2>Gratis sändningar och antalet</h2></div>
+    <p class="lead">Free tillåter 15 sändningar under appens livstid, endast till högtalarpreset 1. Dirac Live-sändningar räknas också. Demomottagaren använder aldrig en. Om antalet inte kan läsas pausas sändning och antas aldrig vara noll. Tryck på Check again eller Restore Purchases i Settings om din Pro-status verkar fel.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortfarande kört fast</div><h2>Få support</h2></div>
+    <p class="lead">Öppna Settings > About > Support and Community och exportera <b>All Relevant Logs</b>. Nätverksadresser, MAC-adresser, serienummer och nätverksnamn är alltid dolda i zip-filen. Mottagarmenyn har också en <b>Diagnostic probe</b>. Den kör kontroller av ström och nåbarhet, och du väljer vart rapporten går.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Vanliga frågor</div>
+      <h2>Frågor och svar</h2>
+    </div>
+    <details open><summary>Varför sa en sändning att ingenting skickades?</summary><div class="body">Appen vägrar skicka när den inte kan vara säker på att det är säkert, till exempel när mottagaren står i standby eller inte har rapporterat sin modell. Läs meddelandet, åtgärda orsaken och försök igen.</div></details>
+    <details><summary>Varför är högtalarpreset 2 låst?</summary><div class="body">På Free går sändningar endast till högtalarpreset 1, och redigerade kurvor går endast till preset 1. Pro låser upp valfri högtalarpreset för filsändningar.</div></details>
+    <details><summary>Jag har använt alla 15 gratis sändningar. Kan jag få fler?</summary><div class="body">Antalet är en totalsumma för hela livstiden och finns kvar efter en ominstallation. Pro tar bort gränsen. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</div></details>
+    <details><summary>Var får jag hjälp?</summary><div class="body">Settings > About > Support and Community har Discord Community och en zip-fil med loggar som du kan dela.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ha alla kalibreringar på ett ställe</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommer till Android, iPhone, iPad, Mac och Windows. Se hur långt varje butik har kommit.</p>
+    <div class="badges">
+      <a class="store" href="/sv/download/#google-play" data-store="google-play"><span class="sk">Kommer snart till</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/sv/download/#app-store" data-store="app-store"><span class="sk">Kommer snart till</span><span class="sn">App Store</span></a>
+      <a class="store" href="/sv/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Kommer snart till</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/sv/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Kommer snart till</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/sv/guide/">Användarguide</a>
+      <a href="/sv/faq/">Vanliga frågor</a>
+      <a href="/sv/download/">Ladda ner</a>
+      <a href="/sv/guide/troubleshooting/">Felsökning</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
+      <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
+      <a href="/sv/legal/">Juridisk information och varumärken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

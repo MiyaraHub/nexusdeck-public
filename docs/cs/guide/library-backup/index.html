@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Záloha a obnovení knihovny - NexusDeck</title>
+<meta name="description" content="Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-backup/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-backup/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-backup/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-backup/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-backup/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-backup/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-backup/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-backup/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-backup/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-backup/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-backup/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-backup/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-backup/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-backup/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-backup/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-backup/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-backup/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-backup/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-backup/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-backup/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-backup/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-backup/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-backup/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Záloha a obnovení knihovny - NexusDeck" />
+<meta property="og:description" content="Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro." />
+<meta property="og:url" content="https://nexusdeck.app/cs/guide/library-backup/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Záloha a obnovení knihovny - NexusDeck" />
+<meta name="twitter:description" content="Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Knihovna kalibračních souborů pro AV přijímače Denon a Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "cs"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-backup/#article",
+      "headline": "Zálohujte knihovnu do jednoho souboru",
+      "description": "Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-backup/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "cs"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-backup/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Jaký soubor záloha vytvoří?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Soubor .ndbackup, který obsahuje vaše soubory, měření, poznámky, složky a štítky."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jaký je rozdíl mezi Sloučit a Nahradit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sloučit ponechá vaši knihovnu a přidá, co je nové. Nahradit nejprve knihovnu vymaže a pak ji znovu sestaví ze zálohy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Je záloha zdarma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Export a obnovení souborů .ndbackup jsou součástí verze Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Zahrnuje záloha moje měření?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, včetně projektů Dirac Live a MultEQ-X."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Domů",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Uživatelská příručka",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Záloha knihovny",
+      "item": "https://nexusdeck.app/guide/library-backup/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Přejít na obsah</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
+      <a href="/cs/guide/supported-receivers/">Přijímače</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/" class="cta">Stáhnout</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Záloha knihovny</div>
+    <div class="eyebrow">Záloha</div>
+    <h1>Zálohujte knihovnu <span class="g">do jednoho souboru</span></h1>
+    <p>Jeden soubor .ndbackup obsahuje vaše křivky, měření, složky a štítky. Záloha a obnovení jsou součástí verze Pro.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Zálohování</div>
+      <h2>Zálohovat nyní</h2>
+    </div>
+<p class="lead">Otevřete kartu <strong>Záloha</strong> a klepněte na <strong>Zálohovat nyní</strong>. Můžete také použít <strong>Exportovat knihovnu</strong> a <strong>Exportovat .ndbackup</strong> a soubor pak sdílet na disk, e-mailem nebo do libovolného cloudu.</p><p class="lead">Soubor obsahuje:</p><ul><li>Každý importovaný soubor, bajt po bajtu.</li><li>Každé měření, včetně projektů Dirac Live a MultEQ-X.</li><li>Údaje knihovny, jako je zobrazovaný název, zdrojový nástroj a poznámky.</li><li>Vaše složky a štítky.</li><li>Verzi formátu, aby ji mohla obnovit pozdější aplikace.</li><li>Zálohy předvoleb vašeho přijímače.</li></ul><p class="lead"><strong>Saved backups</strong> uvádí zálohy uložené v zařízení. Když je soubor hotový, aplikace zobrazí <strong>Backup ready at</strong> a za tím místo, kde leží.</p><p class="lead">Pokud se soubor nesdílí, aplikace to oznámí a upozorní, že soubor může být neúplný. Vaše knihovna se v obou případech nemění.</p><p class="lead">Nastavení obsahuje volbu <strong>Delete all data</strong>. Odstraní knihovnu, složky, štítky, měření i soubory záloh, proto si nejdřív uložte kopii souboru .ndbackup na disk nebo do cloudu. Zálohujte také před použitím Replace.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Obnovit</div>
+      <h2>Sloučit nebo Nahradit</h2>
+    </div>
+<p class="lead">Klepněte na <strong>Pick .ndbackup</strong> a vyberte soubor. Obnovení se nejdřív zeptá a ukáže, co se změní. Dotaz <strong>Restore this backup?</strong> ukazuje, kdy byla záloha vytvořena.</p><ul><li><strong>Sloučit z .ndbackup</strong> ponechá vaši místní knihovnu a přidá vše nové.</li><li><strong>Nahradit pomocí .ndbackup</strong> nejprve vše vymaže. Výzva <strong>Nahradit knihovnu?</strong> varuje, že to nelze vrátit zpět.</li></ul><p class="lead">Pokud se obnovení nedokončí, aplikace to uvede. U volby Nahradit mohla být vaše knihovna už vyprázdněna nebo obnovena jen částečně.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Předvolby přijímače</div>
+      <h2>Zálohy předvoleb</h2>
+    </div>
+<p class="lead">Zálohy předvoleb pořízené z přijímače se uchovávají v tomto zařízení a putují uvnitř .ndbackup. Obnovení je vrátí do spárovaného přijímače stejného modelu.</p><p class="lead">Záloha a obnovení jsou funkce verze Pro. Bez Pro se vaše knihovna v zařízení nemění. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Časté dotazy</div>
+      <h2>Otázky a odpovědi</h2>
+    </div>
+    <details open><summary>Jaký soubor záloha vytvoří?</summary><div class="body">Soubor .ndbackup, který obsahuje vaše soubory, měření, poznámky, složky a štítky.</div></details>
+    <details><summary>Jaký je rozdíl mezi Sloučit a Nahradit?</summary><div class="body">Sloučit ponechá vaši knihovnu a přidá, co je nové. Nahradit nejprve knihovnu vymaže a pak ji znovu sestaví ze zálohy.</div></details>
+    <details><summary>Je záloha zdarma?</summary><div class="body">Ne. Export a obnovení souborů .ndbackup jsou součástí verze Pro.</div></details>
+    <details><summary>Zahrnuje záloha moje měření?</summary><div class="body">Ano, včetně projektů Dirac Live a MultEQ-X.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Všechny kalibrace na jednom místě</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck přichází na Android, iPhone, iPad, Mac a Windows. Podívejte se, v jaké fázi je každý obchod.</p>
+    <div class="badges">
+      <a class="store" href="/cs/download/#google-play" data-store="google-play"><span class="sk">Již brzy v</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/cs/download/#app-store" data-store="app-store"><span class="sk">Již brzy v</span><span class="sn">App Store</span></a>
+      <a class="store" href="/cs/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Již brzy v</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/cs/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Již brzy v</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/">Stáhnout</a>
+      <a href="/cs/guide/troubleshooting/">Řešení potíží</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Podpora</a>
+      <a href="/cs/guide/privacy-and-data/">Soukromí a data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Zásady ochrany osobních údajů</a>
+      <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
+      <a href="/cs/legal/">Právní informace a ochranné známky</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není spojena se společnostmi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na tomto webu, ani jimi není schválena či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy slouží pouze k označení souborů, které NexusDeck čte, a receiverů a platforem, se kterými funguje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

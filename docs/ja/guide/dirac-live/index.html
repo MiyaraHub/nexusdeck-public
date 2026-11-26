@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dirac Liveのスロットと送信 - NexusDeck</title>
+<meta name="description" content="NexusDeckがDirac Liveで行うこと: スロットの読み取り、読み戻しを伴う切り替え、ご自身で記録した送信の再生。送信したセットはステージされるだけで、保存されません。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/dirac-live/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/dirac-live/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/dirac-live/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/dirac-live/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/dirac-live/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/dirac-live/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/dirac-live/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/dirac-live/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/dirac-live/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/dirac-live/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/dirac-live/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/dirac-live/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/dirac-live/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/dirac-live/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/dirac-live/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/dirac-live/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/dirac-live/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/dirac-live/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/dirac-live/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/dirac-live/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/dirac-live/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/dirac-live/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/dirac-live/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/dirac-live/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/dirac-live/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/dirac-live/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/dirac-live/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Dirac Liveのスロットと送信 - NexusDeck" />
+<meta property="og:description" content="NexusDeckがDirac Liveで行うこと: スロットの読み取り、読み戻しを伴う切り替え、ご自身で記録した送信の再生。送信したセットはステージされるだけで、保存されません。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/dirac-live/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Dirac Liveのスロットと送信 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeckがDirac Liveで行うこと: スロットの読み取り、読み戻しを伴う切り替え、ご自身で記録した送信の再生。送信したセットはステージされるだけで、保存されません。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/dirac-live/#article",
+      "headline": "Dirac Live: 読み取り、切り替え、ご自身の送信を再生",
+      "description": "NexusDeckがDirac Liveで行うこと: スロットの読み取り、読み戻しを伴う切り替え、ご自身で記録した送信の再生。送信したセットはステージされるだけで、保存されません。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/dirac-live/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "NexusDeckはDirac Liveのフィルターを作成できますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Dirac LiveのフィルターはDirac Liveプログラムで作成します。このアプリは、スロットの読み取り、スロットの切り替え、ご自身で記録した送信の再生のみを行います。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Diracの送信には何が必要ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ご自身がレシーバーに行ったDirac Liveの送信を記録したpcapまたはpcapngファイルです。アプリは、何かを送信する前にこのファイルを確認します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "送信したフィルターが消えるのはなぜですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "送信したセットはステージされるだけで、保存されません。スピーカープリセットが変わると、レシーバーはそのセットを破棄します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "カーブを送信すると、Diracのフィルターが上書きされますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ご同意いただいた場合のみです。アプリが先に確認し、キャンセルを選ぶとフィルターには一切手が加えられません。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dirac Live",
+      "item": "https://nexusdeck.app/guide/dirac-live/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; Dirac Live</div>
+    <div class="eyebrow">Dirac Live</div>
+    <h1>Dirac Live: 読み取り、切り替え、<span class="g">ご自身の送信を再生</span></h1>
+    <p>NexusDeckは、Dirac Liveのスロットを読み取り、スロット間を切り替え、ご自身で記録した送信を再生します。Diracのフィルターを作成することも編集することもありません。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">アプリができること</div><h2>3つの機能、フィルターの作成はなし</h2></div>
+<p class="lead">Dirac Liveのフィルターは、コンピューター上のDirac Liveプログラムが作成します。このアプリは作成も変更も行いません。</p><table class="t"><thead><tr><th>動作</th><th>動作</th></tr></thead><tbody><tr><td>読み取り</td><td>レシーバーが一覧表示するスロットと、スロットにフィルターがあるかどうかを表示します</td></tr><tr><td>切り替え</td><td><b>Dirac Liveを変更</b>で「Choose what Dirac Live uses」を開きます。レシーバーの応答が読み戻されます</td></tr><tr><td>再生</td><td><b>Dirac キャプチャを送信</b>で、記録した送信を再生します</td></tr></tbody></table><p class="lead">Diracの.liveprojectファイルは表示専用です。測定データは読み取られますが、フィルターは読み取られません。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">切り替え</div><h2>レシーバーが一覧表示するものから選ぶ</h2></div>
+<p class="lead">シートには「This picks one of the choices the receiver lists. No Dirac filter is sent or changed.」と表示されます。<b>Use this</b>を押すと、アプリが「Dirac Live is now {state}. The receiver confirmed it.」と報告します。レシーバーが別の状態を報告した場合は、アプリがそのことを伝えます。内容を読み取れなかったスロットは選択肢に表示されません。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ご自身の送信を再生</div><h2>ご用意いただくもの</h2></div>
+<p class="lead">Dirac LiveソフトウェアからレシーバーへのDirac Liveの送信を記録し、pcapまたはpcapngのパケットキャプチャとして保存します。<b>キャプチャファイルを選択</b>で選びます。アプリはキャプチャをお使いのデバイスに保管し、先に内容を確認します。キャプチャには完全なフィルター送信が1回分含まれている必要があり、そうでなければ何も送信されません。</p><p class="lead">シートのタイトルは「Send a Dirac Live capture」です。<b>Send to slot</b>でスロットを選びます。送信先はレシーバーが現在使用しているスピーカープリセットで、そのスロットの内容は置き換えられます。アプリは記録を記録どおりに再生し、スロットのフィールドだけを書き換えます。レシーバーのDirac Liveポートは実行時に検出されます。</p><p class="lead">最後のコミット手順は再試行されません。送信がそこで止まった場合は、レシーバーが落ち着くのを待ってから、スロットを読み取ってください。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ステージのみで、保存はされません</div><h2>結果の意味</h2></div>
+<p class="lead">レシーバーは送信されたフィルターセットを当面は保持しますが、保存はしません。スピーカープリセットが変わると、そのセットは破棄されます。送信後、アプリはスロットを選択して読み戻し、次のどれが起きたかを知らせます。</p><ul><li>「Sent and kept」: レシーバーがそのスロットでDirac Liveを読み取り、スロットにはまだお使いのセットが入っている状態です。</li><li>「Not kept」: スロットが選択されなかったか、すでにセットが入っていない状態です。</li><li>「Not known whether it was kept」: レシーバーが応答しなかった状態です。</li></ul><p class="lead">レシーバーは、その後最大2分間、スピーカープリセットの変更を無視することがあります。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">消去ガードとFree</div><h2>保護と制限</h2></div>
+<p class="lead">カーブを送信する前に、アプリは送信先プリセットのDiracスロットを読み取ります。フィルターが入っているスロットがあれば「Erase Dirac Live on Speaker Preset {preset}?」と確認が表示され、<b>Cancel</b>または<b>Erase and send</b>を選びます。Cancelを選ぶと何も書き込まれず、送信回数にも数えられません。<a href="/ja/guide/send-to-receiver/">レシーバーに送信</a>をご覧ください。</p><p class="lead">Diracの送信にはFreeのルールが適用されます。プリセット1のみで、15回の枠に数えられます。</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>NexusDeckはDirac Liveのフィルターを作成できますか?</summary><div class="body">いいえ。Dirac LiveのフィルターはDirac Liveプログラムで作成します。このアプリは、スロットの読み取り、スロットの切り替え、ご自身で記録した送信の再生のみを行います。</div></details>
+    <details><summary>Diracの送信には何が必要ですか?</summary><div class="body">ご自身がレシーバーに行ったDirac Liveの送信を記録したpcapまたはpcapngファイルです。アプリは、何かを送信する前にこのファイルを確認します。</div></details>
+    <details><summary>送信したフィルターが消えるのはなぜですか?</summary><div class="body">送信したセットはステージされるだけで、保存されません。スピーカープリセットが変わると、レシーバーはそのセットを破棄します。</div></details>
+    <details><summary>カーブを送信すると、Diracのフィルターが上書きされますか?</summary><div class="body">ご同意いただいた場合のみです。アプリが先に確認し、キャンセルを選ぶとフィルターには一切手が加えられません。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

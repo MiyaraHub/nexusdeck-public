@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Σελίδα καμπύλης, διαγράμματα και εξαγωγή - NexusDeck</title>
+<meta name="description" content="Ανοίξτε μια καμπύλη στο NexusDeck για να διαβάσετε την απόκριση συχνότητας, να αλλάξετε κανάλια, να δείτε κρουστική απόκριση και group delay, να εξαγάγετε PNG ή CSV και να μοιραστείτε το αρχείο." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="el_GR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Σελίδα καμπύλης, διαγράμματα και εξαγωγή - NexusDeck" />
+<meta property="og:description" content="Ανοίξτε μια καμπύλη στο NexusDeck για να διαβάσετε την απόκριση συχνότητας, να αλλάξετε κανάλια, να δείτε κρουστική απόκριση και group delay, να εξαγάγετε PNG ή CSV και να μοιραστείτε το αρχείο." />
+<meta property="og:url" content="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Σελίδα καμπύλης, διαγράμματα και εξαγωγή - NexusDeck" />
+<meta name="twitter:description" content="Ανοίξτε μια καμπύλη στο NexusDeck για να διαβάσετε την απόκριση συχνότητας, να αλλάξετε κανάλια, να δείτε κρουστική απόκριση και group delay, να εξαγάγετε PNG ή CSV και να μοιραστείτε το αρχείο." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Μια βιβλιοθήκη αρχείων βαθμονόμησης για δέκτες AV Denon και Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "el"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
+      "headline": "Διαβάστε μια καμπύλη κανάλι προς κανάλι",
+      "description": "Ανοίξτε μια καμπύλη στο NexusDeck για να διαβάσετε την απόκριση συχνότητας, να αλλάξετε κανάλια, να δείτε κρουστική απόκριση και group delay, να εξαγάγετε PNG ή CSV και να μοιραστείτε το αρχείο.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-page-and-charts/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "el",
+      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Αλλάζει η εξομάλυνση το αρχείο μου;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Η εξομάλυνση είναι μόνο για εμφάνιση και δεν αποθηκεύεται ποτέ στο αποθηκευμένο αρχείο."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Πού βλέπω την κρουστική απόκριση και το group delay;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Στη σελίδα Λεπτομέρειες μιας καμπύλης .ady. Προκύπτουν από την αποθηκευμένη απόκριση."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Τι στέλνει το Κοινή χρήση αρχείου;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Το αρχικό αποθηκευμένο αρχείο, αναλλοίωτο."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Μπορώ να εξαγάγω το διάγραμμα;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ναι. Εξαγάγετε μια εικόνα PNG του διαγράμματος ή ένα CSV με τον οριοθέτη και το σύνολο σημείων που επιλέγετε."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Αρχική",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Οδηγός Χρήσης",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Σελίδα καμπύλης και διαγράμματα",
+      "item": "https://nexusdeck.app/guide/curve-page-and-charts/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/el/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Μενού" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Αναζήτηση στον οδηγό..." data-i18n-empty="Δεν βρέθηκαν αποτελέσματα για" data-i18n-language="Γλώσσα">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/guide/free-and-pro/">Δωρεάν και Pro</a>
+      <a href="/el/guide/supported-receivers/">Δέκτες</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/" class="cta">Λήψη</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/el/">Αρχική</a> &rsaquo; <a href="/el/guide/">Οδηγός χρήσης</a> &rsaquo; Σελίδα καμπύλης και διαγράμματα</div>
+    <div class="eyebrow">Η βιβλιοθήκη</div>
+    <h1>Διαβάστε μια καμπύλη <span class="g">κανάλι προς κανάλι</span></h1>
+    <p>Πατήστε μια καμπύλη και μεταβαίνετε στη σελίδα της. Το διάγραμμα, τα chips των καναλιών και τα κουμπιά βρίσκονται όλα εκεί.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Σελίδα καμπύλης</div>
+      <h2>Το διάγραμμα και τα κουμπιά του</h2>
+    </div>
+<p class="lead">Η σελίδα καμπύλης σχεδιάζει την απόκριση συχνότητας. Κάθε κανάλι έχει το δικό του chip. Πατήστε ένα chip για να ενεργοποιήσετε ή να απενεργοποιήσετε το κανάλι.</p><p class="lead">Οι επεξεργασίες που κάνετε με το <strong>Επεξεργασία απολαβών</strong> αποθηκεύονται δίπλα στην καμπύλη. Το αρχικό αρχείο δεν αλλάζει.</p><p class="lead">Τα κουμπιά είναι <strong>Αποστολή</strong>, <strong>Σύγκριση</strong>, <strong>Επεξεργασία απολαβών</strong> και <strong>Εξαγωγή</strong>. Δύο γραμμές οδηγούν παραπέρα: <strong>Επεξεργασίες</strong> και <strong>Λεπτομέρειες</strong>. Για την αποστολή, δείτε <a href="/el/guide/send-to-receiver/">Αποστολή</a>. Για τις επεξεργασίες, δείτε <a href="/el/guide/edit-gains/">Επεξεργασία</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Η σελίδα καμπύλης του NexusDeck με διάγραμμα απόκρισης συχνότητας και chips καναλιών" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Η σελίδα καμπύλης</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Λεπτομέρειες</div>
+      <h2>Τι περιέχει η σελίδα Λεπτομέρειες</h2>
+    </div>
+<ul><li>Το όνομα, το εργαλείο προέλευσης, τα κανάλια, η ημερομηνία εισαγωγής και οι πληροφορίες του αρχείου.</li><li>Η βαθμολογία, οι σημειώσεις, ο φάκελος και οι ετικέτες σας. Δείτε <a href="/el/guide/folders-tags-search/">Φάκελοι, ετικέτες και αναζήτηση</a>.</li><li>Μια κάρτα για κάθε κανάλι με τα στατιστικά του.</li><li>Το <strong>Κοινή χρήση αρχείου</strong> μοιράζεται το αρχικό αποθηκευμένο αρχείο.</li><li>Μετονομασία και διαγραφή. Η διαγραφή ζητά πρώτα επιβεβαίωση.</li></ul><p class="lead">Για μια καμπύλη .ady, η σελίδα προσφέρει επίσης <strong>Κρουστική</strong> και <strong>Group delay</strong>. Και τα δύο υπολογίζονται από την αποθηκευμένη απόκριση και είναι μόνο για προβολή.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Το στούντιο</div>
+      <h2>Προσεκτική ανάγνωση του διαγράμματος</h2>
+    </div>
+<p class="lead">Το Curve Studio ανοίγει από τη γραμμή <strong>Σύγκριση και Batch Map</strong> στην καρτέλα Καμπύλες. Έχει λογαριθμικό άξονα συχνότητας και άξονα dB. Πατήστε ή σύρετε στο διάγραμμα για να τοποθετήσετε δρομέα. Η ένδειξη δείχνει τη συχνότητα και τη στάθμη ή <strong>χωρίς δεδομένα</strong> όπου η καμπύλη δεν έχει σημείο.</p><p class="lead">Η εξομάλυνση προσφέρει κλάσματα οκτάβας από 1 έως 48, boxcar ή gaussian, καθώς και διακόπτη ακατέργαστου ίχνους. Η εξομάλυνση αλλάζει μόνο ό,τι βλέπετε στην οθόνη. Δεν αποθηκεύεται ποτέ στο αρχείο.</p><p class="lead">Οι ετικέτες κατά μήκος του άξονα σημειώνουν τις περιοχές: <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDRANGE</strong>, <strong>PRESENCE</strong> και <strong>BRILLIANCE</strong>.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Εξαγωγή</div>
+      <h2>Βγάλτε το διάγραμμα προς τα έξω</h2>
+    </div>
+<ul><li>Το <strong>Κοινή χρήση διαγράμματος ως PNG</strong> δημιουργεί μια εικόνα του διαγράμματος.</li><li>Το <strong>CSV</strong> ζητά οριοθέτη (<strong>Κόμμα</strong>, <strong>Ερωτηματικό</strong> ή <strong>Tab</strong>) και τα σημεία: <strong>Κάθε σημείο</strong>, <strong>Ζώνες ISO 31</strong> ή <strong>96 λογαριθμικά βήματα</strong>.</li></ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Συχνές ερωτήσεις</div>
+      <h2>Ερωτήσεις και απαντήσεις</h2>
+    </div>
+    <details open><summary>Αλλάζει η εξομάλυνση το αρχείο μου;</summary><div class="body">Όχι. Η εξομάλυνση είναι μόνο για εμφάνιση και δεν αποθηκεύεται ποτέ στο αποθηκευμένο αρχείο.</div></details>
+    <details><summary>Πού βλέπω την κρουστική απόκριση και το group delay;</summary><div class="body">Στη σελίδα Λεπτομέρειες μιας καμπύλης .ady. Προκύπτουν από την αποθηκευμένη απόκριση.</div></details>
+    <details><summary>Τι στέλνει το Κοινή χρήση αρχείου;</summary><div class="body">Το αρχικό αποθηκευμένο αρχείο, αναλλοίωτο.</div></details>
+    <details><summary>Μπορώ να εξαγάγω το διάγραμμα;</summary><div class="body">Ναι. Εξαγάγετε μια εικόνα PNG του διαγράμματος ή ένα CSV με τον οριοθέτη και το σύνολο σημείων που επιλέγετε.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Κρατήστε κάθε βαθμονόμηση σε ένα μέρος</h2>
+    <p class="lead" style="margin:0 auto 26px">Το NexusDeck έρχεται σε Android, iPhone, iPad, Mac και Windows. Δείτε σε ποιο σημείο βρίσκεται κάθε κατάστημα.</p>
+    <div class="badges">
+      <a class="store" href="/el/download/#google-play" data-store="google-play"><span class="sk">Σύντομα στο</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/el/download/#app-store" data-store="app-store"><span class="sk">Σύντομα στο</span><span class="sn">App Store</span></a>
+      <a class="store" href="/el/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Σύντομα στο</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/el/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Σύντομα στο</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/">Λήψη</a>
+      <a href="/el/guide/troubleshooting/">Αντιμετώπιση προβλημάτων</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Υποστήριξη</a>
+      <a href="/el/guide/privacy-and-data/">Απόρρητο και δεδομένα</a>
+      <a href="https://www.miyarahub.com/privacy.html">Πολιτική απορρήτου</a>
+      <a href="https://www.miyarahub.com/terms.html">Όροι χρήσης</a>
+      <a href="/el/legal/">Νομικά και εμπορικά σήματα</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. Το NexusDeck είναι μια ανεξάρτητη εφαρμογή και δεν συνδέεται με τις Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ή οποιαδήποτε άλλη εταιρεία ή προγραμματιστή αναφέρεται σε αυτόν τον ιστότοπο, ούτε εγκρίνεται ή χορηγείται από αυτούς. Τα Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon και Marantz είναι σήματα κατατεθέντα της Sound United LLC. Τα Dirac και Dirac Live είναι σήματα κατατεθέντα της Dirac Research AB. Τα Apple, iPhone, iPad, Mac, macOS και App Store είναι εμπορικά σήματα της Apple Inc. Τα Google Play, Android και Firebase είναι εμπορικά σήματα της Google LLC. Τα Microsoft, Windows και Microsoft Store είναι εμπορικά σήματα του ομίλου εταιρειών Microsoft. Τα A1 Evo, AcoustiX και REW είναι εργαλεία ανεξάρτητων προγραμματιστών. Όλα τα ονόματα χρησιμοποιούνται μόνο για να προσδιορίσουν τα αρχεία που διαβάζει το NexusDeck και τους δέκτες και τις πλατφόρμες με τις οποίες λειτουργεί.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

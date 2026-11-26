@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>लाइब्रेरी बैकअप और बहाली - NexusDeck</title>
+<meta name="description" content="अपनी NexusDeck लाइब्रेरी का एक .ndbackup फ़ाइल में बैकअप लें और उसे Merge या Replace से बहाल करें। बैकअप और बहाली Pro सुविधा है।" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-backup/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-backup/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-backup/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-backup/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-backup/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-backup/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-backup/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-backup/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-backup/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-backup/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-backup/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-backup/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-backup/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-backup/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-backup/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-backup/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-backup/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-backup/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-backup/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-backup/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-backup/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-backup/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-backup/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-backup/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-backup/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-backup/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-backup/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-backup/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-backup/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-backup/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="hi_IN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="लाइब्रेरी बैकअप और बहाली - NexusDeck" />
+<meta property="og:description" content="अपनी NexusDeck लाइब्रेरी का एक .ndbackup फ़ाइल में बैकअप लें और उसे Merge या Replace से बहाल करें। बैकअप और बहाली Pro सुविधा है।" />
+<meta property="og:url" content="https://nexusdeck.app/hi/guide/library-backup/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="लाइब्रेरी बैकअप और बहाली - NexusDeck" />
+<meta name="twitter:description" content="अपनी NexusDeck लाइब्रेरी का एक .ndbackup फ़ाइल में बैकअप लें और उसे Merge या Replace से बहाल करें। बैकअप और बहाली Pro सुविधा है।" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon और Marantz AV रिसीवर के लिए कैलिब्रेशन फ़ाइल लाइब्रेरी।",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "hi"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-backup/#article",
+      "headline": "अपनी लाइब्रेरी का एक फ़ाइल में बैकअप लें",
+      "description": "अपनी NexusDeck लाइब्रेरी का एक .ndbackup फ़ाइल में बैकअप लें और उसे Merge या Replace से बहाल करें। बैकअप और बहाली Pro सुविधा है।",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-backup/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "hi"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-backup/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "बैकअप कौन सी फ़ाइल बनाता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "एक .ndbackup फ़ाइल जिसमें आपकी फ़ाइलें, मापन, नोट, फ़ोल्डर और टैग होते हैं।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Merge और Replace में क्या फ़र्क है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Merge आपकी लाइब्रेरी रखता है और जो नया है उसे जोड़ता है। Replace पहले लाइब्रेरी मिटाता है, फिर उसे बैकअप से दोबारा बनाता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या बैकअप मुफ़्त है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। .ndbackup फ़ाइलें एक्सपोर्ट करना और बहाल करना Pro का हिस्सा है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या बैकअप में मेरे मापन शामिल हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "हाँ, Dirac Live और MultEQ-X प्रोजेक्ट समेत।"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "होम",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "उपयोगकर्ता गाइड",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "लाइब्रेरी बैकअप",
+      "item": "https://nexusdeck.app/guide/library-backup/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">सामग्री पर जाएँ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/hi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="मेन्यू" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="गाइड में खोजें..." data-i18n-empty="कोई परिणाम नहीं मिला:" data-i18n-language="भाषा">
+      <a href="/hi/guide/">यूज़र गाइड</a>
+      <a href="/hi/guide/free-and-pro/">मुफ़्त और Pro</a>
+      <a href="/hi/guide/supported-receivers/">रिसीवर</a>
+      <a href="/hi/faq/">FAQ</a>
+      <a href="/hi/download/" class="cta">डाउनलोड करें</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/hi/">होम</a> &rsaquo; <a href="/hi/guide/">उपयोगकर्ता गाइड</a> &rsaquo; लाइब्रेरी बैकअप</div>
+    <div class="eyebrow">बैकअप</div>
+    <h1>अपनी लाइब्रेरी का <span class="g">एक फ़ाइल में</span> बैकअप लें</h1>
+    <p>एक .ndbackup फ़ाइल में आपके कर्व, मापन, फ़ोल्डर और टैग होते हैं। बैकअप और बहाली Pro का हिस्सा हैं।</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">बैकअप लें</div>
+      <h2>अभी बैकअप लें</h2>
+    </div>
+<p class="lead"><strong>Backup</strong> टैब खोलें और <strong>Back up now</strong> दबाएँ। आप <strong>Export library</strong> और <strong>Export .ndbackup</strong> भी इस्तेमाल कर सकते हैं, फिर फ़ाइल को ड्राइव, ईमेल या किसी भी क्लाउड पर शेयर करें।</p><p class="lead">फ़ाइल में शामिल है:</p><ul><li>हर इंपोर्ट की गई फ़ाइल, बाइट-दर-बाइट।</li><li>हर मापन, Dirac Live और MultEQ-X प्रोजेक्ट समेत।</li><li>प्रदर्शित नाम, स्रोत टूल और नोट जैसा लाइब्रेरी ब्योरा।</li><li>आपके फ़ोल्डर और टैग।</li><li>एक फ़ॉर्मैट संस्करण, ताकि बाद का ऐप उसे बहाल कर सके।</li><li>आपके रिसीवर प्रीसेट बैकअप।</li></ul><p class="lead"><strong>Saved backups</strong> डिवाइस पर रखे बैकअप की सूची देता है। फ़ाइल तैयार होने पर ऐप कहता है <strong>Backup ready at</strong> और उसके बाद वह जगह।</p><p class="lead">अगर फ़ाइल शेयर नहीं की गई, तो ऐप यह बताता है और चेतावनी देता है कि फ़ाइल अधूरी हो सकती है। किसी भी हाल में आपकी लाइब्रेरी नहीं बदलती।</p><p class="lead">Settings में <strong>Delete all data</strong> विकल्प है। यह लाइब्रेरी, फ़ोल्डर, टैग, मापन और बैकअप फ़ाइलें हटा देता है, इसलिए पहले अपने .ndbackup की एक प्रति ड्राइव या क्लाउड में रखें। Replace इस्तेमाल करने से पहले भी बैकअप लें।</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">रिस्टोर</div>
+      <h2>Merge या Replace</h2>
+    </div>
+<p class="lead"><strong>Pick .ndbackup</strong> दबाएँ और फ़ाइल चुनें। बहाली पहले पूछती है और दिखाती है कि क्या बदलेगा। प्रॉम्प्ट <strong>Restore this backup?</strong> दिखाता है कि बैकअप कब बना था।</p><ul><li><strong>Merge from .ndbackup</strong> आपकी लोकल लाइब्रेरी रखता है और जो भी नया है उसे जोड़ता है।</li><li><strong>Replace with .ndbackup</strong> पहले सब कुछ मिटाता है। <strong>Replace library?</strong> प्रॉम्प्ट चेतावनी देता है कि इसे पूर्ववत नहीं किया जा सकता।</li></ul><p class="lead">अगर बहाली पूरी नहीं होती, तो ऐप यह बताता है। Replace के साथ, आपकी लाइब्रेरी पहले ही खाली हो चुकी हो सकती है या सिर्फ़ आंशिक रूप से बहाल हुई हो सकती है।</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">रिसीवर प्रीसेट</div>
+      <h2>प्रीसेट बैकअप</h2>
+    </div>
+<p class="lead">रिसीवर से लिए गए प्रीसेट बैकअप इस डिवाइस पर रखे जाते हैं और .ndbackup के अंदर जाते हैं। बहाली उन्हें उसी मॉडल के पेयर किए रिसीवर पर वापस रख देती है।</p><p class="lead">बैकअप और बहाली Pro सुविधा है। Pro के बिना, डिवाइस पर आपकी लाइब्रेरी नहीं बदलती। देखें <a href="/hi/guide/free-and-pro/">Free और Pro</a>।</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">आम सवाल</div>
+      <h2>सवाल, जवाब सहित</h2>
+    </div>
+    <details open><summary>बैकअप कौन सी फ़ाइल बनाता है?</summary><div class="body">एक .ndbackup फ़ाइल जिसमें आपकी फ़ाइलें, मापन, नोट, फ़ोल्डर और टैग होते हैं।</div></details>
+    <details><summary>Merge और Replace में क्या फ़र्क है?</summary><div class="body">Merge आपकी लाइब्रेरी रखता है और जो नया है उसे जोड़ता है। Replace पहले लाइब्रेरी मिटाता है, फिर उसे बैकअप से दोबारा बनाता है।</div></details>
+    <details><summary>क्या बैकअप मुफ़्त है?</summary><div class="body">नहीं। .ndbackup फ़ाइलें एक्सपोर्ट करना और बहाल करना Pro का हिस्सा है।</div></details>
+    <details><summary>क्या बैकअप में मेरे मापन शामिल हैं?</summary><div class="body">हाँ, Dirac Live और MultEQ-X प्रोजेक्ट समेत।</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>हर कैलिब्रेशन एक ही जगह रखें</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck Android, iPhone, iPad, Mac और Windows के लिए आ रहा है। देखें कि हर स्टोर कहाँ तक पहुँचा है।</p>
+    <div class="badges">
+      <a class="store" href="/hi/download/#google-play" data-store="google-play"><span class="sk">जल्द आ रहा है</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hi/download/#app-store" data-store="app-store"><span class="sk">जल्द आ रहा है</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">जल्द आ रहा है</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">जल्द आ रहा है</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/hi/guide/">यूज़र गाइड</a>
+      <a href="/hi/faq/">FAQ</a>
+      <a href="/hi/download/">डाउनलोड करें</a>
+      <a href="/hi/guide/troubleshooting/">समस्या निवारण</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">सपोर्ट</a>
+      <a href="/hi/guide/privacy-and-data/">गोपनीयता और डेटा</a>
+      <a href="https://www.miyarahub.com/privacy.html">गोपनीयता नीति</a>
+      <a href="https://www.miyarahub.com/terms.html">उपयोग की शर्तें</a>
+      <a href="/hi/legal/">कानूनी जानकारी और ट्रेडमार्क</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck एक स्वतंत्र ऐप है और इस साइट पर नामित Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft या किसी भी अन्य कंपनी या डेवलपर से संबद्ध नहीं है, और न ही उनके द्वारा समर्थित या प्रायोजित है। Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon और Marantz Sound United LLC के पंजीकृत ट्रेडमार्क हैं। Dirac और Dirac Live Dirac Research AB के पंजीकृत ट्रेडमार्क हैं। Apple, iPhone, iPad, Mac, macOS और App Store Apple Inc. के ट्रेडमार्क हैं। Google Play, Android और Firebase Google LLC के ट्रेडमार्क हैं। Microsoft, Windows और Microsoft Store Microsoft कंपनी समूह के ट्रेडमार्क हैं। A1 Evo, AcoustiX और REW स्वतंत्र डेवलपरों के टूल हैं। सभी नामों का उपयोग केवल उन फ़ाइलों की पहचान के लिए किया गया है जिन्हें NexusDeck पढ़ता है, और उन रिसीवरों और प्लेटफ़ॉर्म की पहचान के लिए जिनके साथ यह काम करता है।</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusDeck - DenonおよびMarantz向けキャリブレーションライブラリ</title>
+<meta name="description" content=".adyと.ocaのキャリブレーションファイルを1つのライブラリで保管し、カーブを比較し、ゲインカットを設定し、DenonまたはMarantzのレシーバーのスピーカープリセットにファイルを送信します。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="NexusDeck - DenonおよびMarantz向けキャリブレーションライブラリ" />
+<meta property="og:description" content=".adyと.ocaのキャリブレーションファイルを1つのライブラリで保管し、カーブを比較し、ゲインカットを設定し、DenonまたはMarantzのレシーバーのスピーカープリセットにファイルを送信します。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NexusDeck - DenonおよびMarantz向けキャリブレーションライブラリ" />
+<meta name="twitter:description" content=".adyと.ocaのキャリブレーションファイルを1つのライブラリで保管し、カーブを比較し、ゲインカットを設定し、DenonまたはMarantzのレシーバーのスピーカープリセットにファイルを送信します。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nexusdeck.app/#app",
+      "name": "NexusDeck",
+      "description": "NexusDeckは、.adyと.ocaのキャリブレーションファイルを1つのライブラリで保管し、カーブを比較し、ゲインカットを設定し、DenonまたはMarantzのレシーバーのスピーカープリセットにファイルを送信し、ご自身で記録したDirac Liveの送信を再生します。",
+      "url": "https://nexusdeck.app/",
+      "image": "https://nexusdeck.app/assets/nexusdeck-icon.png",
+      "screenshot": [
+        "https://nexusdeck.app/screenshots/phone-library.webp",
+        "https://nexusdeck.app/screenshots/phone-curve.webp",
+        "https://nexusdeck.app/screenshots/phone-send.webp",
+        "https://nexusdeck.app/screenshots/desktop-library.webp"
+      ],
+      "operatingSystem": [
+        "Android",
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Windows"
+      ],
+      "applicationCategory": "MultimediaApplication",
+      "softwareRequirements": "A networked Denon or Marantz AV receiver with Audyssey MultEQ XT or XT32 or Dirac Live, on the same local network",
+      "featureList": [
+        "Library for .ady and .oca calibration files",
+        "Folders, tags, ratings, notes and search",
+        "Channel charts with impulse response and group delay",
+        "Compare curves with a table of the difference",
+        "Gain cuts from 0 to -12 dB stored beside the file",
+        "Send to a speaker preset over your home network",
+        "Read and switch Dirac Live slots and replay your own recorded send",
+        "Demo receiver to try the whole flow without hardware"
+      ],
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        },
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Pro、アプリ内課金1つ",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "NexusDeckとは何ですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Audyssey MultEQ XTまたはXT32を搭載したDenonおよびMarantz AVレシーバー向けの、キャリブレーションファイルライブラリです。.adyと.ocaのファイルを保管し、比較し、選んだものを家庭内ネットワーク経由でスピーカープリセットに送信します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeckは部屋を測定したり、カーブを作成したりしますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。すでにお使いのツールで作成したファイルをお持ちください。NexusDeckが行う編集は、保存されたファイルがすでに持っているフィルターに対するゲインカットだけで、ファイルの隣に保管されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dirac Liveに対応していますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。ただし制限があります。Dirac Liveのスロットの読み取りと切り替え、およびご自身で記録したDirac Liveの送信の再生ができます。Diracのフィルターの作成、編集、変換は行いません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Proはいくらですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Proは19.99ドルの買い切りアプリ内課金です。Freeでは、レシーバー1台とデモ、3つのカーブファイルとサンプル、スピーカープリセット1への15回の送信が利用できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "レシーバーなしで試せますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。アプリ内のMarantz Cinema 30であるデモレシーバーを使えば、機器がなくても一連の流れをすべて確認でき、送信回数も消費しません。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Denon&amp;Marantzのために</div>
+    <h1>すべての部屋のキャリブレーションを、<span class="g">1つのライブラリに。</span></h1>
+    <p>NexusDeckは、すでにお使いのツールで作成した.adyと.ocaのファイルを保管し、カーブを比較し、ゲインカットを設定し、選んだものを家庭内ネットワーク経由でスピーカープリセットに送信します。部屋の測定やカーブの作成は行いません。アカウントも広告もありません。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="gallery" style="grid-template-columns:repeat(4,1fr);max-width:1000px;margin:0 auto">
+      <figure><img alt="リビングルーム向けのキャリブレーションカーブを一覧表示したNexusDeckのライブラリ" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" fetchpriority="high" /><figcaption>ライブラリ全体</figcaption></figure>
+      <figure><img alt="チャンネル応答のグラフを表示したカーブページ" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>すべてのチャンネルを1つのグラフに</figcaption></figure>
+      <figure><img alt="デモレシーバーでのスピーカープリセットの送信シート" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>スピーカープリセットに送信</figcaption></figure>
+      <figure><img alt="デモレシーバーから読み取ったスピーカー設定" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>スピーカー設定、読み取り専用</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">できること</div>
+      <h2>キャリブレーションファイルの置き場所</h2>
+    </div>
+    <p class="lead">ルームコレクションのツールがファイルを作ります。NexusDeckはそれらを整理して保管し、中身を表示し、選んだものをレシーバーに送ります。</p>
+    <div class="grid">
+      <a class="gcard" href="/ja/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>ライブラリ</h3><p>.adyと.ocaのファイルを取り込み、フォルダー、タグ、評価、メモ、検索で管理できます。</p></a>
+      <a class="gcard" href="/ja/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>グラフ</h3><p>すべてのチャンネルを1つのグラフに表示し、インパルス応答と群遅延も確認でき、画像またはCSVで書き出せます。</p></a>
+      <a class="gcard" href="/ja/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>比較</h3><p>カーブを重ねて表示し、差を表で確認できます。Pro機能です。</p></a>
+      <a class="gcard" href="/ja/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>ゲインカット</h3><p>0から-12dBのカットを設定し、先に結果を確認できます。保存されたファイルは変更されません。</p></a>
+      <a class="gcard" href="/ja/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>送信</h3><p>レシーバーを見つけ、スピーカープリセットを選んで送信します。先にファイルがレシーバーに適合するかをチェックします。</p></a>
+      <a class="gcard" href="/ja/guide/dirac-live/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2-6 4 12 3-9 2 3h6"/></svg></div><h3>Dirac Live</h3><p>スロットの読み取りと切り替え、およびご自身で記録したDirac Liveの送信を再生できます。</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">正直な制限</div>
+      <h2>NexusDeckができないこと</h2>
+    </div>
+    <ul class="lead">
+      <li>部屋を測定したり、カーブを作成したりはしません。MultEQ Editor、A1 Evo、AcoustiX、REW、Dirac Liveで作成したファイルをお持ちください。</li>
+      <li>ゲインの編集はカットのみで、0から-12dBです。編集したカーブはスピーカープリセット1にのみ送信されます。</li>
+      <li>Dirac Liveのフィルターの作成、編集、変換は行いません。記録した送信を再生するだけです。</li>
+      <li>スピーカー設定は読み取り専用です。レベル、距離、クロスオーバーの変更は<a href="https://avrmaestro.com">AVR Maestro</a>で行います。</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">料金</div>
+      <h2>まずは無料で、必要になったらPro</h2>
+    </div>
+    <p class="lead">Freeではレシーバー1台とデモをペアリングでき、3つのカーブファイルとサンプルを保持でき、スピーカープリセット1に15回送信できます。Proは19.99ドルの買い切りアプリ内課金で、これらの制限がなくなります。<a href="/ja/guide/free-and-pro/">詳しい比較を見る</a>。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある最初の質問</h2>
+    </div>
+    <details open><summary>NexusDeckとは何ですか?</summary><div class="body">Audyssey MultEQ XTまたはXT32を搭載したDenonおよびMarantz AVレシーバー向けの、キャリブレーションファイルライブラリです。.adyと.ocaのファイルを保管し、比較し、選んだものを家庭内ネットワーク経由でスピーカープリセットに送信します。</div></details>
+    <details><summary>NexusDeckは部屋を測定したり、カーブを作成したりしますか?</summary><div class="body">いいえ。すでにお使いのツールで作成したファイルをお持ちください。NexusDeckが行う編集は、保存されたファイルがすでに持っているフィルターに対するゲインカットだけで、ファイルの隣に保管されます。</div></details>
+    <details><summary>Dirac Liveに対応していますか?</summary><div class="body">はい。ただし制限があります。Dirac Liveのスロットの読み取りと切り替え、およびご自身で記録したDirac Liveの送信の再生ができます。Diracのフィルターの作成、編集、変換は行いません。</div></details>
+    <details><summary>Proはいくらですか?</summary><div class="body">Proは19.99ドルの買い切りアプリ内課金です。Freeでは、レシーバー1台とデモ、3つのカーブファイルとサンプル、スピーカープリセット1への15回の送信が利用できます。</div></details>
+    <details><summary>レシーバーなしで試せますか?</summary><div class="body">はい。アプリ内のMarantz Cinema 30であるデモレシーバーを使えば、機器がなくても一連の流れをすべて確認でき、送信回数も消費しません。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

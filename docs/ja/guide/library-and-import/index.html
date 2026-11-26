@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>カーブの取り込みとライブラリの閲覧 - NexusDeck</title>
+<meta name="description" content=".adyと.ocaのキャリブレーションファイルをNexusDeckのカーブタブに取り込み、受け付けられるファイルを確認し、先にサンプルカーブとデモレシーバーを試せます。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/library-and-import/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-and-import/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-and-import/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-and-import/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-and-import/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-and-import/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-and-import/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-and-import/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-and-import/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-and-import/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-and-import/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-and-import/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-and-import/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-and-import/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-and-import/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-and-import/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-and-import/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-and-import/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-and-import/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-and-import/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-and-import/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-and-import/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-and-import/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-and-import/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-and-import/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-and-import/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="カーブの取り込みとライブラリの閲覧 - NexusDeck" />
+<meta property="og:description" content=".adyと.ocaのキャリブレーションファイルをNexusDeckのカーブタブに取り込み、受け付けられるファイルを確認し、先にサンプルカーブとデモレシーバーを試せます。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/library-and-import/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="カーブの取り込みとライブラリの閲覧 - NexusDeck" />
+<meta name="twitter:description" content=".adyと.ocaのキャリブレーションファイルをNexusDeckのカーブタブに取り込み、受け付けられるファイルを確認し、先にサンプルカーブとデモレシーバーを試せます。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-and-import/#article",
+      "headline": "ファイルを取り込んでカーブを閲覧",
+      "description": ".adyと.ocaのキャリブレーションファイルをNexusDeckのカーブタブに取り込み、受け付けられるファイルを確認し、先にサンプルカーブとデモレシーバーを試せます。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-and-import/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja",
+      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "どのファイルを取り込めますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": ".adyと.ocaのカーブ、および表示専用の.frd、REWの.txt、Dirac .liveproject、MultEQ-X .mqxの測定データです。.mdatファイルは拒否されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeckはカーブを作成しますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。MultEQ Editor、A1 Evo、AcoustiXなど他のツールが作成したファイルを、保管、表示、比較、送信します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "同じファイルを2回取り込むとどうなりますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeckはファイルの内容を比較し、「This curve is already in your library.」と表示します。2つ目のコピーは追加されません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "レシーバーなしで試せますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。デモレシーバーを試すを使うと、ネットワークに一切触れない、シミュレートされたMarantz CINEMA 30が追加されます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ライブラリと取り込み",
+      "item": "https://nexusdeck.app/guide/library-and-import/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; ライブラリと取り込み</div>
+    <div class="eyebrow">ライブラリ</div>
+    <h1>ファイルを取り込んで<span class="g">カーブを閲覧</span></h1>
+    <p>カーブタブがライブラリです。他のツールで作成したファイルを取り込むと、NexusDeckがそれらを1つの一覧で保管します。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">カーブタブ</div>
+      <h2>カーブの一覧</h2>
+    </div>
+<p class="lead"><strong>カーブ</strong>タブを開きます。各行には、カーブ名、続いて作成元のツール、チャンネル数、取り込み日が表示されます。カーブを評価している場合は、その行に星が付きます。行をタップすると、その<a href="/ja/guide/curve-page-and-charts/">カーブページ</a>が開きます。</p><p class="lead">行を長押しすると複数のカーブを選択でき、まとめて操作できます。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="ライブラリの一覧を表示したNexusDeckのカーブタブ" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>カーブタブ</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">インポート</div>
+      <h2>ファイルを取り込む</h2>
+    </div>
+<p class="lead"><strong>取り込み</strong>をタップしてファイルを選びます。NexusDeckは、拡張子とファイルの中身で分類します。</p><table class="t" style="margin-top:14px"><thead><tr><th>ファイル</th><th>アプリの概要</th><th>NexusDeckの動作</th></tr></thead><tbody><tr><td>.ady</td><td>Audysseyのカーブ</td><td>カーブとして保存します</td></tr><tr><td>.oca</td><td>A1 EvoまたはAcoustiXのカーブ</td><td>カーブとして保存します</td></tr><tr><td>.frd、REWの.txt、Dirac .liveproject、MultEQ-X .mqx</td><td>測定データ</td><td>表示専用として保管します。<a href="/ja/guide/measurements/">測定データ</a>をご覧ください</td></tr><tr><td>.mdat</td><td>非対応</td><td>取り込み時に拒否されます</td></tr></tbody></table><ul><li>上限は1ファイルあたり100MBです。それより大きいファイルは、その旨のメッセージとともに拒否されます。</li><li>同じファイルを2回取り込むと、NexusDeckはすでにあることを知らせます。確認するのは名前ではなく、ファイルのバイト列です。</li><li>NexusDeckは、ファイルを作成したツールを表示します: Audyssey MultEQ Editor、MultEQ-X、A1 Evo、AcoustiX、Acoustica、REW。</li><li>Androidでは、.ady、.oca、.liveproject、.mqxファイルをアプリに共有できます。Windowsでは、NexusDeckでファイルを開くか、ウィンドウにドロップできます。</li></ul><p class="lead">拒否されたファイルについては理由が示され、ライブラリには何も追加されません。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">初回起動</div>
+      <h2>サンプルカーブとデモレシーバー</h2>
+    </div>
+<p class="lead">初回起動時、ライブラリには<strong>サンプル</strong>と表示された1つのカーブが入っています。アプリの動作を示すために作られたもので、測定値ではありません。送信はできず、削除でき、Freeの上限である3つのカーブファイルにも数えられません。</p><p class="lead"><strong>はじめに</strong>カードでは、<strong>カーブを追加</strong>、<strong>レシーバーを接続</strong>、<strong>スピーカープリセットに送信</strong>の3つの手順を案内します。<strong>OK</strong>をタップすると非表示になります。</p><p class="lead">手元にレシーバーがありませんか?<strong>デモレシーバーを試す</strong>を選んでください。アプリ内で動作するシミュレートされたMarantz CINEMA 30です。ネットワークは使用せず、実際のレシーバーには何も届かず、変更はアプリを閉じると破棄されます。Freeのレシーバー枠も消費しません。<a href="/ja/guide/free-and-pro/">FreeとPro</a>をご覧ください。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>どのファイルを取り込めますか?</summary><div class="body">.adyと.ocaのカーブ、および表示専用の.frd、REWの.txt、Dirac .liveproject、MultEQ-X .mqxの測定データです。.mdatファイルは拒否されます。</div></details>
+    <details><summary>NexusDeckはカーブを作成しますか?</summary><div class="body">いいえ。MultEQ Editor、A1 Evo、AcoustiXなど他のツールが作成したファイルを、保管、表示、比較、送信します。</div></details>
+    <details><summary>同じファイルを2回取り込むとどうなりますか?</summary><div class="body">NexusDeckはファイルの内容を比較し、「This curve is already in your library.」と表示します。2つ目のコピーは追加されません。</div></details>
+    <details><summary>レシーバーなしで試せますか?</summary><div class="body">はい。<strong>デモレシーバーを試す</strong>を使うと、ネットワークに一切触れない、シミュレートされたMarantz CINEMA 30が追加されます。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

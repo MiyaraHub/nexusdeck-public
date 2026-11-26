@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>匯入曲線與瀏覽檔案庫 - NexusDeck</title>
+<meta name="description" content="將 .ady 和 .oca 校正檔案匯入 NexusDeck 的「曲線」分頁，了解接受哪些檔案，並先試用範例曲線和示範接收器。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/library-and-import/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/library-and-import/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/library-and-import/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/library-and-import/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/library-and-import/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/library-and-import/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/library-and-import/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/library-and-import/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/library-and-import/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/library-and-import/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/library-and-import/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/library-and-import/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/library-and-import/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/library-and-import/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/library-and-import/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/library-and-import/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/library-and-import/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/library-and-import/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/library-and-import/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/library-and-import/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/library-and-import/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/library-and-import/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/library-and-import/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/library-and-import/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/library-and-import/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/library-and-import/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/library-and-import/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:title" content="匯入曲線與瀏覽檔案庫 - NexusDeck" />
+<meta property="og:description" content="將 .ady 和 .oca 校正檔案匯入 NexusDeck 的「曲線」分頁，了解接受哪些檔案，並先試用範例曲線和示範接收器。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/library-and-import/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="匯入曲線與瀏覽檔案庫 - NexusDeck" />
+<meta name="twitter:description" content="將 .ady 和 .oca 校正檔案匯入 NexusDeck 的「曲線」分頁，了解接受哪些檔案，並先試用範例曲線和示範接收器。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "專為 Denon 和 Marantz AV 接收器打造的校正檔案庫。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/library-and-import/#article",
+      "headline": "匯入檔案並瀏覽你的曲線",
+      "description": "將 .ady 和 .oca 校正檔案匯入 NexusDeck 的「曲線」分頁，了解接受哪些檔案，並先試用範例曲線和示範接收器。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/library-and-import/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hant",
+      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "我可以匯入哪些檔案？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可匯入 .ady 和 .oca 曲線，以及僅供檢視的 .frd、REW .txt、Dirac .liveproject 和 MultEQ-X .mqx 量測資料。.mdat 檔案會被拒絕。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeck 會製作曲線嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。它儲存、檢視、比較和傳送由其他工具製作的檔案，例如 MultEQ Editor、A1 Evo 和 AcoustiX。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如果我把同一個檔案匯入兩次會怎樣？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck 會比對檔案內容，並顯示「此曲線已在你的檔案庫中。」它不會新增第二份副本。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "沒有接收器也能試用嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。「試用示範接收器」會新增一台不接觸任何網路的模擬 Marantz CINEMA 30。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "檔案庫與匯入",
+      "item": "https://nexusdeck.app/guide/library-and-import/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
+      <a href="/zh-hant/guide/supported-receivers/">接收器</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/" class="cta">下載</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 檔案庫與匯入</div>
+    <div class="eyebrow">檔案庫</div>
+    <h1>匯入檔案並<span class="g">瀏覽你的曲線</span></h1>
+    <p>「曲線」分頁就是你的檔案庫。你把其他工具製作的檔案帶進來，NexusDeck 會將它們保存在同一份清單中。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">「曲線」分頁</div>
+      <h2>你的曲線清單</h2>
+    </div>
+<p class="lead">開啟<strong>曲線</strong>分頁。每一列會顯示曲線名稱，接著是來源工具、聲道數和匯入日期。如果你已為曲線評分，該列會出現一顆星。點選一列即可開啟它的<a href="/zh-hant/guide/curve-page-and-charts/">曲線頁面</a>。</p><p class="lead">長按一列可選取多條曲線，並一起處理。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDeck「曲線」分頁，顯示檔案庫清單" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>「曲線」分頁</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">匯入</div>
+      <h2>匯入檔案</h2>
+    </div>
+<p class="lead">點選<strong>匯入</strong>並選擇檔案。NexusDeck 會依副檔名和檔案內容分類。</p><table class="t" style="margin-top:14px"><thead><tr><th>檔案</th><th>它是什麼</th><th>NexusDeck 的處理方式</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey 曲線</td><td>儲存為曲線</td></tr><tr><td>.oca</td><td>A1 Evo 或 AcoustiX 曲線</td><td>儲存為曲線</td></tr><tr><td>.frd、REW .txt、Dirac .liveproject、MultEQ-X .mqx</td><td>量測資料</td><td>僅保留供檢視。請參閱<a href="/zh-hant/guide/measurements/">量測資料</a></td></tr><tr><td>.mdat</td><td>不支援</td><td>匯入時會被拒絕</td></tr></tbody></table><ul><li>每個檔案的上限為 100 MB。較大的檔案會被拒絕，並顯示說明原因的訊息。</li><li>把同一個檔案匯入兩次，NexusDeck 會告訴你它已經存在。它檢查的是檔案位元組，而非名稱。</li><li>NexusDeck 會顯示檔案由哪個工具製作：Audyssey MultEQ Editor、MultEQ-X、A1 Evo、AcoustiX、Acoustica 或 REW。</li><li>在 Android 上，你可以將 .ady、.oca、.liveproject 或 .mqx 檔案分享到此應用程式。在 Windows 上，你可以用 NexusDeck 開啟檔案，或將檔案拖放到視窗上。</li></ul><p class="lead">被拒絕的檔案會說明原因，且不會有任何內容加入你的檔案庫。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">首次執行</div>
+      <h2>範例曲線和示範接收器</h2>
+    </div>
+<p class="lead">首次執行時，檔案庫中有一條標示為<strong>範例</strong>的曲線。它是為了展示應用程式的運作方式而虛構的，並非實測結果。它無法傳送，你可以刪除它，也不計入免費版三個曲線檔案的限制。</p><p class="lead"><strong>開始使用</strong>卡片會引導你完成三個步驟：<strong>新增曲線</strong>、<strong>連接你的接收器</strong>和<strong>將它傳送到揚聲器預設組</strong>。點選<strong>知道了</strong>即可隱藏它。</p><p class="lead">手邊沒有接收器？請選擇<strong>試用示範接收器</strong>。它是存在於應用程式內的模擬 Marantz CINEMA 30。它不使用網路，不會有任何內容傳到真實的接收器，應用程式關閉時變更會被清除。它不會佔用你的免費接收器名額。請參閱<a href="/zh-hant/guide/free-and-pro/">免費版與 Pro 版</a>。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常見問題</div>
+      <h2>常見問題解答</h2>
+    </div>
+    <details open><summary>我可以匯入哪些檔案？</summary><div class="body">可匯入 .ady 和 .oca 曲線，以及僅供檢視的 .frd、REW .txt、Dirac .liveproject 和 MultEQ-X .mqx 量測資料。.mdat 檔案會被拒絕。</div></details>
+    <details><summary>NexusDeck 會製作曲線嗎？</summary><div class="body">不會。它儲存、檢視、比較和傳送由其他工具製作的檔案，例如 MultEQ Editor、A1 Evo 和 AcoustiX。</div></details>
+    <details><summary>如果我把同一個檔案匯入兩次會怎樣？</summary><div class="body">NexusDeck 會比對檔案內容，並顯示「此曲線已在你的檔案庫中。」它不會新增第二份副本。</div></details>
+    <details><summary>沒有接收器也能試用嗎？</summary><div class="body">可以。<strong>試用示範接收器</strong>會新增一台不接觸任何網路的模擬 Marantz CINEMA 30。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校正集中在同一處</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即將登陸 Android、iPhone、iPad、Mac 和 Windows。請查看各商店的進度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hant/download/#google-play" data-store="google-play"><span class="sk">即將登陸</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hant/download/#app-store" data-store="app-store"><span class="sk">即將登陸</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hant/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即將登陸</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hant/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即將登陸</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/">下載</a>
+      <a href="/zh-hant/guide/troubleshooting/">疑難排解</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支援</a>
+      <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
+      <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用條款</a>
+      <a href="/zh-hant/legal/">法律與商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立應用程式，與 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本網站提及的任何其他公司或開發者均無關聯，也未獲得其認可或贊助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集團的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者製作的工具。所有名稱僅用於說明 NexusDeck 讀取哪些檔案，以及適用於哪些接收器和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

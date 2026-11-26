@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>일괄 매핑 - NexusDeck</title>
+<meta name="description" content="NexusDeck의 일괄 매핑은 한 번의 확인으로 각 스피커 프리셋에 파일을 하나씩 기록합니다. Pro 기능입니다. 먼저 백업하고, 끝난 뒤 리시버를 원래 상태로 되돌립니다." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/guide/batch-map/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/batch-map/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/batch-map/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/batch-map/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/batch-map/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/batch-map/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/batch-map/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/batch-map/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/batch-map/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/batch-map/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/batch-map/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/batch-map/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/batch-map/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/batch-map/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/batch-map/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/batch-map/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/batch-map/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/batch-map/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/batch-map/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/batch-map/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/batch-map/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/batch-map/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/batch-map/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/batch-map/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/batch-map/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/batch-map/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/batch-map/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/batch-map/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/batch-map/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/batch-map/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="일괄 매핑 - NexusDeck" />
+<meta property="og:description" content="NexusDeck의 일괄 매핑은 한 번의 확인으로 각 스피커 프리셋에 파일을 하나씩 기록합니다. Pro 기능입니다. 먼저 백업하고, 끝난 뒤 리시버를 원래 상태로 되돌립니다." />
+<meta property="og:url" content="https://nexusdeck.app/ko/guide/batch-map/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="일괄 매핑 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck의 일괄 매핑은 한 번의 확인으로 각 스피커 프리셋에 파일을 하나씩 기록합니다. Pro 기능입니다. 먼저 백업하고, 끝난 뒤 리시버를 원래 상태로 되돌립니다." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/batch-map/#article",
+      "headline": "일괄 매핑: 프리셋마다 파일 하나, 확인은 한 번",
+      "description": "NexusDeck의 일괄 매핑은 한 번의 확인으로 각 스피커 프리셋에 파일을 하나씩 기록합니다. Pro 기능입니다. 먼저 백업하고, 끝난 뒤 리시버를 원래 상태로 되돌립니다.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/batch-map/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ko"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/batch-map/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "일괄 매핑은 무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. Pro 기능입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "먼저 프리셋을 백업하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "예. 각 프리셋 설정의 사본을 먼저 저장합니다. 아직은 앱에서 사본을 리시버에 다시 기록할 수 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "쓰기 하나가 실패하면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "일괄 작업이 중단됩니다. 아직 도달하지 않은 프리셋은 시도하지 않음으로 표시되며, 리시버가 원래 프리셋으로 돌아갔는지도 앱이 알려 줍니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "내 리시버에서 일괄 매핑이 꺼져 있는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "스피커 프리셋을 둘 이상 보고하는 페어링된 리시버가 있어야 하고, 쓰기가 켜져 있으며 라이브러리에 전송 가능한 파일이 있어야 합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "사용 설명서",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "일괄 매핑",
+      "item": "https://nexusdeck.app/guide/batch-map/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 일괄 매핑</div>
+    <div class="eyebrow">Pro</div>
+    <h1>일괄 매핑: 프리셋마다 파일 하나, <span class="g">확인은 한 번</span></h1>
+    <p>일괄 매핑은 한 번의 확인 후 각 스피커 프리셋에 파일을 하나씩 기록합니다. Pro 기능입니다.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">기능</div><h2>여러 프리셋을 한꺼번에 채우기</h2></div>
+<p class="lead">일괄 매핑은 스피커 프리셋 1부터 시작해 각 스피커 프리셋에 파일을 하나씩 기록합니다. 각 쓰기는 해당 프리셋의 보정을 덮어씁니다. 프리셋 사본은 먼저 프리셋 탭의 백업에 저장됩니다. 작업이 끝나면 리시버는 현재 사용 중인 프리셋으로 되돌아갑니다.</p><p class="lead">Pro가 없으면 시트 제목은 "일괄 매핑은 Pro 기능입니다"로 표시됩니다.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">사용 방법</div><h2>파일을 고르고 기록하기</h2></div>
+<ol><li>라이브러리에서 일괄 매핑을 엽니다.</li><li>각 프리셋마다 <b>이 프리셋은 그대로 두기</b>를 선택하거나 곡선을 고릅니다. 리시버가 가진 프리셋 수까지 선택할 수 있습니다.</li><li>빠른 배치에는 <b>프리셋 순서대로 채우기</b> 또는 <b>프리셋 간 파일 교체</b>를 사용하세요. <b>프로그래밍된 프리셋 확인</b>에서 현재 들어 있는 내용을 볼 수 있습니다.</li><li>실행 버튼 <b>스피커 프리셋 {preset} 기록</b> 또는 <b>스피커 프리셋 {first}과(와) {last} 기록</b>을 누릅니다.</li><li>확인 내용을 읽고 수락하세요. 작업이 끝날 때까지 앱을 열어 두세요.</li></ol><p class="lead">하나 이상의 프리셋에 파일을 지정해야 하며, 그렇지 않으면 아무것도 실행되지 않습니다. 읽을 수 없는 파일은 기록할 수 없습니다.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">확인 창</div><h2>수락하기 전에 읽어 보세요</h2></div>
+<p class="lead">확인 창의 제목은 "스피커 프리셋 {preset}에 기록하시겠습니까?"이며 리시버 이름이 표시됩니다. 각 프리셋의 보정이 교체되고 각각의 사본이 먼저 저장된다는 내용이 나옵니다. 또한 이 앱이 아직 사본을 리시버에 다시 기록할 수 없다는 점도 안내합니다. <a href="/ko/guide/presets-and-backups/">프리셋과 백업</a>을 참고하세요.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">결과와 제한 사항</div><h2>작업 후 표시되는 내용</h2></div>
+<p class="lead">각 프리셋은 기록됨, 일부 기록됨, 기록되지 않음, 시도하지 않음 중 하나로 보고됩니다. 쓰기 하나가 실패하면 일괄 작업이 중단되므로 이후 프리셋은 시도되지 않습니다. 이 경우 일부 프리셋은 이미 기록되었을 수 있으며, 리시버가 처음 사용하던 프리셋으로 돌아가지 않았을 수 있다고 앱이 알려 줍니다. 한 줄로 리시버가 원래대로 복구되었는지 표시됩니다.</p><p class="lead">사용 중인 리시버가 없을 때, 리시버가 프리셋 하나만 보고하거나 몇 개인지 보고하지 않았을 때, 이 기기에서 쓰기가 꺼져 있을 때, 라이브러리에 전송 가능한 .ady 또는 .oca 파일이 없을 때 일괄 매핑은 꺼집니다. 샘플은 전송할 수 없습니다. 단일 쓰기에는 <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>을 사용하세요.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>궁금한 점과 답변</h2>
+    </div>
+    <details open><summary>일괄 매핑은 무료인가요?</summary><div class="body">아니요. Pro 기능입니다.</div></details>
+    <details><summary>먼저 프리셋을 백업하나요?</summary><div class="body">예. 각 프리셋 설정의 사본을 먼저 저장합니다. 아직은 앱에서 사본을 리시버에 다시 기록할 수 없습니다.</div></details>
+    <details><summary>쓰기 하나가 실패하면 어떻게 되나요?</summary><div class="body">일괄 작업이 중단됩니다. 아직 도달하지 않은 프리셋은 시도하지 않음으로 표시되며, 리시버가 원래 프리셋으로 돌아갔는지도 앱이 알려 줍니다.</div></details>
+    <details><summary>내 리시버에서 일괄 매핑이 꺼져 있는 이유는 무엇인가요?</summary><div class="body">스피커 프리셋을 둘 이상 보고하는 페어링된 리시버가 있어야 하고, 쓰기가 켜져 있으며 라이브러리에 전송 가능한 파일이 있어야 합니다.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

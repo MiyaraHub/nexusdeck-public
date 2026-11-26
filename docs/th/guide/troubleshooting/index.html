@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>การแก้ปัญหา - NexusDeck</title>
+<meta name="description" content="แก้ปัญหาที่พบบ่อยของ NexusDeck: ไม่พบเครื่องรับ การส่งถูกบล็อก เครื่องรับอยู่ในสแตนด์บาย การส่งฟรีหมด และอ่านรายละเอียดเครื่องรับไม่ได้" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/th/guide/troubleshooting/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/troubleshooting/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/troubleshooting/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/troubleshooting/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/troubleshooting/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/troubleshooting/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/troubleshooting/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/troubleshooting/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/troubleshooting/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/troubleshooting/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/troubleshooting/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/troubleshooting/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/troubleshooting/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/troubleshooting/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="th_TH" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="การแก้ปัญหา - NexusDeck" />
+<meta property="og:description" content="แก้ปัญหาที่พบบ่อยของ NexusDeck: ไม่พบเครื่องรับ การส่งถูกบล็อก เครื่องรับอยู่ในสแตนด์บาย การส่งฟรีหมด และอ่านรายละเอียดเครื่องรับไม่ได้" />
+<meta property="og:url" content="https://nexusdeck.app/th/guide/troubleshooting/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="การแก้ปัญหา - NexusDeck" />
+<meta name="twitter:description" content="แก้ปัญหาที่พบบ่อยของ NexusDeck: ไม่พบเครื่องรับ การส่งถูกบล็อก เครื่องรับอยู่ในสแตนด์บาย การส่งฟรีหมด และอ่านรายละเอียดเครื่องรับไม่ได้" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "คลังไฟล์การปรับเทียบสำหรับเครื่องรับ AV ของ Denon และ Marantz",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "th"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
+      "headline": "การแก้ไขปัญหา",
+      "description": "แก้ปัญหาที่พบบ่อยของ NexusDeck: ไม่พบเครื่องรับ การส่งถูกบล็อก เครื่องรับอยู่ในสแตนด์บาย การส่งฟรีหมด และอ่านรายละเอียดเครื่องรับไม่ได้",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/troubleshooting/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "th"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ทำไมการส่งจึงบอกว่าไม่ได้ส่งอะไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "แอปปฏิเสธการส่งเมื่อไม่แน่ใจว่าปลอดภัย เช่น เมื่อเครื่องรับอยู่ในสแตนด์บายหรือยังไม่รายงานรุ่น อ่านข้อความ แก้สาเหตุ แล้วลองอีกครั้ง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ทำไมพรีเซ็ตลำโพง 2 ถูกล็อก",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "บน Free การส่งไปยังพรีเซ็ตลำโพง 1 เท่านั้น และเส้นโค้งที่แก้ไขไปยังพรีเซ็ต 1 เท่านั้น Pro ปลดล็อกพรีเซ็ตลำโพงใดก็ได้สำหรับการส่งไฟล์"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ฉันใช้การส่งฟรีครบ 15 ครั้งแล้ว ขอเพิ่มได้หรือไม่",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "จำนวนนี้เป็นยอดรวมตลอดชีพและคงอยู่หลังการติดตั้งใหม่ Pro ยกเลิกขีดจำกัด ดู Free และ Pro"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ขอความช่วยเหลือได้ที่ไหน",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Settings > About > Support and Community มี Discord Community และ zip บันทึกที่คุณแชร์ได้"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "หน้าแรก",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "คู่มือผู้ใช้",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "การแก้ไขปัญหา",
+      "item": "https://nexusdeck.app/guide/troubleshooting/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/th/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="เมนู" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ค้นหาในคู่มือ..." data-i18n-empty="ไม่พบผลลัพธ์สำหรับ" data-i18n-language="ภาษา">
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/guide/free-and-pro/">ฟรีและ Pro</a>
+      <a href="/th/guide/supported-receivers/">เครื่องรับ</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/" class="cta">ดาวน์โหลด</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/th/">หน้าแรก</a> &rsaquo; <a href="/th/guide/">คู่มือผู้ใช้</a> &rsaquo; การแก้ปัญหา</div>
+    <div class="eyebrow">การตั้งค่าและความช่วยเหลือ</div>
+    <h1>การ<span class="g">แก้ปัญหา</span></h1>
+    <p>ค้นหาข้อความที่คุณเห็น แล้วอ่านว่าหมายความว่าอะไรและต้องทำอย่างไร ทุกบรรทัดที่นี่มาจากถ้อยคำของแอปเอง</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">การหาเครื่องรับ</div><h2>ปัญหาการสแกนและการจับคู่</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>สิ่งที่คุณเห็น</th><th>ควรทำอะไร</th></tr></thead>
+      <tbody>
+        <tr><td>ไม่มีเครื่องรับตอบสนองต่อการสแกน</td><td>เพิ่มด้วยที่อยู่ IP อาจอยู่ในเครือข่ายอื่นหรือไม่ประกาศตัวเอง</td></tr>
+        <tr><td>ไม่มีอะไรที่ที่อยู่นั้นตอบกลับว่าเป็นเครื่องรับ Denon หรือ Marantz</td><td>ตรวจสอบที่อยู่และว่าอุปกรณ์นี้อยู่ในเครือข่ายเดียวกัน</td></tr>
+        <tr><td>ทั้งการสแกนและการใส่ IP ล้มเหลวบน iOS</td><td>อนุญาต Local Network ใน iOS Settings > Privacy & Security > Local Network</td></tr>
+        <tr><td>การค้นหาทำงานได้เพียงหนึ่งในสอง</td><td>Android อาจบล็อกการตอบกลับแบบมัลติคาสต์ เพิ่มเครื่องรับด้วยที่อยู่ IP</td></tr>
+        <tr><td>NexusDeck Free จับคู่เครื่องรับได้หนึ่งเครื่อง บวกเครื่องสาธิต</td><td>ปลดล็อก Pro เพื่อจับคู่เพิ่ม</td></tr>
+        <tr><td>เครื่องรับหยุดตอบสนอง</td><td>ใช้รีเฟรชรายละเอียดเครื่องรับ หรือค้นหาเครื่องรับนี้ในเมนูเครื่องรับ ตรวจสอบว่าเปิดสแตนด์บายเครือข่ายอยู่</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">การส่ง</div><h2>ทำไมจึงไม่ได้ส่งอะไร</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>สิ่งที่คุณเห็น</th><th>ควรทำอะไร</th></tr></thead>
+      <tbody>
+        <tr><td>เครื่องรับอยู่ในสแตนด์บาย ไม่ได้ส่งอะไร</td><td>เปิดเครื่องแล้วลองอีกครั้ง NexusDeck ไม่ปลุกเครื่องรับ</td></tr>
+        <tr><td>การเขียนลงเครื่องรับถูกปิดในการตั้งค่า จึงไม่ได้ส่งอะไร</td><td>การเขียนเปิดเป็นค่าเริ่มต้น สวิตช์อยู่ในเมนูดีบักของเกี่ยวกับ</td></tr>
+        <tr><td>เครื่องรับไม่รายงานเวอร์ชัน MultEQ</td><td>รีเฟรชเครื่องรับในแท็บเชื่อมต่อ แล้วลองอีกครั้ง</td></tr>
+        <tr><td>ไม่ได้อ่านรุ่น จึงไม่ทราบว่าตรงกันหรือไม่</td><td>รีเฟรชเครื่องรับ แล้วลองอีกครั้ง</td></tr>
+        <tr><td>ไฟล์ .oca ถูกบล็อก</td><td>เครื่องรับไม่มีเลย์เอาต์ฟิลเตอร์ที่ทราบ ให้ส่งไฟล์ .ady แทน</td></tr>
+        <tr><td>การส่งไปยังพรีเซ็ตลำโพง 2 เป็นฟีเจอร์ Pro</td><td>ส่งไปยังพรีเซ็ตลำโพง 1 หรือปลดล็อก Pro</td></tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:18px">ดู<a href="/th/guide/send-to-receiver/">ส่งไปยังเครื่องรับของคุณ</a>สำหรับขั้นตอนทั้งหมด</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">ข้อจำกัด</div><h2>การส่งฟรีและจำนวน</h2></div>
+    <p class="lead">Free อนุญาตให้ส่ง 15 ครั้งตลอดอายุการใช้งานของแอป ไปยังพรีเซ็ตลำโพง 1 เท่านั้น การส่ง Dirac Live นับด้วย เครื่องรับสาธิตไม่เคยใช้โควตา หากอ่านจำนวนไม่ได้ การส่งจะหยุดและไม่เคยสมมุติเป็นศูนย์ แตะตรวจสอบอีกครั้งหรือกู้คืนการซื้อในการตั้งค่าหากสถานะ Pro ของคุณดูไม่ถูกต้อง</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">ยังแก้ไม่ได้</div><h2>ขอการสนับสนุน</h2></div>
+    <p class="lead">เปิด Settings > About > Support and Community แล้วส่งออก<b>All Relevant Logs</b> ที่อยู่เครือข่าย ที่อยู่ MAC หมายเลขซีเรียล และชื่อเครือข่ายจะถูกซ่อนเสมอใน zip เมนูเครื่องรับยังมี<b>โพรบวินิจฉัย</b> ซึ่งรันการตรวจสอบเรื่องไฟและการเข้าถึงได้ และคุณเลือกว่าจะส่งรายงานไปที่ใด</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">คำถามที่พบบ่อย</div>
+      <h2>คำถามพร้อมคำตอบ</h2>
+    </div>
+    <details open><summary>ทำไมการส่งจึงบอกว่าไม่ได้ส่งอะไร</summary><div class="body">แอปปฏิเสธการส่งเมื่อไม่แน่ใจว่าปลอดภัย เช่น เมื่อเครื่องรับอยู่ในสแตนด์บายหรือยังไม่รายงานรุ่น อ่านข้อความ แก้สาเหตุ แล้วลองอีกครั้ง</div></details>
+    <details><summary>ทำไมพรีเซ็ตลำโพง 2 ถูกล็อก</summary><div class="body">บน Free การส่งไปยังพรีเซ็ตลำโพง 1 เท่านั้น และเส้นโค้งที่แก้ไขไปยังพรีเซ็ต 1 เท่านั้น Pro ปลดล็อกพรีเซ็ตลำโพงใดก็ได้สำหรับการส่งไฟล์</div></details>
+    <details><summary>ฉันใช้การส่งฟรีครบ 15 ครั้งแล้ว ขอเพิ่มได้หรือไม่</summary><div class="body">จำนวนนี้เป็นยอดรวมตลอดชีพและคงอยู่หลังการติดตั้งใหม่ Pro ยกเลิกขีดจำกัด ดู<a href="/th/guide/free-and-pro/">Free และ Pro</a></div></details>
+    <details><summary>ขอความช่วยเหลือได้ที่ไหน</summary><div class="body">Settings > About > Support and Community มี Discord Community และ zip บันทึกที่คุณแชร์ได้</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>เก็บการปรับเทียบทั้งหมดไว้ในที่เดียว</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck กำลังจะมาบน Android, iPhone, iPad, Mac และ Windows ดูว่าแต่ละสโตร์อยู่ที่ขั้นไหน</p>
+    <div class="badges">
+      <a class="store" href="/th/download/#google-play" data-store="google-play"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/th/download/#app-store" data-store="app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">App Store</span></a>
+      <a class="store" href="/th/download/#mac-app-store" data-store="mac-app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/th/download/#microsoft-store" data-store="microsoft-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/">ดาวน์โหลด</a>
+      <a href="/th/guide/troubleshooting/">การแก้ไขปัญหา</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">ฝ่ายสนับสนุน</a>
+      <a href="/th/guide/privacy-and-data/">ความเป็นส่วนตัวและข้อมูล</a>
+      <a href="https://www.miyarahub.com/privacy.html">นโยบายความเป็นส่วนตัว</a>
+      <a href="https://www.miyarahub.com/terms.html">ข้อกำหนดการใช้งาน</a>
+      <a href="/th/legal/">ข้อมูลทางกฎหมายและเครื่องหมายการค้า</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC NexusDeck เป็นแอปอิสระและไม่มีความเกี่ยวข้อง การรับรอง หรือการสนับสนุนจาก Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft หรือบริษัทหรือนักพัฒนาอื่นใดที่ระบุไว้ในเว็บไซต์นี้ Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon และ Marantz เป็นเครื่องหมายการค้าจดทะเบียนของ Sound United LLC Dirac และ Dirac Live เป็นเครื่องหมายการค้าจดทะเบียนของ Dirac Research AB Apple, iPhone, iPad, Mac, macOS และ App Store เป็นเครื่องหมายการค้าของ Apple Inc. Google Play, Android และ Firebase เป็นเครื่องหมายการค้าของ Google LLC Microsoft, Windows และ Microsoft Store เป็นเครื่องหมายการค้าของกลุ่มบริษัท Microsoft A1 Evo, AcoustiX และ REW เป็นเครื่องมือของนักพัฒนาอิสระ ชื่อทั้งหมดใช้เพื่อระบุไฟล์ที่ NexusDeck อ่าน รวมถึงเครื่องรับสัญญาณ AV และแพลตฟอร์มที่ทำงานร่วมกันเท่านั้น</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

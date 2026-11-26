@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Görbe küldése vevőre - NexusDeck</title>
+<meta name="description" content="Hogyan működik a küldés a NexusDeckben: a Send to Preset lap, kompatibilitási ellenőrzések, a Replace megerősítés, folyamat, hibák és a 15 Free küldés." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/hu/guide/send-to-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/send-to-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/send-to-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="hu_HU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Görbe küldése vevőre - NexusDeck" />
+<meta property="og:description" content="Hogyan működik a küldés a NexusDeckben: a Send to Preset lap, kompatibilitási ellenőrzések, a Replace megerősítés, folyamat, hibák és a 15 Free küldés." />
+<meta property="og:url" content="https://nexusdeck.app/hu/guide/send-to-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Görbe küldése vevőre - NexusDeck" />
+<meta name="twitter:description" content="Hogyan működik a küldés a NexusDeckben: a Send to Preset lap, kompatibilitási ellenőrzések, a Replace megerősítés, folyamat, hibák és a 15 Free küldés." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "hu"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/send-to-receiver/#article",
+      "headline": "Küldjön görbét a vevőjére, előbb ellenőrizve",
+      "description": "Hogyan működik a küldés a NexusDeckben: a Send to Preset lap, kompatibilitási ellenőrzések, a Replace megerősítés, folyamat, hibák és a 15 Free küldés.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/send-to-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "hu",
+      "image": "https://nexusdeck.app/screenshots/desktop-send.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/send-to-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hány küldést ad a Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Összesen tizenötöt, csak az 1. hangszóró-előbeállításra. A Dirac küldések beleszámítanak, a demó vevő nem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miért van blokkolva a fájlom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fájl szintje vagy típusa nem egyezik a vevőével, vagy olyan .oca fájl, amely nem MultEQ XT32 vevőhöz való. Készítsen új kalibrációt ahhoz a vevőhöz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Megerősíti az alkalmazás, hogy a szűrők megérkeztek?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Csak az aktív előbeállítást olvassa újra. A vevő nem tudja visszajelenteni a szűrőit, így az ellenőrzés soha nem bizonyítja őket."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mennyi ideig tart egy küldés?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Több percig is eltarthat. Tartsa nyitva a folyamat képernyőjét, amíg befejeződik."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Felhasználói útmutató",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Küldés vevőre",
+      "item": "https://nexusdeck.app/guide/send-to-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomhoz</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
+      <a href="/hu/guide/supported-receivers/">Készülékek</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/" class="cta">Letöltés</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/hu/">Főoldal</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; Küldés vevőre</div>
+    <div class="eyebrow">Küldés</div>
+    <h1>Küldjön görbét a vevőjére, <span class="g">előbb ellenőrizve</span></h1>
+    <p>A küldőlap kiválasztja a vevőt és a hangszóró-előbeállítást, ellenőrzi, hogy a fájl illeszkedik-e, és rákérdez, mielőtt bármit felülírna. Egy küldés több percig is tarthat.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A lap megnyitása</div><h2>Válasszon vevőt és előbeállítást</h2></div>
+<p class="lead">Egy görbén keresse meg a <b>Send to receiver</b> kártyát, és nyomja meg a <b>Send to Preset</b> gombot a kívánt számmal. Ha nincs vevő párosítva, a kártya azt kéri, hogy előbb párosítson egyet a Connect fülön. A lap címe "Send to Preset {n}".</p><table class="t"><thead><tr><th>Mező</th><th>Mit csinál</th></tr></thead><tbody><tr><td>Vevőkészülék</td><td>Rádiócsempék, mindegyik DEMO vagy LIVE jelöléssel. A demó van elöl</td></tr><tr><td>Hangszóró-előbeállítás</td><td>Válassza az 1. vagy a 2. előbeállítást. Az aktív előbeállítás meg van jelölve. A 2. előbeállításon zár látszik a Free felhasználóknak</td></tr><tr><td>Célgörbe</td><td>.ady fájloknál: Flat, Reference vagy Off (bypass). Az .oca fájl ezt mutatja: "Not stored in this file"</td></tr></tbody></table><p class="lead">A lap azt az előbeállítást célozza, amelyik nem aktív, hacsak nem módosítja. Az a vevő, amely nem jelentette, hány előbeállítása van, csak az 1. előbeállítást kapja. Frissítse a Connect fülön, hogy ezt újra beolvassa.</p><div class="gallery"><figure><img alt="A küldőlap asztali ablakban, a demó vevővel és egy hangszóró-előbeállítás választással" srcset="/screenshots/desktop-send-800.webp 800w, /screenshots/desktop-send.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-send.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>A küldőlap a demó vevővel.</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kompatibilitás</div><h2>Az alkalmazás blokkolja a nem illeszkedő fájlokat</h2></div>
+<p class="lead">Mielőtt bármi íródna, a fájlt a vevőhöz képest ellenőrzi. Az első talált probléma blokkolja a küldést.</p><table class="t"><thead><tr><th>Eredmény</th><th>Jelentés</th></tr></thead><tbody><tr><td>Kompatibilis</td><td>"Compatible with {receiver}". A szint és a típus egyezik</td></tr><tr><td>Blokkolva, szint</td><td>A fájl egy szintet céloz, a vevő másikat jelent</td></tr><tr><td>Blokkolva, típus</td><td>A fájl másik típushoz készült. Futtassa a kalibrációs eszközt erre a vevőre, és exportáljon újat</td></tr><tr><td>Blokkolva, .oca</td><td>Az .oca fájl csak MultEQ XT32 vevőre küldhető</td></tr><tr><td>Blokkolva, egyéb</td><td>Minta fájl, vagy olyan szint vagy típus, amelyet az alkalmazás nem tudott beolvasni</td></tr><tr><td>Figyelmeztetés</td><td>Interfészverzió-eltérés. Megnyílik egy "Send anyway?" párbeszédablak</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Megerősítés és folyamat</div><h2>Rákérdez, majd tájékoztatja</h2></div>
+<p class="lead">A megerősítő párbeszédablak címe "Replace {preset}?". Ha a vevő készenlétben van, az alkalmazás felajánlja a bekapcsolását. Az írás előtt az alkalmazás elmenti az adott előbeállítás beállításait. Lásd: <a href="/hu/guide/presets-and-backups/">Előbeállítások és mentések</a>.</p><p class="lead">A folyamat ezt mutatja: "Step {step} of {total}", a fázissal, az elküldött szűrők számával és az eltelt idővel. Tartsa nyitva a képernyőt, amíg befejeződik. Amikor véget ér, "Send complete" vagy "Send failed" jelenik meg, és a vevő visszaáll arra az előbeállításra, amelyen volt.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ellenőrzés és hibák</div><h2>Mit tud és mit nem tud bizonyítani az ellenőrzés</h2></div>
+<p class="lead">A küldés után az alkalmazás újra beolvassa, melyik előbeállítás aktív. A szűrőket nem tudja visszaolvasni, így az ellenőrzött eredmény soha nem bizonyítja az együtthatókat. Ha az ellenőrzés problémát jelez, az üzenet megmondja az okot.</p><p class="lead">A hiba megmondja, hogy az előbeállítás megváltozhatott-e. Ha az előbeállítás Dirac Live szűrőket tartalmaz, az alkalmazás rákérdez, mielőtt törölné őket. Lásd: <a href="/hu/guide/dirac-live/">Dirac Live</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ingyenes küldések</div><h2>15 egy életre, 1. előbeállítás</h2></div>
+<p class="lead">Az ingyenes küldések csak az 1. hangszóró-előbeállításra mennek, összesen 15 alkalommal, és a Dirac küldések is számítanak. A demó vevő mentesül. A lap ezt mutatja: "Free: x of 15 sends used". Ha a számláló nem olvasható, a küldés szünetel ahelyett, hogy nullát feltételezne. A Pro feloldja a korlátot, és megnyitja a 2. előbeállítást.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Gyakori kérdések</div>
+      <h2>Kérdések és válaszok</h2>
+    </div>
+    <details open><summary>Hány küldést ad a Free?</summary><div class="body">Összesen tizenötöt, csak az 1. hangszóró-előbeállításra. A Dirac küldések beleszámítanak, a demó vevő nem.</div></details>
+    <details><summary>Miért van blokkolva a fájlom?</summary><div class="body">A fájl szintje vagy típusa nem egyezik a vevőével, vagy olyan .oca fájl, amely nem MultEQ XT32 vevőhöz való. Készítsen új kalibrációt ahhoz a vevőhöz.</div></details>
+    <details><summary>Megerősíti az alkalmazás, hogy a szűrők megérkeztek?</summary><div class="body">Csak az aktív előbeállítást olvassa újra. A vevő nem tudja visszajelenteni a szűrőit, így az ellenőrzés soha nem bizonyítja őket.</div></details>
+    <details><summary>Mennyi ideig tart egy küldés?</summary><div class="body">Több percig is eltarthat. Tartsa nyitva a folyamat képernyőjét, amíg befejeződik.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Minden kalibráció egy helyen</h2>
+    <p class="lead" style="margin:0 auto 26px">A NexusDeck Androidra, iPhone-ra, iPadre, Macre és Windowsra érkezik. Nézze meg, hol tart az egyes áruház.</p>
+    <div class="badges">
+      <a class="store" href="/hu/download/#google-play" data-store="google-play"><span class="sk">Hamarosan itt:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hu/download/#app-store" data-store="app-store"><span class="sk">Hamarosan itt:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hu/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Hamarosan itt:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hu/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Hamarosan itt:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/">Letöltés</a>
+      <a href="/hu/guide/troubleshooting/">Hibaelhárítás</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Támogatás</a>
+      <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
+      <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
+      <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
+      <a href="/hu/legal/">Jogi nyilatkozat és védjegyek</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy bármely más, ezen az oldalon megnevezett céggel vagy fejlesztővel, azok nem támogatják, nem hagyták jóvá és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag annak azonosítására szolgál, hogy a NexusDeck mely fájlokat olvassa, és mely vevőkészülékekkel és platformokkal működik.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

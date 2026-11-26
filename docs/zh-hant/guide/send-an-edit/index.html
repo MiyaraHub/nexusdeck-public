@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>傳送編輯後的曲線 - NexusDeck</title>
+<meta name="description" content="從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hant/guide/send-an-edit/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/send-an-edit/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/send-an-edit/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/send-an-edit/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/send-an-edit/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/send-an-edit/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/send-an-edit/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/send-an-edit/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/send-an-edit/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/send-an-edit/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/send-an-edit/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/send-an-edit/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/send-an-edit/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/send-an-edit/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/send-an-edit/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/send-an-edit/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/send-an-edit/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/send-an-edit/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/send-an-edit/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/send-an-edit/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/send-an-edit/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/send-an-edit/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/send-an-edit/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/send-an-edit/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/send-an-edit/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/send-an-edit/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/send-an-edit/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/send-an-edit/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/send-an-edit/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/send-an-edit/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/send-an-edit/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/send-an-edit/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:title" content="傳送編輯後的曲線 - NexusDeck" />
+<meta property="og:description" content="從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/send-an-edit/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="傳送編輯後的曲線 - NexusDeck" />
+<meta name="twitter:description" content="從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "專為 Denon 和 Marantz AV 接收器打造的校正檔案庫。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
+      "headline": "將編輯傳送到揚聲器預設組 1",
+      "description": "從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/send-an-edit/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hant",
+      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "為什麼我只能將編輯傳送到預設組 1？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "預設組 2 的內容是運算得出的濾波器，而非實測的。應用程式會在接觸接收器之前就拒絕將編輯傳送到預設組 2。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何復原編輯的傳送？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使用復原按鈕將儲存的檔案再次傳送到預設組 1。這會算作一次傳送，且因為無法讀回濾波器，所以無法驗證。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以傳送編輯後的 .oca 檔案嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，傳送到 MultEQ XT32 接收器的預設組 1。含有聲道代碼 3 或 15 的檔案會被拒絕。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "傳送編輯會用掉一次免費傳送嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "會。它算作 15 次免費傳送中的一次。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "傳送編輯",
+      "item": "https://nexusdeck.app/guide/send-an-edit/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
+      <a href="/zh-hant/guide/supported-receivers/">接收器</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/" class="cta">下載</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 傳送編輯</div>
+    <div class="eyebrow">傳送編輯</div>
+    <h1>將編輯傳送到<span class="g">揚聲器預設組 1</span></h1>
+    <p>編輯後的 .ady 或 .oca 曲線只能傳送到揚聲器預設組 1，不能傳到其他地方。若要還原，請再次傳送儲存的檔案。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">規則</div><h2>僅限預設組 1</h2></div>
+<p class="lead">在編輯器中，<b>將此編輯傳送到預設組 1</b>會傳送你編輯後的濾波器。應用程式會顯示「編輯後的曲線僅傳送到揚聲器預設組 1。預設組 2 不會變更。」</p><p class="lead">要求傳送到預設組 2 時，會在傳送閘門之前、在任何指令送到接收器之前就被明確拒絕。原因是預設組 2 的內容是運算得出的濾波器，而非實測的，應用程式將它標示為「編輯是從運算得出的濾波器套用，非實測。」</p><p class="lead">傳送編輯算作一次傳送。在免費版中，它會用掉你 15 次中的一次。免費版和 Pro 版都可以傳送編輯。</p><div class="gallery"><figure><img alt="手機上的傳送面板，顯示示範接收器和揚聲器預設組選項" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>手機上的傳送面板。</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">兩個按鈕</div><h2>儲存的檔案或你的編輯</h2></div>
+<table class="t"><thead><tr><th>按鈕</th><th>傳送的內容</th></tr></thead><tbody><tr><td>將儲存的檔案傳送到預設組 {preset}</td><td>儲存時的檔案，不含你的編輯</td></tr><tr><td>傳送儲存的檔案，不含你的編輯</td><td>相同，從編輯器操作</td></tr><tr><td>將此編輯傳送到預設組 1</td><td>你編輯後的濾波器，僅限預設組 1</td></tr></tbody></table>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">復原</div><h2>再次傳送儲存的檔案</h2></div>
+<p class="lead">編輯傳送之後，面板會提供「復原：將儲存的檔案傳送到預設組 1」。它會再次傳送原始檔案，並算作一次傳送。</p><p class="lead">接收器無法讀回它的濾波器，因此應用程式絕不會稱復原為已驗證。應用程式也會在每次傳送前儲存預設組設定的備份，但該備份不包含校正濾波器。請參閱<a href="/zh-hant/guide/presets-and-backups/">預設組與備份</a>。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 檔案</div><h2>額外檢查</h2></div>
+<p class="lead">只有 MultEQ XT32 接收器具有應用程式認得的 .oca 濾波器配置。在任何其他接收器上，.oca 編輯會在建立任何內容之前就被拒絕。揚聲器聲道也會被檢查。</p><ul><li>含有聲道代碼 3 或 15 的檔案會被整個拒絕，無論你編輯的是哪個揚聲器。</li><li>重低音聲道無法傳送。</li><li>檔案必須為編輯涵蓋的每個取樣率提供一個濾波器。</li><li>檔案中出現兩次的同名揚聲器會被拒絕。</li></ul><p class="lead">你在<a href="/zh-hant/guide/edit-gains/">曲線編輯器</a>中進行編輯，一般的傳送步驟則在<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>中說明。</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常見問題</div>
+      <h2>常見問題解答</h2>
+    </div>
+    <details open><summary>為什麼我只能將編輯傳送到預設組 1？</summary><div class="body">預設組 2 的內容是運算得出的濾波器，而非實測的。應用程式會在接觸接收器之前就拒絕將編輯傳送到預設組 2。</div></details>
+    <details><summary>如何復原編輯的傳送？</summary><div class="body">使用復原按鈕將儲存的檔案再次傳送到預設組 1。這會算作一次傳送，且因為無法讀回濾波器，所以無法驗證。</div></details>
+    <details><summary>我可以傳送編輯後的 .oca 檔案嗎？</summary><div class="body">可以，傳送到 MultEQ XT32 接收器的預設組 1。含有聲道代碼 3 或 15 的檔案會被拒絕。</div></details>
+    <details><summary>傳送編輯會用掉一次免費傳送嗎？</summary><div class="body">會。它算作 15 次免費傳送中的一次。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校正集中在同一處</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即將登陸 Android、iPhone、iPad、Mac 和 Windows。請查看各商店的進度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hant/download/#google-play" data-store="google-play"><span class="sk">即將登陸</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hant/download/#app-store" data-store="app-store"><span class="sk">即將登陸</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hant/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即將登陸</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hant/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即將登陸</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/">下載</a>
+      <a href="/zh-hant/guide/troubleshooting/">疑難排解</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支援</a>
+      <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
+      <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用條款</a>
+      <a href="/zh-hant/legal/">法律與商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立應用程式，與 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本網站提及的任何其他公司或開發者均無關聯，也未獲得其認可或贊助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集團的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者製作的工具。所有名稱僅用於說明 NexusDeck 讀取哪些檔案，以及適用於哪些接收器和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

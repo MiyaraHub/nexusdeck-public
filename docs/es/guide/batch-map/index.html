@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mapa por lotes - NexusDeck</title>
+<meta name="description" content="El Mapa por lotes de NexusDeck escribe un archivo en cada preajuste de altavoces con una sola confirmación. Es una función Pro. Primero se hacen copias de seguridad y después se restaura el receptor." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/es/guide/batch-map/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/batch-map/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/batch-map/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/batch-map/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/batch-map/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/batch-map/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/batch-map/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/batch-map/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/batch-map/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/batch-map/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/batch-map/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/batch-map/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/batch-map/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/batch-map/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/batch-map/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/batch-map/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/batch-map/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/batch-map/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/batch-map/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/batch-map/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/batch-map/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/batch-map/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/batch-map/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/batch-map/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/batch-map/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/batch-map/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/batch-map/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/batch-map/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/batch-map/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/batch-map/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/batch-map/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Mapa por lotes - NexusDeck" />
+<meta property="og:description" content="El Mapa por lotes de NexusDeck escribe un archivo en cada preajuste de altavoces con una sola confirmación. Es una función Pro. Primero se hacen copias de seguridad y después se restaura el receptor." />
+<meta property="og:url" content="https://nexusdeck.app/es/guide/batch-map/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mapa por lotes - NexusDeck" />
+<meta name="twitter:description" content="El Mapa por lotes de NexusDeck escribe un archivo en cada preajuste de altavoces con una sola confirmación. Es una función Pro. Primero se hacen copias de seguridad y después se restaura el receptor." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "es"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/batch-map/#article",
+      "headline": "Mapa por lotes: un archivo por preajuste, una confirmación",
+      "description": "El Mapa por lotes de NexusDeck escribe un archivo en cada preajuste de altavoces con una sola confirmación. Es una función Pro. Primero se hacen copias de seguridad y después se restaura el receptor.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/batch-map/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "es"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/batch-map/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿El Mapa por lotes es gratis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Es una función Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hace antes una copia de seguridad de mis preajustes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Primero se guarda una copia de los ajustes de cada preajuste. La app todavía no puede volver a escribir una copia en un receptor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si falla una escritura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El lote se detiene. Los preajustes a los que aún no se llegó se informan como no intentados, y la app indica si el receptor volvió a su preajuste original."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué está desactivado el Mapa por lotes para mi receptor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Necesita un receptor vinculado que informe de más de un preajuste de altavoces, con las escrituras activadas y un archivo enviable en la biblioteca."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guía de usuario",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mapa por lotes",
+      "item": "https://nexusdeck.app/guide/batch-map/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
+      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
+      <a href="/es/guide/supported-receivers/">Receptores</a>
+      <a href="/es/faq/">Preguntas frecuentes</a>
+      <a href="/es/download/" class="cta">Descargar</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Mapa por lotes</div>
+    <div class="eyebrow">Pro</div>
+    <h1>Mapa por lotes: un archivo por preajuste, <span class="g">una confirmación</span></h1>
+    <p>El Mapa por lotes escribe un archivo en cada preajuste de altavoces tras una sola confirmación. Es una función Pro.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Qué hace</div><h2>Rellena varios preajustes a la vez</h2></div>
+<p class="lead">El Mapa por lotes escribe un archivo en cada preajuste de altavoces, empezando por el preajuste de altavoces 1. Cada escritura sustituye la calibración de ese preajuste. Antes se guarda una copia del preajuste en Copias de seguridad, en la pestaña Preajustes. Al terminar, el receptor vuelve al preajuste en el que está ahora.</p><p class="lead">Sin Pro, la hoja se titula "El Mapa por lotes es Pro".</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Cómo usarlo</div><h2>Elige archivos y luego escribe</h2></div>
+<ol><li>Abre el Mapa por lotes desde tu biblioteca.</li><li>Para cada preajuste, elige <b>Dejar este preajuste como está</b> o escoge una curva. Puedes elegir hasta el número de preajustes que tiene el receptor.</li><li>Usa <b>Rellenar los preajustes en orden</b> o <b>Intercambiar los archivos entre preajustes</b> para diseños rápidos. <b>Inspeccionar los preajustes programados</b> muestra lo que hay.</li><li>Pulsa el botón de ejecución, <b>Escribir preajuste de altavoces {preset}</b> o <b>Escribir preajustes de altavoces {first} y {last}</b>.</li><li>Lee la confirmación y acepta. Mantén la app abierta hasta que termine.</li></ol><p class="lead">Elige un archivo para al menos un preajuste, o no se ejecuta nada. Un archivo que no se puede leer no se puede escribir.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">La confirmación</div><h2>Léela antes de aceptar</h2></div>
+<p class="lead">La confirmación se titula "¿Escribir preajuste de altavoces {preset}?" y nombra el receptor. Indica que la calibración de cada preajuste se sustituye y que antes se guarda una copia de cada uno. También dice que esta app todavía no puede volver a escribir una copia en un receptor. Consulta <a href="/es/guide/presets-and-backups/">Preajustes y copias de seguridad</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultados y límites</div><h2>Lo que ves después</h2></div>
+<p class="lead">Cada preajuste se informa como escrito, escrito en parte, no escrito o no intentado. Una escritura fallida detiene el lote, así que los preajustes siguientes no se intentan. Es posible que algunos ya se hayan escrito, y la app avisa de que el receptor puede no haber vuelto al preajuste del que partió. Una línea te dice si el receptor volvió a su preajuste.</p><p class="lead">El Mapa por lotes está desactivado cuando no hay ningún receptor en uso, cuando el receptor informa de un solo preajuste o no ha informado de cuántos tiene, cuando las escrituras están desactivadas en este dispositivo o cuando la biblioteca no tiene ningún archivo .ady o .oca enviable. Una muestra no es enviable. Para una sola escritura usa <a href="/es/guide/send-to-receiver/">Enviar al receptor</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Preguntas frecuentes</div>
+      <h2>Preguntas y respuestas</h2>
+    </div>
+    <details open><summary>¿El Mapa por lotes es gratis?</summary><div class="body">No. Es una función Pro.</div></details>
+    <details><summary>¿Hace antes una copia de seguridad de mis preajustes?</summary><div class="body">Sí. Primero se guarda una copia de los ajustes de cada preajuste. La app todavía no puede volver a escribir una copia en un receptor.</div></details>
+    <details><summary>¿Qué pasa si falla una escritura?</summary><div class="body">El lote se detiene. Los preajustes a los que aún no se llegó se informan como no intentados, y la app indica si el receptor volvió a su preajuste original.</div></details>
+    <details><summary>¿Por qué está desactivado el Mapa por lotes para mi receptor?</summary><div class="body">Necesita un receptor vinculado que informe de más de un preajuste de altavoces, con las escrituras activadas y un archivo enviable en la biblioteca.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Todas tus calibraciones en un solo lugar</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck llegará a Android, iPhone, iPad, Mac y Windows. Consulta en qué punto está cada tienda.</p>
+    <div class="badges">
+      <a class="store" href="/es/download/#google-play" data-store="google-play"><span class="sk">Próximamente en</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/es/download/#app-store" data-store="app-store"><span class="sk">Próximamente en</span><span class="sn">App Store</span></a>
+      <a class="store" href="/es/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Próximamente en</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/es/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Próximamente en</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/faq/">Preguntas frecuentes</a>
+      <a href="/es/download/">Descargar</a>
+      <a href="/es/guide/troubleshooting/">Solución de problemas</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Soporte</a>
+      <a href="/es/guide/privacy-and-data/">Privacidad y datos</a>
+      <a href="https://www.miyarahub.com/privacy.html">Política de privacidad</a>
+      <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
+      <a href="/es/legal/">Aviso legal y marcas registradas</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

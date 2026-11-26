@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kurvenseite, Diagramme und Export - NexusDeck</title>
+<meta name="description" content="Öffnen Sie in NexusDeck eine Kurve, um ihren Frequenzgang zu lesen, Kanäle zu wechseln, Impulsantwort und Gruppenlaufzeit zu sehen, PNG oder CSV zu exportieren und die Datei zu teilen." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-page-and-charts/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-page-and-charts/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kurvenseite, Diagramme und Export - NexusDeck" />
+<meta property="og:description" content="Öffnen Sie in NexusDeck eine Kurve, um ihren Frequenzgang zu lesen, Kanäle zu wechseln, Impulsantwort und Gruppenlaufzeit zu sehen, PNG oder CSV zu exportieren und die Datei zu teilen." />
+<meta property="og:url" content="https://nexusdeck.app/de/guide/curve-page-and-charts/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kurvenseite, Diagramme und Export - NexusDeck" />
+<meta name="twitter:description" content="Öffnen Sie in NexusDeck eine Kurve, um ihren Frequenzgang zu lesen, Kanäle zu wechseln, Impulsantwort und Gruppenlaufzeit zu sehen, PNG oder CSV zu exportieren und die Datei zu teilen." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "de"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
+      "headline": "Eine Kurve Kanal für Kanal lesen",
+      "description": "Öffnen Sie in NexusDeck eine Kurve, um ihren Frequenzgang zu lesen, Kanäle zu wechseln, Impulsantwort und Gruppenlaufzeit zu sehen, PNG oder CSV zu exportieren und die Datei zu teilen.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-page-and-charts/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "de",
+      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ändert die Glättung meine Datei?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Die Glättung betrifft nur die Anzeige und wird nie in der gespeicherten Datei abgelegt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wo sehe ich Impulsantwort und Gruppenlaufzeit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Auf der Detailseite einer .ady-Kurve. Sie werden aus dem gespeicherten Frequenzgang abgeleitet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was sendet Datei teilen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die ursprünglich gespeicherte Datei, unverändert."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich das Diagramm exportieren?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Exportieren Sie ein PNG-Bild des Diagramms oder eine CSV mit Trennzeichen und Punktmenge nach Ihrer Wahl."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Benutzerhandbuch",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kurvenseite und Diagramme",
+      "item": "https://nexusdeck.app/guide/curve-page-and-charts/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/guide/">Benutzerhandbuch</a>
+      <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
+      <a href="/de/guide/supported-receivers/">Receiver</a>
+      <a href="/de/faq/">FAQ</a>
+      <a href="/de/download/" class="cta">Herunterladen</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Kurvenseite und Diagramme</div>
+    <div class="eyebrow">Die Bibliothek</div>
+    <h1>Eine Kurve <span class="g">Kanal für Kanal</span> lesen</h1>
+    <p>Tippen Sie auf eine Kurve, und Sie landen auf ihrer Seite. Diagramm, Kanal-Chips und Schaltflächen sind alle da.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Kurvenseite</div>
+      <h2>Das Diagramm und seine Schaltflächen</h2>
+    </div>
+<p class="lead">Die Kurvenseite zeichnet den Frequenzgang. Jeder Kanal hat einen eigenen Chip. Tippen Sie auf einen Chip, um diesen Kanal ein- oder auszuschalten.</p><p class="lead">Änderungen, die Sie mit <strong>Pegel bearbeiten</strong> vornehmen, werden neben der Kurve gespeichert. Die Originaldatei bleibt unverändert.</p><p class="lead">Die Schaltflächen sind <strong>Senden</strong>, <strong>Vergleichen</strong>, <strong>Pegel bearbeiten</strong> und <strong>Exportieren</strong>. Zwei Zeilen führen weiter: <strong>Bearbeitungen</strong> und <strong>Details</strong>. Zum Senden siehe <a href="/de/guide/send-to-receiver/">Senden</a>. Zum Bearbeiten siehe <a href="/de/guide/edit-gains/">Bearbeiten</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Die NexusDeck-Kurvenseite mit einem Frequenzgang-Diagramm und Kanal-Chips" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Die Kurvenseite</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Details</div>
+      <h2>Was die Detailseite enthält</h2>
+    </div>
+<ul><li>Name, Quelltool, Kanäle, Importdatum und Dateiinformationen.</li><li>Ihre Bewertung, Notizen, Ordner und Tags. Siehe <a href="/de/guide/folders-tags-search/">Ordner, Tags und Suche</a>.</li><li>Eine Karte für jeden Kanal mit seinen Kennzahlen.</li><li><strong>Datei teilen</strong> teilt die ursprünglich gespeicherte Datei.</li><li>Umbenennen und Löschen. Vor dem Löschen werden Sie um Bestätigung gebeten.</li></ul><p class="lead">Bei einer .ady-Kurve bietet die Seite zusätzlich <strong>Impuls</strong> und <strong>Gruppenlaufzeit</strong>. Beide werden aus dem gespeicherten Frequenzgang berechnet und dienen nur der Ansicht.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Studio</div>
+      <h2>Das Diagramm genau lesen</h2>
+    </div>
+<p class="lead">Curve Studio öffnet sich über die Zeile <strong>Vergleichen und Batch Map</strong> auf dem Tab Kurven. Es hat eine logarithmische Frequenzachse und eine dB-Achse. Tippen oder ziehen Sie über das Diagramm, um einen Cursor zu setzen. Die Anzeige nennt Frequenz und Pegel oder <strong>keine Daten</strong>, wo die Kurve keinen Punkt hat.</p><p class="lead">Die Glättung bietet Bruchteile einer Oktave von 1 bis 48, Boxcar oder Gauß, plus einen Schalter für die Rohkurve. Die Glättung ändert nur, was Sie auf dem Bildschirm sehen. Sie wird nie in der Datei gespeichert.</p><p class="lead">Beschriftungen entlang der Achse markieren die Bereiche: <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MITTEN</strong>, <strong>PRÄSENZ</strong> und <strong>BRILLANZ</strong>.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Export</div>
+      <h2>Das Diagramm herausholen</h2>
+    </div>
+<ul><li><strong>Diagramm als PNG teilen</strong> erzeugt ein Bild des Diagramms.</li><li><strong>CSV</strong> fragt nach einem Trennzeichen (<strong>Komma</strong>, <strong>Semikolon</strong> oder <strong>Tabulator</strong>) und den Punkten: <strong>Jeder Punkt</strong>, <strong>ISO-31-Bänder</strong> oder <strong>96 logarithmische Schritte</strong>.</li></ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2>Fragen und Antworten</h2>
+    </div>
+    <details open><summary>Ändert die Glättung meine Datei?</summary><div class="body">Nein. Die Glättung betrifft nur die Anzeige und wird nie in der gespeicherten Datei abgelegt.</div></details>
+    <details><summary>Wo sehe ich Impulsantwort und Gruppenlaufzeit?</summary><div class="body">Auf der Detailseite einer .ady-Kurve. Sie werden aus dem gespeicherten Frequenzgang abgeleitet.</div></details>
+    <details><summary>Was sendet Datei teilen?</summary><div class="body">Die ursprünglich gespeicherte Datei, unverändert.</div></details>
+    <details><summary>Kann ich das Diagramm exportieren?</summary><div class="body">Ja. Exportieren Sie ein PNG-Bild des Diagramms oder eine CSV mit Trennzeichen und Punktmenge nach Ihrer Wahl.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Alle Kalibrierungen an einem Ort</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommt für Android, iPhone, iPad, Mac und Windows. Hier sehen Sie, wie weit jeder Store ist.</p>
+    <div class="badges">
+      <a class="store" href="/de/download/#google-play" data-store="google-play"><span class="sk">Demnächst bei</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/de/download/#app-store" data-store="app-store"><span class="sk">Demnächst im</span><span class="sn">App Store</span></a>
+      <a class="store" href="/de/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Demnächst im</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/de/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Demnächst im</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/de/guide/">Benutzerhandbuch</a>
+      <a href="/de/faq/">FAQ</a>
+      <a href="/de/download/">Herunterladen</a>
+      <a href="/de/guide/troubleshooting/">Fehlerbehebung</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/de/guide/privacy-and-data/">Datenschutz und Daten</a>
+      <a href="https://www.miyarahub.com/privacy.html">Datenschutzerklärung</a>
+      <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
+      <a href="/de/legal/">Rechtliches und Marken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

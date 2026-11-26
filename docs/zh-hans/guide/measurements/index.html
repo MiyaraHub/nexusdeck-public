@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>查看测量数据与 Dirac 项目 - NexusDeck</title>
+<meta name="description" content="NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hans/guide/measurements/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/measurements/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/measurements/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/measurements/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/measurements/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/measurements/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/measurements/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/measurements/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/measurements/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/measurements/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/measurements/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/measurements/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/measurements/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/measurements/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/measurements/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/measurements/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/measurements/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/measurements/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/measurements/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/measurements/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/measurements/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/measurements/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/measurements/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/measurements/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/measurements/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/measurements/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/measurements/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/measurements/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/measurements/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/measurements/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/measurements/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/measurements/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="查看测量数据与 Dirac 项目 - NexusDeck" />
+<meta property="og:description" content="NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/measurements/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="查看测量数据与 Dirac 项目 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hans"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/measurements/#article",
+      "headline": "测量数据用于查看，而非发送",
+      "description": "NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/measurements/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hans",
+      "image": "https://nexusdeck.app/screenshots/phone-measurements.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/measurements/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "我可以把测量数据发送到接收机吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不可以。测量数据仅供查看，绝不会发送。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么 .mdat 被拒绝？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck 不支持 .mdat。导入时会说明这一点，且不会添加任何内容。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "它能读取 Dirac .liveproject 中的滤波器吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不能。它读取项目的测量数据，而不读取滤波器。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "MultEQ-X .mqx 文件会变成曲线吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会。它包含测量数据、设置和目标，但没有滤波器，因此只能查看，绝不会转换。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "主页",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "用户指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "测量数据",
+      "item": "https://nexusdeck.app/guide/measurements/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到内容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
+      <a href="/zh-hans/guide/supported-receivers/">接收机</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/" class="cta">下载</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 测量数据</div>
+    <div class="eyebrow">资料库</div>
+    <h1>测量数据<span class="g">用于查看，而非发送</span></h1>
+    <p>测量数据不是曲线。NexusDeck 保存它供你查看，绝不会把它发送到接收机。</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">支持什么</div>
+      <h2>可查看的格式</h2>
+    </div>
+<table class="t" style="margin-top:14px"><thead><tr><th>文件</th><th>来源</th><th>您能获得什么</th></tr></thead><tbody><tr><td>.frd</td><td>测量工具</td><td>频率、幅度，以及（如有）相位</td></tr><tr><td>REW .txt</td><td>REW</td><td>频率、幅度，以及（如有）相位</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>项目的测量数据。不读取滤波器</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>测量数据、设置和目标。没有滤波器</td></tr><tr><td>.mdat</td><td>-</td><td>导入时被拒绝</td></tr></tbody></table><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDeck 测量数据列表" srcset="/screenshots/phone-measurements-414.webp 414w, /screenshots/phone-measurements.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-measurements.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>测量数据列表</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">本应用</div>
+      <h2>打开、重命名、删除</h2>
+    </div>
+<p class="lead">列表上写着：<strong>保存在此处供查看。测量数据不是曲线，绝不会发送到接收机。</strong></p><p class="lead">每个磁贴会打开对应格式的查看器：一个用于 .frd 和 REW 文本，一个用于 Dirac Live 项目，一个用于 MultEQ-X 项目。</p><p class="lead">导入与你已有的测量数据内容相同的测量数据时，NexusDeck 会询问是否导入第二份副本。</p><p class="lead">打开磁贴只会显示测量数据。查看时接收机上的内容不会改变。</p><p class="lead">磁贴菜单有<strong>重命名</strong>和<strong>删除</strong>。如果文件无法读取，拒绝提示会指出故障，且不会添加任何内容。</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">限制</div>
+      <h2>它不做什么</h2>
+    </div>
+<ul><li>它绝不会发送测量数据。<code>.mqx</code>文件不包含滤波器，因此没有可发送的内容，NexusDeck 也绝不会转换它。</li><li>它不会读取 Dirac Live .liveproject 中的滤波器。</li><li>它不会根据测量数据构建曲线。</li><li>每个文件的导入上限为 100 MB。</li><li>它绝不会根据测量数据向你的接收机写入任何内容。</li></ul><p class="lead">测量数据包含在<a href="/zh-hans/guide/library-backup/">资料库备份</a>中。</p><p class="lead">测量数据记录的是麦克风在你的房间里听到的内容。曲线则是接收机可以接收的校准文件。NexusDeck 把两者分开，因此测量数据绝不会被误认为可发送的内容。</p><p class="lead">给测量数据重命名以区分不同的采集，例如按房间或日期。</p><p class="lead">REW、Dirac Live 和 MultEQ-X 是其他公司的产品。NexusDeck 与它们没有隶属关系。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常见问题</div>
+      <h2>常见问题解答</h2>
+    </div>
+    <details open><summary>我可以把测量数据发送到接收机吗？</summary><div class="body">不可以。测量数据仅供查看，绝不会发送。</div></details>
+    <details><summary>为什么 .mdat 被拒绝？</summary><div class="body">NexusDeck 不支持 .mdat。导入时会说明这一点，且不会添加任何内容。</div></details>
+    <details><summary>它能读取 Dirac .liveproject 中的滤波器吗？</summary><div class="body">不能。它读取项目的测量数据，而不读取滤波器。</div></details>
+    <details><summary>MultEQ-X .mqx 文件会变成曲线吗？</summary><div class="body">不会。它包含测量数据、设置和目标，但没有滤波器，因此只能查看，绝不会转换。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校准集中在一处</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即将登陆 Android、iPhone、iPad、Mac 和 Windows。查看各商店的进度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hans/download/#google-play" data-store="google-play"><span class="sk">即将登陆</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hans/download/#app-store" data-store="app-store"><span class="sk">即将登陆</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hans/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即将登陆</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hans/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即将登陆</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hans/guide/">用户指南</a>
+      <a href="/zh-hans/faq/">常见问题</a>
+      <a href="/zh-hans/download/">下载</a>
+      <a href="/zh-hans/guide/troubleshooting/">故障排除</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支持</a>
+      <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
+      <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用条款</a>
+      <a href="/zh-hans/legal/">法律与商标</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

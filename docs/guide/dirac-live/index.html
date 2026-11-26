@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dirac Live Slots and Sends - NexusDeck</title>
+<meta name="description" content="What NexusDeck does with Dirac Live: read slots, switch with read-back, and replay your own recorded send. A sent set is staged, not saved." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/guide/dirac-live/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/dirac-live/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/dirac-live/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/dirac-live/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/dirac-live/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/dirac-live/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/dirac-live/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/dirac-live/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/dirac-live/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/dirac-live/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/dirac-live/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/dirac-live/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/dirac-live/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/dirac-live/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/dirac-live/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/dirac-live/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/dirac-live/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/dirac-live/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/dirac-live/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/dirac-live/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/dirac-live/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/dirac-live/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/dirac-live/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/dirac-live/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/dirac-live/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/dirac-live/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/dirac-live/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/dirac-live/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Dirac Live Slots and Sends - NexusDeck" />
+<meta property="og:description" content="What NexusDeck does with Dirac Live: read slots, switch with read-back, and replay your own recorded send. A sent set is staged, not saved." />
+<meta property="og:url" content="https://nexusdeck.app/guide/dirac-live/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Dirac Live Slots and Sends - NexusDeck" />
+<meta name="twitter:description" content="What NexusDeck does with Dirac Live: read slots, switch with read-back, and replay your own recorded send. A sent set is staged, not saved." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="../../assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="../../assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="../../assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/dirac-live/#article",
+      "headline": "Dirac Live: read, switch, replay your own send",
+      "description": "What NexusDeck does with Dirac Live: read slots, switch with read-back, and replay your own recorded send. A sent set is staged, not saved.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/dirac-live/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can NexusDeck make a Dirac Live filter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Dirac Live filters come from the Dirac Live program. The app only reads slots, switches between them and replays your own recorded send."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I need for a Dirac send?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A pcap or pcapng recording of your own Dirac Live send to the receiver. The app checks it before it sends anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a sent filter disappear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A sent set is staged, not saved. The receiver drops it when the Speaker Preset changes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it overwrite my Dirac filters when I send a curve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if you agree. The app asks first, and Cancel leaves the filters untouched."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "User Guide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dirac Live",
+      "item": "https://nexusdeck.app/guide/dirac-live/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/guide/">User Guide</a>
+      <a href="/guide/free-and-pro/">Free and Pro</a>
+      <a href="/guide/supported-receivers/">Receivers</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/download/" class="cta">Download</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Dirac Live</div>
+    <div class="eyebrow">Dirac Live</div>
+    <h1>Dirac Live: read, switch, <span class="g">replay your own send</span></h1>
+    <p>NexusDeck reads Dirac Live slots, switches between them, and replays a send you recorded yourself. It builds no Dirac filter and edits none.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">What the app does</div><h2>Three things, no filter building</h2></div>
+<p class="lead">Dirac Live filters are made by the Dirac Live program on a computer. The app does not make them or change them.</p><table class="t"><thead><tr><th>Action</th><th>What happens</th></tr></thead><tbody><tr><td>Read</td><td>Shows the slots the receiver lists and whether a slot holds a filter</td></tr><tr><td>Switch</td><td><b>Change Dirac Live</b> opens "Choose what Dirac Live uses". The receiver's answer is read back</td></tr><tr><td>Replay</td><td><b>Send a Dirac capture</b> replays a send you recorded</td></tr></tbody></table><p class="lead">A Dirac .liveproject file is view only. Its measurements are read, its filters are not.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Switching</div><h2>Pick from what the receiver lists</h2></div>
+<p class="lead">The sheet says "This picks one of the choices the receiver lists. No Dirac filter is sent or changed." Press <b>Use this</b>. The app then reports "Dirac Live is now {state}. The receiver confirmed it." If the receiver reports something else, the app says so. A slot whose contents could not be read is not offered.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Replay your own send</div><h2>What you provide</h2></div>
+<p class="lead">Record a Dirac Live send from the Dirac Live software to your receiver and save it as a pcap or pcapng packet capture. Choose it with <b>Choose capture file</b>. The app keeps the capture on your device and checks it first. It must hold one complete filter send, or nothing is sent.</p><p class="lead">The sheet is titled "Send a Dirac Live capture". Pick a slot under <b>Send to slot</b>. It sends to the speaker preset the receiver is on, and it replaces whatever that slot holds. The app replays the recording as recorded and rewrites only the slot fields. It finds the receiver's Dirac Live port at runtime.</p><p class="lead">The final commit step is never retried. If a send stops there, wait for the receiver to settle and read the slot.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Staged, not saved</div><h2>What the result means</h2></div>
+<p class="lead">The receiver holds a sent filter set for now but does not save it. It drops the set when the Speaker Preset changes. After the send, the app selects the slot and reads it back, then tells you which of these happened.</p><ul><li>"Sent and kept": the receiver reads Dirac Live on that slot and the slot still holds your set.</li><li>"Not kept": the slot was not selected, or no longer holds the set.</li><li>"Not known whether it was kept": the receiver did not answer.</li></ul><p class="lead">The receiver may ignore a Speaker Preset change for up to 2 minutes afterward.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Erase guard and Free</div><h2>Protection and limits</h2></div>
+<p class="lead">Before any curve send, the app reads the target preset's Dirac slots. If one holds a filter, it asks "Erase Dirac Live on Speaker Preset {preset}?" and you choose <b>Cancel</b> or <b>Erase and send</b>. Cancel writes nothing and counts nothing. See <a href="/guide/send-to-receiver/">Send to receiver</a>.</p><p class="lead">A Dirac send follows the Free rules: Preset 1 only, counted among the 15.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Common questions</div>
+      <h2>Questions, answered</h2>
+    </div>
+    <details open><summary>Can NexusDeck make a Dirac Live filter?</summary><div class="body">No. Dirac Live filters come from the Dirac Live program. The app only reads slots, switches between them and replays your own recorded send.</div></details>
+    <details><summary>What do I need for a Dirac send?</summary><div class="body">A pcap or pcapng recording of your own Dirac Live send to the receiver. The app checks it before it sends anything.</div></details>
+    <details><summary>Why does a sent filter disappear?</summary><div class="body">A sent set is staged, not saved. The receiver drops it when the Speaker Preset changes.</div></details>
+    <details><summary>Will it overwrite my Dirac filters when I send a curve?</summary><div class="body">Only if you agree. The app asks first, and Cancel leaves the filters untouched.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Keep every calibration in one place</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck is coming to Android, iPhone, iPad, Mac and Windows. See where each store stands.</p>
+    <div class="badges">
+      <a class="store" href="/download/#google-play" data-store="google-play"><span class="sk">Coming soon to</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/download/#app-store" data-store="app-store"><span class="sk">Coming soon to</span><span class="sn">App Store</span></a>
+      <a class="store" href="/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Coming soon to</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Coming soon to</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/guide/">User Guide</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/download/">Download</a>
+      <a href="/guide/troubleshooting/">Troubleshooting</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/guide/privacy-and-data/">Privacy and data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Privacy policy</a>
+      <a href="https://www.miyarahub.com/terms.html">Terms of use</a>
+      <a href="/legal/">Legal and trademarks</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck is an independent app and is not affiliated with, endorsed by or sponsored by Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft or any other company or developer named on this site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon and Marantz are registered trademarks of Sound United LLC. Dirac and Dirac Live are registered trademarks of Dirac Research AB. Apple, iPhone, iPad, Mac, macOS and App Store are trademarks of Apple Inc. Google Play, Android and Firebase are trademarks of Google LLC. Microsoft, Windows and Microsoft Store are trademarks of the Microsoft group of companies. A1 Evo, AcoustiX and REW are tools by independent developers. All names are used only to identify the files NexusDeck reads and the receivers and platforms it works with.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

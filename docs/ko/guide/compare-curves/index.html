@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>곡선을 나란히 비교 - NexusDeck</title>
+<meta name="description" content="NexusDeck에서 곡선 두 개를 골라 겹쳐서 또는 나란히 비교하고, 대역별 차이 표와 델타 막대를 확인하세요. 비교는 Pro 기능입니다." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/guide/compare-curves/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/compare-curves/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/compare-curves/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/compare-curves/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/compare-curves/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/compare-curves/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/compare-curves/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/compare-curves/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/compare-curves/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/compare-curves/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/compare-curves/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/compare-curves/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/compare-curves/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/compare-curves/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/compare-curves/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/compare-curves/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/compare-curves/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/compare-curves/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/compare-curves/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/compare-curves/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/compare-curves/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/compare-curves/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/compare-curves/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/compare-curves/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/compare-curves/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/compare-curves/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/compare-curves/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="곡선을 나란히 비교 - NexusDeck" />
+<meta property="og:description" content="NexusDeck에서 곡선 두 개를 골라 겹쳐서 또는 나란히 비교하고, 대역별 차이 표와 델타 막대를 확인하세요. 비교는 Pro 기능입니다." />
+<meta property="og:url" content="https://nexusdeck.app/ko/guide/compare-curves/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="곡선을 나란히 비교 - NexusDeck" />
+<meta name="twitter:description" content="NexusDeck에서 곡선 두 개를 골라 겹쳐서 또는 나란히 비교하고, 대역별 차이 표와 델타 막대를 확인하세요. 비교는 Pro 기능입니다." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/compare-curves/#article",
+      "headline": "두 곡선이 실제로 어떻게 다른지 확인하기",
+      "description": "NexusDeck에서 곡선 두 개를 골라 겹쳐서 또는 나란히 비교하고, 대역별 차이 표와 델타 막대를 확인하세요. 비교는 Pro 기능입니다.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/compare-curves/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ko",
+      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "비교는 무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 다중 곡선 비교는 Pro에 포함됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "비교하면 내 곡선이 바뀌나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 두 파일을 읽어 차이를 보여 줄 뿐이며 어느 파일도 바뀌지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "곡선 두 개보다 많이 비교할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "비교는 곡선 A와 곡선 B, 한 쌍에 대해서만 작동합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "요약에는 무엇이 표시되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "가장 큰 차이(B 빼기 A)와 그 위치, 그리고 샘플링한 주파수 전체의 평균 차이를 보여 줍니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "사용 설명서",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "곡선 비교",
+      "item": "https://nexusdeck.app/guide/compare-curves/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 곡선 비교</div>
+    <div class="eyebrow">비교</div>
+    <h1>두 곡선이 <span class="g">실제로 어떻게 다른지</span> 확인하기</h1>
+    <p>비교는 보정 곡선 두 개를 한 화면에 놓고 대역별 차이를 보여 줍니다. Pro가 필요합니다.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">열기</div>
+      <h2>비교 시작하기</h2>
+    </div>
+<p class="lead">곡선 페이지에서 <strong>비교</strong>를 누르거나, 곡선 탭의 <strong>비교 및 일괄 매핑</strong> 행을 열어 비교를 선택하세요. 그다음 곡선 A와 곡선 B를 고릅니다. 차이는 항상 B 빼기 A로 계산하므로 선택 순서에 따라 부호가 달라집니다.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="데스크톱의 NexusDeck 비교 화면" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>비교 화면</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">보기 방식</div>
+      <h2>겹쳐 보기 또는 나란히 보기</h2>
+    </div>
+<ul><li><strong>겹쳐 보기</strong>는 두 곡선을 하나의 차트에 그립니다.</li><li><strong>나란히 보기</strong>는 두 곡선을 서로 옆에 보여 줍니다.</li><li>분석 카드에는 대역별 차이가 표시됩니다. 곡선이 해당 대역을 포함하지 않으면 그 대역에는 <strong>데이터 없음</strong>이 표시됩니다.</li><li>델타 막대는 각 차이의 크기를 보여 줍니다.</li><li>요약에는 가장 큰 차이(B 빼기 A)와 그 위치, 그리고 20 Hz에서 20 kHz까지 샘플링한 주파수의 평균 크기가 표시됩니다.</li><li><strong>CSV</strong>는 비교 결과를 내보냅니다.</li></ul><p class="lead">비교는 분석 전용입니다. 곡선을 병합하거나 새로 만들지 않습니다. NexusDeck는 저장된 파일에 없는 필터를 만들지 않습니다.</p><p class="lead">두 곡선이 모두 라이브러리에 있어야 하므로 먼저 가져오세요. <a href="/ko/guide/library-and-import/">라이브러리와 가져오기</a>를 참고하세요.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">읽는 방법</div>
+      <h2>요약이 알려 주는 것</h2>
+    </div>
+<p class="lead">두 곡선이 일치하면 요약에 20 Hz에서 20 kHz까지 샘플링한 모든 주파수에서 A와 B의 차이가 0.1 dB 이내라고 표시됩니다.</p><p class="lead">차이가 있으면 가장 큰 차이를 B 빼기 A로 나타내고 그 주파수를 알려 준 다음, 차이의 평균 크기를 표시합니다.</p><p class="lead">파일이 범위의 일부만 포함하면 요약은 두 파일이 모두 포함하는 주파수만 계산하고 그 개수를 알려 줍니다. 곡선이 닿지 않는 대역은 0이 아니라 <strong>데이터 없음</strong>으로 표시됩니다.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pro</div>
+      <h2>무료 및 Pro</h2>
+    </div>
+<p class="lead">다중 곡선 비교는 Pro 기능입니다. 무료에서는 잠겨 있습니다. Pro는 19.99의 일회성 앱 내 구매입니다. 비교에는 자체 <strong>CSV</strong> 버튼이 있어 수치를 스프레드시트로 가져갈 수 있습니다. <a href="/ko/guide/free-and-pro/">무료와 Pro</a>를 참고하세요.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>궁금한 점과 답변</h2>
+    </div>
+    <details open><summary>비교는 무료인가요?</summary><div class="body">아니요. 다중 곡선 비교는 Pro에 포함됩니다.</div></details>
+    <details><summary>비교하면 내 곡선이 바뀌나요?</summary><div class="body">아니요. 두 파일을 읽어 차이를 보여 줄 뿐이며 어느 파일도 바뀌지 않습니다.</div></details>
+    <details><summary>곡선 두 개보다 많이 비교할 수 있나요?</summary><div class="body">비교는 곡선 A와 곡선 B, 한 쌍에 대해서만 작동합니다.</div></details>
+    <details><summary>요약에는 무엇이 표시되나요?</summary><div class="body">가장 큰 차이(B 빼기 A)와 그 위치, 그리고 샘플링한 주파수 전체의 평균 차이를 보여 줍니다.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

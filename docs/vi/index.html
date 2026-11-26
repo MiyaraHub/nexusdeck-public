@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusDeck - Thư viện hiệu chuẩn cho Denon và Marantz</title>
+<meta name="description" content="Giữ các tệp hiệu chỉnh .ady và .oca trong một thư viện, so sánh đường cong, đặt các điểm giảm độ lợi và gửi một tệp đến cấu hình loa trên đầu thu Denon hoặc Marantz của bạn." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/vi/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="NexusDeck - Thư viện hiệu chuẩn cho Denon và Marantz" />
+<meta property="og:description" content="Giữ các tệp hiệu chỉnh .ady và .oca trong một thư viện, so sánh đường cong, đặt các điểm giảm độ lợi và gửi một tệp đến cấu hình loa trên đầu thu Denon hoặc Marantz của bạn." />
+<meta property="og:url" content="https://nexusdeck.app/vi/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NexusDeck - Thư viện hiệu chuẩn cho Denon và Marantz" />
+<meta name="twitter:description" content="Giữ các tệp hiệu chỉnh .ady và .oca trong một thư viện, so sánh đường cong, đặt các điểm giảm độ lợi và gửi một tệp đến cấu hình loa trên đầu thu Denon hoặc Marantz của bạn." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Thư viện tệp hiệu chỉnh cho đầu thu AV Denon và Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "vi"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nexusdeck.app/#app",
+      "name": "NexusDeck",
+      "description": "NexusDeck giữ các tệp hiệu chỉnh .ady và .oca của bạn trong một thư viện, so sánh đường cong, đặt các điểm giảm độ lợi, gửi một tệp đến cấu hình loa trên đầu thu Denon hoặc Marantz, và phát lại bản gửi Dirac Live bạn đã ghi.",
+      "url": "https://nexusdeck.app/",
+      "image": "https://nexusdeck.app/assets/nexusdeck-icon.png",
+      "screenshot": [
+        "https://nexusdeck.app/screenshots/phone-library.webp",
+        "https://nexusdeck.app/screenshots/phone-curve.webp",
+        "https://nexusdeck.app/screenshots/phone-send.webp",
+        "https://nexusdeck.app/screenshots/desktop-library.webp"
+      ],
+      "operatingSystem": [
+        "Android",
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Windows"
+      ],
+      "applicationCategory": "MultimediaApplication",
+      "softwareRequirements": "A networked Denon or Marantz AV receiver with Audyssey MultEQ XT or XT32 or Dirac Live, on the same local network",
+      "featureList": [
+        "Library for .ady and .oca calibration files",
+        "Folders, tags, ratings, notes and search",
+        "Channel charts with impulse response and group delay",
+        "Compare curves with a table of the difference",
+        "Gain cuts from 0 to -12 dB stored beside the file",
+        "Send to a speaker preset over your home network",
+        "Read and switch Dirac Live slots and replay your own recorded send",
+        "Demo receiver to try the whole flow without hardware"
+      ],
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Free",
+          "price": "0",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        },
+        {
+          "@type": "Offer",
+          "name": "NexusDeck Pro, một khoản mua trong ứng dụng",
+          "price": "19.99",
+          "priceCurrency": "USD",
+          "url": "https://nexusdeck.app/guide/free-and-pro/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "NexusDeck là gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Thư viện tệp hiệu chỉnh cho đầu thu AV Denon và Marantz có Audyssey MultEQ XT hoặc XT32. Nó giữ các tệp .ady và .oca của bạn, so sánh chúng và gửi tệp bạn chọn đến một cấu hình loa qua mạng gia đình."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeck có đo phòng của tôi hay tạo đường cong không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Hãy mang tệp từ những công cụ bạn vẫn dùng. Chỉnh sửa duy nhất nó làm là giảm độ lợi trên một bộ lọc mà tệp đã lưu vốn có, được giữ bên cạnh tệp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ứng dụng có hoạt động với Dirac Live không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có, trong giới hạn. Nó đọc và chuyển các ô lưu Dirac Live và phát lại bản gửi Dirac Live do chính bạn ghi. Nó không xây dựng, chỉnh sửa hay chuyển đổi bộ lọc Dirac nào."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pro giá bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro là khoản mua một lần trong ứng dụng với giá $19.99. Free gồm một đầu thu cộng bản demo, ba tệp đường cong cộng bản mẫu và 15 lượt gửi đến Speaker Preset 1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có thể thử mà không cần đầu thu không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có. Đầu thu demo, một chiếc Marantz Cinema 30 trong ứng dụng, cho thấy toàn bộ quy trình mà không cần phần cứng và không bao giờ tiêu hao lượt gửi nào."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Trang chủ",
+      "item": "https://nexusdeck.app/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/vi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Tìm trong hướng dẫn..." data-i18n-empty="Không có kết quả cho" data-i18n-language="Ngôn ngữ">
+      <a href="/vi/guide/">Hướng dẫn sử dụng</a>
+      <a href="/vi/guide/free-and-pro/">Miễn phí và Pro</a>
+      <a href="/vi/guide/supported-receivers/">Receiver</a>
+      <a href="/vi/faq/">FAQ</a>
+      <a href="/vi/download/" class="cta">Tải về</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Dành cho Denon &amp; Marantz</div>
+    <h1>Mọi bản hiệu chỉnh phòng nghe, <span class="g">trong một thư viện.</span></h1>
+    <p>NexusDeck giữ các tệp .ady và .oca từ những công cụ bạn vẫn dùng, so sánh đường cong, đặt các điểm giảm độ lợi và gửi tệp bạn chọn đến một cấu hình loa qua mạng gia đình. Nó không đo phòng của bạn hay tạo đường cong. Không tài khoản và không quảng cáo.</p>
+    <div class="badges">
+      <a class="store" href="/vi/download/#google-play" data-store="google-play"><span class="sk">Sắp có trên</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/vi/download/#app-store" data-store="app-store"><span class="sk">Sắp có trên</span><span class="sn">App Store</span></a>
+      <a class="store" href="/vi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Sắp có trên</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/vi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Sắp có trên</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="gallery" style="grid-template-columns:repeat(4,1fr);max-width:1000px;margin:0 auto">
+      <figure><img alt="Thư viện NexusDeck liệt kê các đường cong hiệu chỉnh cho một phòng khách" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" fetchpriority="high" /><figcaption>Toàn bộ thư viện của bạn</figcaption></figure>
+      <figure><img alt="Một trang đường cong với biểu đồ đáp tuyến các kênh" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Mọi kênh trên một biểu đồ</figcaption></figure>
+      <figure><img alt="Bảng gửi đến một cấu hình loa trên đầu thu demo" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Gửi đến một cấu hình loa</figcaption></figure>
+      <figure><img alt="Cài đặt loa đọc từ đầu thu demo" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 46vw, 240px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Cài đặt loa, chỉ đọc</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Chức năng</div>
+      <h2>Một nơi cho các tệp hiệu chỉnh của bạn</h2>
+    </div>
+    <p class="lead">Các công cụ hiệu chỉnh phòng nghe tạo ra tệp. NexusDeck giữ chúng ngăn nắp, cho thấy bên trong có gì và đưa tệp bạn chọn lên đầu thu.</p>
+    <div class="grid">
+      <a class="gcard" href="/vi/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Thư viện</h3><p>Nhập tệp .ady và .oca, kèm thư mục, thẻ, xếp hạng, ghi chú và tìm kiếm.</p></a>
+      <a class="gcard" href="/vi/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Biểu đồ</h3><p>Mọi kênh trên một biểu đồ, kèm đáp ứng xung và độ trễ nhóm, xuất ra ảnh hoặc CSV.</p></a>
+      <a class="gcard" href="/vi/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>So sánh</h3><p>Đặt các đường cong chồng lên nhau và đọc chênh lệch trong một bảng. Pro.</p></a>
+      <a class="gcard" href="/vi/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Giảm độ lợi</h3><p>Đặt các điểm giảm từ 0 đến -12 dB và xem kết quả trước. Tệp đã lưu không bao giờ thay đổi.</p></a>
+      <a class="gcard" href="/vi/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Gửi</h3><p>Tìm đầu thu của bạn, chọn một cấu hình loa và gửi. Nó kiểm tra tệp với đầu thu trước.</p></a>
+      <a class="gcard" href="/vi/guide/dirac-live/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2-6 4 12 3-9 2 3h6"/></svg></div><h3>Dirac Live</h3><p>Đọc và chuyển các ô lưu, và phát lại bản gửi Dirac Live do chính bạn ghi.</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Giới hạn trung thực</div>
+      <h2>NexusDeck không làm gì</h2>
+    </div>
+    <ul class="lead">
+      <li>Nó không đo phòng của bạn hay tạo đường cong. Hãy mang tệp từ MultEQ Editor, A1 Evo, AcoustiX, REW hoặc Dirac Live.</li>
+      <li>Chỉnh độ lợi chỉ là giảm, từ 0 đến -12 dB, và đường cong đã chỉnh sửa chỉ đến Speaker Preset 1.</li>
+      <li>Nó không xây dựng, chỉnh sửa hay chuyển đổi bộ lọc Dirac Live nào. Nó phát lại bản gửi bạn đã ghi.</li>
+      <li>Cài đặt loa chỉ để đọc. Mức loa, khoảng cách và tần số cắt được thay đổi trong <a href="https://avrmaestro.com">AVR Maestro</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Giá</div>
+      <h2>Miễn phí để bắt đầu, Pro khi bạn cần nhiều hơn</h2>
+    </div>
+    <p class="lead">Free ghép nối một đầu thu cộng bản demo, giữ ba tệp đường cong cộng bản mẫu và gửi 15 lần đến Speaker Preset 1. Pro là khoản mua một lần trong ứng dụng với giá $19.99 và bỏ các giới hạn đó. <a href="/vi/guide/free-and-pro/">Xem so sánh đầy đủ</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Câu hỏi thường gặp</div>
+      <h2>Những câu mọi người hỏi đầu tiên</h2>
+    </div>
+    <details open><summary>NexusDeck là gì?</summary><div class="body">Thư viện tệp hiệu chỉnh cho đầu thu AV Denon và Marantz có Audyssey MultEQ XT hoặc XT32. Nó giữ các tệp .ady và .oca của bạn, so sánh chúng và gửi tệp bạn chọn đến một cấu hình loa qua mạng gia đình.</div></details>
+    <details><summary>NexusDeck có đo phòng của tôi hay tạo đường cong không?</summary><div class="body">Không. Hãy mang tệp từ những công cụ bạn vẫn dùng. Chỉnh sửa duy nhất nó làm là giảm độ lợi trên một bộ lọc mà tệp đã lưu vốn có, được giữ bên cạnh tệp.</div></details>
+    <details><summary>Ứng dụng có hoạt động với Dirac Live không?</summary><div class="body">Có, trong giới hạn. Nó đọc và chuyển các ô lưu Dirac Live và phát lại bản gửi Dirac Live do chính bạn ghi. Nó không xây dựng, chỉnh sửa hay chuyển đổi bộ lọc Dirac nào.</div></details>
+    <details><summary>Pro giá bao nhiêu?</summary><div class="body">Pro là khoản mua một lần trong ứng dụng với giá $19.99. Free gồm một đầu thu cộng bản demo, ba tệp đường cong cộng bản mẫu và 15 lượt gửi đến Speaker Preset 1.</div></details>
+    <details><summary>Tôi có thể thử mà không cần đầu thu không?</summary><div class="body">Có. Đầu thu demo, một chiếc Marantz Cinema 30 trong ứng dụng, cho thấy toàn bộ quy trình mà không cần phần cứng và không bao giờ tiêu hao lượt gửi nào.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Giữ mọi bản hiệu chỉnh ở một nơi</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck sắp có trên Android, iPhone, iPad, Mac và Windows. Xem từng cửa hàng đang ở bước nào.</p>
+    <div class="badges">
+      <a class="store" href="/vi/download/#google-play" data-store="google-play"><span class="sk">Sắp có trên</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/vi/download/#app-store" data-store="app-store"><span class="sk">Sắp có trên</span><span class="sn">App Store</span></a>
+      <a class="store" href="/vi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Sắp có trên</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/vi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Sắp có trên</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/vi/guide/">Hướng dẫn sử dụng</a>
+      <a href="/vi/faq/">FAQ</a>
+      <a href="/vi/download/">Tải về</a>
+      <a href="/vi/guide/troubleshooting/">Khắc phục sự cố</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Hỗ trợ</a>
+      <a href="/vi/guide/privacy-and-data/">Quyền riêng tư và dữ liệu</a>
+      <a href="https://www.miyarahub.com/privacy.html">Chính sách quyền riêng tư</a>
+      <a href="https://www.miyarahub.com/terms.html">Điều khoản sử dụng</a>
+      <a href="/vi/legal/">Pháp lý và nhãn hiệu</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck là ứng dụng độc lập và không liên kết với, không được chứng thực hay tài trợ bởi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft hay bất kỳ công ty hoặc nhà phát triển nào khác được nêu trên trang web này. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon và Marantz là các nhãn hiệu đã đăng ký của Sound United LLC. Dirac và Dirac Live là các nhãn hiệu đã đăng ký của Dirac Research AB. Apple, iPhone, iPad, Mac, macOS và App Store là các nhãn hiệu của Apple Inc. Google Play, Android và Firebase là các nhãn hiệu của Google LLC. Microsoft, Windows và Microsoft Store là các nhãn hiệu của tập đoàn các công ty Microsoft. A1 Evo, AcoustiX và REW là các công cụ của các nhà phát triển độc lập. Tất cả các tên chỉ được dùng để nhận diện những tệp mà NexusDeck đọc cũng như các bộ thu AV và nền tảng mà ứng dụng hoạt động cùng.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

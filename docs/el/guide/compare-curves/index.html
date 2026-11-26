@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Σύγκριση καμπυλών δίπλα-δίπλα - NexusDeck</title>
+<meta name="description" content="Επιλέξτε δύο καμπύλες στο NexusDeck και συγκρίνετέ τες σε επικάλυψη ή δίπλα-δίπλα, με πίνακα διαφορών ανά ζώνη και ράβδους delta. Η σύγκριση είναι λειτουργία Pro." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/el/guide/compare-curves/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/compare-curves/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/compare-curves/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/compare-curves/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/compare-curves/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/compare-curves/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/compare-curves/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/compare-curves/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/compare-curves/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/compare-curves/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/compare-curves/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/compare-curves/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/compare-curves/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/compare-curves/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/compare-curves/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/compare-curves/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/compare-curves/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/compare-curves/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/compare-curves/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/compare-curves/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/compare-curves/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/compare-curves/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/compare-curves/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/compare-curves/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/compare-curves/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/compare-curves/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/compare-curves/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/compare-curves/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/compare-curves/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="el_GR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Σύγκριση καμπυλών δίπλα-δίπλα - NexusDeck" />
+<meta property="og:description" content="Επιλέξτε δύο καμπύλες στο NexusDeck και συγκρίνετέ τες σε επικάλυψη ή δίπλα-δίπλα, με πίνακα διαφορών ανά ζώνη και ράβδους delta. Η σύγκριση είναι λειτουργία Pro." />
+<meta property="og:url" content="https://nexusdeck.app/el/guide/compare-curves/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Σύγκριση καμπυλών δίπλα-δίπλα - NexusDeck" />
+<meta name="twitter:description" content="Επιλέξτε δύο καμπύλες στο NexusDeck και συγκρίνετέ τες σε επικάλυψη ή δίπλα-δίπλα, με πίνακα διαφορών ανά ζώνη και ράβδους delta. Η σύγκριση είναι λειτουργία Pro." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Μια βιβλιοθήκη αρχείων βαθμονόμησης για δέκτες AV Denon και Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "el"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/compare-curves/#article",
+      "headline": "Δείτε πώς διαφέρουν πραγματικά δύο καμπύλες",
+      "description": "Επιλέξτε δύο καμπύλες στο NexusDeck και συγκρίνετέ τες σε επικάλυψη ή δίπλα-δίπλα, με πίνακα διαφορών ανά ζώνη και ράβδους delta. Η σύγκριση είναι λειτουργία Pro.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/compare-curves/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "el",
+      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Είναι δωρεάν η σύγκριση;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Η σύγκριση πολλών καμπυλών ανήκει στο Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Αλλάζει η σύγκριση τις καμπύλες μου;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Διαβάζει και τα δύο αρχεία και δείχνει τη διαφορά. Κανένα από τα δύο αρχεία δεν αλλάζει."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Μπορώ να συγκρίνω περισσότερες από δύο καμπύλες;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Η σύγκριση λειτουργεί σε ζεύγος, καμπύλη Α και καμπύλη Β."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Τι λέει η σύνοψη;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Δίνει τη μεγαλύτερη διαφορά (Β μείον Α) και πού εμφανίζεται, καθώς και τη μέση διαφορά στις συχνότητες που δειγματοληπτήθηκαν."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Αρχική",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Οδηγός Χρήσης",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Σύγκριση καμπυλών",
+      "item": "https://nexusdeck.app/guide/compare-curves/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/el/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Μενού" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Αναζήτηση στον οδηγό..." data-i18n-empty="Δεν βρέθηκαν αποτελέσματα για" data-i18n-language="Γλώσσα">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/guide/free-and-pro/">Δωρεάν και Pro</a>
+      <a href="/el/guide/supported-receivers/">Δέκτες</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/" class="cta">Λήψη</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/el/">Αρχική</a> &rsaquo; <a href="/el/guide/">Οδηγός χρήσης</a> &rsaquo; Σύγκριση καμπυλών</div>
+    <div class="eyebrow">Σύγκριση</div>
+    <h1>Δείτε πώς <span class="g">πραγματικά διαφέρουν</span> δύο καμπύλες</h1>
+    <p>Η σύγκριση βάζει δύο καμπύλες βαθμονόμησης στην ίδια οθόνη και δείχνει τη διαφορά ζώνη προς ζώνη. Απαιτεί Pro.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Ανοίξτε την</div>
+      <h2>Ξεκινήστε μια σύγκριση</h2>
+    </div>
+<p class="lead">Πατήστε <strong>Σύγκριση</strong> σε μια σελίδα καμπύλης ή ανοίξτε τη γραμμή <strong>Σύγκριση και Batch Map</strong> στην καρτέλα Καμπύλες και επιλέξτε Σύγκριση. Έπειτα διαλέξτε την καμπύλη Α και την καμπύλη Β. Οι διαφορές διαβάζονται πάντα ως Β μείον Α, επομένως η σειρά που επιλέγετε καθορίζει το πρόσημο.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="Η οθόνη σύγκρισης του NexusDeck σε επιτραπέζιο υπολογιστή" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>Η οθόνη σύγκρισης</figcaption></figure></div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Προβολές</div>
+      <h2>Επικάλυψη ή δίπλα-δίπλα</h2>
+    </div>
+<ul><li>Η <strong>Επικάλυψη</strong> σχεδιάζει και τις δύο καμπύλες στο ίδιο διάγραμμα.</li><li>Το <strong>Δίπλα-δίπλα</strong> τις δείχνει η μία δίπλα στην άλλη.</li><li>Η κάρτα ανάλυσης απαριθμεί τη διαφορά ανά ζώνη. Μια ζώνη εμφανίζει <strong>χωρίς δεδομένα</strong> όταν μια καμπύλη δεν την καλύπτει.</li><li>Οι ράβδοι delta δείχνουν το μέγεθος κάθε διαφοράς.</li><li>Η σύνοψη ονομάζει τη μεγαλύτερη διαφορά (Β μείον Α), πού εμφανίζεται και το μέσο μέγεθος στις συχνότητες που δειγματοληπτήθηκαν από 20 Hz έως 20 kHz.</li><li>Το <strong>CSV</strong> εξάγει τη σύγκριση.</li></ul><p class="lead">Η σύγκριση είναι μόνο ανάλυση. Δεν συγχωνεύει καμπύλες και δεν δημιουργεί νέα. Το NexusDeck δεν δημιουργεί ποτέ φίλτρο που λείπει από το αποθηκευμένο αρχείο.</p><p class="lead">Και οι δύο καμπύλες πρέπει να βρίσκονται ήδη στη βιβλιοθήκη σας, οπότε εισαγάγετέ τες πρώτα. Δείτε <a href="/el/guide/library-and-import/">Βιβλιοθήκη και εισαγωγή</a>.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Πώς να το διαβάσετε</div>
+      <h2>Τι σας λέει η σύνοψη</h2>
+    </div>
+<p class="lead">Όταν οι δύο καμπύλες ταιριάζουν, η σύνοψη λέει ότι οι Α και Β απέχουν λιγότερο από 0,1 dB σε όλες τις συχνότητες που δειγματοληπτήθηκαν από 20 Hz έως 20 kHz.</p><p class="lead">Όταν διαφέρουν, ονομάζει τη μεγαλύτερη διαφορά ως Β μείον Α και τη συχνότητα όπου εμφανίζεται, και έπειτα το μέσο μέγεθος της διαφοράς.</p><p class="lead">Αν ένα αρχείο καλύπτει μόνο μέρος της περιοχής, η σύνοψη μετρά μόνο τις συχνότητες που καλύπτουν και τα δύο αρχεία και λέει πόσες είναι. Οι ζώνες που μια καμπύλη δεν φτάνει γράφουν <strong>χωρίς δεδομένα</strong> και όχι μηδέν.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Pro</div>
+      <h2>Δωρεάν και Pro</h2>
+    </div>
+<p class="lead">Η σύγκριση πολλών καμπυλών είναι λειτουργία Pro. Στο Free είναι κλειδωμένη. Το Pro είναι μια εφάπαξ αγορά εντός εφαρμογής 19,99. Η σύγκριση έχει δικό της κουμπί <strong>CSV</strong>, ώστε να μεταφέρετε τους αριθμούς σε λογιστικό φύλλο. Δείτε <a href="/el/guide/free-and-pro/">Free και Pro</a>.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Συχνές ερωτήσεις</div>
+      <h2>Ερωτήσεις και απαντήσεις</h2>
+    </div>
+    <details open><summary>Είναι δωρεάν η σύγκριση;</summary><div class="body">Όχι. Η σύγκριση πολλών καμπυλών ανήκει στο Pro.</div></details>
+    <details><summary>Αλλάζει η σύγκριση τις καμπύλες μου;</summary><div class="body">Όχι. Διαβάζει και τα δύο αρχεία και δείχνει τη διαφορά. Κανένα από τα δύο αρχεία δεν αλλάζει.</div></details>
+    <details><summary>Μπορώ να συγκρίνω περισσότερες από δύο καμπύλες;</summary><div class="body">Η σύγκριση λειτουργεί σε ζεύγος, καμπύλη Α και καμπύλη Β.</div></details>
+    <details><summary>Τι λέει η σύνοψη;</summary><div class="body">Δίνει τη μεγαλύτερη διαφορά (Β μείον Α) και πού εμφανίζεται, καθώς και τη μέση διαφορά στις συχνότητες που δειγματοληπτήθηκαν.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Κρατήστε κάθε βαθμονόμηση σε ένα μέρος</h2>
+    <p class="lead" style="margin:0 auto 26px">Το NexusDeck έρχεται σε Android, iPhone, iPad, Mac και Windows. Δείτε σε ποιο σημείο βρίσκεται κάθε κατάστημα.</p>
+    <div class="badges">
+      <a class="store" href="/el/download/#google-play" data-store="google-play"><span class="sk">Σύντομα στο</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/el/download/#app-store" data-store="app-store"><span class="sk">Σύντομα στο</span><span class="sn">App Store</span></a>
+      <a class="store" href="/el/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Σύντομα στο</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/el/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Σύντομα στο</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/">Λήψη</a>
+      <a href="/el/guide/troubleshooting/">Αντιμετώπιση προβλημάτων</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Υποστήριξη</a>
+      <a href="/el/guide/privacy-and-data/">Απόρρητο και δεδομένα</a>
+      <a href="https://www.miyarahub.com/privacy.html">Πολιτική απορρήτου</a>
+      <a href="https://www.miyarahub.com/terms.html">Όροι χρήσης</a>
+      <a href="/el/legal/">Νομικά και εμπορικά σήματα</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. Το NexusDeck είναι μια ανεξάρτητη εφαρμογή και δεν συνδέεται με τις Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ή οποιαδήποτε άλλη εταιρεία ή προγραμματιστή αναφέρεται σε αυτόν τον ιστότοπο, ούτε εγκρίνεται ή χορηγείται από αυτούς. Τα Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon και Marantz είναι σήματα κατατεθέντα της Sound United LLC. Τα Dirac και Dirac Live είναι σήματα κατατεθέντα της Dirac Research AB. Τα Apple, iPhone, iPad, Mac, macOS και App Store είναι εμπορικά σήματα της Apple Inc. Τα Google Play, Android και Firebase είναι εμπορικά σήματα της Google LLC. Τα Microsoft, Windows και Microsoft Store είναι εμπορικά σήματα του ομίλου εταιρειών Microsoft. Τα A1 Evo, AcoustiX και REW είναι εργαλεία ανεξάρτητων προγραμματιστών. Όλα τα ονόματα χρησιμοποιούνται μόνο για να προσδιορίσουν τα αρχεία που διαβάζει το NexusDeck και τους δέκτες και τις πλατφόρμες με τις οποίες λειτουργεί.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

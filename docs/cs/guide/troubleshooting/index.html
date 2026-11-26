@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Řešení potíží - NexusDeck</title>
+<meta name="description" content="Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/cs/guide/troubleshooting/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/troubleshooting/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/troubleshooting/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/troubleshooting/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/troubleshooting/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/troubleshooting/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/troubleshooting/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/troubleshooting/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/troubleshooting/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/troubleshooting/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/troubleshooting/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/troubleshooting/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/troubleshooting/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/troubleshooting/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/troubleshooting/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/troubleshooting/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/troubleshooting/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/troubleshooting/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/troubleshooting/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Řešení potíží - NexusDeck" />
+<meta property="og:description" content="Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače." />
+<meta property="og:url" content="https://nexusdeck.app/cs/guide/troubleshooting/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Řešení potíží - NexusDeck" />
+<meta name="twitter:description" content="Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Knihovna kalibračních souborů pro AV přijímače Denon a Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "cs"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
+      "headline": "Řešení potíží",
+      "description": "Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/troubleshooting/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "cs"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Proč odeslání uvedlo, že nic nebylo odesláno?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aplikace odmítne odeslat, když si nemůže být jistá, že je to bezpečné, například když je přijímač v pohotovostním režimu nebo nenahlásil svůj model. Přečtěte si zprávu, odstraňte příčinu a zkuste to znovu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Proč je předvolba reproduktorů 2 zamčená?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ve verzi Free jdou odeslání pouze do předvolby reproduktorů 1 a upravené křivky také jen do předvolby 1. Pro odemkne pro odesílání souborů libovolnou předvolbu reproduktorů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Využil jsem všech 15 bezplatných odeslání. Mohu dostat další?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Počet je celoživotní součet a přežije přeinstalování. Pro limit odstraní. Viz Free a Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kde získám pomoc?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nastavení > O aplikaci > Podpora a komunita obsahuje komunitu na Discord a zip s protokoly, který můžete sdílet."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Domů",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Uživatelská příručka",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Řešení potíží",
+      "item": "https://nexusdeck.app/guide/troubleshooting/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Přejít na obsah</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
+      <a href="/cs/guide/supported-receivers/">Přijímače</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/" class="cta">Stáhnout</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Řešení potíží</div>
+    <div class="eyebrow">Nastavení a nápověda</div>
+    <h1>Řešení <span class="g">potíží</span></h1>
+    <p>Najděte zprávu, kterou vidíte, a pak si přečtěte, co znamená a co dělat. Každý řádek zde pochází z vlastního znění aplikace.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Hledání přijímače</div><h2>Potíže s vyhledáváním a párováním</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>Co vidíte</th><th>Co dělat</th></tr></thead>
+      <tbody>
+        <tr><td>Na vyhledávání neodpověděl žádný přijímač</td><td>Přidejte ho podle IP adresy. Může být v jiné síti nebo se sám neoznamuje.</td></tr>
+        <tr><td>Nic na dané adrese neodpovědělo jako přijímač Denon nebo Marantz</td><td>Zkontrolujte adresu a to, zda je toto zařízení ve stejné síti.</td></tr>
+        <tr><td>Vyhledávání i zadání IP selhávají v iOS</td><td>Povolte Místní síť v nastavení iOS v části Settings > Privacy & Security > Local Network.</td></tr>
+        <tr><td>Mohlo běžet jen jedno ze dvou hledání</td><td>Android může blokovat odpovědi multicastu. Přidejte přijímač podle IP adresy.</td></tr>
+        <tr><td>NexusDeck Free spáruje jeden přijímač plus demo</td><td>Odemkněte Pro, abyste spárovali další.</td></tr>
+        <tr><td>Přijímač přestal odpovídat</td><td>Použijte Obnovit údaje přijímače nebo Najít tento přijímač v nabídce přijímače. Zkontrolujte, že je zapnutý síťový pohotovostní režim.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Odeslání</div><h2>Proč nic nebylo odesláno</h2></div>
+    <table class="t" style="margin-top:14px">
+      <thead><tr><th>Co vidíte</th><th>Co dělat</th></tr></thead>
+      <tbody>
+        <tr><td>Přijímač je v pohotovostním režimu. Nic nebylo odesláno.</td><td>Zapněte ho a zkuste to znovu. NexusDeck přijímač neprobouzí.</td></tr>
+        <tr><td>Zápisy do přijímače jsou v Nastavení vypnuté, takže nic nebylo odesláno.</td><td>Zápisy jsou ve výchozím stavu zapnuté. Přepínač je v ladicí nabídce O aplikaci.</td></tr>
+        <tr><td>Přijímač nenahlásil svou verzi MultEQ</td><td>Obnovte přijímač na kartě Připojit a zkuste to znovu.</td></tr>
+        <tr><td>Model nebyl přečten, takže není známo, zda si odpovídají</td><td>Obnovte přijímač a zkuste to znovu.</td></tr>
+        <tr><td>Soubor .oca je zablokován</td><td>Přijímač nemá známé rozložení filtru. Odešlete místo toho soubor .ady.</td></tr>
+        <tr><td>Odesílání do předvolby reproduktorů 2 je funkce verze Pro</td><td>Odešlete do předvolby reproduktorů 1, nebo odemkněte Pro.</td></tr>
+      </tbody>
+    </table>
+    <p class="lead" style="margin-top:18px">Celý postup najdete v části <a href="/cs/guide/send-to-receiver/">Odeslání do přijímače</a>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Omezení</div><h2>Bezplatná odeslání a počet</h2></div>
+    <p class="lead">Free povoluje 15 odeslání za celou dobu života aplikace, pouze do předvolby reproduktorů 1. Počítají se i odeslání Dirac Live. Demo přijímač žádné nespotřebuje. Pokud nelze počet přečíst, odesílání se pozastaví a nikdy se nepovažuje za nulu. Pokud váš stav Pro vypadá špatně, klepněte v Nastavení na Zkontrolovat znovu nebo Obnovit nákupy.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Pořád to nejde</div><h2>Získání podpory</h2></div>
+    <p class="lead">Otevřete Nastavení > O aplikaci > Podpora a komunita a exportujte <b>Všechny relevantní protokoly</b>. Síťové adresy, adresy MAC, sériová čísla a názvy sítí jsou v zipu vždy skryté. Nabídka přijímače obsahuje také <b>Diagnostickou sondu</b>. Spustí kontroly napájení a dosažitelnosti a vy zvolíte, kam zpráva půjde.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Časté dotazy</div>
+      <h2>Otázky a odpovědi</h2>
+    </div>
+    <details open><summary>Proč odeslání uvedlo, že nic nebylo odesláno?</summary><div class="body">Aplikace odmítne odeslat, když si nemůže být jistá, že je to bezpečné, například když je přijímač v pohotovostním režimu nebo nenahlásil svůj model. Přečtěte si zprávu, odstraňte příčinu a zkuste to znovu.</div></details>
+    <details><summary>Proč je předvolba reproduktorů 2 zamčená?</summary><div class="body">Ve verzi Free jdou odeslání pouze do předvolby reproduktorů 1 a upravené křivky také jen do předvolby 1. Pro odemkne pro odesílání souborů libovolnou předvolbu reproduktorů.</div></details>
+    <details><summary>Využil jsem všech 15 bezplatných odeslání. Mohu dostat další?</summary><div class="body">Počet je celoživotní součet a přežije přeinstalování. Pro limit odstraní. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</div></details>
+    <details><summary>Kde získám pomoc?</summary><div class="body">Nastavení > O aplikaci > Podpora a komunita obsahuje komunitu na Discord a zip s protokoly, který můžete sdílet.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Všechny kalibrace na jednom místě</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck přichází na Android, iPhone, iPad, Mac a Windows. Podívejte se, v jaké fázi je každý obchod.</p>
+    <div class="badges">
+      <a class="store" href="/cs/download/#google-play" data-store="google-play"><span class="sk">Již brzy v</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/cs/download/#app-store" data-store="app-store"><span class="sk">Již brzy v</span><span class="sn">App Store</span></a>
+      <a class="store" href="/cs/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Již brzy v</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/cs/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Již brzy v</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/">Stáhnout</a>
+      <a href="/cs/guide/troubleshooting/">Řešení potíží</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Podpora</a>
+      <a href="/cs/guide/privacy-and-data/">Soukromí a data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Zásady ochrany osobních údajů</a>
+      <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
+      <a href="/cs/legal/">Právní informace a ochranné známky</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není spojena se společnostmi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na tomto webu, ani jimi není schválena či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy slouží pouze k označení souborů, které NexusDeck čte, a receiverů a platforem, se kterými funguje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>スピーカープリセットとバックアップ - NexusDeck</title>
+<meta name="description" content="NexusDeckでレシーバーのスピーカープリセット、送信前に毎回保存されるバックアップ、バックアップの内容、そして1.0.0で復元が利用できない理由を確認できます。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ja/guide/presets-and-backups/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/presets-and-backups/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/presets-and-backups/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="スピーカープリセットとバックアップ - NexusDeck" />
+<meta property="og:description" content="NexusDeckでレシーバーのスピーカープリセット、送信前に毎回保存されるバックアップ、バックアップの内容、そして1.0.0で復元が利用できない理由を確認できます。" />
+<meta property="og:url" content="https://nexusdeck.app/ja/guide/presets-and-backups/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="スピーカープリセットとバックアップ - NexusDeck" />
+<meta name="twitter:description" content="NexusDeckでレシーバーのスピーカープリセット、送信前に毎回保存されるバックアップ、バックアップの内容、そして1.0.0で復元が利用できない理由を確認できます。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "DenonおよびMarantz AVレシーバー向けのキャリブレーションファイルライブラリ。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
+      "headline": "スピーカープリセットとバックアップ",
+      "description": "NexusDeckでレシーバーのスピーカープリセット、送信前に毎回保存されるバックアップ、バックアップの内容、そして1.0.0で復元が利用できない理由を確認できます。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/presets-and-backups/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ja",
+      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "バックアップには何が含まれますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "対象プリセットのスピーカー設定とレシーバーの状態です。キャリブレーションフィルターは含まれません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "バックアップを復元できますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1.0.0ではできません。復元はすべてのレシーバーで利用できないため、何も書き戻されません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "以前のカーブを取り戻すにはどうすればよいですか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ライブラリから、そのカーブの保存済みファイルをもう一度プリセットに送信します。これは1回の送信として数えられます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "プリセットの名前を変更すると、レシーバーも変わりますか?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。ニックネームはこのアプリ内にのみ存在します。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ユーザーガイド",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "プリセットとバックアップ",
+      "item": "https://nexusdeck.app/guide/presets-and-backups/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">コンテンツへスキップ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ja/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="メニュー" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ガイドを検索..." data-i18n-empty="一致する結果がありません:" data-i18n-language="言語">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/guide/free-and-pro/">無料とPro</a>
+      <a href="/ja/guide/supported-receivers/">対応レシーバー</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/" class="cta">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ja/">ホーム</a> &rsaquo; <a href="/ja/guide/">ユーザーガイド</a> &rsaquo; プリセットとバックアップ</div>
+    <div class="eyebrow">プリセットタブ</div>
+    <h1>スピーカープリセットと<span class="g">バックアップ</span></h1>
+    <p>プリセットタブには、レシーバーのスピーカープリセットと、送信前に毎回取られるバックアップが表示されます。バックアップに含まれるのは設定で、キャリブレーションフィルターは含まれません。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">プリセットタブ</div><h2>レシーバーのプリセットを1か所で確認</h2></div>
+<p class="lead">プリセットタブには、レシーバーのスピーカープリセット、送信前に毎回取られるバックアップ、保存したQuick設定とSmart Select設定が表示されます。レシーバーがペアリングされていない場合は、接続タブで追加するよう案内されます。</p><p class="lead">プリセットにニックネームを付けられます。この名前はこのアプリ内にのみ保存されます。レシーバーには何も送信されず、レシーバーは引き続き番号で呼びます。プリセットには「Last backup before a send」と表示されるか、まだ何も送信されていないことが示されます。</p><p class="lead">比較には、このアプリが最後に送信を完了したカーブが表示されます。レシーバーから読み取られたものではありません。</p><div class="gallery"><figure><img alt="デモレシーバーのスピーカープリセットを表示したスマートフォンのプリセットタブ" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>スマートフォンのプリセットタブ。</figcaption></figure></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">バックアップ</div><h2>送信前に毎回保存</h2></div>
+<p class="lead">送信のたびに、アプリは対象プリセットの設定を保存します。<b>プリセットのバックアップ</b>を開くと確認できます。各行にはプリセットと時刻が示され、何に置き換えられたかが、名前付きファイル、ライブラリのファイル、またはライブラリにもうないファイルのいずれかで示されます。</p><p class="lead">不完全なバックアップも保管され、アプリはそのまま送信するかどうかを確認します。バックアップはこのデバイスに保管され、ライブラリの書き出しに含まれます。別のモデルから取得したバックアップの行には「{model} (different model)」と表示され、<b>削除</b>で1件ずつ削除できます。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">バックアップの内容</div><h2>設定であり、カーブではありません</h2></div>
+<p class="lead">バックアップに含まれるのはスピーカー設定とレシーバーの状態で、キャリブレーションフィルターは含まれません。アプリはこのことをはっきり示します。以前のキャリブレーションカーブは上書きされているため、復元されません。カーブを取り戻すには、ライブラリから元のファイルをもう一度送信してください。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">復元</div><h2>1.0.0では利用できません</h2></div>
+<p class="lead">すべてのバックアップに「Restore unavailable」と表示されます。復元するには、値を作り出さなければ書き込めないスピーカー設定を書き込むことになるため、何も送信されません。そのため、送信の確認ボタンには「Send without a restorable backup」と表示されます。</p><p class="lead">スピーカーのレベル、距離、クロスオーバーは、ここでは読み取り専用です。変更するにはAVR Maestroをご利用ください。送信については、<a href="/ja/guide/send-to-receiver/">レシーバーに送信</a>をご覧ください。</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">よくある質問</div>
+      <h2>よくある質問と回答</h2>
+    </div>
+    <details open><summary>バックアップには何が含まれますか?</summary><div class="body">対象プリセットのスピーカー設定とレシーバーの状態です。キャリブレーションフィルターは含まれません。</div></details>
+    <details><summary>バックアップを復元できますか?</summary><div class="body">1.0.0ではできません。復元はすべてのレシーバーで利用できないため、何も書き戻されません。</div></details>
+    <details><summary>以前のカーブを取り戻すにはどうすればよいですか?</summary><div class="body">ライブラリから、そのカーブの保存済みファイルをもう一度プリセットに送信します。これは1回の送信として数えられます。</div></details>
+    <details><summary>プリセットの名前を変更すると、レシーバーも変わりますか?</summary><div class="body">いいえ。ニックネームはこのアプリ内にのみ存在します。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>すべてのキャリブレーションを一か所に</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeckはAndroid、iPhone、iPad、Mac、Windows向けに提供予定です。各ストアの状況をご確認ください。</p>
+    <div class="badges">
+      <a class="store" href="/ja/download/#google-play" data-store="google-play"><span class="sk">近日公開:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ja/download/#app-store" data-store="app-store"><span class="sk">近日公開:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ja/download/#mac-app-store" data-store="mac-app-store"><span class="sk">近日公開:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ja/download/#microsoft-store" data-store="microsoft-store"><span class="sk">近日公開:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ja/guide/">ユーザーガイド</a>
+      <a href="/ja/faq/">よくある質問</a>
+      <a href="/ja/download/">ダウンロード</a>
+      <a href="/ja/guide/troubleshooting/">トラブルシューティング</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">サポート</a>
+      <a href="/ja/guide/privacy-and-data/">プライバシーとデータ</a>
+      <a href="https://www.miyarahub.com/privacy.html">プライバシーポリシー</a>
+      <a href="https://www.miyarahub.com/terms.html">利用規約</a>
+      <a href="/ja/legal/">法的情報と商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeckは独立系アプリであり、Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft、およびこのサイトに記載されているその他のいかなる企業や開発者とも提携しておらず、それらによる推奨やスポンサーも受けていません。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon、Marantzは、Sound United LLCの登録商標です。DiracおよびDirac Liveは、Dirac Research ABの登録商標です。Apple、iPhone、iPad、Mac、macOS、App Storeは、Apple Inc.の商標です。Google Play、Android、Firebaseは、Google LLCの商標です。Microsoft、Windows、Microsoft Storeは、Microsoft企業グループの商標です。A1 Evo、AcoustiX、REWは、独立した開発者によるツールです。すべての名称は、NexusDeckが読み込むファイルと、対応するレシーバーおよびプラットフォームを示す目的でのみ使用されています。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>
