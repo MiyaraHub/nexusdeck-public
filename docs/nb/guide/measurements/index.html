@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Vis målinger og Dirac-prosjekter - NexusDeck</title>
-<meta name="description" content="NexusDeck lar deg vise .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger. De er bare for visning, sendes aldri, og .mdat avvises." />
+<title>Vis målinger og MultEQ-X-prosjekter | NexusDeck</title>
+<meta name="description" content="Se .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger i NexusDeck: høyttalere, mikrofonposisjoner og mål; .mdat avvises." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Vis målinger og Dirac-prosjekter - NexusDeck" />
-<meta property="og:description" content="NexusDeck lar deg vise .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger. De er bare for visning, sendes aldri, og .mdat avvises." />
+<meta property="og:title" content="Vis målinger og MultEQ-X-prosjekter | NexusDeck" />
+<meta property="og:description" content="Se .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger i NexusDeck: høyttalere, mikrofonposisjoner og mål; .mdat avvises." />
 <meta property="og:url" content="https://nexusdeck.app/nb/guide/measurements/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Vis målinger og Dirac-prosjekter - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck lar deg vise .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger. De er bare for visning, sendes aldri, og .mdat avvises." />
+<meta name="twitter:title" content="Vis målinger og MultEQ-X-prosjekter | NexusDeck" />
+<meta name="twitter:description" content="Se .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger i NexusDeck: høyttalere, mikrofonposisjoner og mål; .mdat avvises." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Et bibliotek for kalibreringsfiler til Denon- og Marantz-AV-mottakere.",
+      "description": "Et kalibreringsbibliotek for .ady-, .oca-, Dirac Live- og MultEQ-X-filer, for AV-receivere fra Denon og Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/measurements/#article",
-      "headline": "Målinger å se på, ikke å sende",
-      "description": "NexusDeck lar deg vise .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger. De er bare for visning, sendes aldri, og .mdat avvises.",
+      "headline": "Målinger som åpnes og sammenlignes",
+      "description": "Se .frd-, REW-tekst-, Dirac Live .liveproject- og MultEQ-X .mqx-målinger i NexusDeck: høyttalere, mikrofonposisjoner og mål; .mdat avvises.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "nb",
-      "image": "https://nexusdeck.app/screenshots/phone-measurements.webp"
+      "image": "https://nexusdeck.app/screenshots/measure-01-imported.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Kan jeg sende en måling til mottakeren min?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Målinger er bare for visning og sendes aldri."
+        "text": "Nei. En måling inneholder ingen filtre, så det er ingenting i den å sende. En fil som skal sendes er en .ady eller .oca."
       }
     },
     {
@@ -171,7 +171,7 @@
       "name": "Hvorfor avvises .mdat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck støtter ikke .mdat. Importen sier det og legger ikke til noe."
+        "text": "NexusDeck leser ikke REW-prosjekter i .mdat. Eksporter målingen fra REW som .frd eller som tekst, og importer deretter den filen."
       }
     },
     {
@@ -179,7 +179,7 @@
       "name": "Kan den lese filtrene i et Dirac .liveproject?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Den leser prosjektets målinger, ikke filtrene."
+        "text": "Nei. Den leser prosjektets målte responser. Filtrene lagres i en form appen ikke kan lese."
       }
     },
     {
@@ -187,8 +187,64 @@
       "name": "Blir en MultEQ-X .mqx-fil til en kurve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Den rommer målinger, innstillinger og mål, men ingen filtre, så den vises og konverteres aldri."
+        "text": "Nei. Den inneholder målinger, høyttalerinnstillinger og mål, men ingen korreksjonsfiltre, så den vises og konverteres aldri."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvorfor står det beregnet ved samplingsfrekvensen i .mqx?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Filen oppgir den ikke. Appen beregner 48 kHz ut fra de målte høyttaleravstandene og sier fra om det."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Teller målinger med i Free-grensen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Free-grensen er tre kurvefiler, pluss eksempelet. Målinger telles ikke."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/measurements/#howto",
+  "name": "Slik viser du et MultEQ-X-prosjekt i NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Importer .mqx-filen",
+      "text": "Trykk på Importer på fanen Kurver og velg MultEQ-X-prosjektfilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Åpne den",
+      "text": "Bla til overskriften Målinger og trykk på prosjektraden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Les prosjektkortet",
+      "text": "Sjekk Kanaler, Mikrofonposisjoner, Mikrofonkorrigering og Samplingsfrekvens."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Velg en høyttaler",
+      "text": "Trykk på en brikke under Høyttaler for å tegne den høyttaleren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Velg posisjon og mål",
+      "text": "Trykk på en brikke for Mikrofonposisjon eller Alle, og på en brikke for Målkurve, Referanse eller Flat."
     }
   ]
 }
@@ -228,7 +284,8 @@
     <a class="brand" href="/nb/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Søk i guiden..." data-i18n-empty="Ingen treff for" data-i18n-language="Språk">
-      <a href="/nb/guide/">Brukerveiledning</a>
+      <a href="/nb/features/">Funksjoner</a>
+      <a href="/nb/guide/">Brukerguide</a>
       <a href="/nb/guide/free-and-pro/">Gratis og Pro</a>
       <a href="/nb/guide/supported-receivers/">Mottakere</a>
       <a href="/nb/faq/">FAQ</a>
@@ -241,39 +298,66 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/nb/">Hjem</a> &rsaquo; <a href="/nb/guide/">Brukerveiledning</a> &rsaquo; Målinger</div>
-    <div class="eyebrow">Biblioteket</div>
-    <h1>Målinger <span class="g">å se på, ikke å sende</span></h1>
-    <p>En måling er ikke en kurve. NexusDeck beholder den slik at du kan se på den, og sender den aldri til en mottaker.</p>
+    <div class="eyebrow">Biblioteket ditt</div>
+    <h1>Målinger <span class="g">som åpnes og sammenlignes</span></h1>
+    <p>En måling er ikke en kurve. NexusDeck har den under sin egen overskrift, slik at du kan vise den i diagram og sammenligne den med Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Hva som gjelder</div>
-      <h2>Formater du kan vise</h2>
-    </div>
-<table class="t" style="margin-top:14px"><thead><tr><th>Fil</th><th>Fra</th><th>Dette får du</th></tr></thead><tbody><tr><td>.frd</td><td>Måleverktøy</td><td>Frekvens, amplitude og, hvis den finnes, fase</td></tr><tr><td>REW .txt</td><td>REW</td><td>Frekvens, amplitude og, hvis den finnes, fase</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Prosjektets målinger. Filtre leses ikke</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Målinger, innstillinger og mål. Ingen filtre</td></tr><tr><td>.mdat</td><td>-</td><td>Avvises ved import</td></tr></tbody></table><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDeck-målingslisten" srcset="/screenshots/phone-measurements-414.webp 414w, /screenshots/phone-measurements.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-measurements.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Målingslisten</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">I appen</div>
-      <h2>Åpne, gi nytt navn, slett</h2>
-    </div>
-<p class="lead">Listen sier: <strong>Oppbevart her for visning. En måling er ikke en kurve og sendes aldri til en mottaker.</strong></p><p class="lead">Hver flis åpner visningen for sitt format: én for .frd og REW-tekst, én for Dirac Live-prosjekter og én for MultEQ-X-prosjekter.</p><p class="lead">Importerer du en måling med de samme dataene som en du allerede har, spør NexusDeck om den skal importere en ny kopi.</p><p class="lead">Å åpne en flis viser bare målingen. Ingenting endres på mottakeren din mens du ser på.</p><p class="lead">Flismenyen har <strong>Gi nytt navn</strong> og <strong>Slett</strong>. Hvis en fil ikke kan leses, nevner avvisningen feilen, og ingenting legges til.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Begrensninger</div>
-      <h2>Hva den ikke gjør</h2>
-    </div>
-<ul><li>Den sender aldri en måling. En <code>.mqx</code>-fil har ingen filtre, så det er ingenting å sende, og NexusDeck konverterer den aldri.</li><li>Den leser ikke filtrene ut av et Dirac Live .liveproject.</li><li>Den bygger ikke en kurve fra en måling.</li><li>Import er begrenset til 100 MB per fil.</li><li>Den skriver aldri noe til mottakeren din fra en måling.</li></ul><p class="lead">Målinger er med i en <a href="/nb/guide/library-backup/">bibliotekssikkerhetskopi</a>.</p><p class="lead">En måling registrerer hva en mikrofon hørte i rommet ditt. En kurve er en kalibreringsfil en mottaker kan ta imot. NexusDeck holder de to adskilt, så en måling aldri forveksles med noe den kan sende.</p><p class="lead">Gi en måling nytt navn for å skille opptak fra hverandre, for eksempel etter rom eller dato.</p><p class="lead">REW, Dirac Live og MultEQ-X er produkter fra andre selskaper. NexusDeck er ikke tilknyttet dem.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Målinger</div><h2>Overskriften Målinger</h2></div>
+<div class="feat"><div><p class="lead">En måling registrerer hva en mikrofon hørte i rommet ditt. En kurve er en kalibreringsfil en mottaker kan ta imot. NexusDeck holder de to adskilt: kurver øverst på fanen <b>Kurver</b>, målinger under sin egen overskrift <b>Målinger</b> på slutten av listen.</p>
+<ol class="steps"><li><b>Bla til slutten</b> av fanen Kurver.</li><li><b>Les overskriften.</b> Den sier <b>Oppbevart her for visning. En måling er ikke en kurve og sendes aldri til en mottaker.</b></li><li><b>Finn filen din.</b> Hver rad viser navnet, typen og et kort sammendrag, for eksempel <b>Stue Målinger.mqx</b>, <b>MultEQ-X-prosjekt · 20 kanaler, 3 mikrofonposisjoner</b>, og importtidspunktet.</li><li><b>Åpne den.</b> Trykk på raden for å åpne visningen.</li></ol>
+<p>Skjermbildene på denne siden kommer fra den innebygde demomottakeren, vist som Marantz CINEMA 30 (DEMO), med et MultEQ-X-prosjekt importert.</p></div>
+<div class="shots one"><img alt="Fanen Kurver bladd til overskriften Målinger med Stue Målinger.mqx oppført som et MultEQ-X-prosjekt, 20 kanaler, 3 mikrofonposisjoner" srcset="/screenshots/measure-01-imported-662.webp 662w, /screenshots/measure-01-imported.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-01-imported.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> Målingsrader har ingen sendekontroll, med vilje. De teller heller ikke med i Free-grensen på tre kurvefiler; se <a href="/nb/guide/free-and-pro/">Free og Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importer</div><h2>Importer en måling</h2></div>
+<div class="feat rev"><div><p class="lead">Målinger kommer inn via den samme <b>Importer</b>-knappen som kurver. NexusDeck sorterer dem selv under Målinger.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Fil</th><th>Fra</th><th>Hva du ser</th></tr></thead><tbody><tr><td>.frd</td><td>Måleverktøy</td><td>Én frekvensrespons, med fase hvis filen har den</td></tr><tr><td>.txt</td><td>REW-eksport</td><td>Én frekvensrespons, med fase hvis filen har den</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Målte responser per høyttaler og mikrofonposisjon. Filtre leses ikke</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Responser, mål og høyttalerinnstillinger. Filen inneholder ingen filtre</td></tr><tr><td>.mdat</td><td>REW-prosjekt</td><td>Avvist</td></tr></tbody></table>
+<ol class="steps"><li><b>Trykk på Importer</b> på fanen Kurver.</li><li><b>Velg filen</b> i systemets filvelger. Et MultEQ-X-prosjekt gjenkjennes på innholdet.</li><li><b>Vent på meldingen.</b> Den nye raden vises under Målinger.</li></ol></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> Et REW-prosjekt i .mdat avvises med <b>NexusDeck leser ikke REW .mdat-prosjekter. Eksporter målingen som .frd eller som tekst i REW, og importer deretter den filen.</b> En fil som ikke lar seg lese som et prosjekt, sier fra om det, for eksempel <b>Denne filen lar seg ikke lese som et MultEQ-X-prosjekt, så ingenting ble importert.</b> Mer under <a href="/nb/guide/library-and-import/">Bibliotek og import</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Duplikater</div><h2>Den samme målingen to ganger</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck sammenligner dataene, ikke navnet. Hvis du importerer en måling med de samme dataene som en du har, spør den først.</p>
+<ol class="steps"><li><b>Les dialogen.</b> Den har tittelen <b>Allerede importert</b> og navngir begge filene.</li><li><b>Velg.</b> <b>Hopp over</b> beholder den du har. <b>Importer en kopi</b> legger til en til.</li></ol></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> Etter <b>Hopp over</b> lyder meldingen <b>Ikke importert: «navn» finnes allerede i målingene dine.</b> Ingenting annet endres.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">MultEQ-X</div><h2>Åpne et MultEQ-X-prosjekt</h2></div>
+<div class="feat rev"><div><p class="lead">MultEQ-X-visningen viser det MultEQ-X målte: ett svar for hver høyttaler ved hver mikrofonposisjon, før noen korrigering. Hva som kommer for MultEQ-X-prosjekter står på <a href="/nb/features/#coming-soon">Kommer snart</a>-listen.</p>
+<ol class="steps"><li><b>Trykk på .mqx-raden</b> under Målinger. Visningen har filnavnet som tittel og har <b>Del fil</b> i den øverste linjen.</li><li><b>Les kortet MULTEQ-X-PROSJEKT.</b> Det lister <b>Kanaler</b> (20), <b>Mikrofonposisjoner</b> (3), <b>Mikrofonkorrigering</b> (ACM1H), <b>Samplingsfrekvens</b> og <b>Notater</b> fra prosjektet.</li><li><b>Velg en høyttaler.</b> Trykk på en brikke under <b>Høyttaler</b>, fra <b>Front venstre</b> til <b>Subwoofer</b>. Diagrammet under tegner den.</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X-prosjektvisning med 20 kanaler, 3 mikrofonposisjoner, mikrofonkorrigering ACM1H, utledet samplingsfrekvens på 48 kHz og høyttalerbrikkene" srcset="/screenshots/measure-02-mqx-view-662.webp 662w, /screenshots/measure-02-mqx-view.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-02-mqx-view.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> Raden for samplingsfrekvens lyder <b>48 kHz, ikke skrevet i filen; beregnet ut fra de målte høyttaleravstandene</b>. Filen oppgir den ikke, så appen sier hvordan den fikk tallet. Hvis noen responser ikke kan leses, sier visningen hvor mange som ikke vises.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Diagramkontroller</div><h2>Mikrofonposisjoner og målkurve</h2></div>
+<div class="feat"><div><p class="lead">Under diagrammet velger to rader med brikker hva som tegnes for høyttaleren du valgte.</p>
+<ol class="steps"><li><b>Velg en mikrofonposisjon.</b> Under <b>Mikrofonposisjon</b>, trykk på en, for eksempel <b>MLP M</b>, <b>MLP R</b> eller <b>MLP L</b>, eller <b>Alle</b> for å tegne alle posisjoner sammen.</li><li><b>Velg en målkurve.</b> Under <b>Målkurve</b>, trykk på <b>Referanse</b> eller <b>Flat</b> for å tegne prosjektets mål for den modusen.</li><li><b>Bytt høyttaler</b> med brikkene ovenfor for å tegne en annen.</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X-visningens diagram med brikkene for Mikrofonposisjon MLP M, MLP R, MLP L og Alle, og brikkene for Målkurve Referanse og Flat" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> Hvis prosjektet ikke har noe mål for den høyttaleren i den modusen, sier visningen <b>Dette prosjektet har ingen målkurvepunkter for denne høyttaleren i denne modusen.</b> Målfiltre satt i MultEQ-X tegnes ikke, og visningen sier hvor mange.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Høyttalerinnstillinger</div><h2>Høyttalerinnstillinger i prosjektet</h2></div>
+<div class="feat rev"><div><p class="lead">Visningen lister også <b>Høyttalerinnstillinger i prosjektet</b>: <b>Nivåjustering</b>, <b>Avstand</b>, <b>Delefrekvens</b> og <b>Høyttalerstørrelse</b> (<b>Liten</b>, <b>Stor</b> eller <b>Ingen</b>) for hver høyttaler, og nivåjustering og avstand for hver subwoofer.</p>
+<p>Dette er verdiene som er lagret i MultEQ-X-prosjektet. De leses fra filen, ikke fra mottakeren din.</p></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> En størrelse appen ikke kjenner, vises som <b>Ikke gjenkjent</b> med råverdien. En subwoofer-verdi som filen ikke knytter til en subwoofer, vises som <b>Ukjent: filen sier ikke hvilken subwoofer dette hører til</b>. NexusDeck skriver aldri disse til en mottaker; AVR Maestro er appen for å endre høyttalerinnstillinger. Se <a href="/nb/guide/speaker-settings/">Høyttalerinnstillinger</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Andre visninger</div><h2>.frd, REW-tekst og Dirac Live-prosjekter</h2></div>
+<div class="feat"><div><ul><li><b>.frd og REW .txt.</b> Visningen tegner den ene responsen i filen og lister <b>Fra filen</b>: <b>Filnavn</b>, <b>Punkter</b>, <b>Område i filen</b> og <b>Fase</b>, pluss laveste og høyeste nivå. En fil med færre enn 2 punkter mellom 20 Hz og 20 kHz har ingenting å tegne, og visningen sier fra om det.</li><li><b>Dirac Live .liveproject.</b> Visningen tegner den målte responsen for hver høyttaler i hver mikrofonposisjon. Den sier at korreksjonsfiltrene i et Dirac Live-prosjekt er lagret i en form denne appen ikke kan lese, så de vises ikke og kan ikke sendes til en mottaker. Om mikrofonkalibreringen allerede er brukt, er ikke kjent. Å sende et innspilt Dirac Live-opptak er en egen funksjon på <a href="/nb/guide/presets-and-backups/">fanen Presets</a>; se <a href="/nb/guide/dirac-live/">Dirac Live</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gi nytt navn og slett</div><h2>Gi en måling nytt navn eller slett den</h2></div>
+<div class="feat rev"><div><ol class="steps"><li><b>Finn raden</b> under Målinger.</li><li><b>Trykk på Vis meny</b>, de tre prikkene på raden.</li><li><b>Gi nytt navn.</b> Trykk på <b>Gi nytt navn</b> og skriv et nytt navn i <b>Gi målingen nytt navn</b>. Navngi den etter rom eller dato for å skille opptak fra hverandre.</li><li><b>Slett.</b> Trykk på <b>Slett</b> og bekreft <b>Slette målingen?</b></li></ol></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> Slett fjerner målingen fra biblioteket. Målinger følger med i en <a href="/nb/guide/library-backup/">bibliotekssikkerhetskopi</a>, så lag en først hvis du kan ønske den tilbake.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Begrensninger</div><h2>Hva målinger aldri gjør</h2></div>
+<div class="feat"><div><ul><li>En måling sendes aldri til en mottaker, fra noen skjerm.</li><li>En .mqx inneholder ingen korreksjonsfiltre, fordi MultEQ-X beregner dem når den sender. Det er altså ingenting i den å sende, og NexusDeck konverterer den aldri til en kurve.</li><li>NexusDeck bygger ikke en kurve ut fra en måling, og kurveredigereren virker bare på en lagret .ady eller .oca; se <a href="/nb/guide/edit-gains/">Rediger forsterkning</a>.</li><li>Å åpne en måling viser den bare. Ingenting endres på mottakeren mens du ser på.</li><li>For å legge to kalibreringsfiler over hverandre, bruk <a href="/nb/guide/compare-curves/">Sammenlign kurver</a>; kurver leses på <a href="/nb/guide/curve-page-and-charts/">kurvesiden</a>.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +365,26 @@
       <div class="eyebrow">Vanlige spørsmål</div>
       <h2>Spørsmål og svar</h2>
     </div>
-    <details open><summary>Kan jeg sende en måling til mottakeren min?</summary><div class="body">Nei. Målinger er bare for visning og sendes aldri.</div></details>
-    <details><summary>Hvorfor avvises .mdat?</summary><div class="body">NexusDeck støtter ikke .mdat. Importen sier det og legger ikke til noe.</div></details>
-    <details><summary>Kan den lese filtrene i et Dirac .liveproject?</summary><div class="body">Nei. Den leser prosjektets målinger, ikke filtrene.</div></details>
-    <details><summary>Blir en MultEQ-X .mqx-fil til en kurve?</summary><div class="body">Nei. Den rommer målinger, innstillinger og mål, men ingen filtre, så den vises og konverteres aldri.</div></details>
+    <details open><summary>Kan jeg sende en måling til mottakeren min?</summary><div class="body">Nei. En måling inneholder ingen filtre, så det er ingenting i den å sende. En fil som skal sendes er en .ady eller .oca.</div></details>
+    <details><summary>Hvorfor avvises .mdat?</summary><div class="body">NexusDeck leser ikke REW-prosjekter i .mdat. Eksporter målingen fra REW som .frd eller som tekst, og importer deretter den filen.</div></details>
+    <details><summary>Kan den lese filtrene i et Dirac .liveproject?</summary><div class="body">Nei. Den leser prosjektets målte responser. Filtrene lagres i en form appen ikke kan lese.</div></details>
+    <details><summary>Blir en MultEQ-X .mqx-fil til en kurve?</summary><div class="body">Nei. Den inneholder målinger, høyttalerinnstillinger og mål, men ingen korreksjonsfiltre, så den vises og konverteres aldri.</div></details>
+    <details><summary>Hvorfor står det beregnet ved samplingsfrekvensen i .mqx?</summary><div class="body">Filen oppgir den ikke. Appen beregner 48 kHz ut fra de målte høyttaleravstandene og sier fra om det.</div></details>
+    <details><summary>Teller målinger med i Free-grensen?</summary><div class="body">Nei. Free-grensen er tre kurvefiler, pluss eksempelet. Målinger telles ikke.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Les videre</div><h2>Relaterte guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/nb/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Bibliotek og import</h3><p>Fanen Kurver, knappen Importer, hvilke filer som kan importeres, og Free-grensen på tre kurvefiler.</p></a>
+      <a class="gcard" href="/nb/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Bla, søk og sorter</h3><p>Søk, filterbrikker, sorteringsrekkefølge, vurderingsfilter og rutenett- eller listevisning på fanen Kurver.</p></a>
+      <a class="gcard" href="/nb/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Velg flere kurver</h3><p>Trykk og hold for å velge flere kurver, og sammenlign, slett, flytt til en mappe eller tagg dem samtidig.</p></a>
+      <a class="gcard" href="/nb/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Mapper, tagger, vurdering og notater</h3><p>Legg en kurve i en mappe, tagg den, vurder den og skriv notater på detaljsiden.</p></a>
+      <a class="gcard" href="/nb/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Kurveside og diagrammer</h3><p>Kurvesiden: diagram, kanalbrikker, send, sammenlign, rediger forsterkning, eksporter, del og Curve Studio.</p></a>
+      <a class="gcard" href="/nb/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Kurvedetaljer</h3><p>Detaljsiden: filfakta, kortene dine og et diagram for filter, impuls og gruppeforsinkelse per kanal.</p></a>
+    </div>
   </div>
 </section>
 
@@ -312,9 +412,9 @@
       <a href="/nb/guide/privacy-and-data/">Personvern og data</a>
       <a href="https://www.miyarahub.com/privacy.html">Personvernerklæring</a>
       <a href="https://www.miyarahub.com/terms.html">Vilkår for bruk</a>
-      <a href="/nb/legal/">Juridisk informasjon og varemerker</a>
+      <a href="/nb/legal/">Juridisk og varemerker</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy laget av uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent av eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy fra uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
   </div>
 </footer>
 

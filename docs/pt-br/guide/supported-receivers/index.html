@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Receivers compatíveis - NexusDeck</title>
-<meta name="description" content="Veja quais receivers Denon e Marantz o NexusDeck suporta, o que foi testado em um Marantz Cinema 30, além das plataformas e dos idiomas em que o app funciona." />
+<title>Receptores AV Denon e Marantz compatíveis | NexusDeck</title>
+<meta name="description" content="Veja quais receptores Denon e Marantz o NexusDeck suporta, como o app lê o seu receptor, como verificar o seu próprio receptor e onde o app roda." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Receivers compatíveis - NexusDeck" />
-<meta property="og:description" content="Veja quais receivers Denon e Marantz o NexusDeck suporta, o que foi testado em um Marantz Cinema 30, além das plataformas e dos idiomas em que o app funciona." />
+<meta property="og:title" content="Receptores AV Denon e Marantz compatíveis | NexusDeck" />
+<meta property="og:description" content="Veja quais receptores Denon e Marantz o NexusDeck suporta, como o app lê o seu receptor, como verificar o seu próprio receptor e onde o app roda." />
 <meta property="og:url" content="https://nexusdeck.app/pt-br/guide/supported-receivers/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Receivers compatíveis - NexusDeck" />
-<meta name="twitter:description" content="Veja quais receivers Denon e Marantz o NexusDeck suporta, o que foi testado em um Marantz Cinema 30, além das plataformas e dos idiomas em que o app funciona." />
+<meta name="twitter:title" content="Receptores AV Denon e Marantz compatíveis | NexusDeck" />
+<meta name="twitter:description" content="Veja quais receptores Denon e Marantz o NexusDeck suporta, como o app lê o seu receptor, como verificar o seu próprio receptor e onde o app roda." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Uma biblioteca de arquivos de calibração para receivers AV Denon e Marantz.",
+      "description": "Uma biblioteca de calibração para arquivos .ady, .oca, Dirac Live e MultEQ-X, para receptores AV Denon e Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/supported-receivers/#article",
       "headline": "Receptores compatíveis",
-      "description": "Veja quais receivers Denon e Marantz o NexusDeck suporta, o que foi testado em um Marantz Cinema 30, além das plataformas e dos idiomas em que o app funciona.",
+      "description": "Veja quais receptores Denon e Marantz o NexusDeck suporta, como o app lê o seu receptor, como verificar o seu próprio receptor e onde o app roda.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "image": "https://nexusdeck.app/screenshots/demo-01-added.webp"
     }
   ]
 }
@@ -162,15 +163,31 @@
       "name": "Meu receiver é compatível?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Se for um Denon ou Marantz conectado à rede com Audyssey MultEQ XT32 ou MultEQ XT, é esperado que funcione. Apenas alguns modelos são comprovados por captura, então nada é garantido."
+        "text": "Se for um Denon ou Marantz com rede e Audyssey MultEQ XT32 ou MultEQ XT, a expectativa é que funcione. O app decide com base no que o receptor informa."
       }
     },
     {
       "@type": "Question",
-      "name": "O que vocês testaram em hardware real?",
+      "name": "Como o app verifica o meu receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Os envios de .ady foram testados em um Marantz Cinema 30. Os envios de .oca e outros modelos são compatíveis pelo formato do arquivo, sem garantia. Os envios do Dirac Live foram testados em um Marantz Cinema 30."
+        "text": "Ele lê o modelo e a correção de sala que o seu receptor informa e decide com base nisso, não em uma lista de modelos. Um arquivo .oca que o receptor não aceita é bloqueado antes de qualquer envio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso enviar um arquivo .oca para um receptor MultEQ XT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Um arquivo .oca só pode ser enviado a um receptor MultEQ XT32 cujo layout de filtros o app conhece. Ele é bloqueado antes de qualquer envio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como vejo qual versão do MultEQ o meu receptor tem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pareie-o e abra a página dele em Conectar. A Correção de sala mostra a versão, como MultEQ XT32."
       }
     },
     {
@@ -188,6 +205,40 @@
         "@type": "Answer",
         "text": "Inglês mais 28 idiomas. Eles são traduzidos e não revisados por falantes nativos. Valores do receiver, como nomes de presets, nunca são traduzidos."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/supported-receivers/#howto",
+  "name": "Como verificar se o seu receptor funciona com o NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Confira a marca",
+      "text": "Precisa ser um receptor Denon ou Marantz com rede."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pareie-o",
+      "text": "Pareie-o na aba Conectar por busca ou por endereço IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Abra a página dele",
+      "text": "Toque nele em Receptores pareados, em Conectar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Leia a Correção de sala",
+      "text": "Ela mostra MultEQ XT32 ou MultEQ XT. Um arquivo .oca exige MultEQ XT32."
     }
   ]
 }
@@ -227,6 +278,7 @@
     <a class="brand" href="/pt-br/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Nenhum resultado para" data-i18n-language="Idioma">
+      <a href="/pt-br/features/">Recursos</a>
       <a href="/pt-br/guide/">Guia do Usuário</a>
       <a href="/pt-br/guide/free-and-pro/">Grátis e Pro</a>
       <a href="/pt-br/guide/supported-receivers/" class="active">Receptores</a>
@@ -246,56 +298,55 @@
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Receptores</div><h2>O que é compatível</h2></div>
-    <p class="lead">Marca: somente Denon ou Marantz. O receiver precisa estar conectado à rede e usar Audyssey MultEQ XT32 ou MultEQ XT. É esperado que estas séries funcionem:</p>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Marca</th><th>Série</th></tr></thead>
-      <tbody>
-        <tr><td>Denon</td><td>AVR e AVC, série X, AVC-A1H, AVC-X8500H e mais</td></tr>
-        <tr><td>Marantz</td><td>Cinema 30, 40 e 50 e mais; série SR, como SR5015, SR6015, SR7015; série AV, como AV7706, AV8805</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Se o seu receiver aparece no app Audyssey Mobile ou no app HEOS na mesma rede, é esperado que o NexusDeck o veja. Onkyo, Yamaha e Anthem estão fora do escopo.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Receptores</div><h2>O que é compatível</h2></div>
+<div><p class="lead">Marca: somente Denon ou Marantz. O receiver precisa estar conectado à rede e usar Audyssey MultEQ XT32 ou MultEQ XT. É esperado que estas séries funcionem:</p><table class="t" style="margin-top:14px"><thead><tr><th>Marca</th><th>Série</th></tr></thead><tbody><tr><td>Denon</td><td>Séries AVR e AVC X, AVC-A1H, AVC-X8500H e outros</td></tr><tr><td>Marantz</td><td>Cinema 30, 40 e 50; série SR como SR5015, SR6015 e SR7015; série AV como AV7706, AV8805 e AV10</td></tr></tbody></table></div>
+<div class="note"><b>O que pode dar errado.</b> Um Denon ou Marantz com rede e MultEQ XT32 ou XT que não esteja nesta tabela ainda deve funcionar, porque o app decide com base no que o receptor informa e não em uma lista de modelos.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Hardware</div><h2>O que foi testado</h2></div>
-    <p class="lead">Os envios de .ady foram testados em um Marantz Cinema 30. Os envios de .oca e outros modelos são compatíveis pelo formato do arquivo, sem garantia. Os envios do Dirac Live foram testados em um Marantz Cinema 30.</p>
-    <p class="lead" style="margin-top:18px">O app não cita modelos na sua lógica. Ele decide a partir do que o seu receiver informa, e um modelo desconhecido nunca é recusado por ser desconhecido. O comportamento também foi verificado em capturas gravadas de 22 modelos, incluindo Denon AVR-X4300H, AVR-X1700H, AVC-A1H e Marantz SR7015, Cinema 40 e Cinema 50. A consulta de informações do receiver não está comprovada em nenhum modelo, exceto o Cinema 30.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hardware</div><h2>Como o app decide</h2></div>
+<div><p class="lead">O app não cita modelos na sua lógica. Ele decide a partir do que o seu receiver informa, e um modelo desconhecido nunca é recusado por ser desconhecido. O comportamento também foi verificado em capturas gravadas de 22 modelos, incluindo Denon AVR-X4300H, AVR-X1700H, AVC-A1H e Marantz SR7015, Cinema 40 e Cinema 50. A consulta de informações do receiver não está comprovada em nenhum modelo, exceto o Cinema 30.</p></div>
+<div class="note"><b>O que pode dar errado.</b> Se o seu modelo se comportar de forma diferente, a <a href="/pt-br/guide/receiver-page/">Sonda de diagnóstico</a> na página do receptor gera um relatório que você pode compartilhar.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">O que o receiver informa</div><h2>Quando o app não consegue saber</h2></div>
-    <ul>
-      <li>Se o receiver não informa a sua versão do MultEQ, o app não sabe qual estrutura de filtro ele aceita e não envia nada.</li>
-      <li>Um arquivo .oca é bloqueado de antemão em um receiver cuja estrutura de filtro não é conhecida.</li>
-      <li>O número de Presets de alto-falantes é lido do receiver. Se não for informado, somente o Preset 1 é oferecido.</li>
-      <li>Os slots do Dirac Live são lidos somente em receivers que têm o Dirac Live.</li>
-    </ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verifique o seu</div><h2>Verifique o seu receptor</h2></div>
+<div class="feat"><div><p class="lead">A verificação mais segura é parear e ler o que ele informa. Parear ou ler não grava nada em um receptor.</p><ol class="steps"><li><b>Pareie.</b> Siga <a href="/pt-br/guide/connect-a-receiver/">Conectar um receptor</a>.</li><li><b>Abra a página dele.</b> Em Conectar, toque nele em Receptores pareados. Veja <a href="/pt-br/guide/receiver-page/">Detalhes do receptor</a>.</li><li><b>Leia a Correção de sala.</b> Ela mostra a versão do MultEQ, como MultEQ XT32.</li><li><b>Leia as Predefinições.</b> Mostra quantas Speaker Presets o receptor informa.</li><li><b>Confira a aba Predefinições.</b> A linha da predefinição ativa nomeia o mecanismo do receptor e diz se o Dirac Live está ligado.</li></ol></div><div class="shots one"><img alt="Aba Predefinições no celular para o CINEMA 30 demo, cuja linha da predefinição ativa nomeia o mecanismo Audyssey MultEQ XT32" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Ainda sem receptor? O <a href="/pt-br/guide/demo-receiver/">receptor demo</a> mostra o que um CINEMA 30 compatível informa. Os valores dele não são os seus.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Plataformas e idiomas</div><h2>Onde ele funciona</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Plataforma</th><th>Detalhe</th></tr></thead>
-      <tbody>
-        <tr><td>Android</td><td>Relatórios de falhas opcionais e Google Block Store para a contagem de envios gratuitos</td></tr>
-        <tr><td>iOS</td><td>iOS 15.0 ou posterior</td></tr>
-        <tr><td>macOS</td><td>macOS 12.0 ou posterior</td></tr>
-        <tr><td>Windows</td><td>Versão da Microsoft Store</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">O app está disponível em inglês mais 28 idiomas, incluindo alemão, espanhol, francês, japonês e coreano. Escolha um em Ajustes, ou deixe em Padrão do sistema.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rede</div><h2>Rede e energia</h2></div>
+<div><p class="lead">Um receptor compatível ainda precisa estar acessível. O NexusDeck fala com ele apenas pela sua rede local.</p><ol class="steps"><li><b>Mesma rede.</b> Seu dispositivo e o receptor precisam estar na mesma rede local.</li><li><b>Controle de rede.</b> No receptor, abra Setup &gt; General &gt; Network &gt; Network Control e escolha On.</li><li><b>Energia.</b> Um envio ou a troca de predefinição exige o receptor ligado. Um receptor em standby não é ligado por um envio ou uma troca por conta própria.</li><li><b>iOS.</b> Permita o acesso à rede local quando solicitado. Veja <a href="/pt-br/guide/connect-a-receiver/">Conectar um receptor</a>.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Se o chip de energia mostrar <b>Offline</b>, o receptor não respondeu. Ele pode estar fora da rede ou ocupado. Veja <a href="/pt-br/guide/troubleshooting/">Solução de problemas</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">MultEQ</div><h2>MultEQ XT32 e MultEQ XT</h2></div>
+<div><p class="lead">A versão do MultEQ decide quais arquivos um receptor aceita. A folha de envio faz uma verificação de compatibilidade antes de qualquer gravação.</p><ol class="steps"><li><b>COMPATÍVEL.</b> Tudo confere.</li><li><b>AVISO.</b> O modelo no arquivo é diferente do receptor. Uma caixa de confirmação pergunta antes.</li><li><b>BLOQUEADO.</b> A versão do MultEQ está errada ou é desconhecida. O envio fica desativado.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Se o receptor não informar a versão do MultEQ, o app não sabe qual layout de filtros ele aceita e não envia nada. Veja <a href="/pt-br/guide/send-to-receiver/">Enviar uma curva para um receptor</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Arquivos .oca</div><h2>Arquivos .oca exigem MultEQ XT32</h2></div>
+<div><p class="lead">Um arquivo .oca só pode ser enviado a um receptor MultEQ XT32 cujo layout de filtros o app conhece. Em qualquer outro receptor ele é bloqueado de antemão: "Bloqueado: um arquivo .oca só pode ser enviado a um receptor MultEQ XT32. Este receptor informa {receiverTier}, e o app não conhece o layout de filtros dele, então nada foi enviado."</p><ol class="steps"><li><b>Confira a Correção de sala</b> na página do receptor.</li><li><b>Envie um .ady</b> a um receptor MultEQ XT, se tiver um para isso.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Alguns códigos de canal do .oca são recusados no layout de um Cinema 30, antes de qualquer envio. Um .oca editado segue a mesma regra. Veja <a href="/pt-br/guide/send-an-edit/">Enviar uma curva editada</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">O que o receiver informa</div><h2>Quando o app não consegue saber</h2></div>
+<div><p class="lead">O NexusDeck age conforme o que o receptor diz. Quando o receptor não diz, o app faz menos, não mais.</p><ul><li>O número de Speaker Presets é lido do receptor. Se não for informado, a troca de predefinição na barra superior não envia nada e diz "Este receptor não informou quantas predefinições de alto-falantes tem, então nada foi enviado."</li><li>Um receptor com uma Speaker Preset não tem para onde trocar, e o Mapa em lote fica desativado.</li><li>Os slots do Dirac Live aparecem nos receptores que informam o Dirac Live. Veja <a href="/pt-br/guide/dirac-live/">Dirac Live</a>.</li></ul></div>
+<div class="note"><b>O que pode dar errado.</b> Use <b>Atualizar detalhes do receptor</b> na página do receptor para ler de novo após uma atualização de firmware.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Presets de alto-falantes</div><h2>Speaker Presets e Dirac Live</h2></div>
+<div><p class="lead">Um receptor informa quantas Speaker Presets tem e se lista o Dirac Live. O NexusDeck lê os dois.</p><ol class="steps"><li><b>Speaker Presets.</b> Cada predefinição guarda a própria calibração e a própria configuração de alto-falantes. O NexusDeck Free envia apenas para a Speaker Preset 1. Veja <a href="/pt-br/guide/presets-and-backups/">Predefinições e backups</a>.</li><li><b>Dirac Live.</b> Apenas em receptores que o listam. O app alterna entre as slots listadas e reproduz um envio do Dirac Live que você gravou. Ele nunca cria nem altera filtros do Dirac.</li><li><b>Configurações de alto-falantes.</b> Níveis, distâncias e crossovers são definidos no AVR Maestro. Veja <a href="/pt-br/guide/speaker-settings/">Configurações de alto-falantes</a>.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Um receptor em standby não é ligado por um envio ou uma troca. Ligue-o primeiro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Não compatível</div><h2>Receptores que não funcionam</h2></div>
+<div><p class="lead">Receptores Onkyo, Yamaha e Anthem não falam Audyssey, então não aceitam arquivos .ady nem .oca. É um limite dos receptores, não uma configuração do app.</p><ol class="steps"><li><b>Confira a marca.</b> Só Denon e Marantz são pareados.</li><li><b>Confira a rede.</b> Um receptor sem conexão de rede não pode ser pareado.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> O NexusDeck nunca mede uma sala nem cria uma curva, então não substitui um programa de calibração de outra marca. Veja <a href="/pt-br/guide/library-and-import/">Importar curvas</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Plataformas e idiomas</div><h2>Onde ele funciona</h2></div>
+<div><p class="lead">O NexusDeck funciona em celulares, tablets e computadores.</p><table class="t" style="margin-top:14px"><thead><tr><th>Plataforma</th><th>Detalhe</th></tr></thead><tbody><tr><td>Android</td><td>Relatórios de falhas opcionais e Google Block Store para a contagem de envios gratuitos</td></tr><tr><td>iOS</td><td>iOS 15.0 ou posterior</td></tr><tr><td>macOS</td><td>macOS 12.0 ou posterior</td></tr><tr><td>Windows</td><td>Versão da Microsoft Store</td></tr></tbody></table><p class="lead" style="margin-top:18px">O app está disponível em inglês e em mais 28 idiomas, incluindo alemão, espanhol, francês, japonês e coreano. Escolha um em Configurações ou deixe em Padrão do sistema. Valores do receptor, como nomes de predefinições, nunca são traduzidos.</p></div>
+<div class="note"><b>O que pode dar errado.</b> As traduções não são revisadas por falantes nativos. Veja <a href="/pt-br/download/">Download</a> para o status nas lojas.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -303,10 +354,24 @@
       <div class="eyebrow">Perguntas frequentes</div>
       <h2>Perguntas e respostas</h2>
     </div>
-    <details open><summary>Meu receiver é compatível?</summary><div class="body">Se for um Denon ou Marantz conectado à rede com Audyssey MultEQ XT32 ou MultEQ XT, é esperado que funcione. Apenas alguns modelos são comprovados por captura, então nada é garantido.</div></details>
-    <details><summary>O que vocês testaram em hardware real?</summary><div class="body">Os envios de .ady foram testados em um Marantz Cinema 30. Os envios de .oca e outros modelos são compatíveis pelo formato do arquivo, sem garantia. Os envios do Dirac Live foram testados em um Marantz Cinema 30.</div></details>
+    <details open><summary>Meu receiver é compatível?</summary><div class="body">Se for um Denon ou Marantz com rede e Audyssey MultEQ XT32 ou MultEQ XT, a expectativa é que funcione. O app decide com base no que o receptor informa.</div></details>
+    <details><summary>Como o app verifica o meu receptor?</summary><div class="body">Ele lê o modelo e a correção de sala que o seu receptor informa e decide com base nisso, não em uma lista de modelos. Um arquivo .oca que o receptor não aceita é bloqueado antes de qualquer envio.</div></details>
+    <details><summary>Posso enviar um arquivo .oca para um receptor MultEQ XT?</summary><div class="body">Não. Um arquivo .oca só pode ser enviado a um receptor MultEQ XT32 cujo layout de filtros o app conhece. Ele é bloqueado antes de qualquer envio.</div></details>
+    <details><summary>Como vejo qual versão do MultEQ o meu receptor tem?</summary><div class="body">Pareie-o e abra a página dele em Conectar. A Correção de sala mostra a versão, como MultEQ XT32.</div></details>
     <details><summary>Funciona com Onkyo, Yamaha ou Anthem?</summary><div class="body">Não. Esses receivers não falam Audyssey, então não podem aceitar arquivos .ady ou .oca.</div></details>
     <details><summary>Quais idiomas ele fala?</summary><div class="body">Inglês mais 28 idiomas. Eles são traduzidos e não revisados por falantes nativos. Valores do receiver, como nomes de presets, nunca são traduzidos.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continue lendo</div><h2>Guias relacionados</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pt-br/guide/connect-a-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg></div><h3>Conectar um receiver</h3><p>Busque na rede ou digite um endereço e depois pareie o seu receptor Denon ou Marantz.</p></a>
+      <a class="gcard" href="/pt-br/guide/receiver-page/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Detalhes do receptor</h3><p>A página do receptor e seu menu: renomear, atualizar, backups de preset, desligar e remover.</p></a>
+      <a class="gcard" href="/pt-br/guide/top-bar/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Barra superior e folha do receptor</h3><p>O chip do receptor, a folha com energia e o preset ativo, e por que a troca de preset é Pro.</p></a>
+      <a class="gcard" href="/pt-br/guide/presets-and-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>A aba Presets</h3><p>A lista de presets, o selo ATIVO, Enviar uma curva ao Preset N e as linhas que levam aos backups.</p></a>
+    </div>
   </div>
 </section>
 
@@ -336,7 +401,7 @@
       <a href="https://www.miyarahub.com/terms.html">Termos de uso</a>
       <a href="/pt-br/legal/">Aviso legal e marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um aplicativo independente e não é afiliado, endossado nem patrocinado pela Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft nem por qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receivers e plataformas com os quais funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um app independente e não é afiliado, endossado nem patrocinado por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas da Apple Inc. Google Play, Android e Firebase são marcas da Google LLC. Microsoft, Windows e Microsoft Store são marcas do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receptores e plataformas com os quais ele funciona.</div>
   </div>
 </footer>
 

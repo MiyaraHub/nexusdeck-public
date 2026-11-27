@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>揚聲器預設組與備份 - NexusDeck</title>
-<meta name="description" content="在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。" />
+<title>預設分頁：你接收器上的喇叭預設 | NexusDeck</title>
+<meta name="description" content="使用 NexusDeck 預設分頁：喇叭預設清單、使用中標章、傳送曲線到預設 N、備份列和更多操作選單。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
-<meta property="og:title" content="揚聲器預設組與備份 - NexusDeck" />
-<meta property="og:description" content="在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。" />
+<meta property="og:title" content="預設分頁：你接收器上的喇叭預設 | NexusDeck" />
+<meta property="og:description" content="使用 NexusDeck 預設分頁：喇叭預設清單、使用中標章、傳送曲線到預設 N、備份列和更多操作選單。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/presets-and-backups/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="揚聲器預設組與備份 - NexusDeck" />
-<meta name="twitter:description" content="在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。" />
+<meta name="twitter:title" content="預設分頁：你接收器上的喇叭預設 | NexusDeck" />
+<meta name="twitter:description" content="使用 NexusDeck 預設分頁：喇叭預設清單、使用中標章、傳送曲線到預設 N、備份列和更多操作選單。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "專為 Denon 和 Marantz AV 接收器打造的校正檔案庫。",
+      "description": "適用於 Denon 與 Marantz AV 接收器的校正媒體櫃，支援 .ady、.oca、Dirac Live 和 MultEQ-X 檔案。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
-      "headline": "揚聲器預設組與備份",
-      "description": "在 NexusDeck 中查看接收器的揚聲器預設組、每次傳送前儲存的備份、備份包含什麼，以及為什麼 1.0.0 無法還原。",
+      "headline": "「預設組」分頁",
+      "description": "使用 NexusDeck 預設分頁：喇叭預設清單、使用中標章、傳送曲線到預設 N、備份列和更多操作選單。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hant",
-      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
     }
   ]
 }
@@ -160,35 +160,77 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "備份包含什麼？",
+      "name": "為什麼只有使用中的預設會顯示它的房間校正？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "目標預設組的揚聲器設定和接收器狀態。不包含校正濾波器。"
+        "text": "接收器只回報使用中預設的房間校正。其他列顯示「此預設在使用中時才會顯示。」"
       }
     },
     {
       "@type": "Question",
-      "name": "我可以還原備份嗎？",
+      "name": "傳送曲線到預設 N 會傳送什麼？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "1.0.0 不行。所有接收器都無法還原，因此不會寫回任何內容。"
+        "text": "你媒體櫃中已儲存的 .ady 或 .oca 檔案。不適用於該接收器的檔案會呈灰色，並且會先在備份下儲存一份預設副本。"
       }
     },
     {
       "@type": "Question",
-      "name": "如何找回之前的曲線？",
+      "name": "NexusDeck Free 可以傳送到預設 2 嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "從檔案庫將它儲存的檔案再次傳送到該預設組。這會算作一次傳送。"
+        "text": "在真實接收器上不行。Free 只能傳送到喇叭預設 1，應用程式整個使用期間共 15 次。示範接收器則所有預設都開放。"
       }
     },
     {
       "@type": "Question",
-      "name": "重新命名預設組會更改接收器嗎？",
+      "name": "更多操作選單裡有什麼？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不會。暱稱只存在於此應用程式中。"
+        "text": "批次對應和快速 / 智慧選取。兩者都是 Pro，而快速 / 智慧選取不提供給示範接收器。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "預設分頁會改變我的喇叭音量或距離嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。它只讀取。變更音量、距離和分頻要用 AVR Maestro。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#howto",
+  "name": "如何從預設分頁將曲線傳送到喇叭預設",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "選擇預設",
+      "text": "點選預設那一列，使按鈕顯示為傳送曲線到預設 1 或預設 2。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "點選按鈕",
+      "text": "應用程式會列出你媒體櫃中的 .ady 和 .oca 檔案，並將不適用的檔案設為灰色。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "選擇檔案",
+      "text": "上傳面板開啟，附有相容性檢查，以及列出檔案、預設和接收器的確認。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "確認",
+      "text": "會先在備份下儲存一份預設副本，然後寫入檔案。"
     }
   ]
 }
@@ -213,7 +255,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "預設組與備份",
+      "name": "「預設組」分頁",
       "item": "https://nexusdeck.app/guide/presets-and-backups/"
     }
   ]
@@ -228,6 +270,7 @@
     <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/features/">功能</a>
       <a href="/zh-hant/guide/">使用指南</a>
       <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
       <a href="/zh-hant/guide/supported-receivers/">接收器</a>
@@ -240,24 +283,57 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 預設組與備份</div>
-    <div class="eyebrow">「預設組」分頁</div>
-    <h1>揚聲器預設組與<span class="g">備份</span></h1>
-    <p>「預設組」分頁會顯示接收器的揚聲器預設組，以及每次傳送前所做的備份。備份保存的是設定，而非校正濾波器。</p>
+    <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 預設分頁</div>
+    <div class="eyebrow">喇叭預設</div>
+    <h1><span class="g">預設</span>分頁</h1>
+    <p>預設分頁會列出你接收器的喇叭預設、標示使用中的那個、將已儲存的曲線傳送到預設，並通往備份、比較和喇叭設定。</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">「預設組」分頁</div><h2>你接收器的預設組一覽</h2></div>
-<p class="lead">「預設組」分頁會顯示接收器的揚聲器預設組、每次傳送前所做的備份，以及你儲存的 Quick 和 Smart Select 設定。尚未配對接收器時，它會請你到「連接」分頁新增。</p><p class="lead">你可以為預設組取一個暱稱。名稱只保存在此應用程式中，不會傳送給接收器，接收器仍以編號稱呼它。預設組會顯示「傳送前的最後備份」，或說明尚未傳送過任何內容。</p><p class="lead">比較顯示此應用程式最近完成傳送的曲線。它們不是從接收器讀取的。</p><div class="gallery"><figure><img alt="手機上的「預設組」分頁，顯示示範接收器的揚聲器預設組" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>手機上的「預設組」分頁。</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">總覽</div><h2>預設分頁顯示什麼</h2></div>
+<div class="feat"><div><p class="lead">預設是四個分頁中的第一個，應用程式也是從它開啟。它顯示使用中接收器的喇叭預設、哪一個為使用中，以及通往備份、比較和喇叭設定的列。本頁的螢幕截圖來自內建的示範接收器，顯示為「Marantz CINEMA 30 (DEMO)」。</p>
+<ol class="steps"><li><b>配對接收器。</b>沒有配對任何接收器時，分頁會要求你在連線分頁中新增一台。請見<a href="/zh-hant/guide/connect-a-receiver/">連線接收器</a>，或先試用示範接收器。</li><li><b>開啟分頁。</b>在手機上點選底部列中的<b>預設</b>，在平板上則點選側邊欄中的。</li><li><b>閱讀清單。</b>在<b>喇叭預設</b>下，使用中的預設排在最前面，並附有<b>使用中</b>標章。</li><li><b>選擇預設。</b>點選預設那一列即可選取它。下方的傳送按鈕和<b>喇叭設定</b>列隨後會針對該預設運作。</li></ol></div>
+<div class="shots one"><img alt="示範 Marantz CINEMA 30 的預設分頁，預設 2 為使用中，預設 1 在其下方，並有備份、比較和喇叭設定列" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果接收器沒有回報它有多少個喇叭預設，就只會提供預設 1，應用程式會顯示：「{model} 尚未回報它有多少個喇叭預設，所以只提供預設 1。請在連線中重新整理以再次讀取。」請從連線中的選單重新整理接收器資訊。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">備份</div><h2>每次傳送前儲存</h2></div>
-<p class="lead">每次傳送前，應用程式都會儲存目標預設組的設定。開啟<b>預設組備份</b>即可查看。每一列會列出預設組和時間，並說明取代它的是什麼：一個具名檔案、一個檔案庫檔案，或一個已不在檔案庫中的檔案。</p><p class="lead">不完整的備份會被保留，應用程式會詢問是否仍要傳送。備份保存在此裝置上，並包含在檔案庫匯出中。當備份來自另一個型號時，該列會顯示「{model}（不同型號）」，<b>刪除</b>可移除一個備份。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">預設清單</div><h2>預設列與使用中標章</h2></div>
+<div class="feat rev"><div><p class="lead">接收器上的每個喇叭預設各佔一列。使用中的那個帶有<b>使用中</b>標章，以及一行關於它房間校正的文字，例如「Dirac Live 已關閉。接收器引擎為 Audyssey MultEQ XT32。」</p>
+<p>未使用中的預設會顯示「此預設在使用中時才會顯示。接收器只回報使用中預設的房間校正。」那是接收器的限制，不是應用程式的限制。它也帶有<b>設為使用中</b>按鈕，確認後會將接收器切換到該預設。完整流程請見<a href="/zh-hant/guide/switch-speaker-preset/">切換喇叭預設</a>。</p>
+<ol class="steps"><li><b>找到使用中的預設。</b>它是最上面一列，帶有<b>使用中</b>標章。</li><li><b>查看它的房間校正。</b>它下方的那一行會說明引擎，以及 Dirac Live 是否開啟。</li><li><b>查看名稱。</b>你在應用程式中命名的預設會顯示它的名稱，例如「電影」。名稱是在<a href="/zh-hant/guide/speaker-settings/">喇叭設定</a>中設定，且只保留在應用程式內。</li></ol></div>
+<div class="shots one"><img alt="切換後的預設分頁，預設 1 在最上方並標示為使用中，清單下方有傳送曲線到預設 1 按鈕" srcset="/screenshots/presets-04-preset1-active-662.webp 662w, /screenshots/presets-04-preset1-active.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-04-preset1-active.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果接收器沒有回應哪個預設為使用中，就沒有任何一列會有標章，頂端列的標籤會顯示「預設 ?」。請確認接收器已開機且位於同一個網路，然後重新開啟分頁。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">備份包含什麼</div><h2>是設定，而非曲線</h2></div>
-<p class="lead">備份包含揚聲器設定和接收器狀態，不包含校正濾波器。應用程式會明確說明：它不會還原先前的校正曲線，因為那已被覆寫。若要找回曲線，請從檔案庫再次傳送它的來源檔案。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">傳送</div><h2>傳送曲線到預設 N</h2></div>
+<div class="feat"><div><p class="lead">清單下方的大按鈕會依你選擇的預設，顯示為<b>傳送曲線到預設 1</b>或<b>傳送曲線到預設 2</b>。這是將已儲存的 .ady 或 .oca 檔案放進預設最快的方法。</p>
+<ol class="steps"><li><b>選擇預設。</b>點選它那一列，按鈕就會顯示它的名稱。</li><li><b>點選按鈕。</b>它會列出你媒體櫃中的 .ady 和 .oca 檔案，並將不適用於此接收器的檔案設為灰色。</li><li><b>選擇檔案。</b>會開啟一般的上傳面板，附有相容性檢查，以及列出檔案、預設和接收器的確認。</li><li><b>確認。</b>會先在<b>備份</b>下儲存一份預設副本，然後寫入檔案。</li></ol>
+<p>上傳面板的每個細節都在<a href="/zh-hant/guide/send-to-receiver/">將曲線傳送到接收器</a>。若要改為傳送編輯後的曲線，請見<a href="/zh-hant/guide/send-an-edit/">傳送編輯</a>。</p></div>
+<div class="shots one"><img alt="備份之後的預設分頁，備份顯示已儲存 1 份，喇叭設定顯示預設 1 有 13 個聲道" srcset="/screenshots/presets-06-after-backup-662.webp 662w, /screenshots/presets-06-after-backup.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-06-after-backup.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>在 NexusDeck Free 上，傳送到真實接收器的預設 2 屬於 Pro。按鈕會顯示鎖頭，以及「傳送到喇叭預設 2 是 Pro 功能。解鎖 Pro 即可傳送到任何喇叭預設。」示範接收器則所有預設都開放。這裡絕不會提供量測（.frd、.txt、.liveproject、.mqx），因為應用程式不傳送量測。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">還原</div><h2>1.0.0 無法使用</h2></div>
-<p class="lead">每個備份都顯示「無法還原」。還原意味著要寫入應用程式不憑空捏造數值就無法寫入的揚聲器設定，因此不會傳送任何內容。因此，傳送的確認按鈕顯示為「在沒有可還原備份的情況下傳送」。</p><p class="lead">揚聲器音量、距離和分頻在這裡僅供讀取。若要更改它們，請使用 AVR Maestro。傳送請參閱<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">列</div><h2>備份、比較預設和喇叭設定</h2></div>
+<div class="feat rev"><div><p class="lead">傳送按鈕下方有三列。每一列都會開啟自己的畫面，右側各顯示一個簡短的值。</p>
+<ol class="steps"><li><b>備份。</b>顯示已儲存多少份備份，例如「已儲存 0 份」或「已儲存 1 份」。它會開啟<a href="/zh-hant/guide/preset-backups/">預設備份</a>，你也可以在那裡點選<b>立即備份</b>。</li><li><b>比較預設。</b>顯示「1 對 2」。它會開啟<a href="/zh-hant/guide/compare-presets/">比較預設</a>，比較此應用程式最後一次完成傳送到各預設的曲線。</li><li><b>喇叭設定。</b>顯示該預設最新備份中的聲道數，例如「13 個聲道」。它會針對你選擇的預設開啟<a href="/zh-hant/guide/speaker-settings/">喇叭設定</a>，底部有 Dirac Live 和 Audyssey 卡片。</li></ol></div>
+<div class="shots one"><img alt="NexusDeck Free 上的預設分頁，預設 2 為使用中，預設 1 命名為電影，備份顯示已儲存 6 份和 13 個聲道" srcset="/screenshots/free-01-presets-662.webp 662w, /screenshots/free-01-presets.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-01-presets.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>在該預設的備份存在之前，<b>喇叭設定</b>不會顯示聲道數。這是預期的：數量來自備份，而不是即時讀取。開啟該畫面仍會從接收器讀取使用中的預設。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">更多操作</div><h2>更多操作選單：批次對應和智慧選取</h2></div>
+<div class="feat"><div><p class="lead">頂端列的<b>更多操作</b>按鈕會開啟一個簡短選單，有兩個項目。兩者都是 Pro。</p>
+<ol class="steps"><li><b>開啟選單。</b>點選預設分頁頂端列中的<b>更多操作</b>。</li><li><b>批次對應。</b>只需一次確認，就將一個媒體櫃檔案寫入喇叭預設 1，另一個寫入喇叭預設 2。每個預設都會先備份，先寫入預設 1，接收器隨後會切回原本的預設。只有一個預設的接收器上會隱藏它。請見<a href="/zh-hant/guide/batch-map/">批次對應</a>。</li><li><b>智慧選取。</b>開啟快速 / 智慧選取畫面。Marantz 稱之為 Smart Select，Denon 稱之為 Quick Select，所以標籤會依你接收器的品牌而定。示範接收器不提供它。</li></ol></div>
+<div class="shots one"><img alt="預設分頁上展開的更多操作選單，列出批次對應和智慧選取" srcset="/screenshots/presets-02-more-menu-662.webp 662w, /screenshots/presets-02-more-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-02-more-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>在 Free 上，批次對應會顯示鎖頭並開啟 Pro 面板：「批次對應只需一次確認就將一個檔案寫入每個喇叭預設。它是 Pro 功能。」當接收器寫入被關閉時，批次對應會顯示「此裝置上的接收器寫入已關閉，因此無法寫入任何內容。」</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">免費與 Pro</div><h2>NexusDeck Free 上的預設分頁</h2></div>
+<div class="feat rev"><div><p class="lead">Free 可讀取每個喇叭預設，所以清單、標章、備份和喇叭設定都能運作。Free 限制的是寫入。</p>
+<ol class="steps"><li><b>傳送。</b>Free 整個使用期間有 15 次傳送，僅限喇叭預設 1。Dirac Live 的傳送也計入。</li><li><b>切換。</b>在 Free 上，<b>設為使用中</b>和頂端列的標籤會開啟 Pro 面板。不會傳送任何內容。</li><li><b>備份。</b>傳送前的備份和<b>立即備份</b>在 Free 和 Pro 都能使用。</li><li><b>選單項目。</b>批次對應和快速 / 智慧選取是 Pro。</li></ol>
+<p>完整表格請見 <a href="/zh-hant/guide/free-and-pro/">Free 與 Pro</a>。</p></div>
+<div class="shots one"><img alt="Free 上的 NexusDeck Pro 面板，寫明從頂端列切換預設屬於 Pro，並附有 Free 與 Pro 功能比較表" srcset="/screenshots/free-07-preset-switch-locked-662.webp 662w, /screenshots/free-07-preset-switch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-07-preset-switch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果無法讀取免費傳送次數，傳送會暫停：「無法讀取你的免費傳送次數，因此傳送已暫停。請稍後再檢查，或解鎖 Pro 以無限次傳送。」次數絕不會被當成零。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">限制</div><h2>預設分頁不做的事</h2></div>
+<div class="feat"><div><p class="lead">有些讀者可能預期在這裡出現的功能，並不屬於這個應用程式。</p>
+<ol class="steps"><li><b>不變更喇叭設定。</b>音量、距離和分頻只讀取，從不寫入。變更它們要用 AVR Maestro。</li><li><b>不製作曲線。</b>應用程式不會量測你的房間，也不會產生曲線。它傳送的是 MultEQ Editor、A1 Evo 或類似工具製作的檔案。</li><li><b>不還原預設。</b>每個備份都顯示「無法還原」，對話框會說明原因。請見<a href="/zh-hant/guide/preset-backups/">預設備份</a>。</li><li><b>不製作 Dirac 濾波器。</b>Dirac Live 卡片會切換插槽並重播你自己錄製的傳送。請見 <a href="/zh-hant/guide/dirac-live/">Dirac Live</a>。</li></ol></div>
+<div class="shots one"><img alt="示範接收器的切換到喇叭預設 1 確認對話框，有取消和切換到預設 1 按鈕" srcset="/screenshots/presets-03-switch-confirm-662.webp 662w, /screenshots/presets-03-switch-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-03-switch-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果分頁看起來是空的或過時，請檢查頂端列。待機中或不在網路上的接收器無法回報它使用中的預設。<a href="/zh-hant/guide/troubleshooting/">疑難排解</a>頁面列出了訊息及處理方式。</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +342,23 @@
       <div class="eyebrow">常見問題</div>
       <h2>常見問題解答</h2>
     </div>
-    <details open><summary>備份包含什麼？</summary><div class="body">目標預設組的揚聲器設定和接收器狀態。不包含校正濾波器。</div></details>
-    <details><summary>我可以還原備份嗎？</summary><div class="body">1.0.0 不行。所有接收器都無法還原，因此不會寫回任何內容。</div></details>
-    <details><summary>如何找回之前的曲線？</summary><div class="body">從檔案庫將它儲存的檔案再次傳送到該預設組。這會算作一次傳送。</div></details>
-    <details><summary>重新命名預設組會更改接收器嗎？</summary><div class="body">不會。暱稱只存在於此應用程式中。</div></details>
+    <details open><summary>為什麼只有使用中的預設會顯示它的房間校正？</summary><div class="body">接收器只回報使用中預設的房間校正。其他列顯示「此預設在使用中時才會顯示。」</div></details>
+    <details><summary>傳送曲線到預設 N 會傳送什麼？</summary><div class="body">你媒體櫃中已儲存的 .ady 或 .oca 檔案。不適用於該接收器的檔案會呈灰色，並且會先在備份下儲存一份預設副本。</div></details>
+    <details><summary>NexusDeck Free 可以傳送到預設 2 嗎？</summary><div class="body">在真實接收器上不行。Free 只能傳送到喇叭預設 1，應用程式整個使用期間共 15 次。示範接收器則所有預設都開放。</div></details>
+    <details><summary>更多操作選單裡有什麼？</summary><div class="body">批次對應和快速 / 智慧選取。兩者都是 Pro，而快速 / 智慧選取不提供給示範接收器。</div></details>
+    <details><summary>預設分頁會改變我的喇叭音量或距離嗎？</summary><div class="body">不會。它只讀取。變更音量、距離和分頻要用 AVR Maestro。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">繼續閱讀</div><h2>相關指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hant/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>切換喇叭預設</h3><p>把另一個喇叭預設設為使用中，確認切換，並讀取接收器回報的內容。</p></a>
+      <a class="gcard" href="/zh-hant/guide/speaker-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>揚聲器設定</h3><p>讀取預設的距離、音量微調和分頻，為預設命名，並重新整理讀取。</p></a>
+      <a class="gcard" href="/zh-hant/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>預設組備份</h3><p>手動備份喇叭預設，或在每次傳送 .ady 或 .oca 前備份，查看各列，並了解為什麼無法還原。</p></a>
+      <a class="gcard" href="/zh-hant/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>比較預設</h3><p>查看此應用程式最後傳送到預設 1 和預設 2 的曲線，並以「比較最近傳送」比較它們。</p></a>
+    </div>
   </div>
 </section>
 
@@ -297,9 +386,9 @@
       <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
       <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用條款</a>
-      <a href="/zh-hant/legal/">法律與商標</a>
+      <a href="/zh-hant/legal/">法律資訊與商標</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立應用程式，與 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本網站提及的任何其他公司或開發者均無關聯，也未獲得其認可或贊助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集團的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者製作的工具。所有名稱僅用於說明 NexusDeck 讀取哪些檔案，以及適用於哪些接收器和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立的應用程式，與本網站提到的 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或任何其他公司或開發者均無隸屬、背書或贊助關係。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 集團旗下公司的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者的工具。所有名稱僅用於說明 NexusDeck 讀取的檔案，以及它支援的接收器和平台。</div>
   </div>
 </footer>
 

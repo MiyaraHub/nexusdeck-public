@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Λειτουργίες NexusDeck: βιβλιοθήκη, επεξεργασία, αποστολή και σύγκριση</title>
+<meta name="description" content="Κάθε λειτουργία του NexusDeck με πραγματικό στιγμιότυπο: η βιβλιοθήκη καμπυλών, τα γραφήματα, ο επεξεργαστής κέρδους, η αποστολή σε προεπιλογή, η σύγκριση, το Batch Map, το Dirac Live και τα αντίγραφα ασφαλείας." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/el/features/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/features/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/features/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/features/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/features/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/features/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/features/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/features/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/features/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/features/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/features/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/features/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/features/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/features/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/features/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/features/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/features/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/features/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/features/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/features/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/features/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/features/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/features/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/features/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/features/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/features/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/features/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/features/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/features/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/features/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/features/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/features/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="el_GR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Λειτουργίες NexusDeck: βιβλιοθήκη, επεξεργασία, αποστολή και σύγκριση" />
+<meta property="og:description" content="Κάθε λειτουργία του NexusDeck με πραγματικό στιγμιότυπο: η βιβλιοθήκη καμπυλών, τα γραφήματα, ο επεξεργαστής κέρδους, η αποστολή σε προεπιλογή, η σύγκριση, το Batch Map, το Dirac Live και τα αντίγραφα ασφαλείας." />
+<meta property="og:url" content="https://nexusdeck.app/el/features/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Λειτουργίες NexusDeck: βιβλιοθήκη, επεξεργασία, αποστολή και σύγκριση" />
+<meta name="twitter:description" content="Κάθε λειτουργία του NexusDeck με πραγματικό στιγμιότυπο: η βιβλιοθήκη καμπυλών, τα γραφήματα, ο επεξεργαστής κέρδους, η αποστολή σε προεπιλογή, η σύγκριση, το Batch Map, το Dirac Live και τα αντίγραφα ασφαλείας." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Μια βιβλιοθήκη βαθμονόμησης για αρχεία .ady, .oca, Dirac Live και MultEQ-X, για δέκτες AV Denon και Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "el"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusdeck.app/features/#page",
+      "url": "https://nexusdeck.app/features/",
+      "name": "Όλα όσα κάνει το NexusDeck, σε μία σελίδα",
+      "description": "Κάθε λειτουργία του NexusDeck με πραγματικό στιγμιότυπο: η βιβλιοθήκη καμπυλών, τα γραφήματα, ο επεξεργαστής κέρδους, η αποστολή σε προεπιλογή, η σύγκριση, το Batch Map, το Dirac Live και τα αντίγραφα ασφαλείας.",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "el"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/features/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ποια αρχεία μπορεί να στείλει το NexusDeck σε δέκτη;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ένα αποθηκευμένο αρχείο .ady ή .oca, μια επεξεργασμένη καμπύλη .ady ή .oca μόνο στην Προεπιλογή ηχείων 1, και μια αποστολή Dirac Live που καταγράψατε εσείς οι ίδιοι. Μετρήσεις όπως .frd, REW .txt, .liveproject και .mqx προβάλλονται μόνο και δεν στέλνονται ποτέ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Δημιουργεί ο επεξεργαστής καμπυλών νέα φίλτρα;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Ο επεξεργαστής τοποθετεί μειώσεις κέρδους από 0 dB έως -12 dB σε φίλτρο που περιέχει ήδη το αποθηκευμένο αρχείο και κρατά το αποτέλεσμα ως επεξεργασία δίπλα στο αρχείο. Το αποθηκευμένο αρχείο δεν αντικαθίσταται ποτέ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ποιες λειτουργίες είναι Pro;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Σύγκριση πολλών καμπυλών, αλλαγή της προεπιλογής ηχείων από το Ορισμός ως ενεργού ή την πάνω γραμμή, Quick / Smart Select, Μαζική αντιστοίχιση και αρχεία αντιγράφων ασφαλείας της βιβλιοθήκης (.ndbackup). Το Pro άρει επίσης τα όρια του Free σε αποστολές, αρχεία καμπυλών και δέκτες."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Μπορεί το NexusDeck να αλλάξει στάθμες, αποστάσεις ή crossover ηχείων;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Το AVR Maestro είναι η εφαρμογή για να τα αλλάξετε. Οι ρυθμίσεις ηχείων στο NexusDeck τα εμφανίζουν."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Λειτουργεί σε tablet;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ναι. Στο tablet οι τέσσερις καρτέλες μετακινούνται σε πλευρική ράγα και η βιβλιοθήκη δείχνει τη λίστα και την καμπύλη δίπλα δίπλα."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Αρχική",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Λειτουργίες",
+      "item": "https://nexusdeck.app/features/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/el/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Μενού" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Αναζήτηση στον οδηγό..." data-i18n-empty="Δεν βρέθηκαν αποτελέσματα για" data-i18n-language="Γλώσσα">
+      <a href="/el/features/" class="active">Χαρακτηριστικά</a>
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/guide/free-and-pro/">Δωρεάν και Pro</a>
+      <a href="/el/guide/supported-receivers/">Δέκτες</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/" class="cta">Λήψη</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/el/">Αρχική</a> &rsaquo; Λειτουργίες</div>
+    <div class="eyebrow">Λειτουργίες</div>
+    <h1>Όλα όσα κάνει το NexusDeck, <span class="g">σε μία σελίδα</span></h1>
+    <p>Δεκαέξι δυνατότητες, καθεμία δειγματισμένη στον ενσωματωμένο δέκτη επίδειξης και συνδεδεμένη με τον οδηγό της βήμα προς βήμα. Και μια απλή λίστα με όσα η εφαρμογή δεν κάνει.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Βιβλιοθήκη</div><h2>Κάθε αρχείο βαθμονόμησης, σε μία βιβλιοθήκη</h2></div>
+<div class="feat"><div><p class="lead">Εισαγάγετε τα αρχεία .ady και .oca που παράγουν τα MultEQ Editor, A1 Evo AcoustiX και ratbuddyssey. Κάθε αρχείο ελέγχεται κατά την εισαγωγή και φυλάσσεται στη συσκευή σας, με τα κανάλια, τα φίλτρα και τα δεδομένα ηχείων έτοιμα για περιήγηση.</p>
+<ul class="lead"><li>Η αναζήτηση διαβάζει ονόματα, σημειώσεις και ετικέτες</li><li>Chips φίλτρου για .ady, .oca, Με αστέρι και τους φακέλους σας</li><li>Ταξινόμηση με τα νεότερα πρώτα, τις υψηλότερες βαθμολογίες πρώτα ή κατά όνομα</li><li>Προβολή λίστας ή πλέγματος, και παρατεταμένο πάτημα για επιλογή πολλών</li></ul>
+<p><a href="/el/guide/library-and-import/">Διαβάστε τον οδηγό βιβλιοθήκης</a></p></div>
+<div class="shots one"><img alt="Η καρτέλα Καμπύλες με τη λίστα των εισαγόμενων αρχείων βαθμονόμησης .ady και .oca, με αναζήτηση και chips φίλτρου στην κορυφή" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Οργάνωση</div><h2>Φάκελοι, ετικέτες, βαθμολογίες και σημειώσεις</h2></div>
+<div class="feat rev"><div><p class="lead">Δώστε σε κάθε καμπύλη βαθμολογία με αστέρια, μια σημείωση για το δωμάτιο και τη θέση ακρόασης, έναν φάκελο και όσες ετικέτες θέλετε. Όταν μια καμπύλη έχει βαθμολογία, η βιβλιοθήκη μπορεί να βάλει την καλύτερη στην κορυφή.</p>
+<ul class="lead"><li>Φάκελοι και ετικέτες που διαχειρίζονται από τις Ρυθμίσεις</li><li>Μετακίνηση πολλών καμπυλών σε φάκελο ταυτόχρονα</li><li>Οι σημειώσεις αναζητούνται μαζί με τα ονόματα</li><li>Φιλτράρισμα της βιβλιοθήκης κατά βαθμολογία</li></ul>
+<p><a href="/el/guide/folders-tags-search/">Διαβάστε τον οδηγό οργάνωσης</a></p></div>
+<div class="shots one"><img alt="Η κάρτα Οργάνωση στη σελίδα λεπτομερειών μιας καμπύλης, με βαθμολογία, σημειώσεις, φάκελο και την ετικέτα Movie night" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Διαγράμματα</div><h2>Κάθε κανάλι σε ένα διάγραμμα</h2></div>
+<div class="feat"><div><p class="lead">Η σελίδα της καμπύλης σχεδιάζει τη διόρθωση κάθε καναλιού από 20 Hz έως 20 kHz. Πατήστε το chip ενός καναλιού για να το απομονώσετε, ή εμφανίστε όλα τα κανάλια μαζί για να δείτε πώς ευθυγραμμίζονται.</p>
+<ul class="lead"><li>Σύρετε στο γράφημα για ένδειξη συχνότητας</li><li>Εξομάλυνση από 1/1 έως 1/48 οκτάβας, μόνο στη σχεδίαση</li><li>Η αποθηκευμένη καμπύλη εμφανίζεται διακεκομμένη πίσω από την εξομαλυμένη</li><li>Κοινοποίηση του γραφήματος ως PNG ή των δεδομένων ως CSV</li></ul>
+<p><a href="/el/guide/curve-page-and-charts/">Διαβάστε τον οδηγό γραφημάτων</a></p></div>
+<div class="shots one"><img alt="Μια σελίδα καμπύλης με όλα τα κανάλια σχεδιασμένα μαζί σε ένα γράφημα απόκρισης συχνότητας" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Λεπτομέρειες</div><h2>Φίλτρα, κρουστική απόκριση και καθυστέρηση ομάδας</h2></div>
+<div class="feat rev"><div><p class="lead">Η σελίδα λεπτομερειών απαριθμεί τι περιέχει το αρχείο: τον δέκτη από τον οποίο προήλθε, τον τύπο MultEQ, την απόσταση, τη στάθμη και το crossover κάθε καναλιού, και γραφήματα για το φίλτρο, την κρουστική απόκριση και την καθυστέρηση ομάδας.</p>
+<ul class="lead"><li>Τα στοιχεία του αρχείου σε έναν πίνακα</li><li>Απόσταση, στάθμη και crossover ανά κανάλι, όπως διαβάζονται από το αρχείο</li><li>Εναλλαγή κρουστικής απόκρισης και καθυστέρησης ομάδας ανά κανάλι</li><li>Κοινοποίηση του αποθηκευμένου αρχείου byte προς byte</li></ul>
+<p><a href="/el/guide/curve-details/">Διαβάστε τον οδηγό λεπτομερειών</a></p></div>
+<div class="shots one"><img alt="Η σελίδα λεπτομερειών της καμπύλης με γράφημα φίλτρου ανά κανάλι και εναλλαγή κρουστικής απόκρισης και καθυστέρησης ομάδας" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Σύγκριση, Pro</div><h2>Τοποθετήστε δύο καμπύλες η μία πάνω στην άλλη</h2></div>
+<div class="feat"><div><p class="lead">Επιλέξτε την καμπύλη A και την καμπύλη B και δείτε τες επάλληλα ή δίπλα δίπλα, με τη διαφορά σχεδιασμένη από κάτω. Με ακριβώς δύο καμπύλες, η ανάλυση A / B προσθέτει μέσους όρους ζωνών και πίνακα σε σταθερές συχνότητες.</p>
+<ul class="lead"><li>Επικάλυψη ή δίπλα-δίπλα</li><li>Μέσοι όροι ζωνών από τα υπογείωδη έως τα πρίμα</li><li>Ένας πίνακας σε 12 σταθερές συχνότητες</li><li>Γράψτε το A στην Προεπιλογή 1 και το B στην Προεπιλογή 2 από την ίδια οθόνη</li></ul>
+<p><a href="/el/guide/compare-curves/">Διαβάστε τον οδηγό σύγκρισης</a></p></div>
+<div class="shots one"><img alt="Λειτουργία Σύγκρισης του Curve Studio με δύο καμπύλες επάλληλες και τη διαφορά τους σχεδιασμένη από κάτω" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Επεξεργαστής καμπύλης</div><h2>Τοποθετήστε μειώσεις κέρδους σε αποθηκευμένη καμπύλη</h2></div>
+<div class="feat rev"><div><p class="lead">Προσθέστε σημεία σε οποιοδήποτε κανάλι και τραβήξτε τα προς τα κάτω, από 0 dB έως -12 dB μεταξύ 20 Hz και 20 kHz. Η εφαρμογή υπολογίζει το φίλτρο και δείχνει ότι ακολουθεί τα σημεία σας. Η επεξεργασία αποθηκεύεται δίπλα στο αρχείο και το ίδιο το αρχείο δεν αλλάζει ποτέ.</p>
+<ul class="lead"><li>Έως 16 σημεία ανά κανάλι</li><li>Μετακίνηση ανά 0.5 dB, αναίρεση και επανάληψη</li><li>Αντιγραφή των σημείων ενός καναλιού σε ομάδα ή σε όλα τα κανάλια</li><li>Γράφημα πλήρους οθόνης σε οριζόντιο προσανατολισμό</li></ul>
+<p><a href="/el/guide/edit-gains/">Διαβάστε τον οδηγό επεξεργαστή</a></p></div>
+<div class="shots one"><img alt="Ο επεξεργαστής καμπυλών με σημείο μείωσης κέρδους τοποθετημένο και μετατοπισμένο προς τα κάτω στο μπροστινό αριστερό κανάλι" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Αποστολή</div><h2>Αποστολή αρχείου σε προεπιλογή ηχείων</h2></div>
+<div class="feat"><div><p class="lead">Επιλέξτε δέκτη και προεπιλογή ηχείων και το NexusDeck γράφει το αρχείο μέσω του οικιακού σας δικτύου. Ελέγχει πρώτα το αρχείο έναντι του δέκτη και αποκλείει αρχείο που δεν ταιριάζει.</p>
+<ul class="lead"><li>Καμπύλη στόχου Flat, Reference ή Off για .ady</li><li>Πριν από κάθε αποστολή .ady ή .oca αποθηκεύεται αντίγραφο της προεπιλογής</li><li>Επτά ονομασμένα βήματα κατά την εγγραφή, ποτέ ψεύτικο ποσοστό</li><li>Ο δέκτης επιστρέφει στην προεπιλογή στην οποία ήταν</li></ul>
+<p><a href="/el/guide/send-to-receiver/">Διαβάστε τον οδηγό αποστολής</a></p></div>
+<div class="shots one"><img alt="Το φύλλο αποστολής με επιλεγμένο τον δέκτη επίδειξης, την Προεπιλογή ηχείων 1 και την καμπύλη στόχου Flat" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Αποστολή επεξεργασίας</div><h2>Στείλτε την επεξεργασία σας, με αναίρεση με ένα πάτημα</h2></div>
+<div class="feat rev"><div><p class="lead">Ένα επεξεργασμένο .ady ή .oca πηγαίνει στην Προεπιλογή ηχείων 1 ως υπολογισμένο φίλτρο, και η εφαρμογή το λέει. Στη συνέχεια ένα κουμπί αναίρεσης στέλνει ξανά το αποθηκευμένο αρχείο, και η εφαρμογή σας λέει καθαρά ότι η αναίρεση δεν μπορεί να επαληθευτεί.</p>
+<ul class="lead"><li>Μόνο Προεπιλογή ηχείων 1, η Προεπιλογή 2 δεν αλλάζει</li><li>Επισημαίνεται ως υπολογισμένο, όχι μετρημένο</li><li>Η αναίρεση στέλνει ξανά το αποθηκευμένο αρχείο</li><li>Δεν χαρακτηρίζεται ποτέ επαληθευμένο, επειδή τα φίλτρα δεν διαβάζονται πίσω</li></ul>
+<p><a href="/el/guide/send-an-edit/">Διαβάστε τον οδηγό αποστολής επεξεργασίας</a></p></div>
+<div class="shots one"><img alt="Η οθόνη ολοκλήρωσης αποστολής για επεξεργασμένη καμπύλη, που προσφέρει αναίρεση με αποστολή του αποθηκευμένου αρχείου στην Προεπιλογή 1" srcset="/screenshots/editsend-04-undo-offered-662.webp 662w, /screenshots/editsend-04-undo-offered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-04-undo-offered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Batch Map, Pro</div><h2>Γεμίστε και τις δύο προεπιλογές με μία επιβεβαίωση</h2></div>
+<div class="feat"><div><p class="lead">Επιλέξτε δύο αρχεία και το Batch Map γράφει το ένα στην Προεπιλογή ηχείων 1 και το άλλο στην Προεπιλογή ηχείων 2. Κάθε προεπιλογή αντιγράφεται πρώτα και ο δέκτης επιστρέφει στην προεπιλογή από την οποία ξεκίνησε.</p>
+<ul class="lead"><li>Γεμίστε τις προεπιλογές με τη σειρά, ή αντιμεταθέστε τες</li><li>Μια καμπύλη στόχου ανά προεπιλογή</li><li>Μία επιβεβαίωση για και τις δύο εγγραφές</li><li>Μια γραμμή αποτελέσματος ανά προεπιλογή</li></ul>
+<p><a href="/el/guide/batch-map/">Διαβάστε τον οδηγό Batch Map</a></p></div>
+<div class="shots one"><img alt="Batch Map με ένα αρχείο καμπύλης αντιστοιχισμένο στην Προεπιλογή ηχείων 1 και άλλο στην Προεπιλογή ηχείων 2" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Προεπιλογές</div><h2>Δείτε και αλλάξτε προεπιλογές ηχείων</h2></div>
+<div class="feat rev"><div><p class="lead">Η καρτέλα Προεπιλογές δείχνει κάθε προεπιλογή ηχείων στον δέκτη, ποια είναι ενεργή και τι στάλθηκε τελευταίο σε αυτήν. Ενεργοποιήστε μια προεπιλογή με ανάγνωση πίσω και ονομάστε τις προεπιλογές για να θυμάστε ποια είναι ποια.</p>
+<ul class="lead"><li>Η ενεργή προεπιλογή επισημαίνεται σε κάθε οθόνη</li><li>Στείλτε μια καμπύλη κατευθείαν στην Προεπιλογή 1 ή 2</li><li>Σύγκριση του τελευταίου που στάλθηκε μεταξύ των δύο προεπιλογών</li><li>Αλλαγή από το Ορισμός ως ενεργού ή την πάνω γραμμή με το Pro</li></ul>
+<p><a href="/el/guide/presets-and-backups/">Διαβάστε τον οδηγό προεπιλογών</a></p></div>
+<div class="shots one"><img alt="Η καρτέλα Προεπιλογές με την Προεπιλογή ηχείων 1 και την Προεπιλογή ηχείων 2 στον δέκτη επίδειξης και την ενεργή επισημασμένη" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ρυθμίσεις ηχείων</div><h2>Στάθμες, αποστάσεις και crossover, ανάγνωση</h2></div>
+<div class="feat"><div><p class="lead">Οι ρυθμίσεις ηχείων διαβάζουν τη στάθμη, την απόσταση και τη συχνότητα διαχωρισμού κάθε καναλιού από τον δέκτη μία φορά όταν τις ανοίγετε. Για να τα αλλάξετε, χρησιμοποιήστε το AVR Maestro.</p>
+<ul class="lead"><li>Μία ανάγνωση ανά άνοιγμα, μόνο ερωτήματα ανάγνωσης</li><li>Σημειώνεται από πού προήλθε κάθε τιμή</li><li>Ονομάστε μια προεπιλογή, αποθηκεύεται σε αυτήν την εφαρμογή</li><li>Ανανέωση της ενεργής προεπιλογής</li></ul>
+<p><a href="/el/guide/speaker-settings/">Διαβάστε τον οδηγό ρυθμίσεων ηχείων</a></p></div>
+<div class="shots one"><img alt="Οι Ρυθμίσεις ηχείων με λίστα καναλιών, με τη στάθμη, την απόσταση και το crossover του καθενός όπως διαβάστηκαν από τον δέκτη επίδειξης" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Αντίγραφα ασφαλείας προρυθμίσεων</div><h2>Αντίγραφο ασφαλείας πριν από κάθε αποστολή καμπύλης</h2></div>
+<div class="feat rev"><div><p class="lead">Κάθε αποστολή .ady ή .oca αποθηκεύει πρώτα τις ρυθμίσεις της προεπιλογής, και το «Δημιουργία αντιγράφου τώρα» αποθηκεύει την ενεργή προεπιλογή οποιαδήποτε στιγμή χωρίς να στείλει τίποτα. Η λίστα κρατά κάθε αντίγραφο με την ημερομηνία και τον δέκτη του.</p>
+<ul class="lead"><li>Αυτόματο αντίγραφο ασφαλείας πριν από κάθε αποστολή .ady ή .oca</li><li>Δημιουργία αντιγράφου τώρα, δεν στέλνεται τίποτα</li><li>Διαγραφή αντιγράφου που δεν χρειάζεστε πια</li><li>Η επαναφορά εμφανίζεται ως μη διαθέσιμη, με τους λόγους</li></ul>
+<p><a href="/el/guide/preset-backups/">Διαβάστε τον οδηγό αντιγράφων</a></p></div>
+<div class="shots one"><img alt="Η λίστα αντιγράφων προεπιλογών με ένα αντίγραφο της Προεπιλογής ηχείων 1 αποθηκευμένο από τον δέκτη επίδειξης" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Υποδοχές Dirac Live: ανάγνωση, αλλαγή και αποστολή</h2></div>
+<div class="feat"><div><p class="lead">Σε δέκτη που απαριθμεί το Dirac Live, η εφαρμογή διαβάζει τις υποδοχές, εναλλάσσεται μεταξύ τους με ανάγνωση πίσω και επαναλαμβάνει μια αποστολή Dirac Live που καταγράψατε εσείς οι ίδιοι. Δεν κατασκευάζει ούτε αλλάζει ποτέ φίλτρο.</p>
+<ul class="lead"><li>Ονόματα υποδοχών που διαβάζονται από τον δέκτη</li><li>Αλλαγή και επιβεβαίωση της απάντησης του δέκτη</li><li>Επανάληψη της δικής σας καταγεγραμμένης αποστολής σε υποδοχή</li><li>Διατηρήθηκε, δεν διατηρήθηκε ή άγνωστο, με ανάγνωση πίσω μετά την αποστολή</li></ul>
+<p><a href="/el/guide/dirac-live/">Διαβάστε τον οδηγό Dirac Live</a></p></div>
+<div class="shots one"><img alt="Το φύλλο «Αλλαγή Dirac Live» με τις υποδοχές που αναφέρει ο δέκτης επίδειξης" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Μετρήσεις</div><h2>Μετρήσεις δίπλα στις καμπύλες σας</h2></div>
+<div class="feat rev"><div><p class="lead">Εισαγάγετε αρχεία .frd, REW .txt, Dirac Live .liveproject και MultEQ-X .mqx για να τα δείτε δίπλα στις καμπύλες που παρήγαγαν. Δείτε σε γράφημα κάθε ηχείο και θέση μικροφώνου και συγκρίνετέ τα με το Pro.</p>
+<ul class="lead"><li>Αποκρίσεις ανά ηχείο και θέση μικροφώνου</li><li>Στόχοι και ρυθμίσεις ηχείων MultEQ-X</li><li>Φυλάσσονται κάτω από δική τους επικεφαλίδα στη βιβλιοθήκη</li><li>Δεν προσμετρούνται στο όριο αρχείων του Free</li></ul>
+<p><a href="/el/guide/measurements/">Διαβάστε τον οδηγό μετρήσεων</a></p></div>
+<div class="shots one"><img alt="Ένα αρχείο μέτρησης MultEQ-X εμφανισμένο ως γράφημα απόκρισης στο πρόγραμμα προβολής μετρήσεων" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Αντίγραφο βιβλιοθήκης, Pro</div><h2>Ολόκληρη η βιβλιοθήκη σας σε ένα αρχείο</h2></div>
+<div class="feat"><div><p class="lead">Το «Δημιουργία αντιγράφου τώρα» γράφει καμπύλες, μετρήσεις, φακέλους, ετικέτες και αντίγραφα προεπιλογών σε ένα αρχείο .ndbackup. Η «Επαναφορά από αντίγραφο» το συγχωνεύει στη βιβλιοθήκη ή αντικαθιστά τη βιβλιοθήκη με αυτό.</p>
+<ul class="lead"><li>Ένα αρχείο για ολόκληρη τη βιβλιοθήκη</li><li>Οι επεξεργασίες ταξιδεύουν με τις καμπύλες τους</li><li>Συγχώνευση ή αντικατάσταση κατά την επαναφορά</li><li>Τα αποθηκευμένα αντίγραφα εμφανίζονται στην καρτέλα Αντίγραφα ασφαλείας</li></ul>
+<p><a href="/el/guide/library-backup/">Διαβάστε τον οδηγό αντιγράφων βιβλιοθήκης</a></p></div>
+<div class="shots one"><img alt="Το παράθυρο «Εξαγωγή βιβλιοθήκης» με τα περιεχόμενα ενός αρχείου .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Δοκιμάστε το και πάρτε το οπουδήποτε</div><h2>Δέκτης επίδειξης, τηλέφωνο και tablet</h2></div>
+<div class="feat rev"><div><p class="lead">Ο ενσωματωμένος δέκτης επίδειξης σάς επιτρέπει να δείτε κάθε ροή πριν αποκτήσετε υποστηριζόμενο δέκτη, και οι αποστολές προς αυτόν δεν καταναλώνουν ποτέ δωρεάν αποστολή. Στο tablet οι καρτέλες μετακινούνται σε πλευρική ράγα και η βιβλιοθήκη δείχνει τη λίστα και την καμπύλη δίπλα δίπλα.</p>
+<ul class="lead"><li>Η επίδειξη τρέχει μέσα στην εφαρμογή, τίποτα στο δίκτυο</li><li>Αφαιρέστε την επίδειξη από τις Ρυθμίσεις</li><li>Βιβλιοθήκη δύο παραθύρων σε tablet</li><li>Επεξεργαστής πλήρους οθόνης σε οριζόντιο προσανατολισμό</li></ul>
+<p><a href="/el/guide/demo-receiver/">Διαβάστε τον οδηγό επίδειξης</a></p></div>
+<div class="shots one"><img alt="Η βιβλιοθήκη σε tablet με τη λίστα καμπυλών αριστερά και το γράφημα της επιλεγμένης καμπύλης δεξιά" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section id="coming-soon"><div class="wrap"><div class="section-head"><div class="eyebrow">Έρχεται σύντομα</div><h2>Σύντομα κοντά σας</h2></div>
+<ul class="lead">
+<li><span class="status-tag">Σύντομα</span> <b>Επαναφορά αντιγράφου προεπιλογής.</b> Επαναφέρετε μια προεπιλογή ηχείων από αντίγραφο ασφαλείας στον δέκτη σας μέσα από το NexusDeck.</li>
+<li><span class="status-tag">Σύντομα</span> <b>Ρυθμίσεις ηχείων από το NexusDeck.</b> Ορίστε στην εφαρμογή τη στάθμη, την απόσταση και το crossover κάθε ηχείου, με κάθε τιμή να διαβάζεται πίσω από τον δέκτη.</li>
+<li><span class="status-tag">Σύντομα</span> <b>Επεξεργασία και αποστολή αρχείου MultEQ-X.</b> Επεξεργαστείτε ένα έργο .mqx στο NexusDeck και στείλτε το στον δέκτη σας.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ειλικρινή όρια</div><h2>Τι δεν κάνει το NexusDeck</h2></div>
+<ul class="lead">
+<li>Δεν μετρά το δωμάτιό σας και δεν δημιουργεί καμπύλη. Φέρτε αρχεία από MultEQ Editor, A1 Evo AcoustiX, ratbuddyssey, REW ή Dirac Live.</li>
+<li>Οι ρυθμίσεις ηχείων εμφανίζουν τις στάθμες, τις αποστάσεις και τα crossover που κρατά ο δέκτης, και προς το παρόν τα ορίζει το <a href="https://avrmaestro.com">AVR Maestro</a>. Δείτε <a href="#coming-soon">Σύντομα</a>.</li>
+<li>Δεν στέλνει ποτέ μέτρηση. Τα αρχεία .frd, REW .txt, .liveproject και .mqx είναι για προβολή.</li>
+<li>Δεν κατασκευάζει και δεν επεξεργάζεται φίλτρο Dirac Live. Επαναλαμβάνει μια αποστολή που καταγράψατε εσείς οι ίδιοι.</li>
+<li>Οι επεξεργασίες κάνουν μόνο μειώσεις, από 0 dB έως -12 dB, και μια επεξεργασμένη καμπύλη πηγαίνει μόνο στην Προεπιλογή ηχείων 1.</li>
+<li>Η επαναφορά αντιγράφου προεπιλογής στον δέκτη εμφανίζεται σήμερα ως μη διαθέσιμη, μαζί με τους λόγους. Δείτε <a href="#coming-soon">Σύντομα</a>.</li>
+</ul>
+<p><a href="/el/guide/free-and-pro/">Συγκρίνετε Free και Pro</a> ή <a href="/el/guide/">ανοίξτε τον πλήρη οδηγό χρήσης</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Συχνές ερωτήσεις</div>
+      <h2>Ερωτήσεις για τις λειτουργίες</h2>
+    </div>
+    <details open><summary>Ποια αρχεία μπορεί να στείλει το NexusDeck σε δέκτη;</summary><div class="body">Ένα αποθηκευμένο αρχείο .ady ή .oca, μια επεξεργασμένη καμπύλη .ady ή .oca μόνο στην Προεπιλογή ηχείων 1, και μια αποστολή Dirac Live που καταγράψατε εσείς οι ίδιοι. Μετρήσεις όπως .frd, REW .txt, .liveproject και .mqx προβάλλονται μόνο και δεν στέλνονται ποτέ.</div></details>
+    <details><summary>Δημιουργεί ο επεξεργαστής καμπυλών νέα φίλτρα;</summary><div class="body">Όχι. Ο επεξεργαστής τοποθετεί μειώσεις κέρδους από 0 dB έως -12 dB σε φίλτρο που περιέχει ήδη το αποθηκευμένο αρχείο και κρατά το αποτέλεσμα ως επεξεργασία δίπλα στο αρχείο. Το αποθηκευμένο αρχείο δεν αντικαθίσταται ποτέ.</div></details>
+    <details><summary>Ποιες λειτουργίες είναι Pro;</summary><div class="body">Σύγκριση πολλών καμπυλών, αλλαγή της προεπιλογής ηχείων από το Ορισμός ως ενεργού ή την πάνω γραμμή, Quick / Smart Select, Μαζική αντιστοίχιση και αρχεία αντιγράφων ασφαλείας της βιβλιοθήκης (.ndbackup). Το Pro άρει επίσης τα όρια του Free σε αποστολές, αρχεία καμπυλών και δέκτες.</div></details>
+    <details><summary>Μπορεί το NexusDeck να αλλάξει στάθμες, αποστάσεις ή crossover ηχείων;</summary><div class="body">Το AVR Maestro είναι η εφαρμογή για να τα αλλάξετε. Οι ρυθμίσεις ηχείων στο NexusDeck τα εμφανίζουν.</div></details>
+    <details><summary>Λειτουργεί σε tablet;</summary><div class="body">Ναι. Στο tablet οι τέσσερις καρτέλες μετακινούνται σε πλευρική ράγα και η βιβλιοθήκη δείχνει τη λίστα και την καμπύλη δίπλα δίπλα.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Κρατήστε κάθε βαθμονόμηση σε ένα μέρος</h2>
+    <p class="lead" style="margin:0 auto 26px">Το NexusDeck έρχεται σε Android, iPhone, iPad, Mac και Windows. Δείτε σε ποιο σημείο βρίσκεται κάθε κατάστημα.</p>
+    <div class="badges">
+      <a class="store" href="/el/download/#google-play" data-store="google-play"><span class="sk">Σύντομα στο</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/el/download/#app-store" data-store="app-store"><span class="sk">Σύντομα στο</span><span class="sn">App Store</span></a>
+      <a class="store" href="/el/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Σύντομα στο</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/el/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Σύντομα στο</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/">Λήψη</a>
+      <a href="/el/guide/troubleshooting/">Αντιμετώπιση προβλημάτων</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Υποστήριξη</a>
+      <a href="/el/guide/privacy-and-data/">Απόρρητο και δεδομένα</a>
+      <a href="https://www.miyarahub.com/privacy.html">Πολιτική απορρήτου</a>
+      <a href="https://www.miyarahub.com/terms.html">Όροι χρήσης</a>
+      <a href="/el/legal/">Νομικά και εμπορικά σήματα</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. Το NexusDeck είναι μια ανεξάρτητη εφαρμογή και δεν σχετίζεται με, δεν εγκρίνεται και δεν χορηγείται από τις εταιρείες Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ή οποιαδήποτε άλλη εταιρεία ή προγραμματιστή αναφέρεται σε αυτόν τον ιστότοπο. Τα Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon και Marantz είναι σήματα κατατεθέντα της Sound United LLC. Τα Dirac και Dirac Live είναι σήματα κατατεθέντα της Dirac Research AB. Τα Apple, iPhone, iPad, Mac, macOS και App Store είναι εμπορικά σήματα της Apple Inc. Τα Google Play, Android και Firebase είναι εμπορικά σήματα της Google LLC. Τα Microsoft, Windows και Microsoft Store είναι εμπορικά σήματα του ομίλου εταιρειών Microsoft. Τα A1 Evo, AcoustiX και REW είναι εργαλεία ανεξάρτητων προγραμματιστών. Όλα τα ονόματα χρησιμοποιούνται μόνο για να προσδιορίσουν τα αρχεία που διαβάζει το NexusDeck και τους δέκτες και τις πλατφόρμες με τις οποίες λειτουργεί.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

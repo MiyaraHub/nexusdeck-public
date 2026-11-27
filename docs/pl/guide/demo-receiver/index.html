@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Odbiornik demo: wypróbuj NexusDeck bez AVR | NexusDeck</title>
+<meta name="description" content="Dodaj wbudowany odbiornik demo, CINEMA 30 wewnątrz aplikacji. Zobacz, co na nim działa, dlaczego jego wysyłki nie zużywają darmowych wysyłek i jak go usunąć w Ustawieniach." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="pl_PL" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Odbiornik demo: wypróbuj NexusDeck bez AVR | NexusDeck" />
+<meta property="og:description" content="Dodaj wbudowany odbiornik demo, CINEMA 30 wewnątrz aplikacji. Zobacz, co na nim działa, dlaczego jego wysyłki nie zużywają darmowych wysyłek i jak go usunąć w Ustawieniach." />
+<meta property="og:url" content="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Odbiornik demo: wypróbuj NexusDeck bez AVR | NexusDeck" />
+<meta name="twitter:description" content="Dodaj wbudowany odbiornik demo, CINEMA 30 wewnątrz aplikacji. Zobacz, co na nim działa, dlaczego jego wysyłki nie zużywają darmowych wysyłek i jak go usunąć w Ustawieniach." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "pl"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Odbiornik demo",
+      "description": "Dodaj wbudowany odbiornik demo, CINEMA 30 wewnątrz aplikacji. Zobacz, co na nim działa, dlaczego jego wysyłki nie zużywają darmowych wysyłek i jak go usunąć w Ustawieniach.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "pl",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy odbiornik demo wysyła cokolwiek do mojej sieci?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Żyje wewnątrz aplikacji. Jego wiersz adresu brzmi \"wewnątrz tej aplikacji, bez sieci\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy wysyłki do demo zużywają moje 15 darmowych wysyłek?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Wysyłka do demo pomija licznik darmowych wysyłek, a demo jest otwarte na każdym Speaker Preset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy demo zachowuje to, co wyślę?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zachowuje odległości i korekty poziomu, ale nie filtry, i zapomina wszystko, gdy aplikacja się zamyka."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dlaczego Smart Select nie jest dostępny w demo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Demo odtwarza odpowiedzi zapisane z prawdziwego CINEMA 30, a te odpowiedzi nie zawierają wejścia, głośności ani trybu dźwięku, więc nie ma czego zapisać ani przywołać."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy demo liczy się do limitu odbiorników we Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. NexusDeck Free paruje jeden odbiornik oraz demo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak je usunąć?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dotknij \"Usuń odbiornik demo\" w Ustawieniach albo Usuń w menu na stronie jego odbiornika."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Jak wypróbować NexusDeck z odbiornikiem demo",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otwórz Połącz",
+      "text": "Dotknij zakładki Połącz. Gdy nic nie jest sparowane, pokazuje Brak odbiorników."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Dodaj demo",
+      "text": "Dotknij Wypróbuj odbiornik demo albo użyj sekcji Odbiornik demo w Ustawieniach."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Użyj go",
+      "text": "Jeśli używany jest inny odbiornik, dotknij Użyj go w potwierdzeniu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Wypróbuj wysyłkę",
+      "text": "Otwórz krzywą i wyślij ją do Speaker Preset w demo. Nie zużywa darmowej wysyłki."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Usuń go",
+      "text": "Gdy skończysz, dotknij Usuń odbiornik demo w Ustawieniach."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Strona główna",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Przewodnik użytkownika",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Odbiornik demo",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
+      <a href="/pl/guide/">Przewodnik użytkownika</a>
+      <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
+      <a href="/pl/guide/supported-receivers/">Amplitunery</a>
+      <a href="/pl/faq/">FAQ</a>
+      <a href="/pl/download/" class="cta">Pobierz</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Poradnik użytkownika</a> &rsaquo; Odbiornik demo</div>
+    <div class="eyebrow">Pierwsze kroki</div>
+    <h1><span class="g">Odbiornik demo</span></h1>
+    <p>Marantz CINEMA 30 wbudowany w aplikację z odczytów prawdziwego. Nic nie jest wysyłane do Twojej sieci, a to, co zmienisz, jest zapominane po zamknięciu aplikacji.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Czym jest aplikacja</div><h2>Odbiornik wewnątrz aplikacji</h2></div>
+<div class="feat"><div><p class="lead">Odbiornik demo pozwala wypróbować każdy ekran, zanim kupisz obsługiwany odbiornik, albo bez dotykania własnego. Ustawienia opisują go tak: "Marantz&reg; CINEMA 30 wewnątrz tej aplikacji, zbudowany z odczytów prawdziwego. Nic nie jest wysyłane do odbiornika ani do Twojej sieci, a to, co w nim zmienisz, jest zapominane po zamknięciu aplikacji." Zrzuty ekranu w tym poradniku pochodzą z niego.</p><ol class="steps"><li><b>Rozpoznaj go.</b> Jest wymieniony jako <b>Marantz CINEMA 30 (DEMO)</b>, z wierszem adresu <b>wewnątrz tej aplikacji, bez sieci</b>.</li><li><b>Sprawdź plakietkę.</b> Arkusz odbiornika pokazuje dla niego plakietkę <b>DEMO</b>, a dla prawdziwego odbiornika <b>NA ŻYWO</b>.</li><li><b>Użyj zakładki Presety.</b> Gdy demo jest w użyciu, zakładka pokazuje dwa Speaker Presety, Kopie zapasowe, Porównaj presety i Ustawienia głośników.</li></ol></div><div class="shots one"><img alt="Zakładka Presety w telefonie z odbiornikiem demo w użyciu, Preset 2 aktywny, Preset 1 z Aktywuj oraz wierszami Kopie zapasowe, Porównaj i Ustawienia głośników" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Demo odpowiada z zapisanych odczytów prawdziwego CINEMA 30. To nie jest Twój odbiornik, więc jego wartości nic nie mówią o Twoim pomieszczeniu. Gdy aplikacja się zamyka, to, co w nim zmieniłeś, znika.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odróżnij go</div><h2>Jak odróżnić demo od prawdziwego odbiornika</h2></div>
+<div><p class="lead">Aplikacja oznacza demo wszędzie, gdzie się pojawia, więc zawsze wiesz, kiedy wysyłka nie trafia do żadnego odbiornika.</p><ol class="steps"><li><b>Zakładka Połącz.</b> Jego wiersz brzmi <b>wewnątrz tej aplikacji, bez sieci</b>, a po nim jest aktywny preset.</li><li><b>Arkusz odbiornika.</b> Plakietka <b>DEMO</b> ma podpowiedź "Odbiornik demo wbudowany w tę aplikację. Nic nie jest wysyłane przez sieć." Prawdziwy odbiornik pokazuje <b>NA ŻYWO</b>.</li><li><b>Strona odbiornika.</b> Karta zaczyna się od <b>Odpowiedziało wbudowane demo</b>. Zobacz <a href="/pl/guide/receiver-page/">Szczegóły odbiornika</a>.</li><li><b>Cele wysyłania i kopii zapasowych.</b> Demo nazywa się "Marantz CINEMA 30 (DEMO, wewnątrz tej aplikacji, bez sieci)".</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli arkusz lub strona nie pokazuje żadnego z tych oznaczeń, patrzysz na prawdziwy odbiornik. Przed wysłaniem sprawdź chip odbiornika na <a href="/pl/guide/top-bar/">górnym pasku</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dodaj go</div><h2>Dodaj demo z zakładki Połącz</h2></div>
+<div class="feat rev"><div><p class="lead">Najszybciej jest wejść z pustej zakładki Połącz albo z karty Pierwsze kroki na zakładkach Presety i Krzywe.</p><ol class="steps"><li><b>Otwórz Połącz.</b> Dotknij zakładki <b>Połącz</b>. Gdy nic nie jest sparowane, pokazuje <b>Brak odbiorników</b>.</li><li><b>Dotknij Wypróbuj odbiornik demo.</b> Jest pod <b>Znajdź mój odbiornik</b>. Karta Pierwsze kroki ma ten sam przycisk.</li><li><b>Przeczytaj komunikat.</b> "Dodano odbiornik demo. Żyje wewnątrz tej aplikacji; nic nie jest wysyłane do prawdziwego odbiornika."</li><li><b>Otwórz Presety.</b> Demo jest teraz w użyciu. Na karcie Pierwsze kroki krok 2 zmienia się na <b>Sparuj własny odbiornik</b>.</li></ol></div><div class="shots one"><img alt="Zakładka Presety w telefonie zaraz po dodaniu demo, z komunikatem o dodaniu odbiornika demo i krokiem 2 Pierwszych kroków brzmiącym Sparuj własny odbiornik" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli demo jest już sparowane, zobaczysz "Odbiornik demo jest już na Twojej liście." Jeśli się nie uda, zobaczysz "Nie udało się dodać odbiornika demo." Spróbuj ponownie z sekcji Odbiornik demo w Ustawieniach.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dodaj z Ustawień</div><h2>Dodaj lub usuń demo w Ustawieniach</h2></div>
+<div class="feat"><div><p class="lead">Ustawienia mają sekcję <b>Odbiornik demo</b>. Pokazuje opis demo i jeden przycisk. Gdy demo nie jest sparowane, przycisk brzmi <b>Wypróbuj odbiornik demo</b>. Gdy jest sparowane, brzmi <b>Usuń odbiornik demo</b>.</p><ol class="steps"><li><b>Otwórz Ustawienia.</b> Dotknij koła zębatego po prawej stronie górnego paska.</li><li><b>Przewiń do Odbiornik demo.</b> Jest po sekcji NexusDeck Pro.</li><li><b>Dotknij przycisku.</b> Dodanie pokazuje ten sam komunikat co w Połącz. Usunięcie pokazuje "Usunięto odbiornik demo."</li></ol></div><div class="shots one"><img alt="Ustawienia w telefonie we Free z tabelą NexusDeck Pro i pod nią kartą Odbiornik demo z przyciskiem Usuń odbiornik demo" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Plan Free paruje jeden odbiornik oraz demo. Demo nigdy nie zajmuje w tym limicie miejsca Twojego własnego odbiornika. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a> oraz <a href="/pl/guide/settings-and-about/">Ustawienia i O aplikacji</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Już sparowany</div><h2>Gdy w użyciu jest Twój odbiornik</h2></div>
+<div><p class="lead">Jeśli dodasz demo, gdy używany jest inny odbiornik, demo go nie zastępuje. Komunikat potwierdzający ma przycisk <b>Użyj go</b>.</p><ol class="steps"><li><b>Dodaj demo.</b> Użyj Ustawień lub zakładki Połącz.</li><li><b>Dotknij Użyj go.</b> Zobaczysz "Odbiornik demo jest teraz używanym odbiornikiem."</li><li><b>Wróć.</b> Otwórz chip odbiornika na górnym pasku i wybierz własny odbiornik albo użyj <b>Użyj tego odbiornika</b> w jego wierszu w Połącz. Zobacz <a href="/pl/guide/top-bar/">Górny pasek i arkusz odbiornika</a>.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Zanim cokolwiek wyślesz, sprawdź, który odbiornik jest w użyciu. Arkusz wysyłania wymienia demo jako pierwsze, "Marantz CINEMA 30 (DEMO, wewnątrz tej aplikacji, bez sieci)", a prawdziwe odbiorniki z oznaczeniem NA ŻYWO.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co działa</div><h2>Co możesz zrobić w demo</h2></div>
+<div><p class="lead">Przesyłanie, przełączanie presetu, Odśwież i karta Dirac Live uruchamiają ten sam kod w demo co w prawdziwym odbiorniku. Możesz wysłać krzywą, obejrzeć utworzoną kopię zapasową, otworzyć Porównaj presety i przeczytać Ustawienia głośników.</p><ol class="steps"><li><b>Wyślij krzywą.</b> Otwórz plik i wyślij go do Speaker Preset. Tekst potwierdzenia mówi, że wysyłka zostaje wewnątrz aplikacji i nie trafia do żadnego odbiornika. Zobacz <a href="/pl/guide/send-to-receiver/">Wyślij krzywą do odbiornika</a>.</li><li><b>Zobacz kopię zapasową.</b> Każde wysłanie pliku .ady lub .oca najpierw zapisuje kopię zapasową. Otwórz <b>Kopie zapasowe</b> w Presetach. Zobacz <a href="/pl/guide/presets-and-backups/">Presety głośników i kopie zapasowe</a>.</li><li><b>Przeczytaj głośniki.</b> <b>Ustawienia głośników</b> pokazują wartości demo, oznaczone "Z wbudowanego demo". Zobacz <a href="/pl/guide/speaker-settings/">Ustawienia głośników</a>.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Demo zachowuje odległości i korekty poziomu, ale nie filtry. Wysłana krzywa nie jest zapisywana jako filtr, a wszystko jest zapominane po zamknięciu aplikacji.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wysyłki Free</div><h2>Wysyłki do demo nie zużywają Twoich darmowych wysyłek</h2></div>
+<div><p class="lead">NexusDeck Free pozwala na 15 wysyłek w całym okresie użytkowania, tylko do Speaker Preset 1. Wysyłka do odbiornika demo pomija ten licznik. Pomija też limit Preset 1, więc demo jest otwarte na każdym Speaker Preset.</p><ol class="steps"><li><b>Ćwicz do woli.</b> Wysyłaj do Preset 1 lub Preset 2 demo tak często, jak chcesz.</li><li><b>Sprawdź licznik.</b> Ustawienia pokazują, ile z 15 darmowych wysyłek zużyto. Wysyłka do demo go nie zmienia.</li><li><b>Wyślij do własnego odbiornika.</b> Każda zakończona wysyłka do prawdziwego odbiornika liczy się raz we Free.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Krok 3 Pierwszych kroków nie jest oznaczany jako wykonany po wysyłce do demo. Twój prawdziwy odbiornik zachowuje limity Free. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nie w demo</div><h2>Czego demo nie oferuje</h2></div>
+<div class="feat rev"><div><p class="lead">Niektóre funkcje potrzebują prawdziwego odbiornika i nie są oferowane w demo: sonda diagnostyczna, <b>Znajdź ten odbiornik</b> oraz Quick / Smart Select. Otwarcie Smart Select w demo pokazuje "Smart Select nie jest dostępny w odbiorniku demo".</p><ol class="steps"><li><b>Przeczytaj powód.</b> "Odbiornik demo odtwarza odpowiedzi zapisane z prawdziwego CINEMA 30. Te odpowiedzi nie zawierają wejścia, głośności ani trybu dźwięku, więc nie ma tu czego zapisać ani przywołać."</li><li><b>Sparuj własny.</b> Dotknij <b>Sparuj własny odbiornik</b>, aby przejść do Połącz. Zobacz <a href="/pl/guide/connect-a-receiver/">Połącz odbiornik</a>.</li></ol></div><div class="shots one"><img alt="Ekran Smart Select w telefonie dla demo, wyjaśniający, że nie jest dostępny w odbiorniku demo, z przyciskiem Sparuj własny odbiornik" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Przełączanie Speaker Preset z górnego paska nadal jest funkcją Pro, także z demo w użyciu. We Free plakietka presetu otwiera arkusz Pro. Nic w demo nie odblokowuje funkcji Pro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Usuń go</div><h2>Usuń odbiornik demo</h2></div>
+<div><p class="lead">Możesz usunąć demo w dowolnej chwili. Usunięcie nic nie zmienia w żadnym prawdziwym odbiorniku.</p><ol class="steps"><li><b>Z Ustawień.</b> Otwórz koło zębate i dotknij <b>Usuń odbiornik demo</b> w sekcji Odbiornik demo.</li><li><b>Albo ze strony jego odbiornika.</b> W Połącz otwórz wiersz demo w Sparowanych odbiornikach, otwórz menu i dotknij <b>Usuń</b>. Zobacz <a href="/pl/guide/receiver-page/">Szczegóły odbiornika</a>.</li><li><b>Sprawdź komunikat.</b> Zobaczysz "Usunięto odbiornik demo." Dodaj je z powrotem tak samo, jak je dodałeś.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Kopii zapasowych wykonanych w demo nie można otworzyć po jego usunięciu, nawet jeśli dodasz je ponownie. Nigdy nie były na prawdziwym odbiorniku.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Częste pytania</div>
+      <h2>Pytania i odpowiedzi</h2>
+    </div>
+    <details open><summary>Czy odbiornik demo wysyła cokolwiek do mojej sieci?</summary><div class="body">Nie. Żyje wewnątrz aplikacji. Jego wiersz adresu brzmi "wewnątrz tej aplikacji, bez sieci".</div></details>
+    <details><summary>Czy wysyłki do demo zużywają moje 15 darmowych wysyłek?</summary><div class="body">Nie. Wysyłka do demo pomija licznik darmowych wysyłek, a demo jest otwarte na każdym Speaker Preset.</div></details>
+    <details><summary>Czy demo zachowuje to, co wyślę?</summary><div class="body">Zachowuje odległości i korekty poziomu, ale nie filtry, i zapomina wszystko, gdy aplikacja się zamyka.</div></details>
+    <details><summary>Dlaczego Smart Select nie jest dostępny w demo?</summary><div class="body">Demo odtwarza odpowiedzi zapisane z prawdziwego CINEMA 30, a te odpowiedzi nie zawierają wejścia, głośności ani trybu dźwięku, więc nie ma czego zapisać ani przywołać.</div></details>
+    <details><summary>Czy demo liczy się do limitu odbiorników we Free?</summary><div class="body">Nie. NexusDeck Free paruje jeden odbiornik oraz demo.</div></details>
+    <details><summary>Jak je usunąć?</summary><div class="body">Dotknij "Usuń odbiornik demo" w Ustawieniach albo Usuń w menu na stronie jego odbiornika.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Instalacja i pierwsze uruchomienie</h3><p>Zainstaluj aplikację, odpowiedz na pytanie o raporty awarii i skorzystaj z karty Pierwsze kroki oraz Pomocy.</p></a>
+      <a class="gcard" href="/pl/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Cztery zakładki</h3><p>Presety, Krzywe, Kopia zapasowa i Połącz, koło zębate, górny pasek oraz zmiana układu na tablecie.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Wszystkie kalibracje w jednym miejscu</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck pojawi się na Androidzie, iPhonie, iPadzie, Macu i Windowsie. Sprawdź, na jakim etapie jest każdy sklep.</p>
+    <div class="badges">
+      <a class="store" href="/pl/download/#google-play" data-store="google-play"><span class="sk">Wkrótce w</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/pl/download/#app-store" data-store="app-store"><span class="sk">Wkrótce w</span><span class="sn">App Store</span></a>
+      <a class="store" href="/pl/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Wkrótce w</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/pl/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Wkrótce w</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/pl/guide/">Przewodnik użytkownika</a>
+      <a href="/pl/faq/">FAQ</a>
+      <a href="/pl/download/">Pobierz</a>
+      <a href="/pl/guide/troubleshooting/">Rozwiązywanie problemów</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Wsparcie</a>
+      <a href="/pl/guide/privacy-and-data/">Prywatność i dane</a>
+      <a href="https://www.miyarahub.com/privacy.html">Polityka prywatności</a>
+      <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
+      <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

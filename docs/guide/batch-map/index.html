@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Batch Map - NexusDeck</title>
-<meta name="description" content="Batch Map in NexusDeck writes one file into each speaker preset on a single confirm. A Pro feature. Backups first, and the receiver is put back afterwards." />
+<title>Batch Map: Write Two Speaker Presets at Once | NexusDeck</title>
+<meta name="description" content="Batch Map in NexusDeck writes one file into Speaker Preset 1 and one into Preset 2 on one confirm, backs up each first and puts the receiver back. Pro only." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Batch Map - NexusDeck" />
-<meta property="og:description" content="Batch Map in NexusDeck writes one file into each speaker preset on a single confirm. A Pro feature. Backups first, and the receiver is put back afterwards." />
+<meta property="og:title" content="Batch Map: Write Two Speaker Presets at Once | NexusDeck" />
+<meta property="og:description" content="Batch Map in NexusDeck writes one file into Speaker Preset 1 and one into Preset 2 on one confirm, backs up each first and puts the receiver back. Pro only." />
 <meta property="og:url" content="https://nexusdeck.app/guide/batch-map/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Batch Map - NexusDeck" />
-<meta name="twitter:description" content="Batch Map in NexusDeck writes one file into each speaker preset on a single confirm. A Pro feature. Backups first, and the receiver is put back afterwards." />
+<meta name="twitter:title" content="Batch Map: Write Two Speaker Presets at Once | NexusDeck" />
+<meta name="twitter:description" content="Batch Map in NexusDeck writes one file into Speaker Preset 1 and one into Preset 2 on one confirm, backs up each first and puts the receiver back. Pro only." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/batch-map/#article",
       "headline": "Batch Map: one file per preset, one confirm",
-      "description": "Batch Map in NexusDeck writes one file into each speaker preset on a single confirm. A Pro feature. Backups first, and the receiver is put back afterwards.",
+      "description": "Batch Map in NexusDeck writes one file into Speaker Preset 1 and one into Preset 2 on one confirm, backs up each first and puts the receiver back. Pro only.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "image": "https://nexusdeck.app/screenshots/batch-01-top.webp"
     }
   ]
 }
@@ -162,7 +163,7 @@
       "name": "Is Batch Map free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It is a Pro feature."
+        "text": "No. Batch Map is a Pro feature. Free can send one file at a time to Speaker Preset 1."
       }
     },
     {
@@ -170,7 +171,15 @@
       "name": "Does it back up my presets first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. A copy of each preset's settings is saved first. The app cannot write a copy back to a receiver yet."
+        "text": "Yes. A copy of each preset is saved first, under Backups on the Presets tab. The app cannot write a copy back to a receiver yet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which preset is written first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Speaker Preset 1, then Speaker Preset 2. Afterwards the receiver is put back on the preset it was on."
       }
     },
     {
@@ -178,7 +187,15 @@
       "name": "What if one write fails?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The batch stops. Presets not yet reached are reported as not attempted, and the app says whether the receiver was put back on its original preset."
+        "text": "The batch stops. Later presets read not attempted, and the app says the receiver may not be back on the preset it started on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I set a different target curve per preset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Each .ady preset has its own Flat, Reference or Off (bypass) choice, shown in the confirm."
       }
     },
     {
@@ -186,8 +203,54 @@
       "name": "Why is Batch Map off for my receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It needs a paired receiver that reports more than one speaker preset, with writes on and a sendable file in the library."
+        "text": "It needs a receiver in use that reports more than one speaker preset, receiver writes turned on, and a sendable .ady or .oca in the library."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/batch-map/#howto",
+  "name": "How to write two Speaker Presets with Batch Map",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open Batch Map",
+      "text": "Open Curve Studio and tap Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pick two files",
+      "text": "Tap two curves from your library."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Fill the presets",
+      "text": "Tap Fill the presets in order, then set each target curve."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Write",
+      "text": "Tap Write Speaker Presets 1 and 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Confirm",
+      "text": "Read the dialog and tap Send without a restorable backup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Read the results",
+      "text": "Keep the app open, then read the result line for each preset."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -242,21 +306,58 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Batch Map</div>
     <div class="eyebrow">Pro</div>
     <h1>Batch Map: one file per preset, <span class="g">one confirm</span></h1>
-    <p>Batch Map writes one file into each speaker preset after a single confirm. It is a Pro feature.</p>
+    <p>Batch Map writes one library file into each Speaker Preset after a single confirm, Preset 1 first. Each preset is backed up first, and the receiver is put back afterwards.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">What it does</div><h2>Fill several presets at once</h2></div>
-<p class="lead">Batch Map writes one file into each speaker preset, Speaker Preset 1 first. Each write replaces the calibration in that preset. A copy of the preset is saved first under Backups on the Presets tab. Afterwards the receiver is put back on the preset it is on now.</p><p class="lead">Without Pro the sheet is titled "Batch Map is Pro".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">What it does</div><h2>One file into each Speaker Preset</h2></div>
+<div class="feat"><div><p class="lead">Batch Map writes one library file into Speaker Preset 1 and another into Speaker Preset 2, after a single confirm. Use it when you keep two calibrations, such as one for movies and one for music, and want both loaded in one go.</p>
+<p>The screen states what it does: "Writes one file into each speaker preset, Speaker Preset 1 first. Each write replaces the calibration in that preset; a copy of the preset is saved first, under Backups on the Presets tab. Afterwards the receiver is put back on the preset it is on now."</p>
+<ol class="steps"><li><b>Open Curve Studio</b> from a curve's <b>Compare and Batch Map</b> row, or open Batch Map from the Presets tab.</li><li><b>Tap Batch Map</b> in the switch that reads <b>Curve</b>, <b>Compare</b>, <b>Batch Map</b>.</li><li><b>Check the receiver</b> named at the top, here "Marantz CINEMA 30 (DEMO)".</li></ol></div>
+<div class="shots one"><img alt="Batch Map with the demo receiver named at the top, the scope text, empty Speaker Preset 1 and 2 slots and the library curves to pick" srcset="/screenshots/batch-01-top-662.webp 662w, /screenshots/batch-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> Batch Map sends stored files only. It does not send edits (an edit goes to Preset 1 alone, see <a href="/guide/send-an-edit/">Send an edit</a>), and it writes no speaker level, distance or crossover beyond the values each file holds. The shots on this page come from the built-in demo receiver.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Using it</div><h2>Choose files, then write</h2></div>
-<ol><li>Open Batch Map from your library.</li><li>For each preset, choose <b>Leave this preset alone</b> or pick a curve. You can choose up to the number of presets the receiver has.</li><li>Use <b>Fill the presets in order</b> or <b>Swap the files between presets</b> for quick layouts. <b>Inspect the programmed presets</b> shows what is there.</li><li>Press the run button, <b>Write Speaker Preset {preset}</b> or <b>Write Speaker Presets {first} and {last}</b>.</li><li>Read the confirm and accept. Keep the app open until it finishes.</li></ol><p class="lead">Pick a file for at least one preset, or nothing runs. A file that cannot be read cannot be written.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pick</div><h2>Pick the files</h2></div>
+<div class="feat rev"><div><p class="lead">Under "Or choose up to 2 curves from your library", the app lists your .ady and .oca files. Pick as many as the receiver has presets.</p>
+<ol class="steps"><li><b>Tap a file</b>, for example "Living Room - Main Seat".</li><li><b>Tap a second file</b>, for example "Living Room - Front Row".</li><li><b>Check the count.</b> The button now reads <b>Fill the presets in order (2)</b>.</li></ol>
+<p>Each preset slot is headed with its number and, if you named it in the app, its name, as in "SPEAKER PRESET 1 · Movies". Until a file is placed, a slot offers <b>Leave this preset alone</b> and the run button reads "Pick a file for at least one preset".</p></div>
+<div class="shots one"><img alt="Batch Map with two curves picked from the library and the Fill the presets in order button showing a count of 2" srcset="/screenshots/batch-02-two-picked-662.webp 662w, /screenshots/batch-02-two-picked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-02-two-picked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> <b>Import</b> next to the list adds a file if the one you want is not in the library. The sample cannot be sent, so it is not offered. See <a href="/guide/library-and-import/">Library and import</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">The confirm</div><h2>Read it before you accept</h2></div>
-<p class="lead">The confirm is titled "Write Speaker Preset {preset}?" and names the receiver. It says the calibration in each preset is replaced, and that a copy of each is saved first. It also says this app cannot write a copy back to a receiver yet. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fill</div><h2>Fill the presets and set each target curve</h2></div>
+<div class="feat"><div><p class="lead">Fill places the picked files into the presets, Speaker Preset 1 first. Each preset then shows its file, its target curve choice and a compatibility line.</p>
+<ol class="steps"><li><b>Tap Fill the presets in order (2).</b> Preset 1 gets "Living Room - Main Seat (.ady)" and Preset 2 gets "Living Room - Front Row (.ady)".</li><li><b>Set the target curve</b> for each .ady preset: <b>Flat</b>, <b>Reference</b> or <b>Off (bypass)</b>.</li><li><b>Read each compatibility line</b>, here "Compatible with Marantz CINEMA 30 (DEMO)" for both.</li><li><b>Swap, if needed.</b> <b>Swap the files between presets</b> trades the two files.</li><li><b>Tap Write Speaker Presets 1 and 2.</b> With one file placed, the button reads <b>Write Speaker Preset 1</b> or the preset you filled.</li></ol></div>
+<div class="shots one"><img alt="Both presets filled, Main Seat on Preset 1 and Front Row on Preset 2, each compatible, with target curve choices and the write button" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "This file could not be read, so it cannot be written." on a preset means that file is not sent. A blocked compatibility line works as it does in <a href="/guide/send-to-receiver/">Send to receiver</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Results and limits</div><h2>What you see afterwards</h2></div>
-<p class="lead">Each preset reports as written, partly written, not written or not attempted. A failed write stops the batch, so later presets are not attempted. Some presets may then already have been written, and the app says the receiver may not be back on the preset it started on. A line tells you whether the receiver was put back.</p><p class="lead">Batch Map is off when no receiver is in use, when the receiver reports one preset or has not reported how many, when writes are turned off on this device, or when the library has no sendable .ady or .oca file. A sample is not sendable. For a single write use <a href="/guide/send-to-receiver/">Send to receiver</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirm</div><h2>Read the confirm</h2></div>
+<div class="feat rev"><div><p class="lead">One dialog confirms both writes. It names the receiver, then each preset with its file and target curve.</p>
+<ol class="steps"><li><b>Read the title</b>, <b>Write Speaker Presets 1 and 2?</b></li><li><b>Check the lines.</b> "Receiver: Marantz CINEMA 30 (DEMO)", "Speaker Preset 1 · Movies: Living Room - Main Seat (Reference)", "Speaker Preset 2: Living Room - Front Row (Reference)".</li><li><b>Read the warning.</b> "The calibration in each preset named above is replaced. A copy of each is saved first, under Backups on the Presets tab, but this app cannot write a copy back to a receiver yet. Afterwards the receiver is put back on the preset it is on now."</li><li><b>Tap Send without a restorable backup</b>, or <b>Cancel</b> to write nothing.</li></ol></div>
+<div class="shots one"><img alt="Confirm dialog for writing Speaker Presets 1 and 2 naming the receiver, each file with its Reference target and the backup warning" srcset="/screenshots/batch-04-confirm-662.webp 662w, /screenshots/batch-04-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-04-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> The backups are a record of the presets' settings. Preset backups show "Restore unavailable" with the reason. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Writing</div><h2>While it writes</h2></div>
+<p class="lead">A "Writing to the receiver" overlay covers the screen: "Keep the app open until this finishes. The receiver is put back on the preset it was on."</p>
+<ol class="steps"><li><b>Preset 1 first.</b> The status reads "Speaker Preset 1: saving a backup", then each step of the write.</li><li><b>Then Preset 2</b>, the same way.</li><li><b>Then the switch back.</b> "Checking which speaker preset is active" while the receiver is put back on its preset.</li></ol>
+<p>A single send can take several minutes, and Batch Map runs two.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Results</div><h2>Read the results</h2></div>
+<div class="feat"><div><p class="lead">When it ends, each preset gets a result line, and one more line says where the receiver is now.</p>
+<ol class="steps"><li><b>Read Preset 1.</b> "Speaker Preset 1: written. Send complete. The check after the send read Speaker Preset 1 as active; this model does not report whether the calibration was finalized. The preset as it was is in your backup history."</li><li><b>Read Preset 2</b>, the same for Speaker Preset 2.</li><li><b>Read the last line</b>, here "Receiver is back on Speaker Preset 1."</li><li><b>Start over</b> with <b>Map another batch</b> if you want to write a different pair.</li></ol></div>
+<div class="shots one"><img alt="Batch Map results with both Speaker Presets written, each send complete, and the receiver back on Speaker Preset 1" srcset="/screenshots/batch-05-done-662.webp 662w, /screenshots/batch-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A failed write stops the batch. A preset can read "the write failed part way, so this preset may be partly changed", "not written" with a reason, or "not attempted, because the write before it failed." Then "Batch Map did not finish. Some Speaker Presets may already have been written, and the receiver may not be back on the Speaker Preset it started on." The check reads the active preset.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Off</div><h2>When Batch Map is off</h2></div>
+<p class="lead">Batch Map tells you why it cannot run. The common cases:</p>
+<ul><li>"No receiver is in use. Pair one on the Connect tab first." See <a href="/guide/connect-a-receiver/">Connect a receiver</a>.</li><li>"This receiver reports one speaker preset, so there is nothing to batch. Use Send to Preset."</li><li>"This receiver has not reported how many speaker presets it has, so Batch Map is off for it. Use Send to Preset for a single write."</li><li>"Receiver writes are turned off on this device, so nothing can be written."</li><li>"Your library has no curves yet. Import an .ady or .oca file to map it to a speaker preset."</li><li>"Your library holds only sample curves and curves this app cannot send."</li></ul>
+<p>For one preset at a time, use <a href="/guide/send-to-receiver/">Send to receiver</a>. Fixes for a receiver that does not answer are on <a href="/guide/troubleshooting/">Troubleshooting</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Batch Map is a Pro feature</h2></div>
+<div class="feat rev"><div><p class="lead">On Free, the Batch Map mode shows <b>Batch Map is Pro</b>: "Batch Map writes one file into each speaker preset on one confirm. It is a Pro feature."</p>
+<ol class="steps"><li><b>Tap Unlock Pro</b> to buy Pro, a one-time purchase.</li><li><b>Or send one file at a time</b> to Speaker Preset 1, which Free allows 15 times.</li></ol>
+<p>See <a href="/guide/free-and-pro/">Free and Pro</a>. To look at two files before you map them, use <a href="/guide/compare-curves/">Compare</a>.</p></div>
+<div class="shots one"><img alt="Batch Map locked on Free with the Pro message, the Unlock Pro button and the library list below" srcset="/screenshots/free-09-batch-locked-662.webp 662w, /screenshots/free-09-batch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-09-batch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If you bought Pro and still see the lock, use Restore Purchases under NexusDeck Pro in Settings. See <a href="/guide/settings-and-about/">Settings and About</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -265,10 +366,22 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Is Batch Map free?</summary><div class="body">No. It is a Pro feature.</div></details>
-    <details><summary>Does it back up my presets first?</summary><div class="body">Yes. A copy of each preset's settings is saved first. The app cannot write a copy back to a receiver yet.</div></details>
-    <details><summary>What if one write fails?</summary><div class="body">The batch stops. Presets not yet reached are reported as not attempted, and the app says whether the receiver was put back on its original preset.</div></details>
-    <details><summary>Why is Batch Map off for my receiver?</summary><div class="body">It needs a paired receiver that reports more than one speaker preset, with writes on and a sendable file in the library.</div></details>
+    <details open><summary>Is Batch Map free?</summary><div class="body">No. Batch Map is a Pro feature. Free can send one file at a time to Speaker Preset 1.</div></details>
+    <details><summary>Does it back up my presets first?</summary><div class="body">Yes. A copy of each preset is saved first, under Backups on the Presets tab. The app cannot write a copy back to a receiver yet.</div></details>
+    <details><summary>Which preset is written first?</summary><div class="body">Speaker Preset 1, then Speaker Preset 2. Afterwards the receiver is put back on the preset it was on.</div></details>
+    <details><summary>What if one write fails?</summary><div class="body">The batch stops. Later presets read not attempted, and the app says the receiver may not be back on the preset it started on.</div></details>
+    <details><summary>Can I set a different target curve per preset?</summary><div class="body">Yes. Each .ady preset has its own Flat, Reference or Off (bypass) choice, shown in the confirm.</div></details>
+    <details><summary>Why is Batch Map off for my receiver?</summary><div class="body">It needs a receiver in use that reports more than one speaker preset, receiver writes turned on, and a sendable .ady or .oca in the library.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Compare curves</h3><p>Pro: overlay two curves, read the difference bar and the A / B analysis, or write each to a preset.</p></a>
+      <a class="gcard" href="/guide/library-backup/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>The Backup tab</h3><p>Export your library to one .ndbackup file and restore it with Merge or Replace. A Pro feature.</p></a>
+    </div>
   </div>
 </section>
 

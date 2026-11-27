@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Eğri Kazançlarını Düzenleyin - NexusDeck</title>
-<meta name="description" content="NexusDeck'te saklanan bir Audyssey eğrisinin kazancını kesin: 0 ile -12 dB, kanal başına en fazla 16 nokta, dosyanızın yanına kaydedilir ve dosya asla değişmez." />
+<title>NexusDeck'te Eğri Kazançlarını Adım Adım Düzenleyin | NexusDeck</title>
+<meta name="description" content="NexusDeck'te saklanan bir .ady veya .oca eğrisini düzenleyin: 0 ile -12 dB arası kesintiler ekleyin, kaydırın ve kopyalayın, düzenlemeyi dosyanın yanına kaydedin, yeniden açın veya değişiklikleri atın." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Eğri Kazançlarını Düzenleyin - NexusDeck" />
-<meta property="og:description" content="NexusDeck'te saklanan bir Audyssey eğrisinin kazancını kesin: 0 ile -12 dB, kanal başına en fazla 16 nokta, dosyanızın yanına kaydedilir ve dosya asla değişmez." />
+<meta property="og:title" content="NexusDeck'te Eğri Kazançlarını Adım Adım Düzenleyin | NexusDeck" />
+<meta property="og:description" content="NexusDeck'te saklanan bir .ady veya .oca eğrisini düzenleyin: 0 ile -12 dB arası kesintiler ekleyin, kaydırın ve kopyalayın, düzenlemeyi dosyanın yanına kaydedin, yeniden açın veya değişiklikleri atın." />
 <meta property="og:url" content="https://nexusdeck.app/tr/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Eğri Kazançlarını Düzenleyin - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck'te saklanan bir Audyssey eğrisinin kazancını kesin: 0 ile -12 dB, kanal başına en fazla 16 nokta, dosyanızın yanına kaydedilir ve dosya asla değişmez." />
+<meta name="twitter:title" content="NexusDeck'te Eğri Kazançlarını Adım Adım Düzenleyin | NexusDeck" />
+<meta name="twitter:description" content="NexusDeck'te saklanan bir .ady veya .oca eğrisini düzenleyin: 0 ile -12 dB arası kesintiler ekleyin, kaydırın ve kopyalayın, düzenlemeyi dosyanın yanına kaydedin, yeniden açın veya değişiklikleri atın." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Denon ve Marantz AV alıcıları için bir kalibrasyon dosyası kitaplığı.",
+      "description": "Denon ve Marantz AV alıcıları için .ady, .oca, Dirac Live ve MultEQ-X dosyalarına yönelik bir kalibrasyon kitaplığı.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Saklanan bir eğrinin kazancını, dosyanın yanında kesin",
-      "description": "NexusDeck'te saklanan bir Audyssey eğrisinin kazancını kesin: 0 ile -12 dB, kanal başına en fazla 16 nokta, dosyanızın yanına kaydedilir ve dosya asla değişmez.",
+      "description": "NexusDeck'te saklanan bir .ady veya .oca eğrisini düzenleyin: 0 ile -12 dB arası kesintiler ekleyin, kaydırın ve kopyalayın, düzenlemeyi dosyanın yanına kaydedin, yeniden açın veya değişiklikleri atın.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "tr",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Düzenleme orijinal dosyamı değiştirir mi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hayır. Düzenleme bu uygulamada dosyanın yanına kaydedilir ve saklanan dosyaya dokunulmaz."
+        "text": "Hayır. Düzenleme bu uygulamada eğrinin yanına kaydedilir ve saklanan dosya asla değişmez. Eğriyi silmek düzenlemelerini de siler."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Bir frekansı yükseltebilir miyim?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hayır. Düzenlemeler yalnızca kesintidir, 20 Hz ile 20 kHz arasında 0 dB'den -12 dB'ye kadar."
+        "text": "Hayır. Düzenlemeler yalnızca kesintidir, 20 Hz ile 20 kHz arasında 0 dB'den -12 dB'ye kadar. 0 dB'nin üstüne itilen bir nokta 0 dB'de durur."
       }
     },
     {
       "@type": "Question",
-      "name": "Düzenleyici neden filtrenin oluşturulamadığını söylüyor?",
+      "name": "Düzenlenen filtre noktalarımı ne kadar yakından izler?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oluşturulan filtre noktalarınızı 0.5 dB içinde izlemelidir. Mesaj nedenini belirtir. Düzenlemeyi yine de kaydedebilirsiniz."
+        "text": "Durum satırı her düzenleme için bunu söyler, örneğin \"Noktalarınızı 20 Hz ile 20 kHz arasında 0.01 dB içinde izler.\" Filtre oluşturulamazsa nedenini verir ve düzenleme yine de kaydedilebilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bir kanal kaç nokta tutabilir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kanal başına en fazla 16 nokta, en az 1/12 oktav arayla."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Bir subwoofer kanalını düzenleyebilir miyim?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hayır. Uygulama subwoofer filtreleri göndermez, bu yüzden o kanallar düzenlenemez."
+        "text": "Hayır. Uygulama subwoofer filtrelerini göndermez, bu yüzden subwoofer kanalları düzenleyicide kilitlidir."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Kaydetmeden çıkarsam ne olur?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uygulama \"Değişiklikler atılsın mı?\" diye sorar. Düzenlemeye devam et sizi düzenleyiciye döndürür ve At son kayıttan beri yapılan değişiklikleri bırakır."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Saklanan bir eğrinin kazançları nasıl düzenlenir",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Düzenleyiciyi açın",
+      "text": "Bir eğri açıp Kazancı düzenle'ye dokunun veya Düzenlemeler'i açıp Yeni düzenleme'ye dokunun."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Bir nokta ekleyin",
+      "text": "Grafiğe çift dokunun veya Nokta ekle'ye dokunun. Yeni bir nokta -3 dB'de başlar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Noktayı ayarlayın",
+      "text": "Seçin ve 0.5 dB aşağı veya 0.5 dB yukarı'ya dokunun ya da sürükleyin. Noktayı kaldır onu siler."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Diğer kanalları düzenleyin",
+      "text": "Bir kanal çipine dokunun veya geçerli kanalın noktalarını bir kanal grubuna kopyalayın."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Düzenlemeyi adlandırın",
+      "text": "Düzenleme adı alanına bir ad yazın veya varsayılan adı koruyun."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Kaydedin",
+      "text": "Kaydet'e dokunun. Uygulama düzenlemenin bu uygulamada kaydedildiğini söyler ve eğriye döner."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/tr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Kılavuzda ara..." data-i18n-empty="Eşleşme bulunamadı:" data-i18n-language="Dil">
+      <a href="/tr/features/">Özellikler</a>
       <a href="/tr/guide/">Kullanım Kılavuzu</a>
       <a href="/tr/guide/free-and-pro/">Ücretsiz ve Pro</a>
       <a href="/tr/guide/supported-receivers/">Alıcılar</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/tr/">Ana sayfa</a> &rsaquo; <a href="/tr/guide/">Kullanım Kılavuzu</a> &rsaquo; Eğri kazançlarını düzenleme</div>
     <div class="eyebrow">Eğri düzenleyici</div>
     <h1>Saklanan bir eğrinin kazancını <span class="g">dosyanın yanında</span> kesin</h1>
-    <p>Eğri düzenleyici bir kanalın yanıtını en fazla 12 dB aşağı çekmenizi sağlar. Düzenlemeniz dosyanın yanına kaydedilir. Dosyanın kendisi asla değişmez.</p>
+    <p>Eğri düzenleyici, saklanan dosyanızın zaten içerdiği bir filtre üzerine 12 dB'ye kadar kesintiler yerleştirir. Düzenleme bu uygulamada kaydedilir ve dosyanın kendisi asla değişmez.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Düzenleyicinin yaptıkları</div><h2>Yalnızca kesinti, dosyanın zaten içerdiği bir filtre üzerinde</h2></div>
-<p class="lead">NexusDeck eğri üretmez ve hiçbir şeyi ölçmez. Düzenleyici, saklanan dosyanızın zaten içerdiği bir filtreye kazanç kesintileri uygular. Bir ölçümden asla eğri oluşturmaz, dosyada olmayan bir filtreyi asla eklemez ve saklanan dosyanın yerine asla geçmez.</p><table class="t"><thead><tr><th>Sınır</th><th>Değer</th></tr></thead><tbody><tr><td>Kazanç</td><td>0 dB'den -12 dB'ye. Gösterge "Allowed edits: 0 dB to -12 dB" der</td></tr><tr><td>Frekans</td><td>20 Hz ile 20 kHz</td></tr><tr><td>Kanal başına nokta</td><td>En fazla 16</td></tr><tr><td>Aralık</td><td>Noktalar en az 1/12 oktav arayla yer alır</td></tr><tr><td>Geri alma</td><td>50 adım</td></tr></tbody></table><p class="lead">Yükseltmeyi denerseniz düzenleyici "Boosts are not allowed" der ve noktayı aralığın tepesinde durdurur. Bir noktayı aralığın dışına sürüklerseniz izin verilen en yakın değere oturur.</p><div class="gallery"><figure><img alt="Saklanan yanıtı ve düzenleme denetimlerini gösteren bir grafikle telefonda Edit curve ekranı" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Telefonda eğri düzenleyici.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Buradan başlayın</div><h2>Eğri düzenleyicinin yaptıkları</h2></div>
+<div class="feat"><div><p class="lead">Eğri düzenleyici, saklanan .ady veya .oca dosyanızın zaten içerdiği bir filtre üzerine kazanç kesintileri yerleştirir. Yeni bir kalibrasyon çalıştırmadan bir kanaldaki bir tepeyi aşağı çekmek istediğinizde kullanın.</p>
+<p>NexusDeck ölçmez ve eğri yapmaz. Düzenleyici bir ölçümden asla eğri oluşturmaz, dosyada olmayan bir filtreyi asla eklemez ve saklanan dosyayı asla değiştirmez. Düzenlemeniz bu uygulamada, dosyanın yanında kaydedilir.</p>
+<ul><li>Yalnızca kesintiler, 0 dB'den -12 dB'ye kadar. Gösterge <b>İzin verilen düzenlemeler: 0 dB ile -12 dB</b> yazar.</li><li>20 Hz ile 20 kHz arası.</li><li>Kanal başına en fazla 16 nokta, en az 1/12 oktav arayla.</li><li>Subwoofer kanalları kilitlidir: "Bu uygulama subwoofer filtrelerini göndermez, bu yüzden düzenlenemezler".</li></ul>
+<ol class="steps"><li><b>Bir eğri açın.</b> <a href="/tr/guide/library-and-import/">Eğriler sekmesinde</a> bir .ady veya .oca dosyası açın.</li><li><b>Düzenleme başlatın.</b> <b>Kazancı düzenle</b>'ye dokunun veya <b>Düzenlemeler</b> satırını açıp <b>Yeni düzenleme</b>'ye dokunun.</li></ol></div>
+<div class="shots one"><img alt="Henüz nokta olmayan Sol Ön için yeni düzenleme ekranı, üstte döndürme ipucu ve bir nokta olana kadar kapalı Kaydet" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Hiçbir kanal düzenlenemiyorsa düzenleyici "Bu dosyadaki hiçbir kanal düzenlenemez" der ve her nedeni verir. Uygulamanın bilmediği bir filtre düzeni "Bu filtrenin uygulamanın bilmediği bir düzeni var, bu yüzden düzenlenemez" ile kilitlenir. Bu sayfadaki görüntüler yerleşik demo alıcıdan, "Marantz CINEMA 30 (DEMO)"dan gelir.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Düzenleme yapın</div><h2>Noktaları yerleştirin ve kesintiyi şekillendirin</h2></div>
-<ol><li>Kitaplıktan bir eğri açın ve düzenlemeyi seçin. Ekranın başlığı "Edit curve" olur.</li><li>Nokta eklemek için grafiğe çift dokunun veya <b>Add point</b> düğmesine basın. Yeni nokta, en geniş boş aralıkta -3 dB'den başlar.</li><li>Bir noktayı sürükleyin veya <b>0.5 dB down</b> ile <b>0.5 dB up</b> düğmelerini kullanın. İnce adım 0.1 dB'dir.</li><li>Tek bir noktayı silmek için <b>Remove point</b>'i, bir kanalı baştan başlatmak için o kanalın <b>Clear</b> düğmesini kullanın.</li><li><b>Edit name</b> alanına bir ad yazın ve kaydedin. Varsayılan ad "{name} edit" olur.</li></ol><p class="lead">Grafik göstergesi "Stored in the file", "Your gain change" ve "Preview: stored response plus your points" öğelerini ayırır. Yakınlaştırmak için sıkıştırın; yakınlaştırılmışken dolaşmak için boş grafiği sürükleyin. Telefonda tam ekran grafik için cihazı yan çevirin.</p><p class="lead"><b>Copy</b> düğmeleri bir kanalın noktalarını bir gruba veya diğer tüm kanallara kopyalar. <b>Reference curve</b> seçici, yalnızca karşılaştırma için ikinci bir eğri çizer. Düzenlemeyle birlikte kaydedilmez.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Yeni düzenleme</div><h2>Düzenleme ekranı</h2></div>
+<div class="feat rev"><div><p class="lead">Yeni bir düzenleme ilk kanalda, <b>Yeni düzenleme</b> başlığıyla açılır. Grafik üç çizgi gösterir ve grafiğin altındaki durum satırı düzenlenen filtrenin oluşturulup oluşturulamayacağını söyler.</p>
+<ul><li><b>Dosyada saklanan</b>: dosyanın tuttuğu haliyle filtre.</li><li><b>Kazanç değişikliğiniz</b>: yerleştirdiğiniz kesintiler.</li><li><b>Önizleme: saklanan yanıt artı noktalarınız</b>: ikisi birlikte.</li></ul>
+<p>Telefonda ekranın üstü "Tam görünüm için döndürün: telefonu yan çevirin ve grafik ekranı doldurur." gösterir. İpucunu gizlemek için <b>Kapat</b>'a dokunun. Bir nokta ekleyene kadar <b>Kaydet</b> kapalıdır ve ekran "Kaydetmeden önce en az bir nokta ekleyin" der. Durum satırı "Sol Ön'de nokta yok, bu yüzden oluşturulacak düzenlenmiş filtre yok." yazar.</p>
+<ol class="steps"><li><b>İpucunu okuyun.</b> "Nokta eklemek için grafiğe çift dokunun. Taşımak için bir noktayı sürükleyin. Yalnızca kesinti, -12 dB'ye kadar. Yakınlaştırmak için sıkıştırın. Yakınlaştırılmışken dolaşmak için boş grafiği sürükleyin."</li><li><b>Kanalı kontrol edin.</b> Grafiğin altındaki çip satırı hangi kanalda olduğunuzu gösterir.</li></ol></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> "Saklanan dosya kitaplık kaydıyla eşleşmiyor, bu yüzden düzenlenemez. Dosyayı yeniden içe aktarın", cihazdaki dosyanın içe aktarmadan sonra değiştiği anlamına gelir. <a href="/tr/guide/library-and-import/">Kitaplıktan</a> yeniden içe aktarın.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nereye kaydedilir</div><h2>Dosyanın yanına, içine değil</h2></div>
-<p class="lead">Düzenleme bu uygulamada eğrinin yanında, tam olarak o dosyaya bağlı olarak saklanır. Dosyanın değişmiş bir sürümünü içe aktarırsanız eski düzenleme uygulanmaz ve uygulama bunun farklı bir sürüme karşı yapıldığını söyler. Bir eğriyi silmek düzenlemelerini de siler. Düzenlemeler kitaplık yedeği dışa aktarımıyla birlikte taşınır.</p><p class="lead">Kaydetmek alıcıya hiçbir şey yazmaz. Sıradan gönder düğmeleri eğriyi düzenlemeleriniz olmadan, saklandığı haliyle kullanır. Bir düzenlemeyi göndermek için bkz. <a href="/tr/guide/send-an-edit/">Düzenlemeyi gönderme</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Noktalar</div><h2>Bir nokta ekleyin</h2></div>
+<div class="feat"><div><p class="lead">Bir nokta, bir frekanstaki bir kesintidir. Düzenleyici noktalarınızı izleyen bir filtre oluşturur ve siz ilerledikçe denetler.</p>
+<ol class="steps"><li>Kesintiyi istediğiniz yere <b>grafiğe çift dokunun</b> veya <b>Nokta ekle</b>'ye dokunun. Yeni bir nokta -3 dB'de başlar.</li><li><b>Noktayı okuyun.</b> <b>SOL ÖN ÜZERİNDEKİ NOKTALAR (1)</b> altındaki liste onu gösterir, örneğin "632 Hz, -3.0 dB", ve "Seçili" olarak işaretler.</li><li><b>Durum satırını okuyun.</b> Filtre oluşturulabildiğinde "Düzenlenen filtre oluşturulabilir. Noktalarınızı 20 Hz ile 20 kHz arasında 0.01 dB içinde izler. Bir alıcıya gönderilmedi." yazar.</li></ol>
+<p>O satırdaki sayı, oluşturulan filtrenin bu düzenleme için noktalarınızı ne kadar yakından izlediğidir. Sürüklerken satır "Noktayı bıraktığınızda filtre yeniden oluşturulur." yazar.</p></div>
+<div class="shots one"><img alt="632 Hz ve -3.0 dB'de bir nokta bulunan ve durum satırı filtrenin noktaları 0.01 dB içinde izlediğini söyleyen Sol Ön" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Kanal dolduğunda "Bir kanal en fazla 16 nokta tutar". Yeni bir nokta sahip olduğunuz birinin yanına düştüğünde "Başka bir noktaya çok yakın. Noktalar en az 1/12 oktav arayla durur". "Düzenlenen filtre oluşturulamaz" bir neden verir ve düzenleme yine de kaydedilebilir.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Oluşturma denetimi</div><h2>Düzenleyici, düzenlemenin gönderilip gönderilemeyeceğini söyler</h2></div>
-<p class="lead">Düzenleme yaparken uygulama düzenlenmiş filtreyi oluşturmayı dener ve sonucu gösterir. Oluşturabildiğinde, filtrenin noktalarınızı belirtilen dB sayısı içinde izlediğini ve henüz gönderilmediğini söyler. Oluşturamadığında nedenini verir ve düzenlemeyi yine de kaydedebilirsiniz.</p><p class="lead">Denetim katıdır. Oluşturulan filtre, herhangi bir yerde noktalarınızdan 0.5 dB'den fazla farklıysa veya saklanan filtreden 0.25 dB'den fazla daha yüksekse reddedilir.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">İnce ayar</div><h2>Bir noktayı taşıyın, kaydırın ve kaldırın</h2></div>
+<div class="feat rev"><div><p class="lead">Bir nokta seçildiğinde listenin altındaki düğmeler onu adım adım değiştirir. Küçük bir ekranda sürükleme fazla kaba geldiğinde kullanın.</p>
+<ol class="steps"><li><b>Noktayı seçin.</b> Grafikte veya listede ona dokunun. Hiçbir şey seçili değilken liste "Seçmek için grafikte veya listede bir noktaya dokunun. Oklar sonra onu 0.5 dB kaydırır." yazar.</li><li><b>Kaydırın.</b> <b>0.5 dB aşağı</b> veya <b>0.5 dB yukarı</b>'ya dokunun.</li><li><b>Veya sürükleyin</b>, grafik boyunca hem frekansı hem derinliği değiştirmek için.</li><li><b>Kaldırın.</b> <b>Noktayı kaldır</b>'a dokunun veya o kanalı baştan başlatmak için <b>Sol Ön'ü temizle</b>'ye dokunun.</li><li><b>Geri adım atın.</b> Grafiğin üstündeki çubukta <b>Geri al</b> ve <b>Yinele</b>'yi kullanın. Sıkıştırarak yakınlaştırmadan sonra <b>Tüm eğriyi göster</b> tam aralığı geri getirir.</li></ol></div>
+<div class="shots one"><img alt="-3.0 dB'den -4.0 dB'ye kaydırılmış, hâlâ seçili Sol Ön noktası ve altında 0.5 dB aşağı, 0.5 dB yukarı ve Noktayı kaldır" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Yükseltme asla yerleştirilmez. Bir noktayı 0 dB'nin üstüne iterseniz düzenleyici "Yükseltmelere izin verilmez. Düzenlemeler yalnızca kesinti yapar, 0 dB'den -12 dB'ye, bu yüzden nokta 0 dB'de durur." der. -12 dB'nin ötesine sürüklerseniz not noktanın en yakın değere yerleştirildiğini söyler.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Neler düzenlenemez</div><h2>Karşılaşabileceğiniz kilitler</h2></div>
-<ul><li>Subwoofer kanalları. Uygulama subwoofer filtreleri göndermez, bu yüzden düzenlenemezler.</li><li>Uygulamanın tanımadığı bir düzene sahip filtre.</li><li>Artık kitaplık kaydıyla eşleşmeyen bir dosya. Dosyayı yeniden içe aktarın.</li><li>Yerleşik örnek düzenlenip kaydedilebilir, ancak bir alıcıya asla gönderilmez.</li></ul><p class="lead">Kaydedilmemiş değişikliklerle ayrılmak önce "Discard changes?" diye sorar.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanallar</div><h2>Başka bir kanalı düzenleyin</h2></div>
+<div class="feat"><div><p class="lead">Her kanalın kendi noktaları vardır. Grafiğin altındaki çip satırı kanalı değiştirir ve bir çip <b>Sol Ön (1)</b> gibi nokta sayısını gösterir.</p>
+<ol class="steps"><li><b>Bir kanal çipine dokunun</b>, örneğin <b>Orta</b>.</li><li>Noktaları aynı şekilde <b>ekleyin</b>. Başlık <b>ORTA FİLTRE</b>'ye ve liste <b>ORTA ÜZERİNDEKİ NOKTALAR</b>'a değişir.</li><li>O kanalda çalışmaya devam etmek için herhangi bir çipe <b>geri dönün</b>.</li></ol>
+<p>Bir <b>Referans eğrisi</b> seçici, bunun arkasına başka bir kitaplık eğrisi çizebilir. "Referans eğrisi yalnızca karşılaştırma için çizilir. Düzenlemeyle birlikte kaydedilmez." İki dosyanın tamamını karşılaştırmak için <a href="/tr/guide/compare-curves/">Karşılaştır</a>'ı kullanın.</p></div>
+<div class="shots one"><img alt="Kanal çiplerinde Orta seçili, 632 Hz'de bir nokta ile, Sol Ön çipi hâlâ kendi nokta sayısını gösteriyor" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Kilitli bir kanal nedenini bir satır olarak gösterir, örneğin bir subwoofer. Referans dosyasında böyle bir kanal yoksa düzenleyici bunu söyler ve orada referans çizmez.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ad ve kopyalama</div><h2>Düzenlemeyi adlandırın ve noktaları kopyalayın</h2></div>
+<div class="feat rev"><div><p class="lead">Nokta listesinin altında <b>Düzenleme adı</b> alanı, kopyalama düğmeleri ve gönderme düğmesi bulunur. Onlara ulaşmak için aşağı kaydırın.</p>
+<ol class="steps"><li><b>Adlandırın.</b> Varsayılan ad, eğri adı artı "düzenleme"dir, burada "Living Room - Main Seat düzenleme". Üzerine yazın veya <b>Adı temizle</b>'ye dokunun. Bir sayaç kalan karakterleri gösterir.</li><li><b>Noktaları kopyalayın.</b> Geçerli kanalın noktalarını diğer kanallara koymak için bir kopyalama düğmesine dokunun: <b>Sol Ön'ü Ön Sol/Sağ'a kopyala</b>, <b>Sol Ön'ü Orta'ya kopyala</b>, <b>Sol Ön'ü Surround'lara kopyala</b>, <b>Sol Ön'ü Yüksekliklere kopyala</b> veya <b>Sol Ön'ü diğer tüm kanallara kopyala</b>.</li><li><b>İsterseniz gönderin.</b> <b>Bu düzenlemeyi Ön Ayar 1'e gönder</b>, <a href="/tr/guide/send-an-edit/">Düzenleme gönderme</a> sayfasında anlatılır.</li></ol></div>
+<div class="shots one"><img alt="Düzenleme adı alanı, her grup için Sol Ön kopyalama düğmeleri ve Bu düzenlemeyi Ön Ayar 1'e gönder ile düzenleyicinin alt kısmı" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Ad boşsa "Kaydetmeden önce düzenlemeye bir ad verin". Kopyaladığınız kanalda hiç nokta yoksa "Bu kanalda kopyalanacak nokta yok".</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kaydedin</div><h2>Düzenlemeyi kaydedin</h2></div>
+<div class="feat"><div><p class="lead">Kaydet, düzenlemeyi bu uygulamada, eğrinin yanında tutar. Hiçbir alıcıya hiçbir şey yazmaz ve dosyayı değiştirmez.</p>
+<ol class="steps"><li>Sağ üstte <b>Kaydet'e dokunun</b>. Bir ad ve en az bir nokta gerekir.</li><li><b>Bildirimi okuyun.</b> Uygulama "\"Living Room - Main Seat düzenleme\" bu uygulamada kaydedildi" der ve düzenleyiciyi kapatır.</li><li><b>Eğri sayfasını kontrol edin.</b> <b>Düzenlemeler</b> satırı artık 1 sayısını gösterir.</li></ol>
+<p>Eğri sayfasındaki olağan <b>Ön Ayar 1'e gönder</b> düğmesi, dosyayı hâlâ saklandığı gibi, düzenlemeleriniz olmadan gönderir. Bkz. <a href="/tr/guide/send-to-receiver/">Alıcıya gönderme</a>.</p></div>
+<div class="shots one"><img alt="Kaydetmeden sonra eğri sayfası, Düzenlemeler satırı 1 gösteriyor ve Ön Ayar 1'e gönder, Karşılaştır, Kazancı düzenle ve Dışa aktar düğmeleriyle" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> "Düzenleme kaydedilmedi." veya bir nedenle "Kaydedilmedi:" hiçbir şeyin saklanmadığı anlamına gelir. Noktalarınız ekranda kalır, bu yüzden yeniden deneyin. Eğriyi kitaplıktan silmek düzenlemelerini de siler.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Düzenlemeler listesi</div><h2>Bir düzenlemeyi bulun, açın veya silin</h2></div>
+<div class="feat rev"><div><p class="lead">Eğri sayfasındaki <b>Düzenlemeler</b> satırı, o eğri için kaydedilen düzenlemelerin listesini açar. Her satır adı, kanal başına nokta sayısını ve ne zaman kaydedildiğini verir.</p>
+<p>Liste şu bildirimle başlar: "Düzenleme, bu eğriye yerleştirdiğiniz bir kazanç kesintisi kümesidir. Düzenlemeler bu uygulamada kaydedilir. Düzenlenmiş bir .ady veya .oca yalnızca Hoparlör Ön Ayarı 1'e, ölçülmüş değil hesaplanmış filtre olarak gönderilebilir."</p>
+<ol class="steps"><li>Eğri sayfasında <b>Düzenlemeler'e dokunun</b>.</li><li><b>Bir satırı okuyun</b>, örneğin "2 nokta: SÖ 1, O 1".</li><li>Satıra dokunarak <b>açın</b> veya <b>Yeni düzenleme</b> ile başka birini başlatın.</li><li><b>Düzenlemeyi sil</b> ile <b>silin</b>. <b>Düzenleme silinsin mi?</b> iletişim kutusu düzenlemenin "bu uygulamadan kaldırılacağını. Eğri dosyasına dokunulmayacağını" söyler.</li></ol></div>
+<div class="shots one"><img alt="İki noktalı, SÖ 1 ve O 1, bir kayıtlı düzenlemeyi, kaydetme zamanını, Düzenlemeyi sil ve Yeni düzenleme'yi listeleyen Düzenlemeler sayfası" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> "Düzenlemeler yüklenemedi." listenin okunamadığı anlamına gelir; kapatıp yeniden açın. Boş liste "Bu eğrinin henüz düzenlemesi yok." yazar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Yeniden aç</div><h2>Kayıtlı bir düzenlemeyi yeniden açın</h2></div>
+<div class="feat"><div><p class="lead">Kayıtlı bir düzenleme <b>Eğriyi düzenle</b> başlığıyla, her nokta bıraktığınız yerde açılır. Ekran "Bu düzenleme kaydedildiğinden beri hiçbir şey değişmedi" der ve Kaydet'in yapacak bir şeyi yoktur.</p>
+<ol class="steps"><li>Düzenlemeler listesinden <b>düzenlemeyi açın</b>.</li><li><b>Çipleri kontrol edin.</b> Noktası olan kanallar bir sayı gösterir, burada <b>Sol Ön (1)</b> ve <b>Orta (1)</b>.</li><li><b>Değiştirin</b> ve <b>Kaydet</b>'e dokunun veya hiçbir şey değişmediyse Geri ile çıkın.</li></ol></div>
+<div class="shots one"><img alt="Eğriyi düzenle olarak yeniden açılmış kayıtlı düzenleme, Sol Ön ve Orta'nın her biri bir nokta tutuyor ve hiçbir şeyin değişmediği notuyla" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> "Bu düzenleme eğri dosyasının farklı bir sürümüne karşı yapıldı, bu yüzden noktaları burada uygulanmaz", eğri değişmiş biçimde yeniden içe aktarıldığında görünür. Bir düzenleme, yapıldığı tam dosyaya bağlıdır.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ayrılma</div><h2>Değişiklikleri at</h2></div>
+<div class="feat rev"><div><p class="lead">Düzenleyiciden kaydetmediğiniz değişikliklerle çıkarsanız uygulama önce sorar.</p>
+<ol class="steps"><li>Kaydedilmemiş değişikliklerle <b>Geri'ye dokunun</b>.</li><li><b>İletişim kutusunu okuyun.</b> "Değişiklikler atılsın mı?" ve "Bu düzenlemedeki değişiklikler kaydedilmedi."</li><li><b>Seçin.</b> <b>Düzenlemeye devam et</b> sizi düzenleyiciye döndürür. <b>At</b> çıkar ve son kayıttan beri yapılan değişiklikleri bırakır.</li></ol></div>
+<div class="shots one"><img alt="Bu düzenlemedeki değişikliklerin kaydedilmediğini söyleyen, Düzenlemeye devam et ve At bulunan tablet Değişiklikleri at iletişim kutusu" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> At geri alınamaz. Düzenlemenin kayıtlı bir sürümü varsa olduğu gibi kalır.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Tablette dikey ve yatay</h2></div>
+<div class="feat"><div><p class="lead">Tablette düzenleyici aynı denetimleri daha fazla yerle kullanır. Dikeyde grafik, telefondaki gibi nokta listesinin ve ad alanının üstünde durur.</p>
+<ol class="steps"><li>Yığılmış düzen için <b>dik tutun</b>.</li><li>Tam görünüm için <b>yan çevirin</b>. Grafik sol tarafı doldurur ve bir yan panel nokta listesini, kaydırma düğmelerini, <b>EĞRİ YAPILANDIRMASI</b>'nı, düzenleme adını ve bir <b>Kanal</b> seçiciyi tutar.</li><li><b>Yan panel notunu okuyun:</b> "Düzenlemeler yalnızca bu uygulamada kaydedilir. Gönderim, eğriyi saklandığı gibi, düzenlemeleriniz olmadan kullanır."</li></ol></div>
+<div class="gallery"><figure><img alt="Grafiğin Sol Ön nokta listesinin, kaydırma düğmelerinin ve düzenleme adı alanının üstünde olduğu tablet dikey düzenleyici" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>1. adım: dikey.</figcaption></figure><figure><img alt="Solda grafik, sağda noktalar, eğri yapılandırması ve kanal seçicisi olan yan panelle tablet yatay tam görünüm" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>2. adım: yatay tam görünüm.</figcaption></figure></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Tam görünüm için cihazın yan çevrilmesi gerekir. Sonraki adım için bkz. <a href="/tr/guide/send-an-edit/">Düzenleme gönderme</a> ve <a href="/tr/guide/undo-an-edit/">Düzenlenmiş gönderimi geri alma</a>. Free ve Pro sınırları <a href="/tr/guide/free-and-pro/">Free ve Pro</a> sayfasındadır.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Sık sorulan sorular</div>
       <h2>Sorular ve yanıtlar</h2>
     </div>
-    <details open><summary>Düzenleme orijinal dosyamı değiştirir mi?</summary><div class="body">Hayır. Düzenleme bu uygulamada dosyanın yanına kaydedilir ve saklanan dosyaya dokunulmaz.</div></details>
-    <details><summary>Bir frekansı yükseltebilir miyim?</summary><div class="body">Hayır. Düzenlemeler yalnızca kesintidir, 20 Hz ile 20 kHz arasında 0 dB'den -12 dB'ye kadar.</div></details>
-    <details><summary>Düzenleyici neden filtrenin oluşturulamadığını söylüyor?</summary><div class="body">Oluşturulan filtre noktalarınızı 0.5 dB içinde izlemelidir. Mesaj nedenini belirtir. Düzenlemeyi yine de kaydedebilirsiniz.</div></details>
-    <details><summary>Bir subwoofer kanalını düzenleyebilir miyim?</summary><div class="body">Hayır. Uygulama subwoofer filtreleri göndermez, bu yüzden o kanallar düzenlenemez.</div></details>
+    <details open><summary>Düzenleme orijinal dosyamı değiştirir mi?</summary><div class="body">Hayır. Düzenleme bu uygulamada eğrinin yanına kaydedilir ve saklanan dosya asla değişmez. Eğriyi silmek düzenlemelerini de siler.</div></details>
+    <details><summary>Bir frekansı yükseltebilir miyim?</summary><div class="body">Hayır. Düzenlemeler yalnızca kesintidir, 20 Hz ile 20 kHz arasında 0 dB'den -12 dB'ye kadar. 0 dB'nin üstüne itilen bir nokta 0 dB'de durur.</div></details>
+    <details><summary>Düzenlenen filtre noktalarımı ne kadar yakından izler?</summary><div class="body">Durum satırı her düzenleme için bunu söyler, örneğin "Noktalarınızı 20 Hz ile 20 kHz arasında 0.01 dB içinde izler." Filtre oluşturulamazsa nedenini verir ve düzenleme yine de kaydedilebilir.</div></details>
+    <details><summary>Bir kanal kaç nokta tutabilir?</summary><div class="body">Kanal başına en fazla 16 nokta, en az 1/12 oktav arayla.</div></details>
+    <details><summary>Bir subwoofer kanalını düzenleyebilir miyim?</summary><div class="body">Hayır. Uygulama subwoofer filtrelerini göndermez, bu yüzden subwoofer kanalları düzenleyicide kilitlidir.</div></details>
+    <details><summary>Kaydetmeden çıkarsam ne olur?</summary><div class="body">Uygulama "Değişiklikler atılsın mı?" diye sorar. Düzenlemeye devam et sizi düzenleyiciye döndürür ve At son kayıttan beri yapılan değişiklikleri bırakır.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Okumaya devam edin</div><h2>İlgili kılavuzlar</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/tr/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Düzenlemeyi gönder</h3><p>Kayıtlı bir düzenlemeyi hesaplanmış filtre olarak Hoparlör Ön Ayarı 1'e gönderin, sonra onaylayın ve bitişini izleyin.</p></a>
+      <a class="gcard" href="/tr/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Düzenlenmiş gönderimi geri alma</h3><p>Düzenlenmiş bir gönderimi, saklanan dosyayı Ön Ayar 1'e yeniden göndererek geri alın. Bir gönderim sayılır.</p></a>
+      <a class="gcard" href="/tr/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Alıcıya gönder</h3><p>Saklanan bir .ady veya .oca'yı bir Hoparlör Ön Ayarına gönderin: seçin, denetleyin, onaylayın ve bitişini izleyin.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Kullanım koşulları</a>
       <a href="/tr/legal/">Yasal bilgiler ve ticari markalar</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck bağımsız bir uygulamadır; Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft veya bu sitede adı geçen başka herhangi bir şirket ya da geliştiriciyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ve Marantz, Sound United LLC'nin tescilli ticari markalarıdır. Dirac ve Dirac Live, Dirac Research AB'nin tescilli ticari markalarıdır. Apple, iPhone, iPad, Mac, macOS ve App Store, Apple Inc.'in ticari markalarıdır. Google Play, Android ve Firebase, Google LLC'nin ticari markalarıdır. Microsoft, Windows ve Microsoft Store, Microsoft şirketler grubunun ticari markalarıdır. A1 Evo, AcoustiX ve REW bağımsız geliştiricilerin araçlarıdır. Tüm adlar yalnızca NexusDeck'in okuduğu dosyaları ve birlikte çalıştığı alıcıları ve platformları belirtmek için kullanılmaktadır.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck bağımsız bir uygulamadır; Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft veya bu sitede adı geçen başka herhangi bir şirket ya da geliştirici ile bağlantılı değildir, onlar tarafından onaylanmamıştır ve desteklenmemektedir. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ve Marantz, Sound United LLC'nin tescilli ticari markalarıdır. Dirac ve Dirac Live, Dirac Research AB'nin tescilli ticari markalarıdır. Apple, iPhone, iPad, Mac, macOS ve App Store, Apple Inc.'in ticari markalarıdır. Google Play, Android ve Firebase, Google LLC'nin ticari markalarıdır. Microsoft, Windows ve Microsoft Store, Microsoft şirketler grubunun ticari markalarıdır. A1 Evo, AcoustiX ve REW bağımsız geliştiricilerin araçlarıdır. Tüm adlar yalnızca NexusDeck'in okuduğu dosyaları ve birlikte çalıştığı alıcıları ve platformları belirtmek için kullanılır.</div>
   </div>
 </footer>
 

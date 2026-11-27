@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Redigera kurvans förstärkning - NexusDeck</title>
-<meta name="description" content="Sänk förstärkningen i en lagrad Audyssey-kurva i NexusDeck: 0 till -12 dB, upp till 16 punkter per kanal, sparat bredvid din fil, som aldrig ändras." />
+<title>Redigera kurvans förstärkning steg för steg i NexusDeck | NexusDeck</title>
+<meta name="description" content="Redigera en lagrad .ady- eller .oca-kurva i NexusDeck: lägg till, flytta och kopiera sänkningar från 0 till -12 dB, spara redigeringen vid sidan av filen, öppna den igen eller släng ändringar." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Redigera kurvans förstärkning - NexusDeck" />
-<meta property="og:description" content="Sänk förstärkningen i en lagrad Audyssey-kurva i NexusDeck: 0 till -12 dB, upp till 16 punkter per kanal, sparat bredvid din fil, som aldrig ändras." />
+<meta property="og:title" content="Redigera kurvans förstärkning steg för steg i NexusDeck | NexusDeck" />
+<meta property="og:description" content="Redigera en lagrad .ady- eller .oca-kurva i NexusDeck: lägg till, flytta och kopiera sänkningar från 0 till -12 dB, spara redigeringen vid sidan av filen, öppna den igen eller släng ändringar." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Redigera kurvans förstärkning - NexusDeck" />
-<meta name="twitter:description" content="Sänk förstärkningen i en lagrad Audyssey-kurva i NexusDeck: 0 till -12 dB, upp till 16 punkter per kanal, sparat bredvid din fil, som aldrig ändras." />
+<meta name="twitter:title" content="Redigera kurvans förstärkning steg för steg i NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Redigera en lagrad .ady- eller .oca-kurva i NexusDeck: lägg till, flytta och kopiera sänkningar från 0 till -12 dB, spara redigeringen vid sidan av filen, öppna den igen eller släng ändringar." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Sänk förstärkningen i en lagrad kurva, bredvid filen",
-      "description": "Sänk förstärkningen i en lagrad Audyssey-kurva i NexusDeck: 0 till -12 dB, upp till 16 punkter per kanal, sparat bredvid din fil, som aldrig ändras.",
+      "description": "Redigera en lagrad .ady- eller .oca-kurva i NexusDeck: lägg till, flytta och kopiera sänkningar från 0 till -12 dB, spara redigeringen vid sidan av filen, öppna den igen eller släng ändringar.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "sv",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Ändrar redigering min originalfil?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Redigeringen sparas bredvid filen i den här appen, och den lagrade filen berörs inte."
+        "text": "Nej. Redigeringen sparas i den här appen vid sidan av kurvan, och den lagrade filen ändras aldrig. Att radera kurvan raderar dess redigeringar."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Kan jag höja en frekvens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Redigeringar är bara sänkningar, från 0 dB ned till -12 dB, mellan 20 Hz och 20 kHz."
+        "text": "Nej. Redigeringar är bara sänkningar, från 0 dB ner till -12 dB, mellan 20 Hz och 20 kHz. En punkt som skjuts över 0 dB stannar vid 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Varför säger redigeraren att filtret inte kan byggas?",
+      "name": "Hur nära följer det redigerade filtret mina punkter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Det byggda filtret måste följa dina punkter inom 0.5 dB. Meddelandet anger orsaken. Du kan fortfarande spara redigeringen."
+        "text": "Statusraden anger det för varje redigering, till exempel \"Det följer dina punkter inom 0,01 dB från 20 Hz till 20 kHz.\" Om filtret inte kan byggas ger den orsaken och redigeringen kan ändå sparas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hur många punkter får en kanal innehålla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Högst 16 punkter per kanal, med minst 1/12 oktav emellan."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Kan jag redigera en subwooferkanal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Appen skickar inga subwooferfilter, så de kanalerna kan inte redigeras."
+        "text": "Nej. Appen skickar inga subwooferfilter, så subwooferkanaler är låsta i redigeraren."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Vad händer om jag lämnar utan att spara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appen frågar \"Släng ändringar?\". Fortsätt redigera tar dig tillbaka till redigeraren, och Släng tar bort ändringarna sedan senaste sparningen."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Så redigerar du förstärkningen i en lagrad kurva",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna redigeraren",
+      "text": "Öppna en kurva och tryck på Redigera förstärkning, eller öppna Redigeringar och tryck på Ny redigering."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Lägg till en punkt",
+      "text": "Dubbeltryck på diagrammet eller tryck på Lägg till punkt. En ny punkt börjar på -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Justera punkten",
+      "text": "Markera den och tryck på 0,5 dB ner eller 0,5 dB upp, eller dra den. Ta bort punkt raderar den."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Redigera andra kanaler",
+      "text": "Tryck på ett kanalchip, eller kopiera den aktuella kanalens punkter till en grupp kanaler."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Namnge redigeringen",
+      "text": "Skriv ett namn i Redigeringsnamn, eller behåll standardnamnet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Spara",
+      "text": "Tryck på Spara. Appen säger att redigeringen sparades i den här appen och återvänder till kurvan."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Redigera kurvans förstärkning</div>
     <div class="eyebrow">Kurvredigerare</div>
     <h1>Sänk förstärkningen i en lagrad kurva, <span class="g">bredvid filen</span></h1>
-    <p>Kurvredigeraren låter dig dra ned en kanals svar med upp till 12 dB. Din redigering sparas bredvid filen. Själva filen ändras aldrig.</p>
+    <p>Kurvredigeraren placerar sänkningar på upp till 12 dB på ett filter som din lagrade fil redan innehåller. Redigeringen sparas i den här appen, och själva filen ändras aldrig.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad redigeraren gör</div><h2>Bara sänkningar, på ett filter som filen redan innehåller</h2></div>
-<p class="lead">NexusDeck skapar inte kurvor och mäter ingenting. Redigeraren tillämpar förstärkningssänkningar på ett filter som din lagrade fil redan innehåller. Den bygger aldrig en kurva från en mätning, lägger aldrig till ett filter som filen saknar och ersätter aldrig den lagrade filen.</p><table class="t"><thead><tr><th>Gräns</th><th>Värde</th></tr></thead><tbody><tr><td>Förstärkning</td><td>0 dB ned till -12 dB. Förklaringen lyder "Allowed edits: 0 dB to -12 dB"</td></tr><tr><td>Frekvens</td><td>20 Hz till 20 kHz</td></tr><tr><td>Punkter per kanal</td><td>Högst 16</td></tr><tr><td>Avstånd</td><td>Punkter ligger minst 1/12 oktav isär</td></tr><tr><td>Ångra</td><td>50 steg</td></tr></tbody></table><p class="lead">Försöker du höja säger redigeraren "Boosts are not allowed" och stoppar punkten vid områdets topp. Drar du en punkt förbi området hamnar den på närmaste tillåtna värde.</p><div class="gallery"><figure><img alt="Skärmen Edit curve på en telefon, med ett diagram över det lagrade svaret och redigeringskontroller" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Kurvredigeraren på en telefon.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Börja här</div><h2>Vad kurvredigeraren gör</h2></div>
+<div class="feat"><div><p class="lead">Kurvredigeraren placerar förstärkningssänkningar på ett filter som din lagrade .ady- eller .oca-fil redan innehåller. Använd den när en kanal har en topp du vill dra ner utan att köra en ny kalibrering.</p>
+<p>NexusDeck mäter inte och gör inga kurvor. Redigeraren bygger aldrig en kurva från en mätning, lägger aldrig till ett filter som filen saknar och ändrar aldrig den lagrade filen. Din redigering sparas i den här appen, vid sidan av filen.</p>
+<ul><li>Bara sänkningar, från 0 dB ner till -12 dB. Teckenförklaringen lyder <b>Tillåtna redigeringar: 0 dB till -12 dB</b>.</li><li>Från 20 Hz till 20 kHz.</li><li>Högst 16 punkter per kanal, med minst 1/12 oktav emellan.</li><li>Subwooferkanaler är låsta: "Den här appen skickar inga subwooferfilter, så de kan inte redigeras".</li></ul>
+<ol class="steps"><li><b>Öppna en kurva.</b> I <a href="/sv/guide/library-and-import/">fliken Kurvor</a>, öppna en .ady- eller .oca-fil.</li><li><b>Starta en redigering.</b> Tryck på <b>Redigera förstärkning</b>, eller öppna raden <b>Redigeringar</b> och tryck på <b>Ny redigering</b>.</li></ol></div>
+<div class="shots one"><img alt="Skärmen Ny redigering för Front Left utan punkter än, med rotationstipset överst och Spara avstängd tills en punkt finns" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om ingen kanal kan redigeras säger redigeraren "Ingen kanal i den här filen kan redigeras" och anger varje orsak. En filterlayout som appen inte känner till låses med "Det här filtret har en layout som appen inte känner till, så det kan inte redigeras". Bilderna på den här sidan kommer från den inbyggda demoreceivern, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gör en redigering</div><h2>Placera punkter och forma sänkningen</h2></div>
-<ol><li>Öppna en kurva från biblioteket och välj att redigera den. Skärmen har titeln "Edit curve".</li><li>Dubbeltryck på diagrammet för att lägga till en punkt, eller tryck på <b>Add point</b>. En ny punkt börjar på -3 dB i det bredaste lediga gapet.</li><li>Dra en punkt, eller använd <b>0.5 dB down</b> och <b>0.5 dB up</b>. Finsteget är 0.1 dB.</li><li>Använd <b>Remove point</b> för att ta bort en punkt, eller <b>Clear</b> för en kanal för att börja om med den kanalen.</li><li>Skriv ett namn i <b>Edit name</b> och spara. Standardnamnet är "{name} edit".</li></ol><p class="lead">Diagramförklaringen skiljer mellan "Stored in the file", "Your gain change" och "Preview: stored response plus your points". Nyp för att zooma, och när du har zoomat drar du i det tomma diagrammet för att flytta runt. På en telefon vänder du den åt sidan för ett helskärmsdiagram.</p><p class="lead"><b>Copy</b>-knapparna kopierar en kanals punkter till en grupp eller till alla andra kanaler. En väljare, <b>Reference curve</b>, ritar en andra kurva enbart för jämförelse. Den sparas inte med redigeringen.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ny redigering</div><h2>Redigeringsskärmen</h2></div>
+<div class="feat rev"><div><p class="lead">En ny redigering öppnas på första kanalen, med rubriken <b>Ny redigering</b>. Diagrammet visar tre linjer, och statusraden under diagrammet säger om det redigerade filtret kan byggas.</p>
+<ul><li><b>Lagrat i filen</b>: filtret som filen håller det.</li><li><b>Din förstärkningsändring</b>: sänkningarna du placerar.</li><li><b>Förhandsvisning: lagrat svar plus dina punkter</b>: de två tillsammans.</li></ul>
+<p>På en telefon visar skärmens överdel "Rotera för full vy: vrid telefonen i sidled så fyller diagrammet skärmen." Tryck på <b>Stäng</b> för att dölja tipset. Tills du lägger till en punkt är <b>Spara</b> avstängd och skärmen säger "Lägg till minst en punkt innan du sparar". Statusraden lyder "Inga punkter på Front Left, så det finns inget redigerat filter att bygga."</p>
+<ol class="steps"><li><b>Läs tipset.</b> "Dubbeltryck på diagrammet för att lägga till en punkt. Dra en punkt för att flytta den. Bara sänkningar, ner till -12 dB. Zooma med två fingrar. När du zoomat, dra i det tomma diagrammet för att flytta runt."</li><li><b>Kontrollera kanalen.</b> Chipraden under diagrammet visar vilken kanal du är på.</li></ol></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Den lagrade filen matchar inte sin biblioteksuppgift, så den kan inte redigeras. Importera filen igen" betyder att filen på enheten ändrades efter importen. Importera den igen från <a href="/sv/guide/library-and-import/">biblioteket</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Var den sparas</div><h2>Bredvid filen, aldrig i den</h2></div>
-<p class="lead">Redigeringen lagras i den här appen bredvid kurvan och är knuten till just den filen. Om du importerar en ändrad version av filen gäller den gamla redigeringen inte, och appen säger att den gjordes mot en annan version. Om du tar bort en kurva tas dess redigeringar bort. Redigeringar följer med i bibliotekets säkerhetskopieexport.</p><p class="lead">Att spara skriver ingenting till en mottagare. De vanliga sändknapparna använder kurvan som den är lagrad, utan dina redigeringar. För att skicka en redigering, se <a href="/sv/guide/send-an-edit/">Skicka en redigering</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Punkter</div><h2>Lägg till en punkt</h2></div>
+<div class="feat"><div><p class="lead">En punkt är en sänkning vid en frekvens. Redigeraren bygger ett filter som följer dina punkter och kontrollerar det medan du arbetar.</p>
+<ol class="steps"><li><b>Dubbeltryck på diagrammet</b> där du vill ha sänkningen, eller tryck på <b>Lägg till punkt</b>. En ny punkt börjar på -3 dB.</li><li><b>Läs punkten.</b> Listan under <b>PUNKTER PÅ FRONT LEFT (1)</b> visar den, till exempel "632 Hz, -3,0 dB", och markerar den "Vald".</li><li><b>Läs statusraden.</b> När filtret kan byggas säger den "Det redigerade filtret kan byggas. Det följer dina punkter inom 0,01 dB från 20 Hz till 20 kHz. Det har inte skickats till en receiver."</li></ol>
+<p>Siffran på den raden är hur nära det byggda filtret följer dina punkter för den här redigeringen. Medan du drar lyder raden "Filtret byggs igen när du släpper punkten."</p></div>
+<div class="shots one"><img alt="Front Left med en punkt vid 632 Hz och -3,0 dB, och statusraden som säger att filtret följer punkterna inom 0,01 dB" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "En kanal innehåller högst 16 punkter" när kanalen är full. "För nära en annan punkt. Punkter ligger minst 1/12 oktav isär" när en ny punkt hamnar bredvid en du redan har. "Det redigerade filtret kan inte byggas" ger en orsak, och redigeringen kan ändå sparas.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Byggkontrollen</div><h2>Redigeraren talar om ifall redigeringen kan skickas</h2></div>
-<p class="lead">Medan du redigerar försöker appen bygga det redigerade filtret och visar resultatet. När det går säger den att filtret följer dina punkter inom ett angivet antal dB och att det inte har skickats. När det inte går anger den orsaken, och du kan fortfarande spara redigeringen.</p><p class="lead">Kontrollen är sträng. Det byggda filtret avvisas om det avviker från dina punkter med mer än 0.5 dB någonstans, eller är mer än 0.25 dB starkare än det lagrade filtret.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Finjustering</div><h2>Flytta, justera och ta bort en punkt</h2></div>
+<div class="feat rev"><div><p class="lead">När en punkt är markerad ändrar knapparna under listan den i steg. Använd dem när ett drag är för grovt på en liten skärm.</p>
+<ol class="steps"><li><b>Markera punkten.</b> Tryck på den i diagrammet eller i listan. När inget är markerat säger listan "Tryck på en punkt i diagrammet eller i listan för att markera den. Pilarna flyttar den sedan 0,5 dB."</li><li><b>Justera den.</b> Tryck på <b>0,5 dB ner</b> eller <b>0,5 dB upp</b>.</li><li><b>Eller dra den</b> längs diagrammet för att ändra både frekvens och djup.</li><li><b>Ta bort den.</b> Tryck på <b>Ta bort punkt</b>, eller tryck på <b>Rensa Front Left</b> för att börja om med den kanalen.</li><li><b>Gå ett steg tillbaka.</b> Använd <b>Ångra</b> och <b>Gör om</b> i raden ovanför diagrammet. Efter en zoom med två fingrar återställer <b>Visa hela kurvan</b> hela området.</li></ol></div>
+<div class="shots one"><img alt="Punkten på Front Left justerad från -3,0 dB till -4,0 dB, fortfarande markerad, med 0,5 dB ner, 0,5 dB upp och Ta bort punkt under" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> En förstärkning placeras aldrig. Skjut en punkt över 0 dB och redigeraren säger "Förstärkningar är inte tillåtna. Redigeringar sänker bara, från 0 dB till -12 dB, så punkten stannar vid 0 dB." Dra förbi -12 dB och noten säger att punkten placerades på närmaste värde.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad som inte kan redigeras</div><h2>Lås du kan stöta på</h2></div>
-<ul><li>Subwooferkanaler. Appen skickar inga subwooferfilter, så de kan inte redigeras.</li><li>Ett filter med en layout som appen inte känner till.</li><li>En fil som inte längre stämmer med sin bibliotekspost. Importera filen igen.</li><li>Det inbyggda exemplet kan redigeras och sparas, men skickas aldrig till en mottagare.</li></ul><p class="lead">Om du lämnar med osparade ändringar frågar appen först "Discard changes?"</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanaler</div><h2>Redigera en annan kanal</h2></div>
+<div class="feat"><div><p class="lead">Varje kanal har sina egna punkter. Chipraden under diagrammet byter kanal, och ett chip visar sitt antal punkter, till exempel <b>Front Left (1)</b>.</p>
+<ol class="steps"><li><b>Tryck på ett kanalchip</b>, till exempel <b>Center</b>.</li><li><b>Lägg till punkter</b> på samma sätt. Rubriken ändras till <b>CENTER FILTER</b> och listan till <b>PUNKTER PÅ CENTER</b>.</li><li><b>Gå tillbaka</b> till vilket chip som helst för att fortsätta arbeta med den kanalen.</li></ol>
+<p>En väljare <b>Referenskurva</b> kan rita en annan biblioteks kurva bakom den här. "Referenskurvan ritas bara för jämförelse. Den sparas inte med redigeringen." För att jämföra två hela filer, använd <a href="/sv/guide/compare-curves/">Jämför</a>.</p></div>
+<div class="shots one"><img alt="Center vald bland kanalchipsen med en punkt vid 632 Hz, medan chipet Front Left fortfarande visar sitt eget antal punkter" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> En låst kanal visar sin orsak som en rad, till exempel en subwoofer. Om referensfilen saknar en sådan kanal säger redigeraren det och ritar ingen referens där.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Namn och kopiera</div><h2>Namnge redigeringen och kopiera punkter</h2></div>
+<div class="feat rev"><div><p class="lead">Under punktlistan finns fältet <b>Redigeringsnamn</b>, kopieringsknapparna och sändknappen. Scrolla ner för att nå dem.</p>
+<ol class="steps"><li><b>Namnge den.</b> Standardnamnet är kurvnamnet plus "redigering", här "Living Room - Main Seat redigering". Skriv över det, eller tryck på <b>Rensa namn</b>. En räknare visar återstående tecken.</li><li><b>Kopiera punkter.</b> Tryck på en kopieringsknapp för att lägga den aktuella kanalens punkter på andra kanaler: <b>Kopiera Front Left till Front L/R</b>, <b>Kopiera Front Left till Center</b>, <b>Kopiera Front Left till Surrounds</b>, <b>Kopiera Front Left till Heights</b> eller <b>Kopiera Front Left till alla andra kanaler</b>.</li><li><b>Skicka, om du vill.</b> <b>Skicka den här redigeringen till Preset 1</b> beskrivs i <a href="/sv/guide/send-an-edit/">Skicka en redigering</a>.</li></ol></div>
+<div class="shots one"><img alt="Nedre delen av redigeraren med fältet Redigeringsnamn, kopieringsknapparna för Front Left för varje grupp och Skicka den här redigeringen till Preset 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Ge redigeringen ett namn innan du sparar" om namnet är tomt. "Det finns inga punkter på den här kanalen att kopiera" om kanalen du kopierar från saknar punkter.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Spara</div><h2>Spara redigeringen</h2></div>
+<div class="feat"><div><p class="lead">Spara behåller redigeringen i den här appen, vid sidan av kurvan. Den skriver inget till en receiver och ändrar inte filen.</p>
+<ol class="steps"><li><b>Tryck på Spara</b> uppe till höger. Det krävs ett namn och minst en punkt.</li><li><b>Läs notisen.</b> Appen säger "Sparade \"Living Room - Main Seat redigering\" i den här appen" och stänger redigeraren.</li><li><b>Kontrollera kurvsidan.</b> Raden <b>Redigeringar</b> visar nu antalet 1.</li></ol>
+<p>Den vanliga knappen <b>Skicka till Preset 1</b> på kurvsidan skickar fortfarande filen som den lagrats, utan dina redigeringar. Se <a href="/sv/guide/send-to-receiver/">Skicka till receiver</a>.</p></div>
+<div class="shots one"><img alt="Kurvsidan efter sparning, med raden Redigeringar som visar 1 och knapparna Skicka till Preset 1, Jämför, Redigera förstärkning och Exportera" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Redigeringen sparades inte." eller "Inte sparad:" med en orsak betyder att inget lagrades. Dina punkter finns kvar på skärmen, så försök igen. Att radera kurvan från biblioteket raderar också dess redigeringar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redigeringslista</div><h2>Hitta, öppna eller radera en redigering</h2></div>
+<div class="feat rev"><div><p class="lead">Raden <b>Redigeringar</b> på kurvsidan öppnar listan över redigeringar som sparats för den kurvan. Varje rad anger namnet, antalet punkter per kanal och när den sparades.</p>
+<p>Listan börjar med notisen: "En redigering är en uppsättning förstärkningssänkningar som du placerar på den här kurvan. Redigeringar sparas i den här appen. En redigerad .ady eller .oca kan bara skickas till Speaker Preset 1, som ett beräknat filter, inte uppmätt."</p>
+<ol class="steps"><li><b>Tryck på Redigeringar</b> på kurvsidan.</li><li><b>Läs en rad</b>, till exempel "2 punkter: FL 1, C 1".</li><li><b>Öppna den</b> genom att trycka på raden, eller starta en annan med <b>Ny redigering</b>.</li><li><b>Radera den</b> med <b>Radera redigering</b>. Dialogen <b>Radera redigeringen?</b> säger att redigeringen "tas bort från den här appen. Kurvfilen berörs inte."</li></ol></div>
+<div class="shots one"><img alt="Arket Redigeringar med en sparad redigering med två punkter, FL 1 och C 1, dess sparetid, Radera redigering och Ny redigering" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Redigeringarna lästes inte in." betyder att listan inte kunde läsas, stäng den och öppna den igen. En tom lista lyder "Inga redigeringar av den här kurvan än."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Öppna igen</div><h2>Öppna en sparad redigering igen</h2></div>
+<div class="feat"><div><p class="lead">En sparad redigering öppnas med rubriken <b>Redigera kurva</b>, med varje punkt där du lämnade den. Skärmen säger "Inget har ändrats sedan den här redigeringen sparades" och Spara har inget att göra.</p>
+<ol class="steps"><li><b>Öppna redigeringen</b> från listan Redigeringar.</li><li><b>Kontrollera chipsen.</b> Kanaler med punkter visar ett antal, här <b>Front Left (1)</b> och <b>Center (1)</b>.</li><li><b>Ändra den</b> och tryck på <b>Spara</b>, eller lämna med Tillbaka om inget ändrats.</li></ol></div>
+<div class="shots one"><img alt="Sparad redigering öppnad igen som Redigera kurva, med Front Left och Center som var och en håller en punkt och noten att inget har ändrats" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Den här redigeringen gjordes mot en annan version av kurvfilen, så dess punkter tillämpas inte här" visas när kurvan importerats igen i ändrad form. En redigering är knuten till den exakta filen den gjordes på.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lämna</div><h2>Släng ändringar</h2></div>
+<div class="feat rev"><div><p class="lead">Om du lämnar redigeraren med ändringar du inte sparat frågar appen först.</p>
+<ol class="steps"><li><b>Tryck på Tillbaka</b> med osparade ändringar.</li><li><b>Läs dialogen.</b> "Släng ändringar?" med "Ändringarna i den här redigeringen har inte sparats."</li><li><b>Välj.</b> <b>Fortsätt redigera</b> tar dig tillbaka till redigeraren. <b>Släng</b> lämnar och tar bort ändringarna sedan senaste sparningen.</li></ol></div>
+<div class="shots one"><img alt="Dialogen Släng ändringar på en surfplatta som säger att ändringarna i den här redigeringen inte har sparats, med Fortsätt redigera och Släng" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Släng kan inte ångras. En sparad version av redigeringen, om det finns en, förblir som den var.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Surfplatta</div><h2>Stående och liggande på en surfplatta</h2></div>
+<div class="feat"><div><p class="lead">På en surfplatta använder redigeraren samma kontroller med mer utrymme. Stående ligger diagrammet ovanför punktlistan och namnfältet, som på en telefon.</p>
+<ol class="steps"><li><b>Håll den upprätt</b> för den staplade layouten.</li><li><b>Vrid den i sidled</b> för helvyn. Diagrammet fyller vänster sida och en sidopanel innehåller punktlistan, justeringsknapparna, <b>KURVKONFIGURATION</b>, redigeringsnamnet och en väljare <b>Kanal</b>.</li><li><b>Läs noten i sidopanelen:</b> "Redigeringar sparas bara i den här appen. Sändning använder kurvan som lagrad, utan dina redigeringar."</li></ol></div>
+<div class="gallery"><figure><img alt="Redigeraren i stående läge på surfplatta med diagrammet ovanför punktlistan för Front Left, justeringsknapparna och redigeringsnamnsfältet" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Steg 1: stående.</figcaption></figure><figure><img alt="Helvy i liggande läge på surfplatta med diagrammet till vänster och en sidopanel med punkter, kurvkonfiguration och kanalväljare" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Steg 2: helvy i liggande läge.</figcaption></figure></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Helvyn kräver att enheten vrids i sidled. För nästa steg, se <a href="/sv/guide/send-an-edit/">Skicka en redigering</a> och <a href="/sv/guide/undo-an-edit/">Ångra en skickad redigering</a>. Gränser för Free och Pro finns under <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Ändrar redigering min originalfil?</summary><div class="body">Nej. Redigeringen sparas bredvid filen i den här appen, och den lagrade filen berörs inte.</div></details>
-    <details><summary>Kan jag höja en frekvens?</summary><div class="body">Nej. Redigeringar är bara sänkningar, från 0 dB ned till -12 dB, mellan 20 Hz och 20 kHz.</div></details>
-    <details><summary>Varför säger redigeraren att filtret inte kan byggas?</summary><div class="body">Det byggda filtret måste följa dina punkter inom 0.5 dB. Meddelandet anger orsaken. Du kan fortfarande spara redigeringen.</div></details>
-    <details><summary>Kan jag redigera en subwooferkanal?</summary><div class="body">Nej. Appen skickar inga subwooferfilter, så de kanalerna kan inte redigeras.</div></details>
+    <details open><summary>Ändrar redigering min originalfil?</summary><div class="body">Nej. Redigeringen sparas i den här appen vid sidan av kurvan, och den lagrade filen ändras aldrig. Att radera kurvan raderar dess redigeringar.</div></details>
+    <details><summary>Kan jag höja en frekvens?</summary><div class="body">Nej. Redigeringar är bara sänkningar, från 0 dB ner till -12 dB, mellan 20 Hz och 20 kHz. En punkt som skjuts över 0 dB stannar vid 0 dB.</div></details>
+    <details><summary>Hur nära följer det redigerade filtret mina punkter?</summary><div class="body">Statusraden anger det för varje redigering, till exempel "Det följer dina punkter inom 0,01 dB från 20 Hz till 20 kHz." Om filtret inte kan byggas ger den orsaken och redigeringen kan ändå sparas.</div></details>
+    <details><summary>Hur många punkter får en kanal innehålla?</summary><div class="body">Högst 16 punkter per kanal, med minst 1/12 oktav emellan.</div></details>
+    <details><summary>Kan jag redigera en subwooferkanal?</summary><div class="body">Nej. Appen skickar inga subwooferfilter, så subwooferkanaler är låsta i redigeraren.</div></details>
+    <details><summary>Vad händer om jag lämnar utan att spara?</summary><div class="body">Appen frågar "Släng ändringar?". Fortsätt redigera tar dig tillbaka till redigeraren, och Släng tar bort ändringarna sedan senaste sparningen.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Skicka en redigering</h3><p>Skicka en sparad redigering till Speaker Preset 1 som ett beräknat filter, bekräfta och se den bli klar.</p></a>
+      <a class="gcard" href="/sv/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Ångra en skickad redigering</h3><p>Ångra en skickad redigering genom att skicka den lagrade filen till Preset 1 igen. Det räknas som en sändning.</p></a>
+      <a class="gcard" href="/sv/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Skicka till mottagare</h3><p>Skicka en lagrad .ady eller .oca till en Speaker Preset: välj, kontrollera, bekräfta och se den bli klar.</p></a>
+    </div>
   </div>
 </section>
 
@@ -300,9 +434,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

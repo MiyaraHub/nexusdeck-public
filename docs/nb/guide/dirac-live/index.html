@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dirac Live-spor og sendinger - NexusDeck</title>
-<meta name="description" content="Hva NexusDeck gjør med Dirac Live: leser spor, bytter med tilbakelesing og spiller av din egen innspilte sending på nytt. Et sendt sett er midlertidig, ikke lagret." />
+<title>Dirac Live-spor, bytte og opptakssendinger | NexusDeck</title>
+<meta name="description" content="Les Dirac Live-sporene på mottakeren din, bytt med Endre Dirac Live, og spill av din egen innspilte sending. Resultatet sier beholdt, ikke beholdt eller ukjent." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Dirac Live-spor og sendinger - NexusDeck" />
-<meta property="og:description" content="Hva NexusDeck gjør med Dirac Live: leser spor, bytter med tilbakelesing og spiller av din egen innspilte sending på nytt. Et sendt sett er midlertidig, ikke lagret." />
+<meta property="og:title" content="Dirac Live-spor, bytte og opptakssendinger | NexusDeck" />
+<meta property="og:description" content="Les Dirac Live-sporene på mottakeren din, bytt med Endre Dirac Live, og spill av din egen innspilte sending. Resultatet sier beholdt, ikke beholdt eller ukjent." />
 <meta property="og:url" content="https://nexusdeck.app/nb/guide/dirac-live/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Dirac Live-spor og sendinger - NexusDeck" />
-<meta name="twitter:description" content="Hva NexusDeck gjør med Dirac Live: leser spor, bytter med tilbakelesing og spiller av din egen innspilte sending på nytt. Et sendt sett er midlertidig, ikke lagret." />
+<meta name="twitter:title" content="Dirac Live-spor, bytte og opptakssendinger | NexusDeck" />
+<meta name="twitter:description" content="Les Dirac Live-sporene på mottakeren din, bytt med Endre Dirac Live, og spill av din egen innspilte sending. Resultatet sier beholdt, ikke beholdt eller ukjent." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Et bibliotek for kalibreringsfiler til Denon- og Marantz-AV-mottakere.",
+      "description": "Et kalibreringsbibliotek for .ady-, .oca-, Dirac Live- og MultEQ-X-filer, for AV-receivere fra Denon og Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/dirac-live/#article",
       "headline": "Dirac Live: les, bytt, spill av din egen sending",
-      "description": "Hva NexusDeck gjør med Dirac Live: leser spor, bytter med tilbakelesing og spiller av din egen innspilte sending på nytt. Et sendt sett er midlertidig, ikke lagret.",
+      "description": "Les Dirac Live-sporene på mottakeren din, bytt med Endre Dirac Live, og spill av din egen innspilte sending. Resultatet sier beholdt, ikke beholdt eller ukjent.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "nb"
+      "inLanguage": "nb",
+      "image": "https://nexusdeck.app/screenshots/slots-01-card.webp"
     }
   ]
 }
@@ -162,12 +163,12 @@
       "name": "Kan NexusDeck lage et Dirac Live-filter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Dirac Live-filtre kommer fra Dirac Live-programmet. Appen leser bare spor, bytter mellom dem og spiller av din egen innspilte sending på nytt."
+        "text": "Nei. Dirac Live-filtre lages av Dirac Live-programmet på en datamaskin. Appen leser spor, bytter mellom dem og spiller av din egen innspilte sending."
       }
     },
     {
       "@type": "Question",
-      "name": "Hva trenger jeg for en Dirac-sending?",
+      "name": "Hva trenger jeg for en Dirac-opptakssending?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "En pcap- eller pcapng-opptaksfil av din egen Dirac Live-sending til mottakeren. Appen kontrollerer den før den sender noe."
@@ -175,19 +176,81 @@
     },
     {
       "@type": "Question",
-      "name": "Hvorfor forsvinner et sendt filter?",
+      "name": "Blir et sendt filtersett lagret?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Et sendt sett er midlertidig, ikke lagret. Mottakeren forkaster det når høyttalerforhåndsinnstillingen endres."
+        "text": "Bare når resultatet sier beholdt. Sendingen skriver filtersettet inn i det valgte sporet, velger det sporet og leser det tilbake. Resultatet sier beholdt, ikke beholdt eller ukjent. På en Cinema 30, Høyttalerpreset 1, ble et beholdt spor stående gjennom to presetbytter fram og tilbake og 70 sekunder i standby."
       }
     },
     {
       "@type": "Question",
-      "name": "Overskriver den Dirac-filtrene mine når jeg sender en kurve?",
+      "name": "Skal jeg prøve en sending på nytt som stoppet ved commit-trinnet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bare hvis du samtykker. Appen spør først, og Avbryt lar filtrene være urørt."
+        "text": "Nei. Vent til mottakeren har roet seg, og les deretter sporet på kortet Dirac Live."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Sletter en Audyssey-kurvesending Dirac-filtrene mine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bare hvis du godtar det. Appen spør først Slette Dirac Live på Høyttalerpreset, og Avbryt lar filtrene stå i fred."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bruker en Dirac-sending en gratis sending?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. På NexusDeck Free teller en Dirac-opptakssending mot de 15 gratis sendingene."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#howto",
+  "name": "Slik sender du et innspilt Dirac Live-opptak til et spor",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Åpne arket",
+      "text": "På Høyttalerinnstillinger, trykk på Send et Dirac-opptak på kortet DIRAC LIVE."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Velg opptaket",
+      "text": "Trykk på Velg opptaksfil og velg pcap- eller pcapng-opptaket ditt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Velg et spor",
+      "text": "Under Send til plass trykker du på en av plassene mottakeren viser, for eksempel Slot 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Les notatene",
+      "text": "Arket navngir høyttalerpresetet og sier at sporet blir erstattet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Trykk på Send",
+      "text": "Fremdriften lyder Sender N av totalt. Ikke prøv på nytt en sending som stoppet ved commit-trinnet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Les resultatet",
+      "text": "Appen sier om settet ble beholdt, ikke beholdt eller ukjent."
     }
   ]
 }
@@ -227,7 +290,8 @@
     <a class="brand" href="/nb/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Søk i guiden..." data-i18n-empty="Ingen treff for" data-i18n-language="Språk">
-      <a href="/nb/guide/">Brukerveiledning</a>
+      <a href="/nb/features/">Funksjoner</a>
+      <a href="/nb/guide/">Brukerguide</a>
       <a href="/nb/guide/free-and-pro/">Gratis og Pro</a>
       <a href="/nb/guide/supported-receivers/">Mottakere</a>
       <a href="/nb/faq/">FAQ</a>
@@ -240,26 +304,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/nb/">Hjem</a> &rsaquo; <a href="/nb/guide/">Brukerveiledning</a> &rsaquo; Dirac Live</div>
-    <div class="eyebrow">Dirac Live</div>
+    <div class="eyebrow">Dirac Live og Audyssey</div>
     <h1>Dirac Live: les, bytt, <span class="g">spill av din egen sending</span></h1>
-    <p>NexusDeck leser Dirac Live-spor, bytter mellom dem og spiller av en sending du har spilt inn selv. Den bygger ingen Dirac-filtre og redigerer ingen.</p>
+    <p>Kortet DIRAC LIVE under Høyttalerinnstillinger leser sporene, bytter mellom dem og spiller av en Dirac Live-sending du har spilt inn. NexusDeck bygger ikke noe Dirac-filter og redigerer ingen.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hva appen gjør</div><h2>Tre ting, ingen filterbygging</h2></div>
-<p class="lead">Dirac Live-filtre lages av Dirac Live-programmet på en datamaskin. Appen lager dem ikke og endrer dem ikke.</p><table class="t"><thead><tr><th>Handling</th><th>Hva som skjer</th></tr></thead><tbody><tr><td>Les</td><td>Viser sporene mottakeren oppgir og om et spor har et filter</td></tr><tr><td>Bytt</td><td><b>Endre Dirac Live</b> åpner "Velg hva Dirac Live bruker". Mottakerens svar leses tilbake</td></tr><tr><td>Spill av</td><td><b>Send en Dirac-opptaksfil</b> spiller av en sending du har spilt inn</td></tr></tbody></table><p class="lead">En Dirac .liveproject-fil er bare for visning. Målingene leses, filtrene leses ikke.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Oversikt</div><h2>Hva NexusDeck gjør med Dirac Live</h2></div>
+<div><div><p class="lead">Dirac Live-filtre lages av Dirac Live-programmet på en datamaskin. NexusDeck gjør tre ting med dem: leser sporene mottakeren lister, bytter mellom dem med en tilbakelesing, og spiller av en Dirac Live-sending du har spilt inn selv.</p>
+<p>Kortets egne ord: "Dirac Live-filtre lages av Dirac Live-programmet på en datamaskin. Denne appen kan bytte mellom sporene mottakeren lister og spille av en Dirac Live-sending du har spilt inn; den endrer aldri filtrene."</p>
+<ol class="steps"><li><b>Åpne Presets.</b> Trykk på fanen <b>Presets</b>. Se <a href="/nb/guide/presets-and-backups/">Fanen Presets</a>.</li><li><b>Åpne Høyttalerinnstillinger.</b> Trykk på raden <b>Høyttalerinnstillinger</b>. Se <a href="/nb/guide/speaker-settings/">Høyttalerinnstillinger</a>.</li><li><b>Rull til bunnen.</b> Kortet <b>DIRAC LIVE</b> står under høyttalertabellen, over kortet <a href="/nb/guide/audyssey-settings/">AUDYSSEY</a>.</li></ol>
+<p>Skjermbildene på denne siden kommer fra den innebygde demomottakeren.</p></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Kortet vises bare når mottakeren lister Dirac Live. Hvis du ikke ser det, rapporterte ikke mottakeren din Dirac Live. NexusDeck bygger ikke noe Dirac-filter og redigerer ingen.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bytte</div><h2>Velg fra det mottakeren oppgir</h2></div>
-<p class="lead">Arket sier "Dette velger ett av alternativene mottakeren oppgir. Ingen Dirac-filtre sendes eller endres." Trykk på <b>Bruk dette</b>. Appen melder deretter "Dirac Live er nå {state}. Mottakeren bekreftet det." Hvis mottakeren melder noe annet, sier appen fra om det. Et spor hvis innhold ikke kunne leses, tilbys ikke.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kortet</div><h2>Kortet DIRAC LIVE</h2></div>
+<div class="feat rev"><div><p class="lead">Kortet viser hva Dirac Live bruker nå, deretter én linje per spor.</p>
+<ol class="steps"><li><b>Les tilstanden.</b> For eksempel "Av", eller sporet som er i bruk.</li><li><b>Les sporene.</b> Hvert lyder "Spor {slot}, {name}". Hvis mottakeren ikke gir noe navn, lyder det "ingen navn rapportert". Hvis navnet ikke kunne leses, "navn ikke lest".</li><li><b>Oppdater.</b> Oppdateringsikonet, "Les Dirac Live fra mottakeren på nytt", leser kortet på nytt.</li></ol>
+<p>Sporene tilhører høyttalerpresetet som er i bruk. For å se sporene til det andre presetet, bytt først. Se <a href="/nb/guide/switch-speaker-preset/">Bytt høyttalerpreset</a>.</p></div>
+<div class="shots one"><img alt="Nærbilde av Dirac Live-sporlisten med tre navnløse spor og omfangslinjen om at appen aldri endrer filtrene" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "navn ikke lest" betyr at mottakeren ikke svarte på navnespørringen. Trykk på oppdater. Hvis det består, sjekk at mottakeren er på og nåbar, se <a href="/nb/guide/troubleshooting/">Feilsøking</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Spill av din egen sending</div><h2>Hva du må oppgi</h2></div>
-<p class="lead">Ta opp en Dirac Live-sending fra Dirac Live-programvaren til mottakeren din og lagre den som et pcap- eller pcapng-pakkeopptak. Velg det med <b>Velg opptaksfil</b>. Appen beholder opptaket på enheten din og kontrollerer det først. Det må inneholde én fullstendig filtersending, ellers sendes ingenting.</p><p class="lead">Arket har tittelen "Send et Dirac Live-opptak". Velg et spor under <b>Send til spor</b>. Det sendes til høyttalerforhåndsinnstillingen mottakeren står på, og det erstatter alt sporet inneholder. Appen spiller av opptaket slik det ble tatt opp og skriver om bare sporfeltene. Den finner mottakerens Dirac Live-port under kjøring.</p><p class="lead">Det siste bekreftelsestrinnet forsøkes aldri på nytt. Hvis en sending stopper der, vent til mottakeren har roet seg og les sporet.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bytt</div><h2>Endre Dirac Live</h2></div>
+<div class="feat"><div><p class="lead"><b>Endre Dirac Live</b> velger ett av valgene mottakeren lister, som et spor eller av. Arket sier: "Dette velger ett av valgene mottakeren lister. Ingen Dirac-filtre sendes eller endres."</p>
+<ol class="steps"><li><b>Trykk på Endre Dirac Live.</b> Arket "Velg hva Dirac Live bruker" åpnes.</li><li><b>Velg et alternativ.</b> Bare valg mottakeren rapporterer, listes.</li><li><b>Trykk på Bruk denne.</b> Appen sender byttet og spør deretter mottakeren på nytt hva Dirac Live bruker.</li><li><b>Les resultatet.</b> En melding sier hva mottakeren bekreftet.</li></ol></div>
+<div class="shots one"><img alt="Arket Velg hva Dirac Live bruker på demoen som sier at ingen spor har et Dirac Live-filter, med en knapp Lukk" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis ingen spor har et filter, er det ingenting å velge: "Mottakeren rapporterer ikke noe Dirac Live-filter i noe spor i høyttalerpresetet som er i bruk, så det er ikke noe spor å velge her." Trykk på <b>Lukk</b>. Demoen viser dette, fordi den ikke beholder filtre.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Midlertidig, ikke lagret</div><h2>Hva resultatet betyr</h2></div>
-<p class="lead">Mottakeren holder et sendt filtersett for øyeblikket, men lagrer det ikke. Den forkaster settet når høyttalerforhåndsinnstillingen endres. Etter sendingen velger appen sporet og leser det tilbake, og forteller deg deretter hvilket av disse som skjedde.</p><ul><li>"Sendt og beholdt": mottakeren leser Dirac Live på det sporet, og sporet har fortsatt settet ditt.</li><li>"Ikke beholdt": sporet ble ikke valgt, eller har ikke lenger settet.</li><li>"Ikke kjent om det ble beholdt": mottakeren svarte ikke.</li></ul><p class="lead">Mottakeren kan ignorere en endring av høyttalerforhåndsinnstilling i opptil 2 minutter etterpå.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultat</div><h2>Hva et bytte rapporterer</h2></div>
+<div><div><p class="lead">Etter et bytte leser appen Dirac Live på nytt og siterer mottakeren.</p>
+<ol class="steps"><li><b>Bekreftet.</b> "Dirac Live er nå {state}. Mottakeren bekreftet det."</li><li><b>Ingen endring nødvendig.</b> "Dirac Live var allerede {state}, så ingenting ble sendt."</li><li><b>Annet svar.</b> "Ba om Dirac Live {requested}, men mottakeren rapporterer {reported}."</li><li><b>Ikke noe svar.</b> "Ba om Dirac Live {requested}, men mottakeren svarte ikke da den ble spurt på nytt, så det er ikke kjent hva den bruker nå."</li></ol></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis resultatet er "ikke kjent", trykk på oppdater på kortet før du endrer noe annet.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Slettesperre og Free</div><h2>Beskyttelse og begrensninger</h2></div>
-<p class="lead">Før enhver kurvesending leser appen Dirac-sporene i målforhåndsinnstillingen. Hvis ett har et filter, spør den "Slette Dirac Live på høyttalerforhåndsinnstilling {preset}?" og du velger <b>Avbryt</b> eller <b>Slett og send</b>. Avbryt skriver ingenting og teller ingenting. Se <a href="/nb/guide/send-to-receiver/">Send til mottaker</a>.</p><p class="lead">En Dirac-sending følger Free-reglene: bare forhåndsinnstilling 1, telt blant de 15.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Før du sender</div><h2>Hva du trenger for en Dirac-opptakssending</h2></div>
+<div><div><p class="lead"><b>Send et Dirac-opptak</b> spiller av en sending du har spilt inn selv. Arket sier: "Dette spiller av en Dirac Live-sending du har spilt inn selv, nøyaktig slik den ble spilt inn. Filtrene endres eller lages ikke her."</p>
+<ol class="steps"><li><b>Lag filteret i Dirac Live.</b> Bruk Dirac Live-programmet på en datamaskin, som vanlig.</li><li><b>Spill inn sendingen.</b> Fang nettverkstrafikken til den sendingen til mottakeren din som en pcap- eller pcapng-fil.</li><li><b>Legg filen på denne enheten.</b> Appen beholder det valgte opptaket på enheten til senere sendinger.</li></ol>
+<p>Appen finner mottakerens Dirac Live-port selv. Bare sporfeltene i opptaket endres, så det lander i sporet du velger.</p></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Et opptak som ikke består appens kontroller, sendes ikke: "Opptaket besto ikke kontrollene sine, så ingenting ble sendt." Hvis filen ikke kan beholdes, sier appen "Opptaket kunne ikke beholdes på denne enheten."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Send</div><h2>Send et Dirac-opptak, trinn for trinn</h2></div>
+<div class="feat rev"><div><p class="lead">Hver sending erstatter ett spor i høyttalerpresetet mottakeren står på.</p>
+<ol class="steps"><li><b>Trykk på Send et Dirac-opptak.</b> Arket "Send et Dirac Live-opptak" åpnes.</li><li><b>Trykk på Velg opptaksfil.</b> Velg pcap- eller pcapng-filen. Arket viser "{name}: {calls} skrivekall". <b>Velg en annen fil</b> bytter den.</li><li><b>Velg en plass.</b> Under <b>Send til plass</b> trykker du på en av plassene mottakeren viser, for eksempel <b>Slot 1</b>.</li><li><b>Les notatene.</b> "Mottakeren står på Høyttalerpreset 1. Filtrene går til spor 1 i det presetet." og "Dette erstatter det spor 1 har nå."</li><li><b>Trykk på Send.</b> Fremdriften lyder "Sender {sent} av {total}". Et opptak har hundrevis av kall.</li></ol></div>
+<div class="shots one"><img alt="Dirac-opptaksarket med notater om at spor 1 i Høyttalerpreset 1 blir erstattet og at presetet deretter bruker Dirac Live, med en knapp Send" srcset="/screenshots/slots-03-send-sheet-662.webp 662w, /screenshots/slots-03-send-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-03-send-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "Mottakeren svarte ikke på Dirac Live-porten sin. Slå den på og prøv igjen." Arket advarer også: "Etter sendingen velger appen Spor 1 for Dirac Live på Høyttalerpreset 1 slik at mottakeren beholder det. Det presetet bruker da Dirac Live i stedet for Audyssey."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Etter sendingen</div><h2>Beholdt, ikke beholdt eller ukjent</h2></div>
+<div><div><p class="lead">Sendingen skriver filtersettet inn i sporet du valgte og velger deretter det sporet, med mottakerens egen Dirac Live-kommando, og leser valget tilbake. Resultatskjermen sier hvilken av tre ting som skjedde. Bare Beholdt betyr lagret.</p>
+<ol class="steps"><li><b>Beholdt.</b> "Sendt og beholdt. Mottakeren leser Dirac Live på Spor {slot}, og Spor {slot} har fortsatt filtersettet du sendte."</li><li><b>Ikke beholdt.</b> For eksempel "Ikke beholdt. Spor {slot} har ikke lenger filtersettet du sendte." eller "Ikke beholdt. Mottakeren står på Høyttalerpreset {now}, og filtersettet gikk til Høyttalerpreset {sentTo}, så sporet ble ikke valgt."</li><li><b>Ukjent.</b> "Ikke kjent om det ble beholdt. Mottakeren svarte ikke på om Spor {slot} er valgt og fortsatt har filtersettet du sendte."</li></ol></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> "Etterpå kan mottakeren ignorere et bytte av høyttalerpreset i opptil 2 minutter." Det høyttalerpresetet bruker nå Dirac Live i stedet for Audyssey. Målt på en Cinema 30, Høyttalerpreset 1: et beholdt spor ble stående gjennom to bytter av høyttalerpreset fram og tilbake og 70 sekunder i standby. Ikke målt: å trekke ut støpselet til mottakeren, lyd, eller hvilken korreksjon du hører.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Commit-trinn</div><h2>Ikke prøv på nytt etter commit-trinnet</h2></div>
+<div><div><p class="lead">Det siste trinnet i en Dirac-sending forplikter filtersettet. Appen gjentar det aldri på egen hånd, og det bør ikke du heller.</p>
+<ol class="steps"><li><b>Hvis en sending stoppet ved commit-trinnet,</b> ikke trykk på Send igjen.</li><li><b>Vent.</b> Arket sier: "Ikke prøv på nytt en sending som stoppet ved commit-trinnet. Vent til mottakeren har roet seg, og les deretter sporet."</li><li><b>Les sporet.</b> Trykk på oppdater på kortet DIRAC LIVE og sjekk hva sporet har.</li></ol></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Appen selv prøver aldri commit-trinnet på nytt. Om settet ble beholdt, står på resultatskjermen, se avsnittet over.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kurvesendinger</div><h2>Dirac Live og en Audyssey-kurvesending</h2></div>
+<div><div><p class="lead">Å sende en .ady- eller .oca-fil til et preset som bruker Dirac Live, sletter Dirac Live på det presetet. Appen spør først: "Slette Dirac Live på Høyttalerpreset {preset}?" med <b>Slett og send</b>.</p>
+<ol class="steps"><li><b>Les advarselen.</b> "NexusDeck beholder ingen kopi av Dirac Live-filtre. For å få dem tilbake, send dem på nytt fra Dirac Live-programmet."</li><li><b>Velg.</b> <b>Slett og send</b> går videre, etter den vanlige <a href="/nb/guide/preset-backups/">presetsikkerhetskopien</a>. Avbryt lar filtrene stå i fred.</li></ol>
+<p>Hele sendingen står under <a href="/nb/guide/send-to-receiver/">Send en kurve</a>.</p></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis appen ikke kunne sjekke, sier den "Dirac Live på Høyttalerpreset {preset} ble ikke sjekket". Ta det som en grunn til å se etter før du sender.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free og grenser</div><h2>Free, Pro og hva som ikke tilbys</h2></div>
+<div class="feat rev"><div><p class="lead">En Dirac-opptakssending teller mot de 15 gratis sendingene. Å bytte spor sender ikke filtre.</p>
+<ol class="steps"><li><b>Ingen bygging eller redigering av filtre.</b> Bruk Dirac Live-programmet.</li><li><b>Ingen automatisk presetbytte.</b> Appen bytter aldri preset på egen hånd etter en Dirac-sending.</li><li><b>Ingen sending mens skriving er av.</b> Sendeknappen er skjult.</li><li><b>Prosjektfiler.</b> En .liveproject viser bare målinger, se <a href="/nb/guide/measurements/">Målinger</a>.</li></ol>
+<p>Se <a href="/nb/guide/free-and-pro/">Free og Pro</a>.</p></div>
+<div class="shots one"><img alt="Høyttalerinnstillinger for demoen med kortet DIRAC LIVE over kortet AUDYSSEY nederst på skjermen" srcset="/screenshots/eqcard-01-card-662.webp 662w, /screenshots/eqcard-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/eqcard-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis knappen du venter mangler, sjekk at skriving til mottakeren er på og at mottakeren lister Dirac Live.</div>
 </div></section>
 
 <section id="faq">
@@ -268,10 +383,21 @@
       <div class="eyebrow">Vanlige spørsmål</div>
       <h2>Spørsmål og svar</h2>
     </div>
-    <details open><summary>Kan NexusDeck lage et Dirac Live-filter?</summary><div class="body">Nei. Dirac Live-filtre kommer fra Dirac Live-programmet. Appen leser bare spor, bytter mellom dem og spiller av din egen innspilte sending på nytt.</div></details>
-    <details><summary>Hva trenger jeg for en Dirac-sending?</summary><div class="body">En pcap- eller pcapng-opptaksfil av din egen Dirac Live-sending til mottakeren. Appen kontrollerer den før den sender noe.</div></details>
-    <details><summary>Hvorfor forsvinner et sendt filter?</summary><div class="body">Et sendt sett er midlertidig, ikke lagret. Mottakeren forkaster det når høyttalerforhåndsinnstillingen endres.</div></details>
-    <details><summary>Overskriver den Dirac-filtrene mine når jeg sender en kurve?</summary><div class="body">Bare hvis du samtykker. Appen spør først, og Avbryt lar filtrene være urørt.</div></details>
+    <details open><summary>Kan NexusDeck lage et Dirac Live-filter?</summary><div class="body">Nei. Dirac Live-filtre lages av Dirac Live-programmet på en datamaskin. Appen leser spor, bytter mellom dem og spiller av din egen innspilte sending.</div></details>
+    <details><summary>Hva trenger jeg for en Dirac-opptakssending?</summary><div class="body">En pcap- eller pcapng-opptaksfil av din egen Dirac Live-sending til mottakeren. Appen kontrollerer den før den sender noe.</div></details>
+    <details><summary>Blir et sendt filtersett lagret?</summary><div class="body">Bare når resultatet sier beholdt. Sendingen skriver filtersettet inn i det valgte sporet, velger det sporet og leser det tilbake. Resultatet sier beholdt, ikke beholdt eller ukjent. På en Cinema 30, Høyttalerpreset 1, ble et beholdt spor stående gjennom to presetbytter fram og tilbake og 70 sekunder i standby.</div></details>
+    <details><summary>Skal jeg prøve en sending på nytt som stoppet ved commit-trinnet?</summary><div class="body">Nei. Vent til mottakeren har roet seg, og les deretter sporet på kortet Dirac Live.</div></details>
+    <details><summary>Sletter en Audyssey-kurvesending Dirac-filtrene mine?</summary><div class="body">Bare hvis du godtar det. Appen spør først Slette Dirac Live på Høyttalerpreset, og Avbryt lar filtrene stå i fred.</div></details>
+    <details><summary>Bruker en Dirac-sending en gratis sending?</summary><div class="body">Ja. På NexusDeck Free teller en Dirac-opptakssending mot de 15 gratis sendingene.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Les videre</div><h2>Relaterte guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/nb/guide/audyssey-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Audyssey-innstillinger</h3><p>Endre MultEQ-kurve, Dynamic EQ og referansenivå for Dynamic EQ, hver lest tilbake fra mottakeren.</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,9 +425,9 @@
       <a href="/nb/guide/privacy-and-data/">Personvern og data</a>
       <a href="https://www.miyarahub.com/privacy.html">Personvernerklæring</a>
       <a href="https://www.miyarahub.com/terms.html">Vilkår for bruk</a>
-      <a href="/nb/legal/">Juridisk informasjon og varemerker</a>
+      <a href="/nb/legal/">Juridisk og varemerker</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy laget av uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent av eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy fra uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
   </div>
 </footer>
 

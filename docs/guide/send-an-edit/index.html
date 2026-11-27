@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Send an Edited Curve - NexusDeck</title>
-<meta name="description" content="Send an edited .ady or .oca curve from NexusDeck: Speaker Preset 1 only, why Preset 2 is refused, and how to undo by sending the stored file again." />
+<title>Send an Edited Curve to Speaker Preset 1 | NexusDeck</title>
+<meta name="description" content="Send a saved NexusDeck edit to Speaker Preset 1 only: the send sheet, the computed filter note, the confirm, the seven progress steps and the result." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Send an Edited Curve - NexusDeck" />
-<meta property="og:description" content="Send an edited .ady or .oca curve from NexusDeck: Speaker Preset 1 only, why Preset 2 is refused, and how to undo by sending the stored file again." />
+<meta property="og:title" content="Send an Edited Curve to Speaker Preset 1 | NexusDeck" />
+<meta property="og:description" content="Send a saved NexusDeck edit to Speaker Preset 1 only: the send sheet, the computed filter note, the confirm, the seven progress steps and the result." />
 <meta property="og:url" content="https://nexusdeck.app/guide/send-an-edit/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Send an Edited Curve - NexusDeck" />
-<meta name="twitter:description" content="Send an edited .ady or .oca curve from NexusDeck: Speaker Preset 1 only, why Preset 2 is refused, and how to undo by sending the stored file again." />
+<meta name="twitter:title" content="Send an Edited Curve to Speaker Preset 1 | NexusDeck" />
+<meta name="twitter:description" content="Send a saved NexusDeck edit to Speaker Preset 1 only: the send sheet, the computed filter note, the confirm, the seven progress steps and the result." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
       "headline": "Send an edit to Speaker Preset 1",
-      "description": "Send an edited .ady or .oca curve from NexusDeck: Speaker Preset 1 only, why Preset 2 is refused, and how to undo by sending the stored file again.",
+      "description": "Send a saved NexusDeck edit to Speaker Preset 1 only: the send sheet, the computed filter note, the confirm, the seven progress steps and the result.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+      "image": "https://nexusdeck.app/screenshots/editsend-01-sheet.webp"
     }
   ]
 }
@@ -163,15 +163,23 @@
       "name": "Why can I send an edit only to Preset 1?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Preset 2 content is a computed filter, not a measured one. The app refuses an edited send to Preset 2 before it touches the receiver."
+        "text": "An edited curve is a computed filter, not a measured one, and the app sends it to Speaker Preset 1 only. A request for Preset 2 is refused before any command goes to the receiver."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I undo an edit send?",
+      "name": "Does sending an edit change my stored file?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Send the stored file to Preset 1 again with the undo button. It counts as a send, and it cannot be verified because filters cannot be read back."
+        "text": "No. The file stays as it was imported. The edit is sent as a filter built from the file plus your points."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an edited send use a Free send?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It counts as one of the 15 lifetime Free sends. A send to the demo receiver does not count."
       }
     },
     {
@@ -179,16 +187,56 @@
       "name": "Can I send an edited .oca file?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, to Preset 1 on a MultEQ XT32 receiver. A file holding channel code 3 or 15 is refused."
+        "text": "Yes, to Speaker Preset 1 on a MultEQ XT32 receiver. A file holding channel code 3 or 15 is refused before anything is built."
       }
     },
     {
       "@type": "Question",
-      "name": "Does an edit send use a Free send?",
+      "name": "How do I go back after an edited send?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. It counts as one of the 15 Free sends."
+        "text": "Use Undo: send the stored file to Preset 1 on the sheet. It sends the stored file again and counts as a send."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#howto",
+  "name": "How to send an edited curve to Speaker Preset 1",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open the edit",
+      "text": "Open a saved edit from the Edits list on the curve page."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Open the sheet",
+      "text": "Scroll down and tap Send this edit to Preset 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Check the sheet",
+      "text": "Check the receiver, Preset 1, the target curve and the compatibility line."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Confirm",
+      "text": "Read the Replace dialog and tap Send without a restorable backup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Wait for the send",
+      "text": "Keep the screen open through the seven steps until it says Send complete, then tap Done."
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -243,21 +292,52 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Send an edit</div>
     <div class="eyebrow">Sending edits</div>
     <h1>Send an edit to <span class="g">Speaker Preset 1</span></h1>
-    <p>An edited .ady or .oca curve can be sent to Speaker Preset 1 and nowhere else. To go back, send the stored file again.</p>
+    <p>An edited .ady or .oca curve goes to Speaker Preset 1 and nowhere else, as a filter the app computed from your points. Preset 2 is not changed.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">The rule</div><h2>Preset 1 only</h2></div>
-<p class="lead">In the editor, <b>Send this edit to Preset 1</b> sends your edited filters. The app says "An edited curve is sent to Speaker Preset 1 only. Preset 2 is not changed."</p><p class="lead">A request for Preset 2 is refused by name before the send gate and before any command goes to the receiver. The reason is that the Preset 2 content is a computed filter, not a measured one, and the app labels it "Edit applied from a computed filter, not measured."</p><p class="lead">An edit send counts as a send. On Free it uses one of your 15. Free and Pro can both send an edit.</p><div class="gallery"><figure><img alt="The send sheet on a phone showing the demo receiver and speaker preset choices" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>The send sheet on a phone.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">The rule</div><h2>An edit goes to Speaker Preset 1 only</h2></div>
+<div class="feat"><div><p class="lead">A saved edit can be sent to your receiver as a new filter. It goes to Speaker Preset 1 and nowhere else, and Preset 2 is not changed. Use it when you want to hear an edit you made in the <a href="/guide/edit-gains/">curve editor</a>.</p>
+<ul><li>The filter is computed by the app from your points. The sheet says "Edit applied from a computed filter, not measured."</li><li>The send replaces the calibration in Speaker Preset 1, like any other send.</li><li>It counts as a send. On Free it uses one of your 15 lifetime sends. A send to the demo receiver does not count.</li><li>Your stored file is not changed, before or after the send.</li></ul>
+<ol class="steps"><li><b>Open the edit.</b> From the curve page, tap <b>Edits</b> and open the edit, or keep working in a new one.</li><li><b>Scroll down</b> past the point list and the copy buttons.</li><li><b>Tap Send this edit to Preset 1.</b> The send sheet opens.</li></ol></div>
+<div class="shots one"><img alt="Send to Preset 1 sheet for an edit, with the demo receiver, Preset 1 as the only preset and the computed filter note" srcset="/screenshots/editsend-01-sheet-662.webp 662w, /screenshots/editsend-01-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-01-sheet.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> <b>Send this edit to Preset 1</b> stays off until the edit has at least one point. It also needs a receiver that has a Speaker Preset 1. The shots on this page come from the built-in demo receiver, "Marantz CINEMA 30 (DEMO)", so nothing left the device.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Two buttons</div><h2>Stored file or your edit</h2></div>
-<table class="t"><thead><tr><th>Button</th><th>What is sent</th></tr></thead><tbody><tr><td>Send stored file to Preset {preset}</td><td>The file as stored, without your edits</td></tr><tr><td>Send the stored file, without your edits</td><td>The same, from the editor</td></tr><tr><td>Send this edit to Preset 1</td><td>Your edited filters, Preset 1 only</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">The sheet</div><h2>Read the send sheet</h2></div>
+<div class="feat rev"><div><p class="lead">The sheet is titled <b>Send to Preset 1</b>. It names the file, the receiver and the preset, and it checks that the file fits before anything is written.</p>
+<ol class="steps"><li><b>Check the file line.</b> Here "Living Room - Main Seat", "MultEQ XT32 · Calibration format version 00.08 · 13 channels".</li><li><b>Pick the receiver.</b> The demo is listed first and real receivers are marked LIVE.</li><li><b>Check the preset.</b> Under <b>Speaker Preset</b> only <b>Preset 1</b> is offered, with "An edited curve is sent to Speaker Preset 1 only. Preset 2 is not changed."</li><li><b>Choose the target curve</b> for an .ady: <b>Flat</b>, <b>Reference</b> or <b>Off (bypass)</b>. An .oca is sent as it is.</li><li><b>Read the compatibility line</b>, for example "Compatible with Marantz CINEMA 30 (DEMO)".</li></ol></div></div>
+<div class="note"><b>What can go wrong.</b> If the compatibility line says Blocked, the send button is off. The reasons are the same as for a stored file, see <a href="/guide/send-to-receiver/">Send to receiver</a>. Supported models are on <a href="/guide/supported-receivers/">Supported receivers</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Undo</div><h2>Send the stored file again</h2></div>
-<p class="lead">After an edit send the sheet offers "Undo: send the stored file to Preset 1". It sends the original file again and counts as a send.</p><p class="lead">The receiver cannot read its filters back, so the app never calls an undo verified. The app also saves a backup of the preset's settings before each send, but that backup does not hold the calibration filters. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirm</div><h2>Confirm the replace</h2></div>
+<div class="feat"><div><p class="lead">Before it writes, the app asks you to confirm. The dialog names the preset, here <b>Replace Speaker Preset 1 · Movies?</b>, where "Movies" is the name given to that preset in the app.</p>
+<ol class="steps"><li><b>Read the dialog.</b> It says the file replaces the calibration and speaker settings in that preset, and that a copy of the preset is saved first, under Backups on the Presets tab.</li><li><b>Tap Send without a restorable backup</b> to go ahead, or <b>Cancel</b> to stop with nothing sent.</li></ol>
+<p>The button says "without a restorable backup" because the app saves a copy of the preset but cannot write that copy back to a receiver yet. Preset backups show "Restore unavailable" with the reason. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p></div>
+<div class="shots one"><img alt="Confirm dialog asking to replace Speaker Preset 1 named Movies, with Cancel and Send without a restorable backup" srcset="/screenshots/editsend-02-confirm-662.webp 662w, /screenshots/editsend-02-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-02-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the receiver is in standby, the app asks "Power it on?" first. If the preset holds Dirac Live, the app asks "Erase Dirac Live on Speaker Preset 1?" before it goes on. See <a href="/guide/dirac-live/">Dirac Live</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca files</div><h2>Extra checks</h2></div>
-<p class="lead">Only a MultEQ XT32 receiver has an .oca filter layout the app knows. On any other receiver an .oca edit is refused before anything is built. Speaker channels are checked too.</p><ul><li>A file that holds channel code 3 or 15 is refused whole, whichever speaker you edited.</li><li>A subwoofer channel cannot be sent.</li><li>The file must hold a filter for every sample rate the edit covers.</li><li>A speaker named twice in the file is refused.</li></ul><p class="lead">Your edit is made in the <a href="/guide/edit-gains/">curve editor</a>, and the general send steps are in <a href="/guide/send-to-receiver/">Send to receiver</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Progress</div><h2>Watch the send</h2></div>
+<div class="feat rev"><div><p class="lead">The progress screen lists the steps of the send and ticks each one off. A send can take several minutes. Keep the screen open until it finishes.</p>
+<ol class="steps"><li><b>Connecting and entering calibration mode</b></li><li><b>Sending speaker configuration</b></li><li><b>Sending target curves</b></li><li><b>Sending filter coefficients</b></li><li><b>Finalizing</b></li><li><b>Committing</b></li><li><b>Releasing calibration lock</b></li></ol>
+<p>When it ends, the screen reads <b>Send complete</b> and "Calibration written to Speaker Preset 1 on CINEMA 30 (DEMO). The previous state of that preset is in your backup history." A second line says which preset the receiver is on now. Tap <b>Done</b>.</p></div>
+<div class="shots one"><img alt="Send complete for Speaker Preset 1 with all seven steps ticked and the line saying the receiver is back on its preset" srcset="/screenshots/editsend-03-done-662.webp 662w, /screenshots/editsend-03-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-03-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If a step fails, the screen reads "Send failed" with the reason. A failure says whether the preset may have been changed. Unlike a stored-file send, an edited send does not offer <b>Share this file</b>, because what was sent is not a file in your library.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Afterwards</div><h2>What the app checks after the send</h2></div>
+<p class="lead">After the send the sheet shows what the app read back: "Send complete. The check after the send read Speaker Preset 1 as active; this model does not report whether the calibration was finalized."</p>
+<p>That check reads which preset is active. The check confirms the preset, not the filters themselves, so listen to the result, and compare it with what you heard before the send. Your edit stays saved in the app, so you can change a point and send again. Each new send replaces Preset 1 again and counts as a send. If you want the original back, the sheet now offers <b>Undo: send the stored file to Preset 1</b>, explained on <a href="/guide/undo-an-edit/">Undo an edited send</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Preset 2</div><h2>Why Preset 2 is refused</h2></div>
+<p class="lead">An edited curve is a computed filter, not a measured one, and the app sends it to Speaker Preset 1 only. A request for Preset 2 is refused before any command goes to the receiver.</p>
+<p>The refusal reads "Nothing was written to the receiver, because the edit cannot be sent: an edited curve is sent to Speaker Preset 1 only." This applies to Free and Pro alike. Pro can still send the stored file, without edits, to Preset 2 from <a href="/guide/send-to-receiver/">Send to receiver</a> or <a href="/guide/batch-map/">Batch Map</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca files</div><h2>Extra checks for an edited .oca</h2></div>
+<p class="lead">An .oca file can be sent only to a MultEQ XT32 receiver, because that is the only filter layout the app knows. An .oca edit is refused before anything is built on any other receiver.</p>
+<ul><li>A file that holds channel code 3 or 15 is refused.</li><li>A subwoofer channel cannot be edited or sent.</li><li>Settings the .oca does not hold are named on the sheet and left out of the send.</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Two kinds of send</div><h2>Your edit or the stored file</h2></div>
+<p class="lead">The app keeps the two sends apart, so you always know which one you tapped.</p>
+<table class="t"><thead><tr><th>Button</th><th>What is sent</th></tr></thead><tbody><tr><td><b>Send this edit to Preset 1</b></td><td>Your edited filter, Speaker Preset 1 only</td></tr><tr><td><b>Send to Preset 1</b> on the curve page</td><td>The file as stored, without your edits</td></tr><tr><td><b>Send the stored file, without your edits</b></td><td>The same, from the editor</td></tr><tr><td><b>Undo: send the stored file to Preset 1</b></td><td>The stored file again, after an edited send</td></tr></tbody></table>
+<div class="note"><b>What can go wrong.</b> On Free, when all 15 sends are used, the app says "You have used all 15 free sends. Unlock Pro for unlimited sends to any Speaker Preset." See <a href="/guide/free-and-pro/">Free and Pro</a> and <a href="/guide/troubleshooting/">Troubleshooting</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +346,22 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Why can I send an edit only to Preset 1?</summary><div class="body">The Preset 2 content is a computed filter, not a measured one. The app refuses an edited send to Preset 2 before it touches the receiver.</div></details>
-    <details><summary>How do I undo an edit send?</summary><div class="body">Send the stored file to Preset 1 again with the undo button. It counts as a send, and it cannot be verified because filters cannot be read back.</div></details>
-    <details><summary>Can I send an edited .oca file?</summary><div class="body">Yes, to Preset 1 on a MultEQ XT32 receiver. A file holding channel code 3 or 15 is refused.</div></details>
-    <details><summary>Does an edit send use a Free send?</summary><div class="body">Yes. It counts as one of the 15 Free sends.</div></details>
+    <details open><summary>Why can I send an edit only to Preset 1?</summary><div class="body">An edited curve is a computed filter, not a measured one, and the app sends it to Speaker Preset 1 only. A request for Preset 2 is refused before any command goes to the receiver.</div></details>
+    <details><summary>Does sending an edit change my stored file?</summary><div class="body">No. The file stays as it was imported. The edit is sent as a filter built from the file plus your points.</div></details>
+    <details><summary>Does an edited send use a Free send?</summary><div class="body">Yes. It counts as one of the 15 lifetime Free sends. A send to the demo receiver does not count.</div></details>
+    <details><summary>Can I send an edited .oca file?</summary><div class="body">Yes, to Speaker Preset 1 on a MultEQ XT32 receiver. A file holding channel code 3 or 15 is refused before anything is built.</div></details>
+    <details><summary>How do I go back after an edited send?</summary><div class="body">Use Undo: send the stored file to Preset 1 on the sheet. It sends the stored file again and counts as a send.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Edit curve gains</h3><p>Place gain cuts on a stored curve, 0 to -12 dB, saved in the app beside the file.</p></a>
+      <a class="gcard" href="/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Undo an edited send</h3><p>Undo an edited send by sending the stored file to Preset 1 again. It counts as a send.</p></a>
+      <a class="gcard" href="/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Send to receiver</h3><p>Send a stored .ady or .oca to a Speaker Preset: choose, check, confirm and watch it finish.</p></a>
+    </div>
   </div>
 </section>
 

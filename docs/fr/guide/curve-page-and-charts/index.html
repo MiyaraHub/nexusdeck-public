@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Page de courbe, graphiques et export - NexusDeck</title>
-<meta name="description" content="Ouvrez une courbe dans NexusDeck pour lire sa réponse en fréquence, changer de canal, voir la réponse impulsionnelle et le temps de propagation de groupe, exporter en PNG ou CSV et partager le fichier." />
+<title>Page de courbe, graphiques, export et Curve Studio | NexusDeck</title>
+<meta name="description" content="Lisez une courbe dans NexusDeck : choisissez un canal ou la superposition de tous les canaux, envoyez, comparez, modifiez les gains, exportez un PNG ou un CSV, partagez le fichier et utilisez Curve Studio." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Page de courbe, graphiques et export - NexusDeck" />
-<meta property="og:description" content="Ouvrez une courbe dans NexusDeck pour lire sa réponse en fréquence, changer de canal, voir la réponse impulsionnelle et le temps de propagation de groupe, exporter en PNG ou CSV et partager le fichier." />
+<meta property="og:title" content="Page de courbe, graphiques, export et Curve Studio | NexusDeck" />
+<meta property="og:description" content="Lisez une courbe dans NexusDeck : choisissez un canal ou la superposition de tous les canaux, envoyez, comparez, modifiez les gains, exportez un PNG ou un CSV, partagez le fichier et utilisez Curve Studio." />
 <meta property="og:url" content="https://nexusdeck.app/fr/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Page de courbe, graphiques et export - NexusDeck" />
-<meta name="twitter:description" content="Ouvrez une courbe dans NexusDeck pour lire sa réponse en fréquence, changer de canal, voir la réponse impulsionnelle et le temps de propagation de groupe, exporter en PNG ou CSV et partager le fichier." />
+<meta name="twitter:title" content="Page de courbe, graphiques, export et Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Lisez une courbe dans NexusDeck : choisissez un canal ou la superposition de tous les canaux, envoyez, comparez, modifiez les gains, exportez un PNG ou un CSV, partagez le fichier et utilisez Curve Studio." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Une bibliothèque de fichiers de calibrage pour les récepteurs AV Denon et Marantz.",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "Lire une courbe canal par canal",
-      "description": "Ouvrez une courbe dans NexusDeck pour lire sa réponse en fréquence, changer de canal, voir la réponse impulsionnelle et le temps de propagation de groupe, exporter en PNG ou CSV et partager le fichier.",
+      "description": "Lisez une courbe dans NexusDeck : choisissez un canal ou la superposition de tous les canaux, envoyez, comparez, modifiez les gains, exportez un PNG ou un CSV, partagez le fichier et utilisez Curve Studio.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "fr",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "Le lissage modifie-t-il mon fichier ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Le lissage ne sert qu'à l'affichage et n'est jamais enregistré dans le fichier conservé."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Où voir la réponse impulsionnelle et le temps de propagation de groupe ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sur la page Détails d'une courbe .ady. Ils sont dérivés de la réponse conservée."
+        "text": "Non. Le lissage ne change que le tracé. Le fichier, et ce qu'envoie un bouton Envoyer vers un preset, restent tels que stockés."
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "Qu'envoie Partager le fichier ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le fichier d'origine conservé, tel quel."
+        "text": "Le fichier stocké, octet pour octet comme vous l'avez importé. Vos modifications n'y sont pas."
       }
     },
     {
       "@type": "Question",
-      "name": "Puis-je exporter le graphique ?",
+      "name": "Comment voir tous les canaux à la fois ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Exportez une image PNG du graphique, ou un CSV avec le séparateur et l'ensemble de points de votre choix."
+        "text": "Touchez la puce Tous. La légende devient Superposition de tous les canaux."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Que puis-je exporter ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un PNG du graphique, ou un CSV de la courbe tracée avec un délimiteur virgule, point-virgule ou tabulation et des colonnes facultatives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi le bouton d'envoi indique-t-il Preset 2 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il suit le Speaker Preset sur lequel se trouve le récepteur. Envoyer vers le Preset 2 est Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où sont la réponse impulsionnelle et le retard de groupe ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sur la page Détails, un graphique par canal. Touchez la ligne Détails sur la page de courbe."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "Comment exporter un graphique de courbe en CSV dans NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ouvrir la courbe",
+      "text": "Touchez la courbe dans l'onglet Curves."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Choisir quoi exporter",
+      "text": "Touchez une puce de canal, ou Tous pour chaque canal."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Toucher Exporter",
+      "text": "Choisissez Partager les données en CSV."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Régler le format",
+      "text": "Choisissez Virgule, Point-virgule ou Tabulation, et les colonnes facultatives."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Copier ou partager",
+      "text": "Vérifiez l'aperçu, puis copiez le CSV ou partagez le fichier."
     }
   ]
 }
@@ -228,7 +284,8 @@
     <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
-      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/features/">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
       <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
       <a href="/fr/guide/supported-receivers/">Récepteurs</a>
       <a href="/fr/faq/">FAQ</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; Page de courbe et graphiques</div>
-    <div class="eyebrow">La bibliothèque</div>
+    <div class="eyebrow">Votre bibliothèque</div>
     <h1>Lire une courbe <span class="g">canal par canal</span></h1>
-    <p>Touchez une courbe et vous arrivez sur sa page. Le graphique, les pastilles de canaux et les boutons y sont tous.</p>
+    <p>Touchez une courbe et sa page s'ouvre : le graphique de filtre, une puce par canal, et chaque action pour ce fichier.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Page de courbe</div>
-      <h2>Le graphique et ses boutons</h2>
-    </div>
-<p class="lead">La page de courbe trace la réponse en fréquence. Chaque canal a sa propre pastille. Touchez une pastille pour activer ou désactiver ce canal.</p><p class="lead">Les modifications faites avec <strong>Edit gains</strong> sont enregistrées à côté de la courbe. Le fichier d'origine n'est pas modifié.</p><p class="lead">Les boutons sont <strong>Envoyer</strong>, <strong>Comparer</strong>, <strong>Modifier les gains</strong> et <strong>Exporter</strong>. Deux lignes mènent plus loin : <strong>Modifications</strong> et <strong>Détails</strong>. Pour l'envoi, voir <a href="/fr/guide/send-to-receiver/">Envoyer</a>. Pour les modifications, voir <a href="/fr/guide/edit-gains/">Modifier</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="La page de courbe NexusDeck avec un graphique de réponse en fréquence et des pastilles de canaux" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>La page de courbe</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Détails</div>
-      <h2>Ce que contient la page Détails</h2>
-    </div>
-<ul><li>Le nom, l'outil source, les canaux, la date d'importation et les informations sur le fichier.</li><li>Votre note, vos remarques, le dossier et les étiquettes. Voir <a href="/fr/guide/folders-tags-search/">Dossiers, étiquettes et recherche</a>.</li><li>Une carte pour chaque canal avec ses statistiques.</li><li><strong>Partager le fichier</strong> partage le fichier d'origine conservé.</li><li>Renommer et supprimer. Supprimer demande d'abord une confirmation.</li></ul><p class="lead">Pour une courbe .ady, la page propose aussi <strong>Impulsion</strong> et <strong>Temps de propagation de groupe</strong>. Les deux sont calculés à partir de la réponse conservée et servent uniquement à la consultation.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Studio</div>
-      <h2>Lire le graphique de près</h2>
-    </div>
-<p class="lead">Curve Studio s'ouvre depuis la ligne <strong>Comparer et Batch Map</strong> de l'onglet Courbes. Il a un axe de fréquence logarithmique et un axe en dB. Touchez ou faites glisser sur le graphique pour placer un curseur. L'affichage donne la fréquence et le niveau, ou <strong>aucune donnée</strong> là où la courbe n'a pas de point.</p><p class="lead">Le lissage propose des fractions d'octave de 1 à 48, boxcar ou gaussien, plus un interrupteur de tracé brut. Le lissage ne change que ce que vous voyez à l'écran. Il n'est jamais enregistré dans le fichier.</p><p class="lead">Des libellés le long de l'axe marquent les plages : <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDRANGE</strong>, <strong>PRESENCE</strong> et <strong>BRILLIANCE</strong>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Exporter</div>
-      <h2>Sortir le graphique</h2>
-    </div>
-<ul><li><strong>Partager le graphique en PNG</strong> crée une image du graphique.</li><li><strong>CSV</strong> demande un séparateur (<strong>Virgule</strong>, <strong>Point-virgule</strong> ou <strong>Tabulation</strong>) et les points : <strong>Tous les points</strong>, <strong>Bandes ISO 31</strong> ou <strong>96 pas logarithmiques</strong>.</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Page de courbe</div><h2>Ouvrir une courbe</h2></div>
+<div class="feat"><div><p class="lead">Touchez n'importe quelle courbe dans l'onglet <b>Curves</b> et sa page de courbe s'ouvre. C'est là que vous lisez le filtre, envoyez le fichier, lancez une modification, exportez le graphique ou partagez le fichier. Tout ce qu'il vous faut pour une courbe est sur cet écran.</p>
+<ol class="steps"><li><b>Touchez une courbe.</b> Le titre de la page est le nom de la courbe, ici <b>Living Room - Main Seat</b>.</li><li><b>Lisez le graphique.</b> Il trace le filtre d'un canal, de 20 Hz à 20 kHz. La légende nomme le canal et donne les extrêmes, par exemple <b>AVANT GAUCHE</b>, <b>Tel que tracé : maximum -1.1 dB à 135 Hz, minimum -20.1 dB à 36.7 Hz</b>.</li><li><b>Utilisez les boutons en dessous.</b> Le bouton d'envoi, puis <b>Comparer</b>, <b>Modifier les gains</b> et <b>Exporter</b>, puis les lignes <b>Modifications</b> et <b>Détails</b>.</li></ol>
+<p>Les captures de cette page viennent du récepteur de démonstration intégré, affiché comme Marantz CINEMA 30 (DEMO).</p></div>
+<div class="shots one"><img alt="Page de courbe pour Living Room - Main Seat avec le graphique de filtre Avant gauche, les puces de canal, Envoyer vers le Preset 1, Comparer, Modifier les gains et Exporter" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si le fichier n'a pas pu être lu, la page le dit à la place du graphique et rien n'est tracé. Une ancienne entrée .mdat de la version 0.5.0 affiche <b>Format non pris en charge</b> ; les nouveaux imports doivent être en .ady ou .oca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Canaux</div><h2>Choisir un canal, ou les voir tous</h2></div>
+<div class="feat rev"><div><p class="lead">Les puces sous le graphique choisissent ce qui est tracé. Il y a une puce par canal, dans l'ordre des enceintes avec les subwoofers en dernier, et une puce <b>Tous</b> en premier.</p>
+<ol class="steps"><li><b>Touchez une puce de canal</b>, par exemple <b>Centre</b>. Le graphique et sa légende passent sur ce canal.</li><li><b>Touchez Tous.</b> La légende devient <b>SUPERPOSITION DE TOUS LES CANAUX</b> et chaque canal est tracé sur un seul graphique.</li><li><b>Faites défiler les puces latéralement</b> pour atteindre le reste d'un fichier de 13 canaux.</li></ol>
+<p>L'ordre à l'écran sert uniquement à la lecture. Le fichier garde son propre ordre de canaux.</p></div>
+<div class="shots one"><img alt="Page de courbe avec la puce Tous activée, traçant ensemble chaque canal du fichier sous Superposition de tous les canaux" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Chaque série est une couleur et un motif de tirets, donc deux canaux ne partagent jamais une ligne. Dans la superposition, la ligne la plus haute et la plus basse n'est pas indiquée, car elle appartient à un seul canal.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envoyer</div><h2>Le bouton d'envoi</h2></div>
+<div class="feat"><div><p class="lead">Le large bouton sous le graphique envoie ce fichier stocké vers le récepteur utilisé. Il nomme le Speaker Preset qu'il va écrire, par exemple <b>Envoyer vers le Preset 1</b>, et suit le preset sur lequel se trouve le récepteur. Quand le preset actif n'est pas connu, il propose le Preset 1.</p>
+<ol class="steps"><li><b>Vérifiez le récepteur.</b> La barre supérieure nomme le récepteur utilisé.</li><li><b>Touchez le bouton d'envoi.</b> La feuille d'envoi s'ouvre et vérifie le fichier par rapport au récepteur.</li><li><b>Confirmez.</b> Rien n'est écrit tant que vous n'avez pas confirmé. Tout le déroulement est dans <a href="/fr/guide/send-to-receiver/">Envoyer vers un récepteur</a>.</li></ol></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Le bouton est absent sur l'exemple, qui ne peut pas être envoyé. Sans récepteur associé, la note indique <b>Aucun récepteur n'est encore associé. Associez-en un d'abord dans l'onglet Connect.</b> (voir <a href="/fr/guide/connect-a-receiver/">Connecter un récepteur</a>). En Free, un envoi vers le Speaker Preset 2 ouvre la feuille Pro ; voir <a href="/fr/guide/free-and-pro/">Free et Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Comparer</div><h2>Comparer</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Comparer</b> ouvre Curve Studio en mode Compare avec ce fichier comme A. Touchez un fichier dans la liste pour le placer dans B. Compare est Pro.</p>
+<p>L'analyse A et B, le curseur et les moyennes par bande sont dans <a href="/fr/guide/compare-curves/">Comparer des courbes</a>.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Modifier les gains</div><h2>Modifier les gains</h2></div>
+<div class="feat"><div><p class="lead"><b>Modifier les gains</b> ouvre l'éditeur de courbes, où vous placez des réductions de gain sur un filtre que le fichier contient déjà. Réductions uniquement, de 0 dB à -12 dB. La modification est enregistrée à côté de la courbe et le fichier n'est jamais changé.</p>
+<p>La façon de placer, déplacer et enregistrer des points est dans <a href="/fr/guide/edit-gains/">Modifier les gains</a>. L'envoi d'une modification, vers le Speaker Preset 1 uniquement, est dans <a href="/fr/guide/send-an-edit/">Envoyer une modification</a>.</p></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> <b>Modifier les gains</b> est désactivé sur l'exemple. L'éditeur ne crée pas de nouvelle courbe à partir d'une mesure et n'ajoute jamais un filtre que le fichier n'a pas.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exporter</div><h2>Exporter le graphique ou les données</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Exporter</b> remet ce qui est tracé à une autre app. Utilisez-le pour publier un graphique sur un forum ou charger les chiffres dans un tableur.</p>
+<ol class="steps"><li><b>Choisissez d'abord le canal</b> ou <b>Tous</b>. L'export suit ce qui est sur le graphique.</li><li><b>Touchez Exporter.</b> Une feuille propose <b>Partager le graphique en PNG</b> et <b>Partager les données en CSV</b>.</li><li><b>Pour une image,</b> touchez <b>Partager le graphique en PNG</b>. Votre feuille de partage s'ouvre avec l'image.</li><li><b>Pour les chiffres,</b> touchez <b>Partager les données en CSV</b>. La boîte de dialogue <b>Exporter la courbe tracée</b> s'ouvre. Choisissez le <b>DÉLIMITEUR</b> : <b>Virgule</b>, <b>Point-virgule</b> ou <b>Tabulation</b>. Activez les <b>COLONNES FACULTATIVES</b> voulues. Vérifiez l'aperçu, puis copiez-le ou partagez le fichier.</li></ol></div>
+<div class="shots one"><img alt="Feuille d'export ouverte depuis la page de courbe proposant Partager le graphique en PNG et Partager les données en CSV" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si le graphique n'a pas fini de se tracer, l'app dit <b>Graphique pas encore prêt, réessayez.</b> Les nombres du CSV utilisent toujours un point décimal, quel que soit le délimiteur. Si rien ne se trouve entre 20 Hz et 20 kHz, la boîte de dialogue dit <b>Rien à exporter entre 20 Hz et 20 kHz</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Modifications et Détails</div><h2>Les lignes Modifications et Détails</h2></div>
+<div class="feat"><div><ul><li><b>Modifications</b> montre combien de modifications enregistrées cette courbe possède, par exemple <b>0</b>. Touchez-la pour la carte Modifications, où vous ouvrez une modification ou en démarrez une nouvelle. La carte dit <b>Une modification est un ensemble de réductions de gain que vous placez sur cette courbe. Les modifications sont enregistrées dans cette app. Un .ady ou .oca modifié ne peut être envoyé que vers le Speaker Preset 1, comme un filtre calculé, non mesuré.</b></li><li><b>Détails</b>, <b>Cible, remarques, canaux</b>, ouvre la page Détails : les infos du fichier, la note, les remarques, le dossier et les tags, et un graphique par canal. Voir <a href="/fr/guide/curve-details/">Détails de la courbe</a> et <a href="/fr/guide/folders-tags-search/">Dossiers, tags, notes et remarques</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Partager et menu</div><h2>Partager le fichier, Renommer et Supprimer</h2></div>
+<div class="feat rev"><div><p class="lead">La barre supérieure de la page de courbe a <b>Partager le fichier</b> et <b>Afficher le menu</b>.</p>
+<ol class="steps"><li><b>Partagez le fichier.</b> Touchez <b>Partager le fichier</b>. Votre feuille de partage reçoit le fichier stocké, octet pour octet comme vous l'avez importé. Les modifications n'y sont pas.</li><li><b>Ouvrez le menu.</b> Touchez <b>Afficher le menu</b>, les trois points. Il contient <b>Renommer</b> et <b>Supprimer</b>.</li><li><b>Renommer.</b> Touchez <b>Renommer</b>, saisissez un nouveau nom dans <b>Renommer la courbe</b>, et enregistrez. Seul le nom dans la bibliothèque change.</li><li><b>Supprimer.</b> Touchez <b>Supprimer</b>. La boîte de dialogue <b>Supprimer la courbe ?</b> dit que la courbe sera retirée de votre bibliothèque et que le fichier d'origine sur votre appareil n'est pas touché. Si la courbe a des modifications, elle dit qu'elles partent aussi.</li></ol></div>
+<div class="shots one"><img alt="Page de courbe avec son menu ouvert depuis les trois points, proposant Renommer et Supprimer" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Supprimer ne peut pas être annulé. Pour garder une copie, partagez d'abord le fichier ou faites une <a href="/fr/guide/library-backup/">sauvegarde de la bibliothèque</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio, mode Curve</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio est l'établi plus grand. Ouvrez-le depuis l'onglet Curves : <b>Plus d'actions</b>, <b>Comparer et Batch Map</b>. Son sélecteur indique <b>Curve</b>, <b>Compare</b> et <b>Batch Map</b>. Le mode Curve trace un fichier avec plus de commandes que la page de courbe.</p>
+<ol class="steps"><li><b>Lisez l'en-tête.</b> <b>COURBE</b> nomme le fichier, et <b>ENVOYER AU RÉCEPTEUR</b> nomme le récepteur utilisé, ici <b>Marantz CINEMA 30 (DEMO, dans cette app, sans réseau)</b>.</li><li><b>Choisissez un canal</b> avec les puces, ou <b>Tous</b>. Glissez sur le graphique pour une lecture ; là où le fichier ne contient rien, elle indique « aucune donnée ».</li><li><b>Lissez le tracé.</b> Sous <b>LISSAGE, À L'ÉCRAN UNIQUEMENT</b>, choisissez <b>Désactivé</b> ou une fraction comme <b>1/3 oct</b>. Activez <b>Afficher aussi la courbe stockée</b> pour tracer la courbe stockée en pointillés derrière.</li><li><b>Envoyer.</b> <b>Envoyer vers le Preset 1</b> et <b>Envoyer vers le Preset 2</b> se trouvent sous le graphique.</li></ol></div>
+<div class="shots one"><img alt="Curve Studio en mode Curve avec le graphique de filtre, les boutons Envoyer vers le Preset 1 et 2, les puces de canal et les choix de lissage" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Le lissage ne change que le tracé. Le fichier, et ce qu'envoie un bouton Envoyer vers un preset, restent tels que stockés. Batch Map est sur <a href="/fr/guide/batch-map/">Batch Map</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablette</div><h2>Deux volets sur une tablette</h2></div>
+<div class="feat rev"><div><p class="lead">Sur une fenêtre de 760 dp de large ou plus, l'onglet Curves se divise en deux. La liste de la bibliothèque reste à gauche et la page de courbe s'ouvre à droite.</p>
+<ol class="steps"><li><b>Touchez une courbe</b> dans le volet de gauche. Sa page remplit le volet de droite, avec le même graphique, les mêmes puces et les mêmes boutons que sur un téléphone.</li><li><b>Touchez une autre courbe</b> pour changer sans revenir en arrière.</li><li><b>Utilisez la barre supérieure</b> du volet de droite pour <b>Partager le fichier</b> et le menu.</li></ol></div>
+<div class="shots one"><img alt="Disposition à deux volets sur tablette avec la liste de courbes à gauche et Living Room - Main Seat ouvert à droite avec Envoyer vers le Preset 2" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Le bouton d'envoi suit le preset actif du récepteur. Sur cette capture, le récepteur de démonstration est sur le Speaker Preset 2, donc le bouton indique <b>Envoyer vers le Preset 2</b>, ce qui est Pro.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">Questions fréquentes</div>
       <h2>Vos questions, nos réponses</h2>
     </div>
-    <details open><summary>Le lissage modifie-t-il mon fichier ?</summary><div class="body">Non. Le lissage ne sert qu'à l'affichage et n'est jamais enregistré dans le fichier conservé.</div></details>
-    <details><summary>Où voir la réponse impulsionnelle et le temps de propagation de groupe ?</summary><div class="body">Sur la page Détails d'une courbe .ady. Ils sont dérivés de la réponse conservée.</div></details>
-    <details><summary>Qu'envoie Partager le fichier ?</summary><div class="body">Le fichier d'origine conservé, tel quel.</div></details>
-    <details><summary>Puis-je exporter le graphique ?</summary><div class="body">Oui. Exportez une image PNG du graphique, ou un CSV avec le séparateur et l'ensemble de points de votre choix.</div></details>
+    <details open><summary>Le lissage modifie-t-il mon fichier ?</summary><div class="body">Non. Le lissage ne change que le tracé. Le fichier, et ce qu'envoie un bouton Envoyer vers un preset, restent tels que stockés.</div></details>
+    <details><summary>Qu'envoie Partager le fichier ?</summary><div class="body">Le fichier stocké, octet pour octet comme vous l'avez importé. Vos modifications n'y sont pas.</div></details>
+    <details><summary>Comment voir tous les canaux à la fois ?</summary><div class="body">Touchez la puce Tous. La légende devient Superposition de tous les canaux.</div></details>
+    <details><summary>Que puis-je exporter ?</summary><div class="body">Un PNG du graphique, ou un CSV de la courbe tracée avec un délimiteur virgule, point-virgule ou tabulation et des colonnes facultatives.</div></details>
+    <details><summary>Pourquoi le bouton d'envoi indique-t-il Preset 2 ?</summary><div class="body">Il suit le Speaker Preset sur lequel se trouve le récepteur. Envoyer vers le Preset 2 est Pro.</div></details>
+    <details><summary>Où sont la réponse impulsionnelle et le retard de groupe ?</summary><div class="body">Sur la page Détails, un graphique par canal. Touchez la ligne Détails sur la page de courbe.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Poursuivre la lecture</div><h2>Guides associés</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fr/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Bibliothèque et importation</h3><p>L'onglet Curves, le bouton Importer, quels fichiers s'importent, et la limite Free de trois fichiers de courbes.</p></a>
+      <a class="gcard" href="/fr/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Parcourir, rechercher et trier</h3><p>Recherche, puces de filtre, ordre de tri, filtre de note et vue grille ou liste dans l'onglet Curves.</p></a>
+      <a class="gcard" href="/fr/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Sélectionner plusieurs courbes</h3><p>Appui long pour sélectionner plusieurs courbes, puis les comparer, les supprimer, les déplacer vers un dossier ou les taguer d'un coup.</p></a>
+      <a class="gcard" href="/fr/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Dossiers, tags, notes et remarques</h3><p>Rangez une courbe dans un dossier, taguez-la, notez-la et écrivez des remarques sur sa page Détails.</p></a>
+      <a class="gcard" href="/fr/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Détails de la courbe</h3><p>La page Détails : infos du fichier, vos cartes, et un graphique de filtre, de réponse impulsionnelle et de retard de groupe par canal.</p></a>
+      <a class="gcard" href="/fr/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Mesures</h3><p>Consultez les mesures .frd, REW text, Dirac .liveproject et MultEQ-X .mqx, et consultez et comparez leurs courbes.</p></a>
+    </div>
   </div>
 </section>
 
@@ -323,7 +425,7 @@
       <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
       <a href="/fr/legal/">Mentions légales et marques</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une application indépendante et n'est ni affiliée à, ni approuvée par, ni sponsorisée par Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou toute autre société ou tout autre développeur cité sur ce site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous les noms sont utilisés uniquement pour identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
   </div>
 </footer>
 

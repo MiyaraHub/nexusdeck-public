@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Könyvtármentés és visszaállítás - NexusDeck</title>
-<meta name="description" content="Mentse a NexusDeck könyvtárát egyetlen .ndbackup fájlba, és állítsa vissza Merge vagy Replace móddal. A mentés és a visszaállítás Pro funkció." />
+<title>A görbemédiatár mentése és visszaállítása | NexusDeck</title>
+<meta name="description" content="A NexusDeck Biztonsági mentés fülén a Mentés most .ndbackup fájlt ír, a Visszaállítás mentésből egyesíti vagy lecseréli a médiatárat, a Mentett biztonsági másolatok pedig az előbeállítás-mentéseket listázza." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Könyvtármentés és visszaállítás - NexusDeck" />
-<meta property="og:description" content="Mentse a NexusDeck könyvtárát egyetlen .ndbackup fájlba, és állítsa vissza Merge vagy Replace móddal. A mentés és a visszaállítás Pro funkció." />
+<meta property="og:title" content="A görbemédiatár mentése és visszaállítása | NexusDeck" />
+<meta property="og:description" content="A NexusDeck Biztonsági mentés fülén a Mentés most .ndbackup fájlt ír, a Visszaállítás mentésből egyesíti vagy lecseréli a médiatárat, a Mentett biztonsági másolatok pedig az előbeállítás-mentéseket listázza." />
 <meta property="og:url" content="https://nexusdeck.app/hu/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Könyvtármentés és visszaállítás - NexusDeck" />
-<meta name="twitter:description" content="Mentse a NexusDeck könyvtárát egyetlen .ndbackup fájlba, és állítsa vissza Merge vagy Replace móddal. A mentés és a visszaállítás Pro funkció." />
+<meta name="twitter:title" content="A görbemédiatár mentése és visszaállítása | NexusDeck" />
+<meta name="twitter:description" content="A NexusDeck Biztonsági mentés fülén a Mentés most .ndbackup fájlt ír, a Visszaállítás mentésből egyesíti vagy lecseréli a médiatárat, a Mentett biztonsági másolatok pedig az előbeállítás-mentéseket listázza." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz.",
+      "description": "Kalibrációs könyvtár .ady, .oca, Dirac Live és MultEQ-X fájlokhoz, Denon és Marantz AV-vevőkészülékekhez.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Mentse a könyvtárát egyetlen fájlba",
-      "description": "Mentse a NexusDeck könyvtárát egyetlen .ndbackup fájlba, és állítsa vissza Merge vagy Replace móddal. A mentés és a visszaállítás Pro funkció.",
+      "description": "A NexusDeck Biztonsági mentés fülén a Mentés most .ndbackup fájlt ír, a Visszaállítás mentésből egyesíti vagy lecseréli a médiatárat, a Mentett biztonsági másolatok pedig az előbeállítás-mentéseket listázza.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "hu"
+      "inLanguage": "hu",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Milyen fájlt készít a mentés?",
+      "name": "Milyen fájlt készít a Mentés most?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Egy .ndbackup fájlt, amely a fájljait, méréseit, jegyzeteit, mappáit és címkéit tartalmazza."
+        "text": "Egy .ndbackup fájlt, benne minden importált görbe bájtról bájtra, minden mérés, a médiatár metaadatai, a mappáid és címkéid, a görbeszerkesztések, az előbeállítás-nevek és az előbeállítás-mentések."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Mi a különbség a Merge és a Replace között?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A Merge megtartja a könyvtárát, és hozzáadja, ami új. A Replace előbb letörli a könyvtárat, majd újraépíti a mentésből."
+        "text": "Az Egyesítés megtartja a helyi médiatárat, és hozzáad mindent, ami új. A Csere előbb letöröl minden görbét, mérést, mappát és címkét ezen az eszközön, majd újraépíti a médiatárat a mentésből. A Csere nem vonható vissza."
       }
     },
     {
       "@type": "Question",
-      "name": "Ingyenes a mentés?",
+      "name": "Ingyenes a médiatár mentése?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nem. Az .ndbackup fájlok exportálása és visszaállítása a Pro része."
+        "text": "Nem. Az .ndbackup fájlok exportálása és visszaállítása Pro funkció. A minden küldés előtt készülő mentés Free és Pro szinten is elérhető."
       }
     },
     {
       "@type": "Question",
-      "name": "Tartalmazza a mentés a méréseimet?",
+      "name": "Visszaállíthatok hangszóró-előbeállítás mentést a vevőkészülékre?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Igen, a Dirac Live és MultEQ-X projekteket is."
+        "text": "Ma még nem. Minden előbeállítás-mentésnél az látszik: A visszaállítás nem érhető el, és az értékek listája, amelyeket az alkalmazás nem tud visszaírni. A médiatár visszaállítása csak a mentési rekordokat teszi vissza az alkalmazásba."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Miért nem lettek alkalmazva az előbeállítás-neveim a visszaállítás után?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ehhez egy azonos modellű, párosított vevőkészülék kell. Párosítsd a Csatlakozáson, majd állítsd vissza újra Egyesítéssel."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "A NexusDeck médiatár mentése és visszaállítása",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Nyisd meg a Biztonsági mentést",
+      "text": "Koppints a Biztonsági mentésre az alsó sávban vagy az oldalsávban."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Koppints a Mentés mostra",
+      "text": "A MÉDIATÁR EXPORTÁLÁSA kártyán koppints a Mentés mostra, és olvasd el a Médiatár exportálása párbeszédablakot."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Exportáld a fájlt",
+      "text": "Adj hozzá egy nem kötelező megjegyzést, koppints az .ndbackup exportálása gombra, és a megosztási lapon válaszd ki, hová kerüljön a fájl."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Indíts el egy visszaállítást",
+      "text": "Koppints a Visszaállítás mentésből gombra, és válaszd az Egyesítés .ndbackup fájlból vagy a Csere .ndbackup fájlra lehetőséget."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Válassz és erősítsd meg",
+      "text": "Válaszd ki az .ndbackup fájlt, nézd meg a Visszaállítja ezt a biztonsági mentést? előnézetet, és koppints a Visszaállítás gombra."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Olvasd el a jelentést",
+      "text": "Ellenőrizd a darabszámokat, és hogy az előbeállítás-nevek és az előbeállítás-mentések alkalmazva lettek-e."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Könyvtármentés",
+      "name": "A Mentés fül",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/features/">Funkciók</a>
       <a href="/hu/guide/">Felhasználói útmutató</a>
       <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
       <a href="/hu/guide/supported-receivers/">Készülékek</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/hu/">Főoldal</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; Könyvtármentés</div>
+    <div class="crumb"><a href="/hu/">Főoldal</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; A Biztonsági mentés fül</div>
     <div class="eyebrow">Biztonsági mentés</div>
     <h1>Mentse a könyvtárát <span class="g">egyetlen fájlba</span></h1>
-    <p>Egy .ndbackup fájl tartalmazza a görbéit, méréseit, mappáit és címkéit. A mentés és a visszaállítás a Pro része.</p>
+    <p>A Biztonsági mentés fül egyetlen .ndbackup fájlba írja a görbéidet, méréseidet, mappáidat, címkéidet és előbeállítás-mentéseidet, és Egyesítéssel vagy Cserével olvassa vissza. Mindkettő a Pro része.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Mentés</div>
-      <h2>Mentés most</h2>
-    </div>
-<p class="lead">Nyissa meg a <strong>Backup</strong> fület, és koppintson a <strong>Back up now</strong> gombra. Használhatja az <strong>Export library</strong> és az <strong>Export .ndbackup</strong> lehetőséget is, majd oszthatja meg a fájlt meghajtóra, e-mailbe vagy bármely felhőbe.</p><p class="lead">A fájl tartalma:</p><ul><li>Minden importált fájl, bájtról bájtra.</li><li>Minden mérés, a Dirac Live és MultEQ-X projekteket is beleértve.</li><li>Könyvtári adatok, például megjelenített név, forráseszköz és jegyzetek.</li><li>A mappái és címkéi.</li><li>Egy formátumverzió, hogy egy későbbi alkalmazás vissza tudja állítani.</li><li>A vevő előbeállítás-mentései.</li></ul><p class="lead">A <strong>Saved backups</strong> az eszközön tartott mentéseket listázza. Ha a fájl kész, az alkalmazás ezt mondja: <strong>Backup ready at</strong>, majd megadja, hol van.</p><p class="lead">Ha a fájl nem lett megosztva, az alkalmazás ezt közli, és figyelmeztet, hogy a fájl hiányos lehet. A könyvtára egyik esetben sem változik.</p><p class="lead">A Settings menüben van egy <strong>Delete all data</strong> lehetőség. Eltávolítja a könyvtárat, mappákat, címkéket, méréseket és mentésfájlokat, ezért előbb tartson másolatot az .ndbackup fájlról meghajtón vagy felhőben. A Replace használata előtt is mentsen.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Visszaállítás</div>
-      <h2>Merge vagy Replace</h2>
-    </div>
-<p class="lead">Koppintson a <strong>Pick .ndbackup</strong> gombra, és válasszon fájlt. A visszaállítás előbb rákérdez, és megmutatja, mi fog változni. A <strong>Restore this backup?</strong> kérdés megmutatja, mikor készült a mentés.</p><ul><li>A <strong>Merge from .ndbackup</strong> megtartja a helyi könyvtárát, és hozzáad mindent, ami új.</li><li>A <strong>Replace with .ndbackup</strong> előbb mindent letöröl. A <strong>Replace library?</strong> kérdés figyelmeztet, hogy ez nem vonható vissza.</li></ul><p class="lead">Ha a visszaállítás nem fejeződik be, az alkalmazás ezt közli. A Replace esetén előfordulhat, hogy a könyvtára már kiürült vagy csak részben állt vissza.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Vevő előbeállításai</div>
-      <h2>Előbeállítás-mentések</h2>
-    </div>
-<p class="lead">A vevőről készült előbeállítás-mentések ezen az eszközön vannak tárolva, és az .ndbackup fájlban utaznak. A visszaállítás ugyanazon típusú párosított vevőre teszi vissza őket.</p><p class="lead">A mentés és a visszaállítás Pro funkció. Pro nélkül az eszközön lévő könyvtára nem változik. Lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A Mentés fül</div><h2>Mit tartalmaz a Biztonsági mentés fül</h2></div>
+<div class="feat"><div><p class="lead">A Biztonsági mentés a négy fül harmadika. Három dolgot tartalmaz: a <b>MÉDIATÁR EXPORTÁLÁSA</b> kártyát, amely az egész médiatáradat egyetlen .ndbackup fájlba írja, a <b>MENTETT BIZTONSÁGI MÁSOLATOK</b> listát a használatban lévő vevőkészülék legutóbbi hangszóró-előbeállítás-mentésével, és két sort alul: az <b>Előbeállítás-mentések megnyitása</b> és a <b>Visszaállítás mentésből</b> sort. Az ezen az oldalon lévő képernyőképek a beépített demó vevőkészülékről származnak, amely Marantz CINEMA 30 (DEMO) néven látszik.</p><ol class="steps"><li><b>Nyisd meg a fület.</b> Koppints a <b>Biztonsági mentés</b> elemre a telefon alsó sávjában, vagy a táblagép vagy széles ablak oldalsávjában.</li><li><b>Olvasd el a felső kártyát.</b> A <b>MÉDIATÁR EXPORTÁLÁSA</b> ezt írja: "Görbék, mérések, mappák, címkék és előbeállítás-mentések egyetlen fájlban", és rajta van a <b>Mentés most</b> gomb.</li><li><b>Nézd meg a listát.</b> A <b>MENTETT BIZTONSÁGI MÁSOLATOK</b> a használatban lévő vevőkészülék minden hangszóró-előbeállításához egy sort mutat a legutóbbi mentés idejével.</li><li><b>Menj tovább.</b> Az <b>Előbeállítás-mentések megnyitása</b> a teljes előzményeket mutatja, a <b>Visszaállítás mentésből</b> pedig egy .ndbackup fájl visszaolvasására szolgál.</li></ol></div>
+<div class="shots one"><img alt="A Biztonsági mentés fül a Médiatár exportálása kártyával, a Mentés most gombbal, két mentett hangszóró-előbeállítás sorral és az Előbeállítás-mentések megnyitása sorral" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A Biztonsági mentés fülön a rendszer vissza gomb az Előbeállításokra visz, nem arra a képernyőre, ahonnan jöttél. Itt két különböző dolgot hívnak mentésnek: az .ndbackup fájl a médiatárad másolata, míg az előbeállítás-mentés egy vevőkészülék hangszóró-előbeállítás-beállításainak másolata. Ezeket ez az oldal és az <a href="/hu/guide/presets-and-backups/">Előbeállítások és mentések</a> oldal magyarázza.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exportálás</div><h2>Mentés most: a médiatár exportálása</h2></div>
+<div class="feat rev"><div><p class="lead">A <b>Mentés most</b> egyetlen .ndbackup fájlt ír, és átadja az eszközöd megosztási lapjának, így elmentheted egy meghajtóra, felhőmappába vagy másik alkalmazásba. Használd új telefonra váltás előtt, az <a href="/hu/guide/settings-and-about/">Összes adat törlése</a> előtt, vagy bármikor, ha olyan fájlokat adtál hozzá, amelyek elvesztését nehezen viselnéd.</p><ol class="steps"><li><b>Koppints a Mentés mostra.</b> A fül tetején, a <b>MÉDIATÁR EXPORTÁLÁSA</b> kártyán van.</li><li><b>Olvasd el a párbeszédablakot.</b> A <b>Médiatár exportálása</b> azt mondja, hogy "Minden görbét, mérést, mappát és címkét egy .ndbackup fájlba csomagol", és felsorolja, mi tartozik bele.</li><li><b>Adj hozzá megjegyzést, ha szeretnél.</b> A <b>Megjegyzés ehhez a mentéshez (nem kötelező)</b> mező legfeljebb 280 karaktert fogad. Az alatta lévő számláló mutatja, mennyi maradt.</li><li><b>Koppints az .ndbackup exportálása gombra.</b> Az alkalmazás kiírja: "A mentés elkészült itt:" és a fájl helyét, majd megnyitja a megosztási lapot. A <b>Mégse</b> bezárja a párbeszédablakot, és semmi sem íródik.</li><li><b>Válaszd ki, hová kerüljön.</b> A megosztási lapon válassz meghajtót, felhőalkalmazást, levelezőt vagy fájlkezelőt.</li></ol></div>
+<div class="shots one"><img alt="A Médiatár exportálása párbeszédablak, amely felsorolja, mit tartalmaz egy .ndbackup, az előbeállítás-mentés megjegyzését, egy üres megjegyzésmezőt és az .ndbackup exportálása gombot" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Ha a megosztás nem fejeződik be, az alkalmazás ezt írja: "A mentés nem lett megosztva, és a fájlja hiányos lehet. A médiatárad nem változott." Futtasd újra a <b>Mentés most</b> műveletet. iPhone-on, iPaden és Macen a párbeszédablak az AirDropot is megnevezi mint helyet a fájl küldéséhez.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tartalom</div><h2>Mit tartalmaz egy .ndbackup fájl</h2></div>
+<div><p class="lead">A <b>Médiatár exportálása</b> párbeszédablak az alkalmazás saját szavaival listázza a tartalmat. Minden elem másolat; az exportálás nem változtatja meg az eszközön lévő médiatárat.</p><table class="t" style="margin-top:14px"><thead><tr><th>Párbeszédablak sora</th><th>Mit fed le</th></tr></thead><tbody><tr><td>Minden importált fájl, bájtról bájtra</td><td>Az .ady és .oca görbéid pontosan úgy, ahogy importáltad</td></tr><tr><td>Minden mérés, beleértve a Dirac Live és MultEQ-X projekteket</td><td>.frd, REW .txt, .liveproject és .mqx fájlok a <a href="/hu/guide/measurements/">Mérések</a> közül</td></tr><tr><td>Médiatár metaadatai (megjelenítendő név, forráseszköz, jegyzetek)</td><td>A <a href="/hu/guide/curve-page-and-charts/">görbeoldalon</a> beállított nevek és jegyzetek</td></tr><tr><td>A mappáid és címkéid</td><td>Minden a <a href="/hu/guide/folders-tags-search/">Mappák, címkék és keresés</a> részből</td></tr><tr><td>Egy formátumverzió, hogy egy későbbi alkalmazás vissza tudja állítani</td><td>Lehetővé teszi, hogy egy újabb NexusDeck beolvasson egy régebbi mentést</td></tr></tbody></table><p style="margin-top:14px">A görbeszerkesztések azzal a görbével utaznak, amelyikhez tartoznak, így a <a href="/hu/guide/edit-gains/">Erősítés szerkesztése</a> részben mentett erősítéscsökkentések a fájllal együtt térnek vissza. A hangszóró-előbeállítás-nevek és az előbeállítás-mentések is velük utaznak, vevőkészülék-modell szerint kulcsolva. A lista alatt a párbeszédablak ezt mondja: "Ezek ezen az eszközön vannak tárolva, és a fenti .ndbackup exportban is mentésre kerülnek. A visszaállítás visszateszi őket egy azonos modellű, párosított vevőkészülékre." Ez az alkalmazás megfogalmazása. A gyakorlatban a médiatár visszaállítása ezeket a mentési rekordokat egy azonos modellű, párosított vevőkészülék alkalmazásbeli listájába teszi vissza. A vevőkészülékre nem ír semmit, és az előbeállítás-mentés vevőkészülékre való visszaírása ma nem érhető el.</p></div>
+<div class="note"><b>Mi romolhat el.</b> Az .ndbackup fájlok fájlokat tartalmaznak, nem a vásárlásodat. A Pro az áruházi fiókodhoz kötött, és a <b>Vásárlások visszaállítása</b> hozza vissza, lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a>. Az ingyenes küldések száma sincs a fájlban.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mentett biztonsági másolatok</div><h2>A Mentett biztonsági másolatok lista</h2></div>
+<div><p class="lead">A <b>MENTETT BIZTONSÁGI MÁSOLATOK</b> a használatban lévő vevőkészülék rövid nézete. Minden hangszóró-előbeállításhoz egy sor tartozik a legutóbbi mentéssel, például "1. hangszóró-előbeállítás", egy időbélyeg, majd "hangszóró-beállítások mentve". Az alkalmazás minden .ady vagy .oca küldése előtt készít egyet, és te is készíthetsz egyet a <b>Mentés most</b> gombbal az előbeállítás-mentések képernyőjén.</p><ol class="steps"><li><b>Válaszd ki a vevőkészüléket.</b> A lista a felső sávban megnevezett vevőkészüléket követi. Ha több van párosítva, a név megérintésével választhatsz másikat.</li><li><b>Olvasd el a sorokat.</b> Minden sor megnevezi az előbeállítást és a mentés idejét.</li><li><b>Olvasd el a visszaállítás vezérlőt.</b> Ma minden előbeállítás-mentésnél az látszik: <b>A visszaállítás nem érhető el</b>. Koppints rá, hogy lásd az értékek listáját, amelyeket az alkalmazás nem tud visszaírni anélkül, hogy kitalálna valamit.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Párosított vevőkészülék nélkül a kártya ezt írja: "Még nincs párosított vevőkészülék. Az alkalmazás minden küldése előtt mentést készít a hangszóró-előbeállítás beállításairól." Vevőkészülékkel, de még küldések nélkül ezt írja: "Még nincs mentés. Az alkalmazás egyet készít minden, erre a vevőkészülékre küldött küldés előtt." A "A visszaállítás előbb rákérdez, és megmutatja, mi fog változni." lábléc azt írja le, hogyan kellene működnie egy visszaállításnak; nem azt jelenti, hogy a visszaállítás elérhető. A Visszaállítás nem érhető el üzenetről lásd: <a href="/hu/guide/troubleshooting/">Hibaelhárítás</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Előzmények</div><h2>Előbeállítás-mentések megnyitása</h2></div>
+<div><p class="lead">Az <b>Előbeállítás-mentések megnyitása</b> a használatban lévő vevőkészülék teljes mentési előzményét nyitja meg. Az értéke mutatja, hány van tárolva, például "6 mentve". Ugyanez a képernyő megnyílik az Előbeállítások > <b>Mentések</b> menüből és a Csatlakozás képernyő vevőkészülék-menüjéből.</p><ol class="steps"><li><b>Koppints az Előbeállítás-mentések megnyitására.</b> A sor csak akkor jelenik meg, ha egy vevőkészülék párosítva van.</li><li><b>Böngészd az előzményeket.</b> Minden mentés mutatja az előbeállítást, az időt, és küldés után azt, melyik médiatár-fájl váltotta le.</li><li><b>Készíts egyet most.</b> A képernyőn a <b>Mentés most</b> gombbal mentheted az aktív előbeállítást anélkül, hogy bármit küldenél. Ezt írja: "Menti az aktív hangszóró-előbeállítás beállításait. Semmi sem kerül elküldésre, és az előbeállítás nem változik."</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Az előbeállítás-mentést a vevőkészülékről olvassa a rendszer, ezért a vevőkészüléknek be kell lennie kapcsolva és csatlakoznia kell. Nem ébreszt fel készenléti állapotú vevőkészüléket. Ha eltávolítasz egy vevőkészüléket az alkalmazásból, az előbeállítás-mentései itt többé nem nyithatók meg, akkor sem, ha újra párosítod. A részletek az <a href="/hu/guide/presets-and-backups/">Előbeállítások és mentések</a> oldalon vannak.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Visszaállítás</div><h2>Visszaállítás mentésből: Egyesítés vagy Csere</h2></div>
+<div class="feat"><div><p class="lead">A <b>Visszaállítás mentésből</b> egy .ndbackup fájlt olvas be a médiatárba. Az <b>Egyesítés</b> hozzáad egy mentést ahhoz, ami már megvan, a <b>Csere</b> pedig pontosan a mentésre igazítja ezt az eszközt, például egy új telefonon.</p><ol class="steps"><li><b>Koppints a Visszaállítás mentésből gombra.</b> Ez a fül utolsó sora.</li><li><b>Válassz módot.</b> A párbeszédablak ezt mondja: "Az Egyesítés megtartja a helyi médiatárat, és hozzáad mindent, ami új. A Csere előbb mindent letöröl." Koppints az <b>Egyesítés .ndbackup fájlból</b> vagy a <b>Csere .ndbackup fájlra</b> lehetőségre.</li><li><b>Erősítsd meg a Cserét.</b> A Csere ezt kérdezi: "Lecseréli a médiatárat?", és figyelmeztet, hogy "letöröl minden görbét, mérést, mappát és címkét ezen az eszközön, és újraépíti a médiatárat a mentésből. Ez nem vonható vissza." A folytatáshoz koppints a <b>Csere</b> gombra.</li><li><b>Válaszd ki a fájlt.</b> A fájlválasztó megnyílik ezzel a címmel: <b>.ndbackup kiválasztása</b>.</li><li><b>Nézd meg az előnézetet.</b> A <b>Visszaállítja ezt a biztonsági mentést?</b> megmutatja, mikor készült, és hány görbét, mérést, mappát és címkét tartalmaz. Koppints a <b>Visszaállítás</b> gombra, vagy a <b>Mégse</b> gombra a leálláshoz.</li></ol></div>
+<div class="shots one"><img alt="A Visszaállítás mentésből párbeszédablak az Egyesítés .ndbackup fájlból gombbal a piros Csere .ndbackup fájlra gomb fölött és a Mégse gombbal" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Ha egy visszaállítás félúton megáll, az alkalmazás jelzi. Egyesítés után: "A visszaállítás nem fejeződött be. A mentés egy része már hozzáadódhatott a médiatáradhoz." Csere után: "A visszaállítás nem fejeződött be. A médiatárad már kiürülhetett, vagy csak részben állt vissza." Tartsd meg az .ndbackup fájlt, amíg ellenőrizted a médiatárat.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eredmény</div><h2>Mit mond a visszaállítási jelentés</h2></div>
+<div><p class="lead">Amikor egy visszaállítás befejeződik, az alkalmazás egysoros jelentést mutat. Olvasd el, mielőtt bezárod a fület; ez az egyetlen összegzés arról, mi került be.</p><ul><li><b>Darabszámok.</b> "Importálva {n}, kihagyva {n}, +{n} mappa, +{n} címke."</li><li><b>Előbeállítás-nevek.</b> "Visszaállított előbeállítás-nevek: {n}." vagy "Az előbeállítás-nevek nem lettek alkalmazva, nincs ilyen modellű párosított vevőkészülék: {models}."</li><li><b>Előbeállítás-mentések.</b> "Visszaállított vevőkészülék-előbeállítás-mentések: {n}." vagy "A vevőkészülék-előbeállítás-mentések nem lettek alkalmazva, nincs ilyen modellű párosított vevőkészülék: {models}."</li></ul></div>
+<div class="note"><b>Mi romolhat el.</b> A nevekhez és az előbeállítás-mentésekhez azonos modellű, párosított vevőkészülék kell. Előbb párosítsd a <a href="/hu/guide/connect-a-receiver/">Csatlakozáson</a>, majd állítsd vissza újra Egyesítéssel.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ingyenes</div><h2>Médiatár-mentés a Free szinten</h2></div>
+<div><p class="lead">A NexusDeck Free szinten a Biztonsági mentés fül ugyanúgy néz ki, és a <b>MENTETT BIZTONSÁGI MÁSOLATOK</b> és az <b>Előbeállítás-mentések megnyitása</b> a fentiek szerint működik. A <b>Mentés most</b>, az <b>Egyesítés .ndbackup fájlból</b> és a <b>Csere .ndbackup fájlra</b> lakat ikont visel, mert az .ndbackup fájlok Pro funkció.</p><ol class="steps"><li><b>Koppints a Mentés mostra vagy a Visszaállítás mentésből gombra.</b> Helyette megnyílik a <b>NexusDeck Pro</b> lap.</li><li><b>Olvasd el az okot.</b> Ezt írja: "Az .ndbackup fájlok exportálása és visszaállítása Pro funkció. A médiatárad ezen az eszközön nem változott.", és mutatja a Free és Pro táblázatot.</li><li><b>Oldd fel vagy zárd be.</b> Koppints a <b>Pro feloldása - $19.99</b> gombra, a <b>Vásárlások visszaállítása</b> gombra, ha már megvetted a Prót, vagy a <b>Bezár</b> gombra.</li></ol></div>
+<div class="gallery"><figure><img alt="A Biztonsági mentés fül Free szinten a lezárt Mentés most gombbal és a demó vevőkészülék mentett előbeállítás-mentéseivel" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>1. lépés: a Biztonsági mentés fül Free szinten. A gombokon lakat van.</figcaption></figure><figure><img alt="A NexusDeck Pro lap, amely azt mondja, hogy az .ndbackup exportálás és visszaállítás Pro, a Free és Pro táblázattal és a Pro feloldása - $19.99 gombbal" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>2. lépés: helyette a NexusDeck Pro lap nyílik meg.</figcaption></figure></div>
+<div class="note"><b>Mi romolhat el.</b> A lakat csak az .ndbackup fájlokra vonatkozik. Az alkalmazás által minden küldés előtt mentett biztonsági másolat Free és Pro szinten egyaránt elkészül. A teljes táblázatot lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Korlátok</div><h2>Amit a Biztonsági mentés fül nem csinál</h2></div>
+<div><p class="lead">Néhány dolog, amit az olvasó várhatna, nincs itt.</p><ul><li>Nem készít mentést ütemezetten vagy magától felhőbe. Minden .ndbackup olyan, amelyet te készítesz a <b>Mentés most</b> gombbal.</li><li>Nem állít vissza hangszóró-előbeállítást a vevőkészülékre. Minden előbeállítás-mentésnél ma ez látszik: <b>A visszaállítás nem érhető el</b>.</li><li>Nem módosítja a fájljaidat. Az exportálás másolja őket, az Egyesítés pedig csak hozzáad.</li><li>Nem viszi magával a Prót vagy az ingyenes küldések számát. Hol él a számláló, lásd: <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Gyakori kérdések</div>
       <h2>Kérdések és válaszok</h2>
     </div>
-    <details open><summary>Milyen fájlt készít a mentés?</summary><div class="body">Egy .ndbackup fájlt, amely a fájljait, méréseit, jegyzeteit, mappáit és címkéit tartalmazza.</div></details>
-    <details><summary>Mi a különbség a Merge és a Replace között?</summary><div class="body">A Merge megtartja a könyvtárát, és hozzáadja, ami új. A Replace előbb letörli a könyvtárat, majd újraépíti a mentésből.</div></details>
-    <details><summary>Ingyenes a mentés?</summary><div class="body">Nem. Az .ndbackup fájlok exportálása és visszaállítása a Pro része.</div></details>
-    <details><summary>Tartalmazza a mentés a méréseimet?</summary><div class="body">Igen, a Dirac Live és MultEQ-X projekteket is.</div></details>
+    <details open><summary>Milyen fájlt készít a Mentés most?</summary><div class="body">Egy .ndbackup fájlt, benne minden importált görbe bájtról bájtra, minden mérés, a médiatár metaadatai, a mappáid és címkéid, a görbeszerkesztések, az előbeállítás-nevek és az előbeállítás-mentések.</div></details>
+    <details><summary>Mi a különbség a Merge és a Replace között?</summary><div class="body">Az Egyesítés megtartja a helyi médiatárat, és hozzáad mindent, ami új. A Csere előbb letöröl minden görbét, mérést, mappát és címkét ezen az eszközön, majd újraépíti a médiatárat a mentésből. A Csere nem vonható vissza.</div></details>
+    <details><summary>Ingyenes a médiatár mentése?</summary><div class="body">Nem. Az .ndbackup fájlok exportálása és visszaállítása Pro funkció. A minden küldés előtt készülő mentés Free és Pro szinten is elérhető.</div></details>
+    <details><summary>Visszaállíthatok hangszóró-előbeállítás mentést a vevőkészülékre?</summary><div class="body">Ma még nem. Minden előbeállítás-mentésnél az látszik: A visszaállítás nem érhető el, és az értékek listája, amelyeket az alkalmazás nem tud visszaírni. A médiatár visszaállítása csak a mentési rekordokat teszi vissza az alkalmazásba.</div></details>
+    <details><summary>Miért nem lettek alkalmazva az előbeállítás-neveim a visszaállítás után?</summary><div class="body">Ehhez egy azonos modellű, párosított vevőkészülék kell. Párosítsd a Csatlakozáson, majd állítsd vissza újra Egyesítéssel.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Olvasson tovább</div><h2>Kapcsolódó útmutatók</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/hu/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Beállítások</h3><p>Téma, kiemelőszín, szövegméret, nyelv, a Pro kártya, a demó vevőkészülék, mappák és címkék, valamint az Összes adat törlése.</p></a>
+    </div>
   </div>
 </section>
 
@@ -311,9 +389,9 @@
       <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
       <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
       <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
-      <a href="/hu/legal/">Jogi nyilatkozat és védjegyek</a>
+      <a href="/hu/legal/">Jogi információk és védjegyek</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy bármely más, ezen az oldalon megnevezett céggel vagy fejlesztővel, azok nem támogatják, nem hagyták jóvá és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag annak azonosítására szolgál, hogy a NexusDeck mely fájlokat olvassa, és mely vevőkészülékekkel és platformokkal működik.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy az oldalon említett bármely más vállalattal vagy fejlesztővel, azok nem támogatják és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag azon fájlok, vevőkészülékek és platformok azonosítására szolgál, amelyekkel a NexusDeck dolgozik.</div>
   </div>
 </footer>
 

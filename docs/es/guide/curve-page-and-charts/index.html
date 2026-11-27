@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Página de curva, gráficos y exportación - NexusDeck</title>
-<meta name="description" content="Abre una curva en NexusDeck para leer su respuesta en frecuencia, cambiar de canal, ver la respuesta al impulso y el retardo de grupo, exportar PNG o CSV y compartir el archivo." />
+<title>Página de la curva, gráficas, exportación y Curve Studio | NexusDeck</title>
+<meta name="description" content="Lee una curva en NexusDeck: elige un canal o la superposición de todos los canales, envía, compara, edita ganancias, exporta un PNG o CSV, comparte el archivo y usa Curve Studio." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Página de curva, gráficos y exportación - NexusDeck" />
-<meta property="og:description" content="Abre una curva en NexusDeck para leer su respuesta en frecuencia, cambiar de canal, ver la respuesta al impulso y el retardo de grupo, exportar PNG o CSV y compartir el archivo." />
+<meta property="og:title" content="Página de la curva, gráficas, exportación y Curve Studio | NexusDeck" />
+<meta property="og:description" content="Lee una curva en NexusDeck: elige un canal o la superposición de todos los canales, envía, compara, edita ganancias, exporta un PNG o CSV, comparte el archivo y usa Curve Studio." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Página de curva, gráficos y exportación - NexusDeck" />
-<meta name="twitter:description" content="Abre una curva en NexusDeck para leer su respuesta en frecuencia, cambiar de canal, ver la respuesta al impulso y el retardo de grupo, exportar PNG o CSV y compartir el archivo." />
+<meta name="twitter:title" content="Página de la curva, gráficas, exportación y Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Lee una curva en NexusDeck: elige un canal o la superposición de todos los canales, envía, compara, edita ganancias, exporta un PNG o CSV, comparte el archivo y usa Curve Studio." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "Lee una curva canal por canal",
-      "description": "Abre una curva en NexusDeck para leer su respuesta en frecuencia, cambiar de canal, ver la respuesta al impulso y el retardo de grupo, exportar PNG o CSV y compartir el archivo.",
+      "description": "Lee una curva en NexusDeck: elige un canal o la superposición de todos los canales, envía, compara, edita ganancias, exporta un PNG o CSV, comparte el archivo y usa Curve Studio.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "es",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "¿El suavizado cambia mi archivo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. El suavizado es solo visual y nunca se guarda en el archivo almacenado."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "¿Dónde veo la respuesta al impulso y el retardo de grupo?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "En la página de detalles de una curva .ady. Se derivan de la respuesta almacenada."
+        "text": "No. El suavizado solo cambia el dibujo. El archivo, y lo que envía un botón Enviar al preset, permanecen tal como se guardaron."
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "¿Qué envía Compartir archivo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El archivo almacenado original, sin cambios."
+        "text": "El archivo guardado, byte por byte tal como lo importaste. Tus ediciones no están en él."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Puedo exportar el gráfico?",
+      "name": "¿Cómo veo todos los canales a la vez?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Exporta una imagen PNG del gráfico, o un CSV con el delimitador y el conjunto de puntos que elijas."
+        "text": "Toca el chip Todos. El pie de la gráfica pasa a Superposición de todos los canales."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué puedo exportar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un PNG de la gráfica, o un CSV de la curva dibujada con delimitador de coma, punto y coma o tabulador y columnas opcionales."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué el botón de enviar dice Preset 2?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sigue al Speaker Preset en el que está el receptor. Enviar al Preset 2 es Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Dónde están la respuesta al impulso y el retardo de grupo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En la página de Detalles, una gráfica por canal. Toca la fila Detalles en la página de la curva."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "Cómo exportar la gráfica de una curva como CSV en NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abre la curva",
+      "text": "Toca la curva en la pestaña Curvas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Elige qué exportar",
+      "text": "Toca un chip de canal, o Todos para todos los canales."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Toca Exportar",
+      "text": "Elige Compartir los datos como CSV."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Fija el formato",
+      "text": "Elige Coma, Punto y coma o Tabulador, y las columnas opcionales que quieras."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Copia o comparte",
+      "text": "Revisa la vista previa y luego copia el CSV o comparte el archivo."
     }
   ]
 }
@@ -228,7 +284,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Página de curva y gráficos</div>
-    <div class="eyebrow">La biblioteca</div>
+    <div class="eyebrow">Tu biblioteca</div>
     <h1>Lee una curva <span class="g">canal por canal</span></h1>
-    <p>Toca una curva y llegarás a su página. El gráfico, las etiquetas de canal y los botones están ahí.</p>
+    <p>Toca una curva y se abre su página: la gráfica del filtro, un chip por canal y todas las acciones de ese archivo.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Página de curva</div>
-      <h2>El gráfico y sus botones</h2>
-    </div>
-<p class="lead">La página de curva dibuja la respuesta en frecuencia. Cada canal tiene su propia etiqueta. Toca una etiqueta para activar o desactivar ese canal.</p><p class="lead">Las ediciones que haces con <strong>Editar ganancias</strong> se guardan junto a la curva. El archivo original no cambia.</p><p class="lead">Los botones son <strong>Enviar</strong>, <strong>Comparar</strong>, <strong>Editar ganancias</strong> y <strong>Exportar</strong>. Dos filas llevan más allá: <strong>Ediciones</strong> y <strong>Detalles</strong>. Para enviar, consulta <a href="/es/guide/send-to-receiver/">Enviar</a>. Para las ediciones, consulta <a href="/es/guide/edit-gains/">Editar</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="La página de curva de NexusDeck con un gráfico de respuesta en frecuencia y etiquetas de canal" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>La página de curva</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Detalles</div>
-      <h2>Qué contiene la página de detalles</h2>
-    </div>
-<ul><li>El nombre, la herramienta de origen, los canales, la fecha de importación y la información del archivo.</li><li>Tu valoración, notas, carpeta y etiquetas. Consulta <a href="/es/guide/folders-tags-search/">Carpetas, etiquetas y búsqueda</a>.</li><li>Una tarjeta por canal con sus estadísticas.</li><li><strong>Compartir archivo</strong> comparte el archivo almacenado original.</li><li>Renombrar y eliminar. Eliminar te pide confirmación antes.</li></ul><p class="lead">Para una curva .ady, la página también ofrece <strong>Impulso</strong> y <strong>Retardo de grupo</strong>. Ambos se calculan a partir de la respuesta almacenada y son solo para ver.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Estudio</div>
-      <h2>Cómo leer el gráfico de cerca</h2>
-    </div>
-<p class="lead">Curve Studio se abre desde la fila <strong>Comparar y Mapa por lotes</strong> de la pestaña Curvas. Tiene un eje de frecuencia logarítmico y un eje en dB. Toca o arrastra sobre el gráfico para colocar un cursor. La lectura muestra la frecuencia y el nivel, o <strong>sin datos</strong> donde la curva no tiene punto.</p><p class="lead">El suavizado ofrece fracciones de octava de 1 a 48, boxcar o gaussiano, además de un interruptor de traza sin procesar. El suavizado solo cambia lo que ves en pantalla. Nunca se guarda en el archivo.</p><p class="lead">Las etiquetas a lo largo del eje marcan los rangos: <strong>SUBGRAVES</strong>, <strong>GRAVES</strong>, <strong>MEDIOS</strong>, <strong>PRESENCIA</strong> y <strong>BRILLO</strong>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Exportar</div>
-      <h2>Saca el gráfico</h2>
-    </div>
-<ul><li><strong>Compartir gráfico como PNG</strong> crea una imagen del gráfico.</li><li><strong>CSV</strong> pide un delimitador (<strong>Coma</strong>, <strong>Punto y coma</strong> o <strong>Tabulación</strong>) y los puntos: <strong>Todos los puntos</strong>, <strong>Bandas ISO 31</strong> o <strong>96 pasos logarítmicos</strong>.</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Página de curva</div><h2>Abre una curva</h2></div>
+<div class="feat"><div><p class="lead">Toca cualquier curva en la pestaña <b>Curvas</b> y se abre su página de la curva. Aquí lees el filtro, envías el archivo, empiezas una edición, exportas la gráfica o compartes el archivo. Todo lo que necesitas para una curva está en esta única pantalla.</p>
+<ol class="steps"><li><b>Toca una curva.</b> El título de la página es el nombre de la curva, aquí <b>Living Room - Main Seat</b>.</li><li><b>Lee la gráfica.</b> Dibuja el filtro de un canal, de 20 Hz a 20 kHz. El pie nombra el canal e indica los extremos, por ejemplo <b>FRONTAL IZQUIERDO</b>, <b>Como se dibuja: máximo -1.1 dB a 135 Hz, mínimo -20.1 dB a 36.7 Hz</b>.</li><li><b>Usa los botones de abajo.</b> El botón de enviar, luego <b>Comparar</b>, <b>Editar ganancias</b> y <b>Exportar</b>, y luego las filas <b>Ediciones</b> y <b>Detalles</b>.</li></ol>
+<p>Las capturas de esta página provienen del receptor de demostración integrado, que aparece como Marantz CINEMA 30 (DEMO).</p></div>
+<div class="shots one"><img alt="Página de la curva de Living Room - Main Seat con la gráfica de filtro de Frontal izquierdo, chips de canal, Enviar al Preset 1, Comparar, Editar ganancias y Exportar" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Si no se pudo leer el archivo, la página lo indica en lugar de la gráfica y no se dibuja nada. Una entrada .mdat heredada de la versión 0.5.0 muestra <b>Formato no compatible</b>; las importaciones nuevas deben ser .ady o .oca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Canales</div><h2>Elige un canal, o míralos todos</h2></div>
+<div class="feat rev"><div><p class="lead">Los chips bajo la gráfica eligen lo que se dibuja. Hay un chip por canal, en orden de altavoces con los subwoofers al final, y un chip <b>Todos</b> al principio.</p>
+<ol class="steps"><li><b>Toca un chip de canal</b>, por ejemplo <b>Central</b>. La gráfica y su pie cambian a ese canal.</li><li><b>Toca Todos.</b> El pie pasa a <b>SUPERPOSICIÓN DE TODOS LOS CANALES</b> y todos los canales se dibujan en una sola gráfica.</li><li><b>Desplaza los chips hacia los lados</b> para llegar al resto de un archivo de 13 canales.</li></ol>
+<p>El orden en pantalla es solo para leer. El archivo conserva su propio orden de canales.</p></div>
+<div class="shots one"><img alt="Página de la curva con el chip Todos activado, que dibuja todos los canales del archivo juntos bajo Superposición de todos los canales" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Cada serie es un color y un patrón de trazo, así que dos canales nunca comparten una línea. En la superposición no se muestra la línea más alta y más baja, porque pertenece a un solo canal.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviar</div><h2>El botón de enviar</h2></div>
+<div class="feat"><div><p class="lead">El botón ancho bajo la gráfica envía este archivo guardado al receptor en uso. Nombra el Speaker Preset que va a escribir, por ejemplo <b>Enviar al Preset 1</b>, y sigue al preset en el que está el receptor. Cuando no se conoce el preset activo, ofrece el Preset 1.</p>
+<ol class="steps"><li><b>Comprueba el receptor.</b> La barra superior nombra el receptor en uso.</li><li><b>Toca el botón de enviar.</b> Se abre la hoja de subida y comprueba el archivo con el receptor.</li><li><b>Confirma.</b> No se escribe nada hasta que confirmes. Todo el flujo está en <a href="/es/guide/send-to-receiver/">Enviar a un receptor</a>.</li></ol></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> El botón falta en la muestra, que no se puede enviar. Sin ningún receptor vinculado, la nota dice <b>Todavía no hay ningún receptor vinculado. Vincula uno primero en la pestaña Conectar.</b> (consulta <a href="/es/guide/connect-a-receiver/">Conectar un receptor</a>). En Free, un envío al Speaker Preset 2 abre la hoja de Pro; consulta <a href="/es/guide/free-and-pro/">Free y Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Comparar</div><h2>Comparar</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Comparar</b> abre Curve Studio en modo Comparar con este archivo como A. Toca un archivo de la lista para ponerlo en B. Comparar es Pro.</p>
+<p>El análisis A y B, el cursor y los promedios por banda están en <a href="/es/guide/compare-curves/">Comparar curvas</a>.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Editar ganancias</div><h2>Editar ganancias</h2></div>
+<div class="feat"><div><p class="lead"><b>Editar ganancias</b> abre el editor de curvas, donde colocas recortes de ganancia en un filtro que el archivo ya contiene. Solo recortes, de 0 dB a -12 dB. La edición se guarda junto a la curva y el archivo nunca cambia.</p>
+<p>Cómo colocar, mover y guardar puntos está en <a href="/es/guide/edit-gains/">Editar ganancias</a>. Enviar una edición, solo al Speaker Preset 1, está en <a href="/es/guide/send-an-edit/">Enviar una edición</a>.</p></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> <b>Editar ganancias</b> está desactivado en la muestra. El editor no crea una curva nueva a partir de una medición y nunca añade un filtro que el archivo no tenga.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exportar</div><h2>Exporta la gráfica o los datos</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Exportar</b> entrega lo que está dibujado a otra app. Úsalo para publicar una gráfica en un foro o para cargar los números en una hoja de cálculo.</p>
+<ol class="steps"><li><b>Elige primero el canal</b> o <b>Todos</b>. La exportación sigue lo que hay en la gráfica.</li><li><b>Toca Exportar.</b> Una hoja ofrece <b>Compartir gráfica como PNG</b> y <b>Compartir los datos como CSV</b>.</li><li><b>Para una imagen,</b> toca <b>Compartir gráfica como PNG</b>. Se abre tu hoja de compartir con la imagen.</li><li><b>Para números,</b> toca <b>Compartir los datos como CSV</b>. Se abre el cuadro <b>Exportar la curva dibujada</b>. Elige el <b>DELIMITADOR</b>: <b>Coma</b>, <b>Punto y coma</b> o <b>Tabulador</b>. Activa las <b>COLUMNAS OPCIONALES</b> que quieras. Revisa la vista previa y luego cópiala o comparte el archivo.</li></ol></div>
+<div class="shots one"><img alt="Hoja de exportación abierta desde la página de la curva que ofrece Compartir gráfica como PNG y Compartir los datos como CSV" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Si la gráfica no ha terminado de dibujarse, la app dice <b>La gráfica aún no está lista, inténtalo de nuevo.</b> Los números del CSV siempre usan punto decimal, sea cual sea el delimitador. Si no hay nada entre 20 Hz y 20 kHz, el cuadro dice <b>Nada que exportar entre 20 Hz y 20 kHz</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ediciones y Detalles</div><h2>Las filas Ediciones y Detalles</h2></div>
+<div class="feat"><div><ul><li><b>Ediciones</b> muestra cuántas ediciones guardadas tiene esta curva, por ejemplo <b>0</b>. Tócala para abrir la tarjeta Ediciones, donde abres una edición o empiezas una nueva. La tarjeta dice <b>Una edición es un conjunto de recortes de ganancia que colocas en esta curva. Las ediciones se guardan en esta app. Un .ady o .oca editado solo se puede enviar al Speaker Preset 1, como un filtro calculado, no medido.</b></li><li><b>Detalles</b>, <b>Destino, notas, canales</b>, abre la página de Detalles: los datos del archivo, la valoración, notas, carpeta y etiquetas, y una gráfica por canal. Consulta <a href="/es/guide/curve-details/">Detalles de la curva</a> y <a href="/es/guide/folders-tags-search/">Carpetas, etiquetas, valoración y notas</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compartir y menú</div><h2>Compartir archivo, Renombrar y Eliminar</h2></div>
+<div class="feat rev"><div><p class="lead">La barra superior de la página de la curva tiene <b>Compartir archivo</b> y <b>Mostrar menú</b>.</p>
+<ol class="steps"><li><b>Comparte el archivo.</b> Toca <b>Compartir archivo</b>. Tu hoja de compartir recibe el archivo guardado, byte por byte tal como lo importaste. Las ediciones no están en él.</li><li><b>Abre el menú.</b> Toca <b>Mostrar menú</b>, los tres puntos. Contiene <b>Renombrar</b> y <b>Eliminar</b>.</li><li><b>Renombrar.</b> Toca <b>Renombrar</b>, escribe un nombre nuevo en <b>Renombrar curva</b> y guarda. Solo cambia el nombre en la biblioteca.</li><li><b>Eliminar.</b> Toca <b>Eliminar</b>. El cuadro <b>¿Eliminar curva?</b> indica que la curva se quitará de tu biblioteca y que el archivo original en tu dispositivo no se toca. Si la curva tiene ediciones, indica que también se van.</li></ol></div>
+<div class="shots one"><img alt="Página de la curva con su menú abierto desde los tres puntos, que ofrece Renombrar y Eliminar" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Eliminar no se puede deshacer. Para conservar una copia, comparte antes el archivo o haz una <a href="/es/guide/library-backup/">copia de seguridad de la biblioteca</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio, modo Curva</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio es el banco de trabajo más grande. Ábrelo desde la pestaña Curvas: <b>Más acciones</b>, <b>Comparar y Batch Map</b>. Su selector dice <b>Curva</b>, <b>Comparar</b> y <b>Batch Map</b>. El modo Curva dibuja un archivo con más controles que la página de la curva.</p>
+<ol class="steps"><li><b>Lee el encabezado.</b> <b>CURVA</b> nombra el archivo, y <b>ENVIAR AL RECEPTOR</b> nombra el receptor en uso, aquí <b>Marantz CINEMA 30 (DEMO, dentro de esta app, sin red)</b>.</li><li><b>Elige un canal</b> con los chips, o <b>Todos</b>. Arrastra sobre la gráfica para ver la lectura; donde el archivo no contiene nada, dice «sin datos».</li><li><b>Suaviza el dibujo.</b> En <b>SUAVIZADO, SOLO EN PANTALLA</b>, elige <b>Desactivado</b> o una fracción como <b>1/3 oct</b>. Activa <b>Mostrar también la curva guardada</b> para dibujar la curva guardada discontinua detrás.</li><li><b>Envía.</b> <b>Enviar al Preset 1</b> y <b>Enviar al Preset 2</b> están bajo la gráfica.</li></ol></div>
+<div class="shots one"><img alt="Curve Studio en modo Curva con la gráfica de filtro, los botones Enviar al Preset 1 y 2, los chips de canal y las opciones de suavizado" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> El suavizado solo cambia el dibujo. El archivo, y lo que envía un botón Enviar al preset, permanecen tal como se guardaron. Batch Map está en <a href="/es/guide/batch-map/">Batch Map</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tableta</div><h2>Dos paneles en una tableta</h2></div>
+<div class="feat rev"><div><p class="lead">En una ventana de 760 dp de ancho o más, la pestaña Curvas se divide en dos. La lista de la biblioteca queda a la izquierda y la página de la curva se abre a la derecha.</p>
+<ol class="steps"><li><b>Toca una curva</b> en el panel izquierdo. Su página llena el panel derecho, con la misma gráfica, chips y botones que en un teléfono.</li><li><b>Toca otra curva</b> para cambiar sin volver atrás.</li><li><b>Usa la barra superior</b> del panel derecho para <b>Compartir archivo</b> y el menú.</li></ol></div>
+<div class="shots one"><img alt="Diseño de dos paneles en tableta con la lista de curvas a la izquierda y Living Room - Main Seat abierta a la derecha con Enviar al Preset 2" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> El botón de enviar sigue al preset activo del receptor. En esta captura el receptor de demostración está en el Speaker Preset 2, así que el botón dice <b>Enviar al Preset 2</b>, que es Pro.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">Preguntas frecuentes</div>
       <h2>Preguntas y respuestas</h2>
     </div>
-    <details open><summary>¿El suavizado cambia mi archivo?</summary><div class="body">No. El suavizado es solo visual y nunca se guarda en el archivo almacenado.</div></details>
-    <details><summary>¿Dónde veo la respuesta al impulso y el retardo de grupo?</summary><div class="body">En la página de detalles de una curva .ady. Se derivan de la respuesta almacenada.</div></details>
-    <details><summary>¿Qué envía Compartir archivo?</summary><div class="body">El archivo almacenado original, sin cambios.</div></details>
-    <details><summary>¿Puedo exportar el gráfico?</summary><div class="body">Sí. Exporta una imagen PNG del gráfico, o un CSV con el delimitador y el conjunto de puntos que elijas.</div></details>
+    <details open><summary>¿El suavizado cambia mi archivo?</summary><div class="body">No. El suavizado solo cambia el dibujo. El archivo, y lo que envía un botón Enviar al preset, permanecen tal como se guardaron.</div></details>
+    <details><summary>¿Qué envía Compartir archivo?</summary><div class="body">El archivo guardado, byte por byte tal como lo importaste. Tus ediciones no están en él.</div></details>
+    <details><summary>¿Cómo veo todos los canales a la vez?</summary><div class="body">Toca el chip Todos. El pie de la gráfica pasa a Superposición de todos los canales.</div></details>
+    <details><summary>¿Qué puedo exportar?</summary><div class="body">Un PNG de la gráfica, o un CSV de la curva dibujada con delimitador de coma, punto y coma o tabulador y columnas opcionales.</div></details>
+    <details><summary>¿Por qué el botón de enviar dice Preset 2?</summary><div class="body">Sigue al Speaker Preset en el que está el receptor. Enviar al Preset 2 es Pro.</div></details>
+    <details><summary>¿Dónde están la respuesta al impulso y el retardo de grupo?</summary><div class="body">En la página de Detalles, una gráfica por canal. Toca la fila Detalles en la página de la curva.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Biblioteca e importación</h3><p>La pestaña Curvas, el botón Importar, qué archivos se importan y el límite de Free de tres archivos de curvas.</p></a>
+      <a class="gcard" href="/es/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Explorar, buscar y ordenar</h3><p>Búsqueda, chips de filtro, orden, filtro de valoración y vista de cuadrícula o lista en la pestaña Curvas.</p></a>
+      <a class="gcard" href="/es/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Seleccionar varias curvas</h3><p>Mantén pulsado para seleccionar varias curvas, y luego compáralas, elimínalas, muévelas a una carpeta o etiquétalas a la vez.</p></a>
+      <a class="gcard" href="/es/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Carpetas, etiquetas, valoración y notas</h3><p>Pon una curva en una carpeta, etiquétala, valórala y escribe notas en su página de Detalles.</p></a>
+      <a class="gcard" href="/es/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Detalles de la curva</h3><p>La página de Detalles: datos del archivo, tus tarjetas y una gráfica de filtro, impulso y retardo de grupo por canal.</p></a>
+      <a class="gcard" href="/es/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Mediciones</h3><p>Ve mediciones .frd, texto de REW, Dirac .liveproject y MultEQ-X .mqx, y ve y compara sus curvas.</p></a>
+    </div>
   </div>
 </section>
 
@@ -323,7 +425,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

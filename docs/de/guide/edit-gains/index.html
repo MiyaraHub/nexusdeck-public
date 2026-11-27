@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kurvenpegel bearbeiten - NexusDeck</title>
-<meta name="description" content="Senken Sie in NexusDeck den Pegel einer gespeicherten Audyssey-Kurve: 0 bis -12 dB, bis zu 16 Punkte pro Kanal, neben Ihrer Datei gespeichert, die nie verändert wird." />
+<title>Kurven-Gains Schritt für Schritt in NexusDeck bearbeiten | NexusDeck</title>
+<meta name="description" content="Eine gespeicherte .ady- oder .oca-Kurve in NexusDeck bearbeiten: Absenkungen von 0 bis -12 dB setzen, verschieben und kopieren, die Bearbeitung neben der Datei speichern, erneut öffnen oder Änderungen verwerfen." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Kurvenpegel bearbeiten - NexusDeck" />
-<meta property="og:description" content="Senken Sie in NexusDeck den Pegel einer gespeicherten Audyssey-Kurve: 0 bis -12 dB, bis zu 16 Punkte pro Kanal, neben Ihrer Datei gespeichert, die nie verändert wird." />
+<meta property="og:title" content="Kurven-Gains Schritt für Schritt in NexusDeck bearbeiten | NexusDeck" />
+<meta property="og:description" content="Eine gespeicherte .ady- oder .oca-Kurve in NexusDeck bearbeiten: Absenkungen von 0 bis -12 dB setzen, verschieben und kopieren, die Bearbeitung neben der Datei speichern, erneut öffnen oder Änderungen verwerfen." />
 <meta property="og:url" content="https://nexusdeck.app/de/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kurvenpegel bearbeiten - NexusDeck" />
-<meta name="twitter:description" content="Senken Sie in NexusDeck den Pegel einer gespeicherten Audyssey-Kurve: 0 bis -12 dB, bis zu 16 Punkte pro Kanal, neben Ihrer Datei gespeichert, die nie verändert wird." />
+<meta name="twitter:title" content="Kurven-Gains Schritt für Schritt in NexusDeck bearbeiten | NexusDeck" />
+<meta name="twitter:description" content="Eine gespeicherte .ady- oder .oca-Kurve in NexusDeck bearbeiten: Absenkungen von 0 bis -12 dB setzen, verschieben und kopieren, die Bearbeitung neben der Datei speichern, erneut öffnen oder Änderungen verwerfen." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "description": "Eine Kalibrierungsbibliothek für .ady-, .oca-, Dirac Live- und MultEQ-X-Dateien, für AV-Receiver von Denon und Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Den Pegel einer gespeicherten Kurve senken, neben der Datei",
-      "description": "Senken Sie in NexusDeck den Pegel einer gespeicherten Audyssey-Kurve: 0 bis -12 dB, bis zu 16 Punkte pro Kanal, neben Ihrer Datei gespeichert, die nie verändert wird.",
+      "description": "Eine gespeicherte .ady- oder .oca-Kurve in NexusDeck bearbeiten: Absenkungen von 0 bis -12 dB setzen, verschieben und kopieren, die Bearbeitung neben der Datei speichern, erneut öffnen oder Änderungen verwerfen.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "de",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Ändert das Bearbeiten meine Originaldatei?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Die Bearbeitung wird neben der Datei in dieser App gespeichert, und die gespeicherte Datei bleibt unberührt."
+        "text": "Nein. Die Bearbeitung wird in dieser App neben der Kurve gespeichert, und die gespeicherte Datei wird nie geändert. Das Löschen der Kurve löscht ihre Bearbeitungen."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Kann ich eine Frequenz anheben?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Bearbeitungen sind nur Absenkungen, von 0 dB bis -12 dB, zwischen 20 Hz und 20 kHz."
+        "text": "Nein. Bearbeitungen sind nur Absenkungen, von 0 dB bis -12 dB, zwischen 20 Hz und 20 kHz. Ein Punkt, der über 0 dB geschoben wird, bleibt bei 0 dB stehen."
       }
     },
     {
       "@type": "Question",
-      "name": "Warum sagt der Editor, der Filter lasse sich nicht bauen?",
+      "name": "Wie genau folgt der bearbeitete Filter meinen Punkten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der gebaute Filter muss Ihren Punkten auf 0.5 dB genau folgen. Die Meldung nennt den Grund. Die Bearbeitung können Sie trotzdem speichern."
+        "text": "Die Statuszeile sagt es für jede Bearbeitung, zum Beispiel \"Er folgt Ihren Punkten auf 0.01 dB genau von 20 Hz bis 20 kHz.\" Kann der Filter nicht gebaut werden, nennt sie den Grund, und die Bearbeitung lässt sich trotzdem speichern."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie viele Punkte kann ein Kanal enthalten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Höchstens 16 Punkte pro Kanal, mindestens 1/12 Oktave auseinander."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Kann ich einen Subwoofer-Kanal bearbeiten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Die App sendet keine Subwoofer-Filter, daher lassen sich diese Kanäle nicht bearbeiten."
+        "text": "Nein. Die App sendet keine Subwoofer-Filter, daher sind Subwoofer-Kanäle im Editor gesperrt."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Was passiert, wenn ich ohne Speichern gehe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die App fragt \"Änderungen verwerfen?\". Weiter bearbeiten bringt Sie zurück in den Editor, und Verwerfen verwirft die Änderungen seit dem letzten Speichern."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "So bearbeiten Sie die Gains einer gespeicherten Kurve",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Den Editor öffnen",
+      "text": "Öffnen Sie eine Kurve und tippen Sie auf Gains bearbeiten, oder öffnen Sie Bearbeitungen und tippen Sie auf Neue Bearbeitung."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Einen Punkt hinzufügen",
+      "text": "Tippen Sie doppelt auf das Diagramm oder auf Punkt hinzufügen. Ein neuer Punkt beginnt bei -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Den Punkt anpassen",
+      "text": "Wählen Sie ihn und tippen Sie auf 0.5 dB tiefer oder 0.5 dB höher, oder ziehen Sie ihn. Punkt entfernen löscht ihn."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Andere Kanäle bearbeiten",
+      "text": "Tippen Sie auf einen Kanal-Chip oder kopieren Sie die Punkte des aktuellen Kanals in eine Gruppe von Kanälen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Die Bearbeitung benennen",
+      "text": "Geben Sie unter Name der Bearbeitung einen Namen ein oder behalten Sie den Standardnamen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Speichern",
+      "text": "Tippen Sie auf Speichern. Die App sagt, dass die Bearbeitung in dieser App gespeichert wurde, und kehrt zur Kurve zurück."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/features/">Funktionen</a>
       <a href="/de/guide/">Benutzerhandbuch</a>
       <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
       <a href="/de/guide/supported-receivers/">Receiver</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Kurvenpegel bearbeiten</div>
     <div class="eyebrow">Kurveneditor</div>
     <h1>Den Pegel einer gespeicherten Kurve senken, <span class="g">neben der Datei</span></h1>
-    <p>Mit dem Kurveneditor ziehen Sie den Frequenzgang eines Kanals um bis zu 12 dB nach unten. Ihre Bearbeitung wird neben der Datei gespeichert. Die Datei selbst wird nie verändert.</p>
+    <p>Der Kurveneditor setzt Absenkungen von bis zu 12 dB auf einen Filter, den Ihre gespeicherte Datei schon enthält. Die Bearbeitung wird in dieser App gespeichert, und die Datei selbst wird nie geändert.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Was der Editor tut</div><h2>Nur Absenkungen, auf einem Filter, den die Datei schon enthält</h2></div>
-<p class="lead">NexusDeck erstellt keine Kurven und misst nichts. Der Editor wendet Pegelabsenkungen auf einen Filter an, den Ihre gespeicherte Datei bereits enthält. Er baut nie eine Kurve aus einer Messung, fügt nie einen Filter hinzu, den die Datei nicht enthält, und ersetzt nie die gespeicherte Datei.</p><table class="t"><thead><tr><th>Grenze</th><th>Wert</th></tr></thead><tbody><tr><td>Pegel</td><td>0 dB bis -12 dB. Die Legende lautet "Erlaubte Bearbeitungen: 0 dB bis -12 dB"</td></tr><tr><td>Frequenz</td><td>20 Hz bis 20 kHz</td></tr><tr><td>Punkte pro Kanal</td><td>Höchstens 16</td></tr><tr><td>Abstand</td><td>Punkte liegen mindestens 1/12 Oktave auseinander</td></tr><tr><td>Rückgängig</td><td>50 Schritte</td></tr></tbody></table><p class="lead">Versuchen Sie eine Anhebung, sagt der Editor "Anhebungen sind nicht erlaubt" und hält den Punkt am oberen Rand des Bereichs an. Ziehen Sie einen Punkt über den Bereich hinaus, landet er auf dem nächsten erlaubten Wert.</p><div class="gallery"><figure><img alt="Der Bildschirm Kurve bearbeiten auf einem Smartphone mit einem Diagramm der gespeicherten Kurve und Bearbeitungsreglern" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Der Kurveneditor auf einem Smartphone.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hier starten</div><h2>Was der Kurveneditor tut</h2></div>
+<div class="feat"><div><p class="lead">Der Kurveneditor setzt Gain-Absenkungen auf einen Filter, den Ihre gespeicherte .ady- oder .oca-Datei schon enthält. Nutzen Sie ihn, wenn ein Kanal eine Spitze hat, die Sie absenken wollen, ohne eine neue Kalibrierung zu fahren.</p>
+<p>NexusDeck misst nicht und erstellt keine Kurven. Der Editor baut nie eine Kurve aus einer Messung, fügt nie einen Filter hinzu, den die Datei nicht hat, und ändert nie die gespeicherte Datei. Ihre Bearbeitung wird in dieser App neben der Datei gespeichert.</p>
+<ul><li>Nur Absenkungen, von 0 dB bis -12 dB. Die Legende lautet <b>Erlaubte Bearbeitungen: 0 dB bis -12 dB</b>.</li><li>Von 20 Hz bis 20 kHz.</li><li>Höchstens 16 Punkte pro Kanal, mindestens 1/12 Oktave auseinander.</li><li>Subwoofer-Kanäle sind gesperrt: "Diese App sendet keine Subwoofer-Filter, daher lassen sie sich nicht bearbeiten".</li></ul>
+<ol class="steps"><li><b>Eine Kurve öffnen.</b> Öffnen Sie im <a href="/de/guide/library-and-import/">Tab Kurven</a> eine .ady- oder .oca-Datei.</li><li><b>Eine Bearbeitung beginnen.</b> Tippen Sie auf <b>Gains bearbeiten</b>, oder öffnen Sie die Zeile <b>Bearbeitungen</b> und tippen Sie auf <b>Neue Bearbeitung</b>.</li></ol></div>
+<div class="shots one"><img alt="Der Bildschirm Neue Bearbeitung für Vorne links ohne Punkte, mit dem Dreh-Tipp oben und ausgeschaltetem Speichern, bis ein Punkt existiert" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Kann kein Kanal bearbeitet werden, sagt der Editor "Kein Kanal dieser Datei lässt sich bearbeiten" und nennt jeden Grund. Ein Filterlayout, das die App nicht kennt, ist gesperrt mit "Dieser Filter hat ein Layout, das die App nicht kennt, daher lässt er sich nicht bearbeiten". Die Bilder auf dieser Seite stammen vom eingebauten Demo-Receiver, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eine Bearbeitung vornehmen</div><h2>Punkte setzen und die Absenkung formen</h2></div>
-<ol><li>Öffnen Sie eine Kurve aus der Bibliothek und wählen Sie Bearbeiten. Der Bildschirm trägt den Titel "Kurve bearbeiten".</li><li>Tippen Sie doppelt auf das Diagramm, um einen Punkt hinzuzufügen, oder drücken Sie <b>Punkt hinzufügen</b>. Ein neuer Punkt beginnt bei -3 dB in der größten freien Lücke.</li><li>Ziehen Sie einen Punkt oder nutzen Sie <b>0.5 dB tiefer</b> und <b>0.5 dB höher</b>. Der feine Schritt beträgt 0.1 dB.</li><li>Mit <b>Punkt entfernen</b> löschen Sie einen Punkt, mit <b>Leeren</b> für einen Kanal beginnen Sie diesen Kanal von vorn.</li><li>Geben Sie unter <b>Name bearbeiten</b> einen Namen ein und speichern Sie. Der Standardname lautet "{name} Bearbeitung".</li></ol><p class="lead">Die Diagrammlegende unterscheidet "In der Datei gespeichert", "Ihre Pegeländerung" und "Vorschau: gespeicherter Frequenzgang plus Ihre Punkte". Mit zwei Fingern zoomen Sie, und beim Zoomen verschieben Sie das Diagramm, indem Sie die leere Fläche ziehen. Auf einem Smartphone drehen Sie es für ein Vollbild-Diagramm seitwärts.</p><p class="lead">Mit den Schaltflächen <b>Kopieren</b> kopieren Sie die Punkte eines Kanals in eine Gruppe oder in alle anderen Kanäle. Eine Auswahl <b>Referenzkurve</b> zeichnet eine zweite Kurve nur zum Vergleich. Sie wird nicht mit der Bearbeitung gespeichert.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Neue Bearbeitung</div><h2>Der Bearbeitungsbildschirm</h2></div>
+<div class="feat rev"><div><p class="lead">Eine neue Bearbeitung öffnet sich beim ersten Kanal mit dem Titel <b>Neue Bearbeitung</b>. Das Diagramm zeigt drei Linien, und die Statuszeile unter dem Diagramm sagt, ob der bearbeitete Filter gebaut werden kann.</p>
+<ul><li><b>In der Datei gespeichert</b>: der Filter, wie ihn die Datei enthält.</li><li><b>Ihre Gain-Änderung</b>: die Absenkungen, die Sie setzen.</li><li><b>Vorschau: gespeicherter Frequenzgang plus Ihre Punkte</b>: beides zusammen.</li></ul>
+<p>Auf einem Telefon zeigt der obere Bildschirmrand "Drehen für volle Ansicht: Halten Sie das Telefon quer, und das Diagramm füllt den Bildschirm." Tippen Sie auf <b>Schließen</b>, um den Tipp auszublenden. Bis Sie einen Punkt hinzufügen, ist <b>Speichern</b> aus, und der Bildschirm sagt "Fügen Sie vor dem Speichern mindestens einen Punkt hinzu". Die Statuszeile lautet "Keine Punkte auf Vorne links, daher gibt es keinen bearbeiteten Filter zu bauen."</p>
+<ol class="steps"><li><b>Den Hinweis lesen.</b> "Tippen Sie doppelt auf das Diagramm, um einen Punkt hinzuzufügen. Ziehen Sie einen Punkt, um ihn zu verschieben. Nur Absenkungen, bis zu -12 dB. Zum Zoomen zusammenziehen. Beim Zoomen ziehen Sie das leere Diagramm, um sich zu bewegen."</li><li><b>Den Kanal prüfen.</b> Die Chip-Zeile unter dem Diagramm zeigt, auf welchem Kanal Sie sind.</li></ol></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Die gespeicherte Datei passt nicht zu ihrem Bibliothekseintrag, daher lässt sie sich nicht bearbeiten. Importieren Sie die Datei erneut" heißt, dass sich die Datei auf dem Gerät nach dem Import geändert hat. Importieren Sie sie erneut aus der <a href="/de/guide/library-and-import/">Bibliothek</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wo es gespeichert wird</div><h2>Neben der Datei, nie in ihr</h2></div>
-<p class="lead">Die Bearbeitung wird in dieser App neben der Kurve gespeichert, gebunden an genau diese Datei. Importieren Sie eine geänderte Fassung der Datei, gilt die alte Bearbeitung nicht, und die App sagt, dass sie für eine andere Fassung erstellt wurde. Das Löschen einer Kurve löscht ihre Bearbeitungen. Bearbeitungen sind im Export des Bibliotheks-Backups enthalten.</p><p class="lead">Das Speichern schreibt nichts auf einen Receiver. Die normalen Senden-Schaltflächen verwenden die Kurve wie gespeichert, ohne Ihre Bearbeitungen. Wie Sie eine Bearbeitung senden, steht unter <a href="/de/guide/send-an-edit/">Eine Bearbeitung senden</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Punkte</div><h2>Einen Punkt hinzufügen</h2></div>
+<div class="feat"><div><p class="lead">Ein Punkt ist eine Absenkung bei einer Frequenz. Der Editor baut einen Filter, der Ihren Punkten folgt, und prüft ihn laufend.</p>
+<ol class="steps"><li><b>Tippen Sie doppelt auf das Diagramm</b>, wo die Absenkung hin soll, oder tippen Sie auf <b>Punkt hinzufügen</b>. Ein neuer Punkt beginnt bei -3 dB.</li><li><b>Den Punkt lesen.</b> Die Liste unter <b>PUNKTE AUF VORNE LINKS (1)</b> zeigt ihn, zum Beispiel "632 Hz, -3.0 dB", und markiert ihn mit "Ausgewählt".</li><li><b>Die Statuszeile lesen.</b> Lässt sich der Filter bauen, sagt sie "Der bearbeitete Filter lässt sich bauen. Er folgt Ihren Punkten auf 0.01 dB genau von 20 Hz bis 20 kHz. Er wurde nicht an einen Receiver gesendet."</li></ol>
+<p>Die Zahl in dieser Zeile gibt an, wie genau der gebaute Filter Ihren Punkten für diese Bearbeitung folgt. Während Sie ziehen, lautet die Zeile "Der Filter wird neu gebaut, wenn Sie den Punkt loslassen."</p></div>
+<div class="shots one"><img alt="Vorne links mit einem Punkt bei 632 Hz und -3.0 dB und der Statuszeile, dass der Filter den Punkten auf 0.01 dB genau folgt" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Ein Kanal enthält höchstens 16 Punkte", wenn der Kanal voll ist. "Zu nah an einem anderen Punkt. Punkte liegen mindestens 1/12 Oktave auseinander", wenn ein neuer Punkt neben einen vorhandenen fällt. "Der bearbeitete Filter lässt sich nicht bauen" nennt einen Grund, und die Bearbeitung lässt sich trotzdem speichern.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Die Bauprüfung</div><h2>Der Editor sagt Ihnen, ob sich die Bearbeitung senden lässt</h2></div>
-<p class="lead">Während Sie bearbeiten, versucht die App, den bearbeiteten Filter zu bauen, und zeigt das Ergebnis. Wenn es klappt, sagt sie, dass der Filter Ihren Punkten auf eine genannte Anzahl dB genau folgt und dass er nicht gesendet wurde. Wenn nicht, nennt sie den Grund, und Sie können die Bearbeitung trotzdem speichern.</p><p class="lead">Die Prüfung ist streng. Der gebaute Filter wird abgelehnt, wenn er an irgendeiner Stelle um mehr als 0.5 dB von Ihren Punkten abweicht oder um mehr als 0.25 dB lauter ist als der gespeicherte Filter.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Feinabstimmung</div><h2>Einen Punkt verschieben, anstoßen und entfernen</h2></div>
+<div class="feat rev"><div><p class="lead">Ist ein Punkt gewählt, ändern ihn die Tasten unter der Liste in Schritten. Nutzen Sie sie, wenn Ziehen auf einem kleinen Bildschirm zu grob ist.</p>
+<ol class="steps"><li><b>Den Punkt wählen.</b> Tippen Sie ihn im Diagramm oder in der Liste an. Ist nichts gewählt, sagt die Liste "Tippen Sie auf einen Punkt im Diagramm oder in der Liste, um ihn zu wählen. Die Pfeile verschieben ihn dann um 0.5 dB."</li><li><b>Ihn anstoßen.</b> Tippen Sie auf <b>0.5 dB tiefer</b> oder <b>0.5 dB höher</b>.</li><li><b>Oder ihn ziehen</b>, entlang des Diagramms, um Frequenz und Tiefe zu ändern.</li><li><b>Ihn entfernen.</b> Tippen Sie auf <b>Punkt entfernen</b> oder auf <b>Vorne links leeren</b>, um diesen Kanal neu zu beginnen.</li><li><b>Einen Schritt zurück.</b> Nutzen Sie <b>Rückgängig</b> und <b>Wiederholen</b> in der Leiste über dem Diagramm. Nach einem Zusammenziehen zum Zoomen holt <b>Ganze Kurve zeigen</b> den vollen Bereich zurück.</li></ol></div>
+<div class="shots one"><img alt="Der Punkt auf Vorne links von -3.0 dB auf -4.0 dB angestoßen, weiter gewählt, mit 0.5 dB tiefer, 0.5 dB höher und Punkt entfernen darunter" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine Anhebung wird nie gesetzt. Schieben Sie einen Punkt über 0 dB, sagt der Editor "Anhebungen sind nicht erlaubt. Bearbeitungen senken nur ab, von 0 dB bis -12 dB, daher bleibt der Punkt bei 0 dB stehen." Ziehen Sie über -12 dB hinaus, sagt der Hinweis, dass der Punkt auf den nächsten Wert gesetzt wurde.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Was sich nicht bearbeiten lässt</div><h2>Sperren, auf die Sie stoßen können</h2></div>
-<ul><li>Subwoofer-Kanäle. Die App sendet keine Subwoofer-Filter, daher lassen sie sich nicht bearbeiten.</li><li>Ein Filter mit einem Aufbau, den die App nicht kennt.</li><li>Eine Datei, die nicht mehr zu ihrem Bibliothekseintrag passt. Importieren Sie die Datei erneut.</li><li>Das eingebaute Beispiel lässt sich bearbeiten und speichern, wird aber nie an einen Receiver gesendet.</li></ul><p class="lead">Beim Verlassen mit nicht gespeicherten Änderungen fragt die App zuerst "Änderungen verwerfen?".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanäle</div><h2>Einen anderen Kanal bearbeiten</h2></div>
+<div class="feat"><div><p class="lead">Jeder Kanal hat seine eigenen Punkte. Die Chip-Zeile unter dem Diagramm wechselt den Kanal, und ein Chip zeigt seine Punktzahl, etwa <b>Vorne links (1)</b>.</p>
+<ol class="steps"><li><b>Auf einen Kanal-Chip tippen</b>, zum Beispiel <b>Center</b>.</li><li><b>Punkte hinzufügen</b> auf dieselbe Weise. Die Überschrift ändert sich zu <b>CENTER-FILTER</b> und die Liste zu <b>PUNKTE AUF CENTER</b>.</li><li><b>Zurückgehen</b> zu einem beliebigen Chip, um an diesem Kanal weiterzuarbeiten.</li></ol>
+<p>Eine Auswahl <b>Referenzkurve</b> kann eine andere Bibliothekskurve hinter diese zeichnen. "Die Referenzkurve wird nur zum Vergleich gezeichnet. Sie wird nicht mit der Bearbeitung gespeichert." Um zwei ganze Dateien zu vergleichen, nutzen Sie <a href="/de/guide/compare-curves/">Vergleichen</a>.</p></div>
+<div class="shots one"><img alt="Center in den Kanal-Chips gewählt, mit einem Punkt bei 632 Hz, während der Chip Vorne links weiterhin seine eigene Punktzahl zeigt" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Ein gesperrter Kanal zeigt seinen Grund als Zeile, zum Beispiel einen Subwoofer. Hat die Referenzdatei keinen solchen Kanal, sagt der Editor das und zeichnet dort keine Referenz.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Name und Kopieren</div><h2>Die Bearbeitung benennen und Punkte kopieren</h2></div>
+<div class="feat rev"><div><p class="lead">Unter der Punktliste stehen das Feld <b>Name der Bearbeitung</b>, die Kopiertasten und die Sendetaste. Scrollen Sie nach unten, um sie zu erreichen.</p>
+<ol class="steps"><li><b>Benennen.</b> Der Standardname ist der Kurvenname plus "Bearbeitung", hier "Living Room - Main Seat Bearbeitung". Tippen Sie darüber oder auf <b>Name löschen</b>. Ein Zähler zeigt die verbleibenden Zeichen.</li><li><b>Punkte kopieren.</b> Tippen Sie auf eine Kopiertaste, um die Punkte des aktuellen Kanals auf andere Kanäle zu legen: <b>Vorne links auf Vorne L/R kopieren</b>, <b>Vorne links auf Center kopieren</b>, <b>Vorne links auf Surrounds kopieren</b>, <b>Vorne links auf Höhenkanäle kopieren</b> oder <b>Vorne links auf alle anderen Kanäle kopieren</b>.</li><li><b>Senden, wenn Sie wollen.</b> <b>Diese Bearbeitung an Preset 1 senden</b> steht unter <a href="/de/guide/send-an-edit/">Eine Bearbeitung senden</a>.</li></ol></div>
+<div class="shots one"><img alt="Unterer Teil des Editors mit dem Feld Name der Bearbeitung, den Kopiertasten von Vorne links für jede Gruppe und Diese Bearbeitung an Preset 1 senden" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Geben Sie der Bearbeitung vor dem Speichern einen Namen", wenn der Name leer ist. "Auf diesem Kanal gibt es keine Punkte zum Kopieren", wenn der Kanal, von dem Sie kopieren, keine hat.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Speichern</div><h2>Die Bearbeitung speichern</h2></div>
+<div class="feat"><div><p class="lead">Speichern behält die Bearbeitung in dieser App, neben der Kurve. Es schreibt nichts an einen Receiver und ändert die Datei nicht.</p>
+<ol class="steps"><li><b>Auf Speichern tippen</b>, oben rechts. Es braucht einen Namen und mindestens einen Punkt.</li><li><b>Die Meldung lesen.</b> Die App sagt "\"Living Room - Main Seat Bearbeitung\" in dieser App gespeichert" und schließt den Editor.</li><li><b>Die Kurvenseite prüfen.</b> Die Zeile <b>Bearbeitungen</b> zeigt jetzt die Zahl 1.</li></ol>
+<p>Die normale Taste <b>An Preset 1 senden</b> auf der Kurvenseite sendet die Datei weiterhin wie gespeichert, ohne Ihre Bearbeitungen. Siehe <a href="/de/guide/send-to-receiver/">An Receiver senden</a>.</p></div>
+<div class="shots one"><img alt="Die Kurvenseite nach dem Speichern, mit der Zeile Bearbeitungen mit 1 und den Tasten An Preset 1 senden, Vergleichen, Gains bearbeiten und Exportieren" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Die Bearbeitung wurde nicht gespeichert." oder "Nicht gespeichert:" mit einem Grund heißt, dass nichts gespeichert wurde. Ihre Punkte bleiben auf dem Bildschirm, versuchen Sie es also erneut. Das Löschen der Kurve aus der Bibliothek löscht auch ihre Bearbeitungen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Liste der Bearbeitungen</div><h2>Eine Bearbeitung finden, öffnen oder löschen</h2></div>
+<div class="feat rev"><div><p class="lead">Die Zeile <b>Bearbeitungen</b> auf der Kurvenseite öffnet die Liste der für diese Kurve gespeicherten Bearbeitungen. Jede Zeile nennt den Namen, die Punktzahl pro Kanal und wann sie gespeichert wurde.</p>
+<p>Die Liste beginnt mit dem Hinweis: "Eine Bearbeitung ist ein Satz von Gain-Absenkungen, die Sie auf dieser Kurve setzen. Bearbeitungen werden in dieser App gespeichert. Eine bearbeitete .ady oder .oca kann nur an Speaker Preset 1 gesendet werden, als berechneter Filter, nicht gemessen."</p>
+<ol class="steps"><li><b>Tippen Sie auf Bearbeitungen</b> auf der Kurvenseite.</li><li><b>Eine Zeile lesen</b>, zum Beispiel "2 Punkte: FL 1, C 1".</li><li><b>Öffnen</b> Sie sie mit einem Tipp auf die Zeile, oder beginnen Sie mit <b>Neue Bearbeitung</b> eine weitere.</li><li><b>Löschen</b> Sie sie mit <b>Bearbeitung löschen</b>. Der Dialog <b>Bearbeitung löschen?</b> sagt, die Bearbeitung "wird aus dieser App entfernt. Die Kurvendatei bleibt unberührt."</li></ol></div>
+<div class="shots one"><img alt="Das Blatt Bearbeitungen mit einer gespeicherten Bearbeitung mit zwei Punkten, FL 1 und C 1, ihrer Speicherzeit, Bearbeitung löschen und Neue Bearbeitung" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Die Bearbeitungen wurden nicht geladen." heißt, dass die Liste nicht gelesen werden konnte; schließen Sie sie und öffnen Sie sie erneut. Eine leere Liste lautet "Noch keine Bearbeitungen dieser Kurve."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Erneut öffnen</div><h2>Eine gespeicherte Bearbeitung erneut öffnen</h2></div>
+<div class="feat"><div><p class="lead">Eine gespeicherte Bearbeitung öffnet sich mit dem Titel <b>Kurve bearbeiten</b>, mit jedem Punkt dort, wo Sie ihn gelassen haben. Der Bildschirm sagt "Seit dem Speichern dieser Bearbeitung hat sich nichts geändert", und Speichern hat nichts zu tun.</p>
+<ol class="steps"><li><b>Die Bearbeitung öffnen</b> aus der Liste Bearbeitungen.</li><li><b>Die Chips prüfen.</b> Kanäle mit Punkten zeigen eine Zahl, hier <b>Vorne links (1)</b> und <b>Center (1)</b>.</li><li><b>Ändern</b> Sie sie und tippen Sie auf <b>Speichern</b>, oder verlassen Sie sie mit Zurück, wenn sich nichts geändert hat.</li></ol></div>
+<div class="shots one"><img alt="Gespeicherte Bearbeitung erneut geöffnet als Kurve bearbeiten, mit je einem Punkt auf Vorne links und Center und dem Hinweis, dass sich nichts geändert hat" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Diese Bearbeitung wurde gegen eine andere Version der Kurvendatei erstellt, daher werden ihre Punkte hier nicht angewendet" erscheint, wenn die Kurve in geänderter Form erneut importiert wurde. Eine Bearbeitung ist an die genaue Datei gebunden, auf der sie erstellt wurde.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verlassen</div><h2>Änderungen verwerfen</h2></div>
+<div class="feat rev"><div><p class="lead">Verlassen Sie den Editor mit nicht gespeicherten Änderungen, fragt die App zuerst.</p>
+<ol class="steps"><li><b>Auf Zurück tippen</b> bei nicht gespeicherten Änderungen.</li><li><b>Den Dialog lesen.</b> "Änderungen verwerfen?" mit "Die Änderungen an dieser Bearbeitung wurden nicht gespeichert."</li><li><b>Wählen.</b> <b>Weiter bearbeiten</b> bringt Sie zurück in den Editor. <b>Verwerfen</b> verlässt ihn und verwirft die Änderungen seit dem letzten Speichern.</li></ol></div>
+<div class="shots one"><img alt="Der Dialog Änderungen verwerfen auf einem Tablet, der sagt, dass die Änderungen an dieser Bearbeitung nicht gespeichert wurden, mit Weiter bearbeiten und Verwerfen" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Verwerfen lässt sich nicht rückgängig machen. Eine gespeicherte Version der Bearbeitung, falls es eine gibt, bleibt, wie sie war.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Hoch- und Querformat auf einem Tablet</h2></div>
+<div class="feat"><div><p class="lead">Auf einem Tablet nutzt der Editor dieselben Bedienelemente mit mehr Platz. Im Hochformat sitzt das Diagramm über der Punktliste und dem Namensfeld, wie auf einem Telefon.</p>
+<ol class="steps"><li><b>Halten Sie es aufrecht</b> für das gestapelte Layout.</li><li><b>Drehen Sie es quer</b> für die volle Ansicht. Das Diagramm füllt die linke Seite, und ein Seitenbereich enthält die Punktliste, die Anstoß-Tasten, <b>KURVENKONFIGURATION</b>, den Namen der Bearbeitung und eine Auswahl <b>Kanal</b>.</li><li><b>Den Hinweis im Seitenbereich lesen:</b> "Bearbeitungen werden nur in dieser App gespeichert. Senden nutzt die Kurve wie gespeichert, ohne Ihre Bearbeitungen."</li></ol></div>
+<div class="gallery"><figure><img alt="Tablet-Editor im Hochformat mit dem Diagramm über der Punktliste von Vorne links, den Anstoß-Tasten und dem Feld für den Namen der Bearbeitung" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Schritt 1: Hochformat.</figcaption></figure><figure><img alt="Tablet im Querformat in voller Ansicht mit dem Diagramm links und einem Seitenbereich mit Punkten, Kurvenkonfiguration und Kanalauswahl" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Schritt 2: volle Ansicht im Querformat.</figcaption></figure></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Die volle Ansicht braucht ein quer gedrehtes Gerät. Für den nächsten Schritt siehe <a href="/de/guide/send-an-edit/">Eine Bearbeitung senden</a> und <a href="/de/guide/undo-an-edit/">Eine bearbeitete Sendung rückgängig machen</a>. Die Grenzen von Free und Pro stehen unter <a href="/de/guide/free-and-pro/">Free und Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Häufige Fragen</div>
       <h2>Fragen und Antworten</h2>
     </div>
-    <details open><summary>Ändert das Bearbeiten meine Originaldatei?</summary><div class="body">Nein. Die Bearbeitung wird neben der Datei in dieser App gespeichert, und die gespeicherte Datei bleibt unberührt.</div></details>
-    <details><summary>Kann ich eine Frequenz anheben?</summary><div class="body">Nein. Bearbeitungen sind nur Absenkungen, von 0 dB bis -12 dB, zwischen 20 Hz und 20 kHz.</div></details>
-    <details><summary>Warum sagt der Editor, der Filter lasse sich nicht bauen?</summary><div class="body">Der gebaute Filter muss Ihren Punkten auf 0.5 dB genau folgen. Die Meldung nennt den Grund. Die Bearbeitung können Sie trotzdem speichern.</div></details>
-    <details><summary>Kann ich einen Subwoofer-Kanal bearbeiten?</summary><div class="body">Nein. Die App sendet keine Subwoofer-Filter, daher lassen sich diese Kanäle nicht bearbeiten.</div></details>
+    <details open><summary>Ändert das Bearbeiten meine Originaldatei?</summary><div class="body">Nein. Die Bearbeitung wird in dieser App neben der Kurve gespeichert, und die gespeicherte Datei wird nie geändert. Das Löschen der Kurve löscht ihre Bearbeitungen.</div></details>
+    <details><summary>Kann ich eine Frequenz anheben?</summary><div class="body">Nein. Bearbeitungen sind nur Absenkungen, von 0 dB bis -12 dB, zwischen 20 Hz und 20 kHz. Ein Punkt, der über 0 dB geschoben wird, bleibt bei 0 dB stehen.</div></details>
+    <details><summary>Wie genau folgt der bearbeitete Filter meinen Punkten?</summary><div class="body">Die Statuszeile sagt es für jede Bearbeitung, zum Beispiel "Er folgt Ihren Punkten auf 0.01 dB genau von 20 Hz bis 20 kHz." Kann der Filter nicht gebaut werden, nennt sie den Grund, und die Bearbeitung lässt sich trotzdem speichern.</div></details>
+    <details><summary>Wie viele Punkte kann ein Kanal enthalten?</summary><div class="body">Höchstens 16 Punkte pro Kanal, mindestens 1/12 Oktave auseinander.</div></details>
+    <details><summary>Kann ich einen Subwoofer-Kanal bearbeiten?</summary><div class="body">Nein. Die App sendet keine Subwoofer-Filter, daher sind Subwoofer-Kanäle im Editor gesperrt.</div></details>
+    <details><summary>Was passiert, wenn ich ohne Speichern gehe?</summary><div class="body">Die App fragt "Änderungen verwerfen?". Weiter bearbeiten bringt Sie zurück in den Editor, und Verwerfen verwirft die Änderungen seit dem letzten Speichern.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Weiterlesen</div><h2>Verwandte Anleitungen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/de/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Eine Bearbeitung senden</h3><p>Eine gespeicherte Bearbeitung als berechneten Filter an Speaker Preset 1 senden, dann bestätigen und zusehen, wie sie fertig wird.</p></a>
+      <a class="gcard" href="/de/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Eine bearbeitete Sendung rückgängig machen</h3><p>Eine bearbeitete Sendung rückgängig machen, indem Sie die gespeicherte Datei erneut an Preset 1 senden. Das zählt als Sendung.</p></a>
+      <a class="gcard" href="/de/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>An Receiver senden</h3><p>Eine gespeicherte .ady oder .oca an ein Speaker Preset senden: wählen, prüfen, bestätigen und zusehen, wie sie fertig wird.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
       <a href="/de/legal/">Rechtliches und Marken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder anderen auf dieser Website genannten Unternehmen oder Entwicklern und wird weder von ihnen empfohlen noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken von Sound United LLC. Dirac und Dirac Live sind eingetragene Marken von Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken von Apple Inc. Google Play, Android und Firebase sind Marken von Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden nur verwendet, um die Dateien zu bezeichnen, die NexusDeck liest, sowie die Receiver und Plattformen, mit denen es funktioniert.</div>
   </div>
 </footer>
 

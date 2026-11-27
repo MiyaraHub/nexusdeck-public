@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ver mediciones y proyectos de Dirac - NexusDeck</title>
-<meta name="description" content="NexusDeck te permite ver mediciones .frd, texto de REW, .liveproject de Dirac Live y .mqx de MultEQ-X. Son de solo visualización, nunca se envían, y el .mdat se rechaza." />
+<title>Ver mediciones y proyectos MultEQ-X | NexusDeck</title>
+<meta name="description" content="Ve mediciones .frd, texto de REW, Dirac Live .liveproject y MultEQ-X .mqx en NexusDeck: altavoces, posiciones del micrófono y objetivos; .mdat se rechaza." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Ver mediciones y proyectos de Dirac - NexusDeck" />
-<meta property="og:description" content="NexusDeck te permite ver mediciones .frd, texto de REW, .liveproject de Dirac Live y .mqx de MultEQ-X. Son de solo visualización, nunca se envían, y el .mdat se rechaza." />
+<meta property="og:title" content="Ver mediciones y proyectos MultEQ-X | NexusDeck" />
+<meta property="og:description" content="Ve mediciones .frd, texto de REW, Dirac Live .liveproject y MultEQ-X .mqx en NexusDeck: altavoces, posiciones del micrófono y objetivos; .mdat se rechaza." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/measurements/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Ver mediciones y proyectos de Dirac - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck te permite ver mediciones .frd, texto de REW, .liveproject de Dirac Live y .mqx de MultEQ-X. Son de solo visualización, nunca se envían, y el .mdat se rechaza." />
+<meta name="twitter:title" content="Ver mediciones y proyectos MultEQ-X | NexusDeck" />
+<meta name="twitter:description" content="Ve mediciones .frd, texto de REW, Dirac Live .liveproject y MultEQ-X .mqx en NexusDeck: altavoces, posiciones del micrófono y objetivos; .mdat se rechaza." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/measurements/#article",
-      "headline": "Mediciones para ver, no para enviar",
-      "description": "NexusDeck te permite ver mediciones .frd, texto de REW, .liveproject de Dirac Live y .mqx de MultEQ-X. Son de solo visualización, nunca se envían, y el .mdat se rechaza.",
+      "headline": "Mediciones para abrir y comparar",
+      "description": "Ve mediciones .frd, texto de REW, Dirac Live .liveproject y MultEQ-X .mqx en NexusDeck: altavoces, posiciones del micrófono y objetivos; .mdat se rechaza.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "es",
-      "image": "https://nexusdeck.app/screenshots/phone-measurements.webp"
+      "image": "https://nexusdeck.app/screenshots/measure-01-imported.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "¿Puedo enviar una medición a mi receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Las mediciones son de solo visualización y nunca se envían."
+        "text": "No. Una medición no contiene filtros, así que no hay nada que enviar. Un archivo para enviar es un .ady o .oca."
       }
     },
     {
@@ -171,7 +171,7 @@
       "name": "¿Por qué se rechaza el .mdat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck no admite .mdat. La importación lo dice y no añade nada."
+        "text": "NexusDeck no lee proyectos REW .mdat. Exporta la medición desde REW como .frd o como texto y luego importa ese archivo."
       }
     },
     {
@@ -179,7 +179,7 @@
       "name": "¿Puede leer los filtros de un .liveproject de Dirac?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Lee las mediciones del proyecto, no sus filtros."
+        "text": "No. Lee las respuestas medidas del proyecto. Los filtros se guardan en una forma que la app no puede leer."
       }
     },
     {
@@ -187,8 +187,64 @@
       "name": "¿Un archivo .mqx de MultEQ-X se convierte en una curva?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Contiene mediciones, ajustes y objetivos pero ningún filtro, así que se visualiza y nunca se convierte."
+        "text": "No. Contiene mediciones, ajustes de altavoces y objetivos pero ningún filtro de corrección, así que se ve y nunca se convierte."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué la frecuencia de muestreo de .mqx dice calculada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El archivo no la indica. La app calcula 48 kHz a partir de las distancias medidas de los altavoces y lo dice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Las mediciones cuentan para el límite de Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. El límite de Free es de tres archivos de curva, además de la muestra. Las mediciones no se cuentan."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/measurements/#howto",
+  "name": "Cómo ver un proyecto MultEQ-X en NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Importa el .mqx",
+      "text": "Toca Importar en la pestaña Curvas y elige el archivo de proyecto MultEQ-X."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Ábrelo",
+      "text": "Desplázate hasta el encabezado Mediciones y toca la fila del proyecto."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Lee la tarjeta del proyecto",
+      "text": "Comprueba Canales, Posiciones del micrófono, Corrección del micrófono y Frecuencia de muestreo."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Elige un altavoz",
+      "text": "Toca un chip bajo Altavoz para dibujar ese altavoz."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Elige posición y objetivo",
+      "text": "Toca un chip de Posición del micrófono o Todas, y un chip de Curva objetivo, Referencia o Plana."
     }
   ]
 }
@@ -228,7 +284,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -241,39 +298,66 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Mediciones</div>
-    <div class="eyebrow">La biblioteca</div>
-    <h1>Mediciones <span class="g">para ver, no para enviar</span></h1>
-    <p>Una medición no es una curva. NexusDeck la conserva para que puedas verla, y nunca la envía a un receptor.</p>
+    <div class="eyebrow">Tu biblioteca</div>
+    <h1>Mediciones <span class="g">para abrir y comparar</span></h1>
+    <p>Una medición no es una curva. NexusDeck la guarda bajo su propio encabezado para que puedas representarla en gráficos y compararla con Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Qué cuenta</div>
-      <h2>Formatos que puedes ver</h2>
-    </div>
-<table class="t" style="margin-top:14px"><thead><tr><th>Archivo</th><th>De</th><th>Lo que obtienes</th></tr></thead><tbody><tr><td>.frd</td><td>Herramientas de medición</td><td>Frecuencia, magnitud y, si existe, fase</td></tr><tr><td>.txt de REW</td><td>REW</td><td>Frecuencia, magnitud y, si existe, fase</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Las mediciones del proyecto. No se leen los filtros</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Mediciones, ajustes y objetivos. Sin filtros</td></tr><tr><td>.mdat</td><td>-</td><td>Se rechaza al importar</td></tr></tbody></table><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="La lista de mediciones de NexusDeck" srcset="/screenshots/phone-measurements-414.webp 414w, /screenshots/phone-measurements.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-measurements.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>La lista de mediciones</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">En la app</div>
-      <h2>Abrir, renombrar, eliminar</h2>
-    </div>
-<p class="lead">La lista dice: <strong>Conservada aquí para verla. Una medición no es una curva y nunca se envía a un receptor.</strong></p><p class="lead">Cada tarjeta abre el visor de su formato: uno para .frd y texto de REW, uno para proyectos de Dirac Live y uno para proyectos de MultEQ-X.</p><p class="lead">Importa una medición que contiene los mismos datos que una que ya tienes y NexusDeck pregunta si importar una segunda copia.</p><p class="lead">Abrir una tarjeta solo muestra la medición. Nada cambia en tu receptor mientras miras.</p><p class="lead">El menú de la tarjeta tiene <strong>Renombrar</strong> y <strong>Eliminar</strong>. Si un archivo no se puede leer, el rechazo indica el fallo y no se añade nada.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Límites</div>
-      <h2>Lo que no hace</h2>
-    </div>
-<ul><li>Nunca envía una medición. Un archivo <code>.mqx</code> no contiene filtros, así que no hay nada que enviar, y NexusDeck nunca lo convierte.</li><li>No lee los filtros de un .liveproject de Dirac Live.</li><li>No construye una curva a partir de una medición.</li><li>Las importaciones están limitadas a 100 MB por archivo.</li><li>Nunca escribe nada en tu receptor a partir de una medición.</li></ul><p class="lead">Las mediciones se incluyen en una <a href="/es/guide/library-backup/">copia de seguridad de la biblioteca</a>.</p><p class="lead">Una medición registra lo que oyó un micrófono en tu sala. Una curva es un archivo de calibración que un receptor puede aceptar. NexusDeck mantiene ambas cosas separadas, para que una medición nunca se confunda con algo que se pueda enviar.</p><p class="lead">Renombra una medición para distinguir las capturas, por ejemplo por sala o por fecha.</p><p class="lead">REW, Dirac Live y MultEQ-X son productos de otras empresas. NexusDeck no está afiliado con ellas.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mediciones</div><h2>El encabezado Mediciones</h2></div>
+<div class="feat"><div><p class="lead">Una medición registra lo que un micrófono oyó en tu sala. Una curva es un archivo de calibración que un receptor puede aceptar. NexusDeck mantiene ambas separadas: las curvas en la parte superior de la pestaña <b>Curvas</b>, las mediciones bajo su propio encabezado <b>Mediciones</b> al final de la lista.</p>
+<ol class="steps"><li><b>Desplázate hasta el final</b> de la pestaña Curvas.</li><li><b>Lee el encabezado.</b> Dice <b>Se guardan aquí para verlas. Una medición no es una curva y nunca se envía a un receptor.</b></li><li><b>Encuentra tu archivo.</b> Cada fila da el nombre, el tipo y un breve resumen, por ejemplo <b>Living Room Measurements.mqx</b>, <b>Proyecto MultEQ-X · 20 canales, 3 posiciones de micrófono</b>, y la hora de importación.</li><li><b>Ábrelo.</b> Toca la fila para abrir su visor.</li></ol>
+<p>Las capturas de esta página proceden del receptor de demostración integrado, que aparece como Marantz CINEMA 30 (DEMO), con un proyecto MultEQ-X importado.</p></div>
+<div class="shots one"><img alt="Pestaña Curvas desplazada hasta el encabezado Mediciones con Living Room Measurements.mqx enumerado como proyecto MultEQ-X, 20 canales, 3 posiciones de micrófono" srcset="/screenshots/measure-01-imported-662.webp 662w, /screenshots/measure-01-imported.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-01-imported.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Las filas de mediciones no tienen control de envío, por diseño. Tampoco cuentan para el límite de tres archivos de curva de Free; consulta <a href="/es/guide/free-and-pro/">Free y Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importar</div><h2>Importar una medición</h2></div>
+<div class="feat rev"><div><p class="lead">Las mediciones entran por el mismo botón <b>Importar</b> que las curvas. NexusDeck las clasifica por su cuenta bajo Mediciones.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Archivo</th><th>De</th><th>Lo que ves</th></tr></thead><tbody><tr><td>.frd</td><td>Herramientas de medición</td><td>Una respuesta en frecuencia, con fase si el archivo la tiene</td></tr><tr><td>.txt</td><td>Exportación de REW</td><td>Una respuesta en frecuencia, con fase si el archivo la tiene</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Respuestas medidas por altavoz y posición del micrófono. Los filtros no se leen</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Respuestas, objetivos y ajustes de altavoces. El archivo no contiene filtros</td></tr><tr><td>.mdat</td><td>Proyecto de REW</td><td>Rechazado</td></tr></tbody></table>
+<ol class="steps"><li><b>Toca Importar</b> en la pestaña Curvas.</li><li><b>Elige el archivo</b> en el selector de archivos del sistema. Un proyecto MultEQ-X se reconoce por su contenido.</li><li><b>Espera el aviso.</b> La nueva fila aparece bajo Mediciones.</li></ol></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Un proyecto REW .mdat se rechaza con <b>NexusDeck no lee proyectos REW .mdat. En REW, exporta la medición como .frd o como texto y luego importa ese archivo.</b> Un archivo que no se lee como proyecto lo dice, por ejemplo <b>Este archivo no se lee como un proyecto MultEQ-X, así que no se importó nada.</b> Más en <a href="/es/guide/library-and-import/">Biblioteca e importación</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Duplicados</div><h2>La misma medición dos veces</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck compara los datos, no el nombre. Si importas una medición que contiene los mismos datos que una que ya tienes, pregunta primero.</p>
+<ol class="steps"><li><b>Lee el cuadro de diálogo.</b> Se titula <b>Ya importado</b> y nombra ambos archivos.</li><li><b>Elige.</b> <b>Omitir</b> conserva la que tienes. <b>Importar una copia</b> añade una segunda.</li></ol></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Tras <b>Omitir</b> el aviso dice <b>No se importó: "nombre" ya está en tus mediciones.</b> Nada más cambia.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">MultEQ-X</div><h2>Abrir un proyecto MultEQ-X</h2></div>
+<div class="feat rev"><div><p class="lead">El visor de MultEQ-X muestra lo que midió MultEQ-X: una respuesta por cada altavoz en cada posición del micrófono, antes de cualquier corrección. Lo que viene después para los proyectos de MultEQ-X está en la lista <a href="/es/features/#coming-soon">Próximamente</a>.</p>
+<ol class="steps"><li><b>Toca la fila .mqx</b> bajo Mediciones. El visor lleva como título el nombre del archivo y tiene <b>Compartir archivo</b> en la barra superior.</li><li><b>Lee la tarjeta PROYECTO MULTEQ-X.</b> Enumera <b>Canales</b> (20), <b>Posiciones del micrófono</b> (3), <b>Corrección del micrófono</b> (ACM1H), <b>Frecuencia de muestreo</b> y <b>Notas</b> del proyecto.</li><li><b>Elige un altavoz.</b> Toca un chip bajo <b>Altavoz</b>, desde <b>Frontal izquierdo</b> hasta <b>Subwoofer</b>. El gráfico de abajo lo dibuja.</li></ol></div>
+<div class="shots one"><img alt="Visor de proyecto MultEQ-X con 20 canales, 3 posiciones de micrófono, corrección de micrófono ACM1H, frecuencia de muestreo inferida de 48 kHz y los chips de altavoces" srcset="/screenshots/measure-02-mqx-view-662.webp 662w, /screenshots/measure-02-mqx-view.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-02-mqx-view.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> La fila de frecuencia de muestreo dice <b>48 kHz, no escrita en el archivo; calculada a partir de las distancias medidas de los altavoces</b>. El archivo no la indica, así que la app dice cómo obtuvo el número. Si algunas respuestas no se pueden leer, el visor dice cuántas no se muestran.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Controles del gráfico</div><h2>Posiciones del micrófono y curva objetivo</h2></div>
+<div class="feat"><div><p class="lead">Bajo el gráfico, dos filas de chips eligen qué se dibuja para el altavoz que elegiste.</p>
+<ol class="steps"><li><b>Elige una posición del micrófono.</b> Bajo <b>Posición del micrófono</b>, toca una, por ejemplo <b>MLP M</b>, <b>MLP R</b> o <b>MLP L</b>, o <b>Todas</b> para dibujar todas las posiciones juntas.</li><li><b>Elige una curva objetivo.</b> Bajo <b>Curva objetivo</b>, toca <b>Referencia</b> o <b>Plana</b> para dibujar el objetivo del proyecto para ese modo.</li><li><b>Cambia de altavoz</b> con los chips de arriba para dibujar otro.</li></ol></div>
+<div class="shots one"><img alt="Gráfico del visor MultEQ-X con los chips de Posición del micrófono MLP M, MLP R, MLP L y Todas, y los chips de Curva objetivo Referencia y Plana" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Si el proyecto no contiene objetivo para ese altavoz en ese modo, el visor dice <b>Este proyecto no contiene puntos de curva objetivo para este altavoz en este modo.</b> Los filtros de objetivo definidos en MultEQ-X no se dibujan, y el visor dice cuántos son.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ajustes de altavoces</div><h2>Ajustes de altavoces del proyecto</h2></div>
+<div class="feat rev"><div><p class="lead">El visor también enumera los <b>Ajustes de altavoces del proyecto</b>: <b>Nivel</b>, <b>Distancia</b>, <b>Crossover</b> y <b>Tamaño del altavoz</b> (<b>Pequeño</b>, <b>Grande</b> o <b>Ninguno</b>) de cada altavoz, y el nivel y la distancia de cada subwoofer.</p>
+<p>Son los valores guardados en el proyecto MultEQ-X. Se leen del archivo, no de tu receptor.</p></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Un tamaño que la app no conoce dice <b>No reconocido</b> con el valor en bruto. Un valor de subwoofer que el archivo no asocia a un subwoofer dice <b>Desconocido: el archivo no indica a qué subwoofer pertenece</b>. NexusDeck nunca los escribe en un receptor; AVR Maestro es la app para cambiar los ajustes de altavoces. Consulta <a href="/es/guide/speaker-settings/">Ajustes de altavoces</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Otros visores</div><h2>.frd, texto de REW y proyectos de Dirac Live</h2></div>
+<div class="feat"><div><ul><li><b>.frd y REW .txt.</b> El visor dibuja la única respuesta del archivo y enumera <b>Del archivo</b>: <b>Nombre del archivo</b>, <b>Puntos</b>, <b>Rango en el archivo</b> y <b>Fase</b>, además del nivel más bajo y el más alto. Un archivo con menos de 2 puntos entre 20 Hz y 20 kHz no tiene nada que dibujar, y el visor lo dice.</li><li><b>Dirac Live .liveproject.</b> El visor dibuja la respuesta medida de cada altavoz en cada posición del micrófono. Dice que los filtros de corrección de un proyecto Dirac Live se guardan en una forma que esta app no puede leer, así que no se muestran y no se pueden enviar a un receptor. No se sabe si la calibración del micrófono ya está aplicada. Enviar una captura grabada de Dirac Live es una función aparte en la <a href="/es/guide/presets-and-backups/">pestaña Presets</a>; consulta <a href="/es/guide/dirac-live/">Dirac Live</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Renombrar y eliminar</div><h2>Renombrar o eliminar una medición</h2></div>
+<div class="feat rev"><div><ol class="steps"><li><b>Encuentra la fila</b> bajo Mediciones.</li><li><b>Toca Mostrar menú</b>, los tres puntos de la fila.</li><li><b>Renombra.</b> Toca <b>Renombrar</b> y escribe un nombre nuevo en <b>Renombrar medición</b>. Ponle el nombre de la sala o la fecha para distinguir las capturas.</li><li><b>Elimina.</b> Toca <b>Eliminar</b> y confirma <b>¿Eliminar medición?</b></li></ol></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Eliminar quita la medición de la biblioteca. Las mediciones viajan en una <a href="/es/guide/library-backup/">copia de seguridad de la biblioteca</a>, así que haz una antes si quizá quieras recuperarla.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Límites</div><h2>Lo que las mediciones nunca hacen</h2></div>
+<div class="feat"><div><ul><li>Una medición nunca se envía a un receptor, desde ninguna pantalla.</li><li>Un .mqx no contiene filtros de corrección, porque MultEQ-X los calcula cuando envía. Así que no hay nada en él que enviar, y NexusDeck nunca lo convierte en una curva.</li><li>NexusDeck no construye una curva a partir de una medición, y el editor de curvas solo trabaja sobre un .ady o .oca almacenado; consulta <a href="/es/guide/edit-gains/">Editar ganancias</a>.</li><li>Abrir una medición solo la muestra. Nada en tu receptor cambia mientras miras.</li><li>Para superponer dos archivos de calibración, usa <a href="/es/guide/compare-curves/">Comparar curvas</a>; las curvas se leen en la <a href="/es/guide/curve-page-and-charts/">página de la curva</a>.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +365,26 @@
       <div class="eyebrow">Preguntas frecuentes</div>
       <h2>Preguntas y respuestas</h2>
     </div>
-    <details open><summary>¿Puedo enviar una medición a mi receptor?</summary><div class="body">No. Las mediciones son de solo visualización y nunca se envían.</div></details>
-    <details><summary>¿Por qué se rechaza el .mdat?</summary><div class="body">NexusDeck no admite .mdat. La importación lo dice y no añade nada.</div></details>
-    <details><summary>¿Puede leer los filtros de un .liveproject de Dirac?</summary><div class="body">No. Lee las mediciones del proyecto, no sus filtros.</div></details>
-    <details><summary>¿Un archivo .mqx de MultEQ-X se convierte en una curva?</summary><div class="body">No. Contiene mediciones, ajustes y objetivos pero ningún filtro, así que se visualiza y nunca se convierte.</div></details>
+    <details open><summary>¿Puedo enviar una medición a mi receptor?</summary><div class="body">No. Una medición no contiene filtros, así que no hay nada que enviar. Un archivo para enviar es un .ady o .oca.</div></details>
+    <details><summary>¿Por qué se rechaza el .mdat?</summary><div class="body">NexusDeck no lee proyectos REW .mdat. Exporta la medición desde REW como .frd o como texto y luego importa ese archivo.</div></details>
+    <details><summary>¿Puede leer los filtros de un .liveproject de Dirac?</summary><div class="body">No. Lee las respuestas medidas del proyecto. Los filtros se guardan en una forma que la app no puede leer.</div></details>
+    <details><summary>¿Un archivo .mqx de MultEQ-X se convierte en una curva?</summary><div class="body">No. Contiene mediciones, ajustes de altavoces y objetivos pero ningún filtro de corrección, así que se ve y nunca se convierte.</div></details>
+    <details><summary>¿Por qué la frecuencia de muestreo de .mqx dice calculada?</summary><div class="body">El archivo no la indica. La app calcula 48 kHz a partir de las distancias medidas de los altavoces y lo dice.</div></details>
+    <details><summary>¿Las mediciones cuentan para el límite de Free?</summary><div class="body">No. El límite de Free es de tres archivos de curva, además de la muestra. Las mediciones no se cuentan.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Biblioteca e importación</h3><p>La pestaña Curvas, el botón Importar, qué archivos se importan y el límite de Free de tres archivos de curvas.</p></a>
+      <a class="gcard" href="/es/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Explorar, buscar y ordenar</h3><p>Búsqueda, chips de filtro, orden, filtro de valoración y vista de cuadrícula o lista en la pestaña Curvas.</p></a>
+      <a class="gcard" href="/es/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Seleccionar varias curvas</h3><p>Mantén pulsado para seleccionar varias curvas, y luego compáralas, elimínalas, muévelas a una carpeta o etiquétalas a la vez.</p></a>
+      <a class="gcard" href="/es/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Carpetas, etiquetas, valoración y notas</h3><p>Pon una curva en una carpeta, etiquétala, valórala y escribe notas en su página de Detalles.</p></a>
+      <a class="gcard" href="/es/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Página de curva y gráficos</h3><p>La página de la curva: gráfica, chips de canal, enviar, comparar, editar ganancias, exportar, compartir y Curve Studio.</p></a>
+      <a class="gcard" href="/es/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Detalles de la curva</h3><p>La página de Detalles: datos del archivo, tus tarjetas y una gráfica de filtro, impulso y retardo de grupo por canal.</p></a>
+    </div>
   </div>
 </section>
 
@@ -314,7 +414,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

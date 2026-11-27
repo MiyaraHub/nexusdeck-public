@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Compare Curves Side by Side - NexusDeck</title>
-<meta name="description" content="Pick two curves in NexusDeck and compare them overlaid or side by side, with a per-band difference table and delta bars. Compare is a Pro feature." />
+<title>Compare Two Curves Side by Side in Curve Studio | NexusDeck</title>
+<meta name="description" content="Compare two curves in NexusDeck Curve Studio: pick A and B, overlay or side by side, the difference bar, A / B analysis by band, CSV and write to a preset." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Compare Curves Side by Side - NexusDeck" />
-<meta property="og:description" content="Pick two curves in NexusDeck and compare them overlaid or side by side, with a per-band difference table and delta bars. Compare is a Pro feature." />
+<meta property="og:title" content="Compare Two Curves Side by Side in Curve Studio | NexusDeck" />
+<meta property="og:description" content="Compare two curves in NexusDeck Curve Studio: pick A and B, overlay or side by side, the difference bar, A / B analysis by band, CSV and write to a preset." />
 <meta property="og:url" content="https://nexusdeck.app/guide/compare-curves/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Compare Curves Side by Side - NexusDeck" />
-<meta name="twitter:description" content="Pick two curves in NexusDeck and compare them overlaid or side by side, with a per-band difference table and delta bars. Compare is a Pro feature." />
+<meta name="twitter:title" content="Compare Two Curves Side by Side in Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Compare two curves in NexusDeck Curve Studio: pick A and B, overlay or side by side, the difference bar, A / B analysis by band, CSV and write to a preset." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/compare-curves/#article",
-      "headline": "See how two curves really differ",
-      "description": "Pick two curves in NexusDeck and compare them overlaid or side by side, with a per-band difference table and delta bars. Compare is a Pro feature.",
+      "headline": "See how two curves differ, band by band",
+      "description": "Compare two curves in NexusDeck Curve Studio: pick A and B, overlay or side by side, the difference bar, A / B analysis by band, CSV and write to a preset.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+      "image": "https://nexusdeck.app/screenshots/compare-00-top.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Is Compare free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Multi-curve comparison is part of Pro."
+        "text": "No. Multi-curve comparison is a Pro feature. Free can view one curve at a time in Curve."
       }
     },
     {
@@ -176,19 +176,67 @@
     },
     {
       "@type": "Question",
-      "name": "Can I compare more than two curves?",
+      "name": "Which way round is the difference?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Compare works on a pair, curve A and curve B."
+        "text": "Every signed difference is B minus A. Swap A and B turns the signs around."
       }
     },
     {
       "@type": "Question",
-      "name": "What does the summary say?",
+      "name": "Does Compare say which curve is better?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It gives the largest difference (B minus A) and where it falls, and the average difference over the sampled frequencies."
+        "text": "No. It gives numbers by band and frequency, and no verdict on which sounds better."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I send a compared curve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Write A to preset 1 and Write B to preset 2 start a normal send of that file, with the usual sheet and confirm."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#howto",
+  "name": "How to compare two curves",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open Curve Studio",
+      "text": "Open a curve and open Curve Studio from the Compare and Batch Map row."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Switch to Compare",
+      "text": "Tap Compare. The open file is curve A."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Pick curve B",
+      "text": "Tap a file in the list, or choose one in the B picker."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Pick a channel and view",
+      "text": "Choose the channel and Overlay or Side by side."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Read the analysis",
+      "text": "Scroll to A / B analysis for the overall difference, band averages and fixed frequencies."
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -242,47 +291,67 @@
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Compare curves</div>
     <div class="eyebrow">Compare</div>
-    <h1>See how two curves <span class="g">really differ</span></h1>
-    <p>Compare puts two calibration curves on one screen and shows the difference band by band. It needs Pro.</p>
+    <h1>See how two curves <span class="g">differ, band by band</span></h1>
+    <p>Compare puts two curve files on one chart, shows the size of the difference and breaks it down by band and frequency. It reads both files and changes neither. It needs Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Open it</div>
-      <h2>Start a comparison</h2>
-    </div>
-<p class="lead">Tap <strong>Compare</strong> on a curve page, or open the <strong>Compare and Batch Map</strong> row on the Curves tab and choose Compare. Then pick curve A and curve B. Differences are always read as B minus A, so the order you pick matters for the sign.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="NexusDeck compare screen on a desktop" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>The compare screen</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Views</div>
-      <h2>Overlay or side by side</h2>
-    </div>
-<ul><li><strong>Overlay</strong> draws both curves on one chart.</li><li><strong>Side by side</strong> shows them next to each other.</li><li>The analysis card lists the difference per band. A band shows <strong>no data</strong> where a curve does not cover it.</li><li>Delta bars show the size of each difference.</li><li>The summary names the largest difference (B minus A), where it falls and the average size over the sampled frequencies from 20 Hz to 20 kHz.</li><li><strong>CSV</strong> exports the comparison.</li></ul><p class="lead">Compare is analysis only. It does not merge curves or build a new one. NexusDeck never creates a filter the stored file lacks.</p><p class="lead">Both curves must already be in your library, so import them first. See <a href="/guide/library-and-import/">Library and import</a>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Reading it</div>
-      <h2>What the summary tells you</h2>
-    </div>
-<p class="lead">When the two curves match, the summary says A and B are within 0.1 dB of each other at all the sampled frequencies from 20 Hz to 20 kHz.</p><p class="lead">When they differ, it names the largest difference as B minus A and the frequency where it falls, then the average size of the difference.</p><p class="lead">If a file covers only part of the range, the summary counts only the frequencies both files cover, and says how many that is. Bands a curve does not reach read <strong>no data</strong> rather than zero.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pro</div>
-      <h2>Free and Pro</h2>
-    </div>
-<p class="lead">Multi-curve comparison is a Pro feature. On Free it is locked. Pro is a one-time in-app purchase of 19.99. Compare has its own <strong>CSV</strong> button, so you can take the numbers into a spreadsheet. See <a href="/guide/free-and-pro/">Free and Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Open Compare</div><h2>Open Compare in Curve Studio</h2></div>
+<div class="feat"><div><p class="lead">Compare puts two curve files on one chart and shows where they differ. Use it to see what changed between two calibrations, for example two seats or two runs of your calibration tool. It reads both files and changes neither.</p>
+<ol class="steps"><li><b>Open a curve</b> from the <a href="/guide/library-and-import/">Curves tab</a>, then open Curve Studio from the <b>Compare and Batch Map</b> row.</li><li><b>Tap Compare</b> in the switch at the top, which reads <b>Curve</b>, <b>Compare</b>, <b>Batch Map</b>.</li><li><b>Read the header.</b> The file you had open is A. "Tapping a file in the list puts it in B." The header shows "2 CURVES SELECTED" once both are set.</li></ol>
+<p>Another way in: in the library, long-press a curve to start a selection, select a second one, then tap Compare.</p></div>
+<div class="shots one"><img alt="Curve Studio in Compare mode with Living Room Main Seat as A, Living Room Front Row as B, and the write, swap and view controls" srcset="/screenshots/compare-00-top-662.webp 662w, /screenshots/compare-00-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-00-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> Compare is Pro; on Free you see a lock, covered at the end of this page. The shots on this page come from the demo library used with the built-in demo receiver, "Marantz CINEMA 30 (DEMO)".</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pick</div><h2>Pick curve A and curve B</h2></div>
+<div class="feat rev"><div><p class="lead">Each of A and B has a picker in the header. Open it to choose any .ady or .oca in your library, or tap a row in the list below the chart to put that file in B.</p>
+<ol class="steps"><li><b>Open the B picker.</b> It lists the other curves, such as "Media Room", "Living Room - A1 Evo" and "Living Room - Front Row".</li><li><b>Tap a file.</b> The chart redraws with both curves.</li><li><b>Change A the same way</b> if you want a different first curve.</li></ol>
+<p>Each row in the list gives the format, the name, the tool that made it, the channel count and the date, for example "ADY | Living Room - Front Row | Audyssey MultEQ Editor · 13 channels · Nov 26".</p></div>
+<div class="shots one"><img alt="Curve picker open in Compare, listing Media Room, the A1 Evo file, Front Row and the sample as choices for B" srcset="/screenshots/compare-01-pick-662.webp 662w, /screenshots/compare-01-pick.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-01-pick.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "NexusDeck could not open \"name\". The comparison is unchanged." means the file you picked could not be read. "Nothing to compare. The selected curves do not have plottable filter data." means neither file has a filter to draw.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Overlay</div><h2>Read the overlay chart</h2></div>
+<div class="feat"><div><p class="lead">In <b>Overlay</b> both curves share one chart, one channel at a time. "Solid line is A, dashed line is B. The bar below shows the size of the difference, and every signed difference is B minus A."</p>
+<ol class="steps"><li><b>Pick the channel.</b> <b>Channel</b> starts on <b>Front Left</b>. The header reads "CHANNEL FRONT LEFT - OVERLAY".</li><li><b>Set the range.</b> Under <b>Frequency range shown</b>, move <b>From 20 Hz</b> and <b>To 20 kHz</b> to zoom into part of the band. <b>Reset zoom</b> brings back 20 Hz to 20 kHz.</li><li><b>Export it.</b> <b>CSV</b> opens "Export the drawn curve" with Comma, Semicolon or Tab, and you can copy or share the file.</li></ol></div>
+<div class="shots one"><img alt="Overlay of two curves on Front Left with A solid and B dashed, the channel picker, CSV and the frequency range sliders" srcset="/screenshots/compare-02-two-curves-662.webp 662w, /screenshots/compare-02-two-curves.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-02-two-curves.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "Nothing to export between 20 Hz and 20 kHz" when the drawn channel holds no data. When two curves are close, read the A / B analysis below for the numbers. CSV details are on <a href="/guide/curve-page-and-charts/">Curve page and charts</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Difference</div><h2>The difference bar</h2></div>
+<div class="feat rev"><div><p class="lead">Under the overlay, a bar runs from 20 Hz to 20 kHz and shows the size of the difference between A and B along the band. Use it to spot where two calibrations part ways before you read any numbers.</p>
+<ol class="steps"><li><b>Scroll</b> just below the chart to the bar labeled "Size of the difference between A and B".</li><li><b>Read it left to right</b>, from 20 Hz to 20 kHz.</li><li><b>Zoom the range</b> with <b>Frequency range shown</b> to look closer at one part.</li></ol></div>
+<div class="shots one"><img alt="Difference bar under the overlay chart from 20 Hz to 20 kHz showing the size of the difference between curve A and curve B" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> The bar shows size, not direction. For the sign, read B minus A in the analysis.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Analysis</div><h2>A / B analysis</h2></div>
+<div class="feat"><div><p class="lead">With exactly two curves, Compare adds <b>A / B ANALYSIS</b>. "A is the first curve, B the second. Every difference is B minus A."</p>
+<ol class="steps"><li><b>OVERALL DIFFERENCE.</b> One line over 200 sampled frequencies. Here: "A and B are within 0.1 dB of each other at all 200 sampled frequencies from 20 Hz to 20 kHz." When they differ it gives the largest difference, where it falls, and the average size.</li><li><b>FREQUENCY CURSOR.</b> "Tap the chart to place the cursor, or hold and drag along it. The slider moves the same cursor." Tiles show FREQ, CURVE A, CURVE B and B MINUS A.</li><li><b>BAND AVERAGES.</b> Sub-bass 20 Hz to 60 Hz, Bass 60 Hz to 250 Hz, Midrange 250 Hz to 800 Hz, Presence 800 Hz to 4 kHz, Treble 4 kHz to 20 kHz.</li><li><b>AT FIXED FREQUENCIES.</b> A table of A, B and the difference at 12 points from 20 Hz to 20 kHz.</li></ol></div>
+<div class="shots one"><img alt="A and B analysis with the overall difference line, the frequency cursor at 1 kHz and band averages from Sub-bass to Treble" srcset="/screenshots/compare-04-ab-analysis-662.webp 662w, /screenshots/compare-04-ab-analysis.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-04-ab-analysis.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A band can read "no data" (a file holds nothing there), "no common part" (A and B cover different parts of it) or "unreadable" (a value there is not a number). A channel one file lacks reads "not in file". The analysis gives numbers only; it does not say which curve sounds better.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">View</div><h2>Side by side</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Side by side</b> draws A and B on two charts, each titled with its file, such as "LIVING ROOM - MAIN SEAT" and "Audyssey .ady • Front Left". Use it when two overlaid lines are hard to tell apart.</p>
+<ol class="steps"><li><b>Tap Side by side</b> next to <b>Overlay</b>.</li><li><b>Pick the channel</b> with <b>Channel</b>. Both charts follow it.</li><li><b>Tap Overlay</b> to go back to one chart and the difference bar.</li></ol></div>
+<div class="shots one"><img alt="Side by side view with Living Room Main Seat and Living Room Front Row each on its own Front Left chart" srcset="/screenshots/compare-05-side-by-side-662.webp 662w, /screenshots/compare-05-side-by-side.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-05-side-by-side.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> Side by side has no difference bar. Switch back to Overlay to see it.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Actions</div><h2>Swap, and write A or B to a preset</h2></div>
+<p class="lead">Three buttons sit under the A and B pickers.</p>
+<ol class="steps"><li><b>Swap A and B</b> trades the two, so every B minus A figure changes sign.</li><li><b>Write A to preset 1</b> starts a normal send of file A to Speaker Preset 1, with the same sheet, confirm and progress as <a href="/guide/send-to-receiver/">Send to receiver</a>.</li><li><b>Write B to preset 2</b> does the same for file B and Speaker Preset 2.</li></ol>
+<p>To write both on one confirm, use <a href="/guide/batch-map/">Batch Map</a>. To compare what you last sent to each preset, use "Compare last sent" on the Presets tab; it uses the app's own records and reads nothing from the receiver. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p>
+<div class="note"><b>What can go wrong.</b> The write buttons replace the calibration in that preset. Each write is confirmed first, and a copy of the preset is saved under Backups.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Compare on a tablet</h2></div>
+<div class="feat"><div><p class="lead">On a tablet held sideways, Compare has room for the pickers, the write and swap buttons, and the chart on one screen.</p>
+<ol class="steps"><li><b>Turn the tablet sideways.</b></li><li><b>Use the same controls</b>: <b>Overlay</b>, <b>Side by side</b>, <b>Channel</b> and <b>CSV</b>.</li></ol></div>
+<div class="shots one"><img alt="Compare on a tablet in landscape with both curves picked, the write and swap buttons, and the overlay chart beside them" srcset="/screenshots/tablet-05-compare-landscape-662.webp 662w, /screenshots/tablet-05-compare-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-05-compare-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Compare is a Pro feature</h2></div>
+<div class="feat rev"><div><p class="lead">On Free, the Compare mode shows <b>Multi-curve comparison is Pro</b>: "Free users can open any single library entry to view its frequency response. Overlaying two or more curves to see exactly what changed between calibrations unlocks with Pro."</p>
+<ol class="steps"><li><b>Tap Unlock Pro</b> to buy Pro, a one-time purchase.</li><li><b>Or tap Curve</b> to keep viewing one curve at a time, which is free.</li></ol>
+<p>See <a href="/guide/free-and-pro/">Free and Pro</a>.</p></div>
+<div class="shots one"><img alt="Compare locked on Free with the Pro message, the Unlock Pro button and the library list below" srcset="/screenshots/free-08-compare-locked-662.webp 662w, /screenshots/free-08-compare-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-08-compare-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If you bought Pro and still see the lock, use Restore Purchases under NexusDeck Pro in Settings. See <a href="/guide/troubleshooting/">Troubleshooting</a> and <a href="/guide/settings-and-about/">Settings and About</a>.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +359,20 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Is Compare free?</summary><div class="body">No. Multi-curve comparison is part of Pro.</div></details>
+    <details open><summary>Is Compare free?</summary><div class="body">No. Multi-curve comparison is a Pro feature. Free can view one curve at a time in Curve.</div></details>
     <details><summary>Does Compare change my curves?</summary><div class="body">No. It reads both files and shows the difference. Neither file is changed.</div></details>
-    <details><summary>Can I compare more than two curves?</summary><div class="body">Compare works on a pair, curve A and curve B.</div></details>
-    <details><summary>What does the summary say?</summary><div class="body">It gives the largest difference (B minus A) and where it falls, and the average difference over the sampled frequencies.</div></details>
+    <details><summary>Which way round is the difference?</summary><div class="body">Every signed difference is B minus A. Swap A and B turns the signs around.</div></details>
+    <details><summary>Does Compare say which curve is better?</summary><div class="body">No. It gives numbers by band and frequency, and no verdict on which sounds better.</div></details>
+    <details><summary>Can I send a compared curve?</summary><div class="body">Yes. Write A to preset 1 and Write B to preset 2 start a normal send of that file, with the usual sheet and confirm.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/batch-map/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Batch Map</h3><p>Pro: write one file into Speaker Preset 1 and one into Preset 2 on a single confirm.</p></a>
+    </div>
   </div>
 </section>
 

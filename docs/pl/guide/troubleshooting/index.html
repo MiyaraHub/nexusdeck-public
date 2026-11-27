@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rozwiązywanie problemów - NexusDeck</title>
-<meta name="description" content="Napraw typowe problemy z NexusDeck: nieznaleziony amplituner, zablokowana wysyłka, amplituner w trybie gotowości, wykorzystane darmowe wysyłki i nieczytelne dane amplitunera." />
+<title>Rozwiązywanie problemów z wysyłaniem, parowaniem i Dirac Live | NexusDeck</title>
+<meta name="description" content="Rozwiąż problemy z NexusDeck według komunikatu, który widzisz: nie znaleziono amplitunera, plik Zablokowane, gotowość, zablokowane bezpłatne wysłania, Przywracanie niedostępne i błędy portu Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Rozwiązywanie problemów - NexusDeck" />
-<meta property="og:description" content="Napraw typowe problemy z NexusDeck: nieznaleziony amplituner, zablokowana wysyłka, amplituner w trybie gotowości, wykorzystane darmowe wysyłki i nieczytelne dane amplitunera." />
+<meta property="og:title" content="Rozwiązywanie problemów z wysyłaniem, parowaniem i Dirac Live | NexusDeck" />
+<meta property="og:description" content="Rozwiąż problemy z NexusDeck według komunikatu, który widzisz: nie znaleziono amplitunera, plik Zablokowane, gotowość, zablokowane bezpłatne wysłania, Przywracanie niedostępne i błędy portu Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Rozwiązywanie problemów - NexusDeck" />
-<meta name="twitter:description" content="Napraw typowe problemy z NexusDeck: nieznaleziony amplituner, zablokowana wysyłka, amplituner w trybie gotowości, wykorzystane darmowe wysyłki i nieczytelne dane amplitunera." />
+<meta name="twitter:title" content="Rozwiązywanie problemów z wysyłaniem, parowaniem i Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Rozwiąż problemy z NexusDeck według komunikatu, który widzisz: nie znaleziono amplitunera, plik Zablokowane, gotowość, zablokowane bezpłatne wysłania, Przywracanie niedostępne i błędy portu Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Rozwiązywanie problemów",
-      "description": "Napraw typowe problemy z NexusDeck: nieznaleziony amplituner, zablokowana wysyłka, amplituner w trybie gotowości, wykorzystane darmowe wysyłki i nieczytelne dane amplitunera.",
+      "description": "Rozwiąż problemy z NexusDeck według komunikatu, który widzisz: nie znaleziono amplitunera, plik Zablokowane, gotowość, zablokowane bezpłatne wysłania, Przywracanie niedostępne i błędy portu Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pl"
+      "inLanguage": "pl",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Dlaczego wysyłka powiedziała, że nic nie wysłano?",
+      "name": "Dlaczego skanowanie nie znajduje mojego amplitunera?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aplikacja odmawia wysyłania, gdy nie ma pewności, że to bezpieczne, na przykład gdy amplituner jest w trybie gotowości lub nie zgłosił modelu. Przeczytaj komunikat, usuń przyczynę i spróbuj ponownie."
+        "text": "Może być w innej sieci albo się nie ogłasza. Włącz sterowanie przez sieć w amplitunerze lub dodaj go przez adres IP."
       }
     },
     {
       "@type": "Question",
-      "name": "Dlaczego Speaker Preset 2 jest zablokowany?",
+      "name": "Dlaczego mój plik jest Zablokowany dla amplitunera?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "W Free wysyłki trafiają tylko do Speaker Preset 1, a edytowane krzywe tylko do Preset 1. Pro odblokowuje dowolny Speaker Preset dla wysyłek plików."
+        "text": "Został wykonany dla innego modelu lub wersji MultEQ. Amplituner odrzuca plik wykonany dla innego podwozia. Wyślij plik wykonany dla tego amplitunera."
       }
     },
     {
       "@type": "Question",
-      "name": "Wykorzystałem wszystkie 15 darmowych wysyłek. Czy mogę dostać więcej?",
+      "name": "Dlaczego nie mogę przywrócić kopii presetu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Licznik to suma na całe życie i przetrwa ponowną instalację. Pro znosi limit. Zobacz Free i Pro."
+        "text": "Każda kopia presetu pokazuje dziś Przywracanie niedostępne, bo zapisanie jej z powrotem wymagałoby zmyślania wartości, których amplituner nie zgłosił."
       }
     },
     {
       "@type": "Question",
-      "name": "Gdzie uzyskam pomoc?",
+      "name": "Co oznacza błąd portu Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Settings > About > Support and Community zawiera Discord Community i archiwum zip z logami, które możesz udostępnić."
+        "text": "Amplituner nie odpowiedział na swoim porcie Dirac Live. Włącz go, poczekaj, aż w pełni się uruchomi, i spróbuj ponownie."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Dlaczego wysyłanie jest wstrzymane w Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie udało się odczytać liczby bezpłatnych wysłań. Dotknij Sprawdź ponownie; aplikacja nigdy nie traktuje nieodczytanej liczby jako zera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak uzyskać pomoc przy usterce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Użyj Eksportuj wszystkie istotne logi w O aplikacji i wyślij je e-mailem do pomocy z dokładnym komunikatem."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Jak naprawić amplituner NexusDeck, którego nie znaleziono",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Sprawdź sieć",
+      "text": "Podłącz urządzenie do tej samej sieci Wi-Fi co amplituner."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Włącz sterowanie przez sieć",
+      "text": "Ustaw sterowanie przez sieć lub network standby na włączone w ustawieniach sieci amplitunera."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Skanuj ponownie",
+      "text": "Dotknij Skanuj ponownie w arkuszu Dodaj amplituner."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Dodaj przez adres IP",
+      "text": "Wpisz adres amplitunera i dotknij Dodaj przez adres IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Sprawdź adres",
+      "text": "Jeśli nic nie odpowiedziało, porównaj adres z ekranem informacji o sieci amplitunera."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Rozwiązywanie problemów</div>
     <div class="eyebrow">Ustawienia i pomoc</div>
     <h1>Rozwiązywanie <span class="g">problemów</span></h1>
-    <p>Znajdź komunikat, który widzisz, a potem przeczytaj, co oznacza i co zrobić. Każdy wiersz tutaj pochodzi z własnych sformułowań aplikacji.</p>
+    <p>Znajdź komunikat, który widzisz, a potem przeczytaj jego przyczynę i ponumerowane rozwiązanie. Każdy cytowany tu komunikat to własne słowa aplikacji.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Znajdowanie amplitunera</div><h2>Problemy ze skanowaniem i parowaniem</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Co widzisz</th><th>Co robić</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan</td><td>Dodaj go po adresie IP. Może być w innej sieci lub się nie ogłaszać.</td></tr>
-        <tr><td>Nic pod tym adresem nie odpowiedziało jako amplituner Denon lub Marantz</td><td>Sprawdź adres oraz to, czy to urządzenie jest w tej samej sieci.</td></tr>
-        <tr><td>Skanowanie i wpisanie IP zawodzą na iOS</td><td>Zezwól na Local Network w iOS Settings > Privacy & Security > Local Network.</td></tr>
-        <tr><td>Mogło działać tylko jedno z dwóch wyszukiwań</td><td>Android może blokować odpowiedzi multicast. Dodaj amplituner po adresie IP.</td></tr>
-        <tr><td>NexusDeck Free paruje jeden amplituner plus demo</td><td>Odblokuj Pro, aby sparować więcej.</td></tr>
-        <tr><td>Amplituner przestał odpowiadać</td><td>Użyj Refresh receiver details lub Find this receiver w menu amplitunera. Sprawdź, czy gotowość sieciowa jest włączona.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Wysyłki</div><h2>Dlaczego nic nie wysłano</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Co widzisz</th><th>Co robić</th></tr></thead>
-      <tbody>
-        <tr><td>Amplituner jest w trybie gotowości. Nic nie wysłano.</td><td>Włącz go i spróbuj ponownie. NexusDeck nie wybudza amplitunera.</td></tr>
-        <tr><td>Zapisy do amplitunera są wyłączone w Ustawieniach, więc nic nie wysłano.</td><td>Zapisy są domyślnie włączone. Przełącznik jest w menu debugowania About.</td></tr>
-        <tr><td>Amplituner nie zgłosił wersji MultEQ</td><td>Odśwież amplituner na karcie Connect, a potem spróbuj ponownie.</td></tr>
-        <tr><td>Model nie został odczytany, więc nie wiadomo, czy się zgadzają</td><td>Odśwież amplituner, a potem spróbuj ponownie.</td></tr>
-        <tr><td>Plik .oca jest zablokowany</td><td>Amplituner nie ma znanego układu filtra. Wyślij zamiast tego plik .ady.</td></tr>
-        <tr><td>Wysyłanie do Speaker Preset 2 to funkcja Pro</td><td>Wyślij do Speaker Preset 1 albo odblokuj Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Pełny przebieg opisuje <a href="/pl/guide/send-to-receiver/">Wysyłanie do amplitunera</a>.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Ograniczenia</div><h2>Darmowe wysyłki i licznik</h2></div>
-    <p class="lead">Free pozwala na 15 wysyłek w całym czasie życia aplikacji, tylko do Speaker Preset 1. Wysyłki Dirac Live też się liczą. Amplituner demo nigdy żadnej nie zużywa. Jeśli licznika nie da się odczytać, wysyłanie jest wstrzymane i nigdy nie zakładane jako zero. Dotknij Check again lub Restore Purchases w Ustawieniach, jeśli stan Pro wygląda błędnie.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Nadal nie działa</div><h2>Uzyskaj pomoc</h2></div>
-    <p class="lead">Otwórz Settings > About > Support and Community i wyeksportuj <b>All Relevant Logs</b>. Adresy sieciowe, adresy MAC, numery seryjne i nazwy sieci są w archiwum zip zawsze ukryte. Menu amplitunera ma też <b>Diagnostic probe</b>. Uruchamia kontrole zasilania i osiągalności, a Ty wybierasz, dokąd trafi raport.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Znajdowanie amplitunera</div><h2>Skanowanie nie znajduje amplitunera</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Widzisz „Żaden amplituner nie odpowiedział na skanowanie. Może być w innej sieci albo się nie ogłasza. Dodaj go poniżej przez adres IP.” Skanowanie nasłuchuje amplitunerów Denon i Marantz, które się ogłaszają. Amplituner w innej sieci albo z wyłączonym sterowaniem przez sieć nie odpowiada. Na niektórych telefonach Android blokuje odpowiedzi multicast, a aplikacja mówi, że mogło działać tylko jedno z dwóch wyszukiwań.</p><ol class="steps"><li><b>Sprawdź sieć.</b> Podłącz telefon lub tablet do tej samej sieci Wi-Fi co amplituner, a nie do sieci gościnnej.</li><li><b>Włącz sterowanie przez sieć.</b> W amplitunerze ustaw sterowanie przez sieć lub network standby na włączone w menu ustawień sieci, aby odpowiadał w stanie gotowości.</li><li><b>Dotknij Skanuj ponownie.</b> Poczekaj, aż skanowanie się skończy.</li><li><b>Dodaj przez adres IP.</b> Odczytaj adres z ekranu informacji o sieci amplitunera, wpisz go w <b>Adres IP</b> i dotknij <b>Dodaj przez adres IP</b>.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Na iPhonie lub iPadzie, jeśli odpowiedziałeś Nie zezwalaj na dostęp do sieci lokalnej, włącz NexusDeck w Ustawieniach iOS > Prywatność i bezpieczeństwo > Sieć lokalna. Jeśli skanowanie w ogóle nie mogło się uruchomić, przejdź od razu do kroku 4. Pełne kroki są na stronie <a href="/pl/guide/connect-a-receiver/">Połącz amplituner</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Znajdowanie amplitunera</div><h2>Nic nie odpowiedziało pod wpisanym adresem</h2></div>
+<div class="feat"><div><p class="lead"><b>Przyczyna.</b> Widzisz „Nic pod adresem {address} nie odpowiedziało jako amplituner Denon lub Marantz. Sprawdź adres i czy to urządzenie jest w tej samej sieci.” Przed parowaniem aplikacja pyta adres o informacje o urządzeniu. Nic tam nie odpowiedziało jako amplituner Denon lub Marantz: błędnie wpisany adres, amplituner, który przeszedł pod nowy adres, albo inne urządzenie pod tym adresem.</p><ol class="steps"><li><b>Sprawdź adres.</b> Porównaj go cyfra po cyfrze z własnym ekranem informacji o sieci amplitunera.</li><li><b>Sprawdź sieć.</b> Urządzenie z NexusDeck musi być w tej samej sieci.</li><li><b>Wpisz ponownie i dotknij Dodaj przez adres IP.</b> Jeśli wpisałeś nazwę zamiast liczb i widzisz „To nie jest adres IP ani nazwa hosta.”, wpisz adres numeryczny.</li></ol></div>
+<div class="shots one"><img alt="Arkusz Dodaj amplituner z czerwonym komunikatem, że nic pod wpisanym adresem nie odpowiedziało jako amplituner Denon lub Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Sparowany już amplituner, który zmienił adres, można znaleźć ponownie przez <b>Znajdź ten amplituner</b> w jego menu na karcie Połącz. Aplikacja przenosi zapisany adres tylko przy dokładnym dopasowaniu MAC lub numeru seryjnego.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zasilanie</div><h2>Amplituner jest w stanie gotowości albo nie można odczytać jego zasilania</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Wysłanie, odczyt presetu lub kopia zapasowa wymagają włączonego amplitunera. Możesz zobaczyć „Amplituner jest w stanie gotowości”, „Amplituner jest w stanie gotowości. Nic nie wysłano. Włącz go i spróbuj ponownie.” lub „Nie udało się odczytać, czy amplituner jest włączony (Telnet, port 23). Nic nie wysłano. Sprawdź, czy jest w sieci, i spróbuj ponownie.”</p><ol class="steps"><li><b>Dotknij Włącz</b>, gdy aplikacja to proponuje, albo włącz amplituner pilotem.</li><li><b>Poczekaj, aż się uruchomi.</b> Jeśli widzisz „Amplituner nie zgłosił włączenia w ciągu {seconds} s. Nic więcej nie wysłano.”, poczekaj trochę dłużej.</li><li><b>Sprawdź górny pasek.</b> Status zasilania powinien pokazywać <b>On</b>. <b>Offline</b> lub <b>Unknown</b> oznacza, że aplikacja nie może się z nim połączyć, więc sprawdź sieć.</li><li><b>Spróbuj ponownie.</b> Powtórz wysłanie lub odczyt.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Pigułka presetu z napisem „Preset ?” oznacza „Amplituner nie odpowiedział, który speaker preset jest aktywny. Może być poza siecią albo zajęty.” Poczekaj, a potem użyj <b>Odśwież szczegóły amplitunera</b> na jego stronie na karcie Połącz.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wysyłanie</div><h2>Plik jest Zablokowany dla innego modelu amplitunera</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Przyczyna.</b> Na liście plików widzisz wiersz Zablokowane, taki jak „Zablokowane: ten plik jest przeznaczony dla Marantz SR8012, ale sparowany AVR to CINEMA 30 (DEMO). AVR odrzuci wysłanie przy kontroli podwozia na poziomie protokołu.” Plik .ady jest wykonany dla jednego modelu amplitunera. Amplituner sam to sprawdza i odrzuca plik wykonany dla innego podwozia.</p><ol class="steps"><li><b>Wybierz właściwy plik.</b> Wyślij plik wykonany dla posiadanego amplitunera.</li><li><b>Albo utwórz nowy.</b> Jak mówi komunikat, uruchom aplikację kalibracyjną na tym amplitunerze i wyeksportuj nową kalibrację.</li><li><b>Zaimportuj go.</b> Dodaj nowy plik na karcie Krzywe, a potem go wyślij.</li></ol></div>
+<div class="shots one"><img alt="Lista plików Wyślij do Preset 1, na której .ady wykonany dla Marantz SR8012 pokazuje wiersz Zablokowane, nad plikami dla CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Zrzut z dema pokazuje też plik próbki, „Brak, plik próbki, którego nie można wysłać”. Nigdy nie jest wysyłany do żadnego amplitunera. Zobacz <a href="/pl/guide/send-to-receiver/">Wyślij do amplitunera</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wysyłanie</div><h2>Zablokowane z powodu wersji MultEQ, pliku .oca albo nieodczytanej wartości</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Arkusz wysyłania pokazuje jedno z: „Zablokowane: plik jest przeznaczony dla {tier} (wersja interfejsu {n}); AVR zgłasza {tier} (wersja interfejsu {n}).”, „Zablokowane: {receiver} nie zgłosił swojej wersji MultEQ, więc nie wiadomo, czy ten plik do niego pasuje.” lub „Zablokowane: nie odczytano modelu pliku ({model}) lub amplitunera ({model}), więc nie wiadomo, czy się zgadzają.” Aplikacja nigdy nie zgaduje. Gdy nie może udowodnić, że plik pasuje, Wysyłanie jest wyłączone. Plik .oca trafia tylko do amplitunera MultEQ XT32, ponieważ aplikacja nie zna innego układu filtrów.</p><ol class="steps"><li><b>Odśwież amplituner.</b> Na karcie Połącz otwórz amplituner i dotknij <b>Odśwież szczegóły amplitunera</b>. Zobaczysz „Szczegóły amplitunera odczytano ponownie. Czas ostatniej synchronizacji zaktualizowany.”</li><li><b>Otwórz arkusz wysyłania ponownie.</b> Jeśli werdykt brzmi teraz Zgodny, wyślij.</li><li><b>Jeśli poziom naprawdę się różni,</b> użyj pliku wykonanego dla wersji MultEQ tego amplitunera.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Werdykt OSTRZEŻENIE, na przykład gdy wersja interfejsu firmware się różni lub nie została zgłoszona, nadal pozwala wysłać po potwierdzeniu. Potem sprawdź wynik w amplitunerze.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wysyłanie</div><h2>Limity Free: Preset 2, zużyte wysłania, drugi amplituner</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Free wysyła tylko do Speaker Preset 1, 15 razy w całym okresie życia aplikacji. Możesz zobaczyć „Wysyłanie do Speaker Preset 2 to funkcja Pro.”, „Zużyto wszystkie 15 bezpłatnych wysłań.” lub „Nie udało się odczytać liczby bezpłatnych wysłań, więc wysyłanie jest wstrzymane.” Free paruje też jeden amplituner, plus demo.</p><ol class="steps"><li><b>Przy nieodczytanej liczbie</b> dotknij <b>Sprawdź ponownie</b> po chwili. Aplikacja nigdy nie traktuje nieodczytanej liczby jako zera.</li><li><b>Przy Preset 2 lub zużytej liczbie</b> wyślij do amplitunera demonstracyjnego, aby poćwiczyć, co nigdy nie zużywa wysłania, albo odblokuj Pro.</li><li><b>Przy drugim amplitunerze</b> usuń pierwszy z jego menu na karcie Połącz, a potem sparuj drugi.</li><li><b>Jeśli już kupiłeś Pro,</b> dotknij <b>Przywróć zakupy</b> w Ustawieniach.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Usterki sklepu podają własny powód, na przykład „Sklep nie znalazł zakupu Pro na tym koncie, więc Pro nie zostało przywrócone.” Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wysyłanie</div><h2>Zapisy do amplitunera są wyłączone</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Widzisz „Zapisy do amplitunera są wyłączone w Ustawieniach, więc nic nie wysłano.” lub „Zapisy do AVR są wyłączone na tym urządzeniu.” Przełącznik w ukrytej sekcji Debug w O aplikacji zatrzymuje każdy zapis. Domyślnie jest włączony, więc ktoś go wyłączył.</p><ol class="steps"><li><b>Otwórz O aplikacji.</b> Ustawienia > <b>O NexusDeck</b>.</li><li><b>Odblokuj Debug.</b> Dotknij wiersza wersji siedem razy.</li><li><b>Włącz zapisy ponownie.</b> Znajdź w Debug przełącznik zapisów do amplitunera, włącz go i spróbuj ponownie.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Gdy zapisy są wyłączone, ukryty jest także przycisk wysyłania Dirac Live. Więcej na stronie <a href="/pl/guide/about/">O aplikacji, informacje prawne i raporty o awariach</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wysyłanie</div><h2>Wysyłanie nie powiodło się albo amplituner się zawiesił</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Wysyłanie przebiega krok po kroku i może trwać kilka minut. Może się zatrzymać z komunikatem <b>Wysyłanie nie powiodło się</b>, jeśli sieć zniknie, amplituner przejdzie w stan gotowości lub da odpowiedź, której aplikacja nie potrafi odczytać. Amplituner może też zostać z napisem „Audyssey App, use mobile”.</p><ol class="steps"><li><b>Przeczytaj komunikat.</b> Mówi, co zostało zapisane, a co nie. Kopia presetu zrobiona przed wysłaniem jest w historii kopii.</li><li><b>Jeśli amplituner się zawiesił,</b> wyłącz go i włącz na samym amplitunerze.</li><li><b>Sprawdź plik.</b> Wysyłanie, które od razu kończy się błędem parsowania, może pochodzić ze starszego .ady bez niektórych pól. Otwórz go w MultEQ Editor i wyeksportuj ponownie.</li><li><b>Wyślij ponownie.</b> Jeśli nie uda się dwa razy, wyślij <a href="/pl/guide/logs-and-support/">Wszystkie istotne logi</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kopie zapasowe</div><h2>Przywracanie niedostępne w kopii presetu</h2></div>
+<div class="feat"><div><p class="lead"><b>Przyczyna.</b> Każda kopia presetu pokazuje dziś <b>Przywracanie niedostępne</b>. Dotknij jej, a aplikacja powie „Tej kopii nie można zapisać z powrotem bez zmyślania wartości. Nic nie jest wysyłane do amplitunera. Nieznane:” i poda listę, na przykład kody kanałów, które amplituner zgłasza w jeden sposób, a przyjmuje w inny, rozmiary głośników, które nie są zapisane, oraz ustawienia Audyssey niezapisane w kopii.</p><ol class="steps"><li><b>Przeczytaj listę.</b> Każdy wiersz podaje wartość i powód, dla którego jest nieznana.</li><li><b>Dotknij OK.</b> Nic nie jest wysyłane.</li><li><b>Ustaw wartości w amplitunerze.</b> Użyj kopii jako zapisu tego, co zawierał preset. Zmieniaj poziom, odległość i crossover w AVR Maestro lub w menu samego amplitunera.</li></ol></div>
+<div class="shots one"><img alt="Okno Przywracanie niedostępne wymieniające wartości, których aplikacja nie może zapisać z powrotem, takie jak kody kanałów, rozmiary głośników, odległości i Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> To nie jest usterka. Aplikacja odmawia zapisu wartości, które musiałaby wymyślić. Zobacz <a href="/pl/guide/preset-backups/">Kopie presetów</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Port Dirac Live nie odpowiedział albo zapis nie przeszedł kontroli</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Wysłanie Dirac Live używa własnego portu Dirac Live amplitunera, który aplikacja znajduje w czasie działania. Możesz zobaczyć „Amplituner nie odpowiedział na swoim porcie Dirac Live. Włącz go i spróbuj ponownie.” lub „Zapis nie przeszedł kontroli, więc nic nie wysłano.”</p><ol class="steps"><li><b>Włącz amplituner</b> i poczekaj, aż w pełni się uruchomi, a potem spróbuj ponownie.</li><li><b>Sprawdź zapis.</b> To musi być Twoje własne nagrane wysłanie Dirac Live, plik pcap lub pcapng. Nagraj go ponownie, jeśli nie przechodzi kontroli.</li><li><b>Nie ponawiaj zatrzymanego zatwierdzenia.</b> Aplikacja mówi „Nie ponawiaj wysłania, które zatrzymało się na kroku zatwierdzania. Poczekaj, aż amplituner się ustabilizuje, a potem odczytaj slot.”</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Wynik wysłania mówi Zachowano, Nie zachowano lub Nieznane. Tylko Zachowano oznacza zapisane; po Nie zachowano lub Nieznane odczytaj slot na karcie Dirac Live, zanim wyślesz ponownie. Amplituner może też po wysłaniu ignorować zmianę presetu przez maksymalnie 2 minuty. Zobacz <a href="/pl/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Plik jest odrzucony przy imporcie</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Aplikacja czyta krzywe .ady i .oca oraz pomiary .frd, REW .txt, .liveproject i .mqx, do 100 MB. Wszystko inne jest odrzucane i nic nie jest importowane.</p><ol class="steps"><li><b>REW .mdat.</b> „NexusDeck nie czyta projektów REW .mdat.” W REW wyeksportuj pomiar jako .frd lub tekst, a potem go zaimportuj.</li><li><b>Zły typ.</b> „Nie rozpoznano formatu pliku.” Porównaj rozszerzenie ze stroną <a href="/pl/guide/library-and-import/">Biblioteka i import</a>.</li><li><b>Za duży.</b> Komunikat podaje rozmiar i limit. Wyeksportuj mniejszy plik.</li><li><b>Czwarta krzywa w Free.</b> „NexusDeck Free przechowuje trzy pliki krzywych, plus próbkę.” Usuń jeden lub odblokuj Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nadal nie działa</div><h2>Nadal nie działa</h2></div>
+<div><p class="lead"><b>Przyczyna.</b> Komunikatu nie ma na tej stronie albo poprawka nie zadziałała.</p><ol class="steps"><li><b>Zbierz logi.</b> Ustawienia > O NexusDeck > Wsparcie i społeczność > <b>Wszystkie istotne logi</b>.</li><li><b>Wyślij je.</b> Dotknij <b>E-mail</b> i opisz, co zrobiłeś, oraz podaj dokładny komunikat.</li><li><b>Albo zapytaj społeczność</b> przez <b>Społeczność Discord</b>. Kroki są na stronie <a href="/pl/guide/logs-and-support/">Logi i pomoc</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Dlaczego wysyłka powiedziała, że nic nie wysłano?</summary><div class="body">Aplikacja odmawia wysyłania, gdy nie ma pewności, że to bezpieczne, na przykład gdy amplituner jest w trybie gotowości lub nie zgłosił modelu. Przeczytaj komunikat, usuń przyczynę i spróbuj ponownie.</div></details>
-    <details><summary>Dlaczego Speaker Preset 2 jest zablokowany?</summary><div class="body">W Free wysyłki trafiają tylko do Speaker Preset 1, a edytowane krzywe tylko do Preset 1. Pro odblokowuje dowolny Speaker Preset dla wysyłek plików.</div></details>
-    <details><summary>Wykorzystałem wszystkie 15 darmowych wysyłek. Czy mogę dostać więcej?</summary><div class="body">Licznik to suma na całe życie i przetrwa ponowną instalację. Pro znosi limit. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</div></details>
-    <details><summary>Gdzie uzyskam pomoc?</summary><div class="body">Settings > About > Support and Community zawiera Discord Community i archiwum zip z logami, które możesz udostępnić.</div></details>
+    <details open><summary>Dlaczego skanowanie nie znajduje mojego amplitunera?</summary><div class="body">Może być w innej sieci albo się nie ogłasza. Włącz sterowanie przez sieć w amplitunerze lub dodaj go przez adres IP.</div></details>
+    <details><summary>Dlaczego mój plik jest Zablokowany dla amplitunera?</summary><div class="body">Został wykonany dla innego modelu lub wersji MultEQ. Amplituner odrzuca plik wykonany dla innego podwozia. Wyślij plik wykonany dla tego amplitunera.</div></details>
+    <details><summary>Dlaczego nie mogę przywrócić kopii presetu?</summary><div class="body">Każda kopia presetu pokazuje dziś Przywracanie niedostępne, bo zapisanie jej z powrotem wymagałoby zmyślania wartości, których amplituner nie zgłosił.</div></details>
+    <details><summary>Co oznacza błąd portu Dirac Live?</summary><div class="body">Amplituner nie odpowiedział na swoim porcie Dirac Live. Włącz go, poczekaj, aż w pełni się uruchomi, i spróbuj ponownie.</div></details>
+    <details><summary>Dlaczego wysyłanie jest wstrzymane w Free?</summary><div class="body">Nie udało się odczytać liczby bezpłatnych wysłań. Dotknij Sprawdź ponownie; aplikacja nigdy nie traktuje nieodczytanej liczby jako zera.</div></details>
+    <details><summary>Jak uzyskać pomoc przy usterce?</summary><div class="body">Użyj Eksportuj wszystkie istotne logi w O aplikacji i wyślij je e-mailem do pomocy z dokładnym komunikatem.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Ustawienia</h3><p>Motyw, kolor akcentu, rozmiar tekstu, język, karta Pro, odbiornik demo, foldery i tagi oraz Usuń wszystkie dane.</p></a>
+      <a class="gcard" href="/pl/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>O aplikacji, informacje prawne i raporty awarii</h3><p>Ekran O aplikacji: wersja, obsługiwane formaty, linki do wsparcia, informacja o znakach towarowych i raportowanie awarii.</p></a>
+      <a class="gcard" href="/pl/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Logi i pomoc</h3><p>Wyślij Wszystkie istotne logi przez Pobierz, Udostępnij lub E-mail, zobacz, co zawiera plik zip, i skontaktuj się z pomocą.</p></a>
+      <a class="gcard" href="/pl/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Prywatność i dane</h3><p>Bez konta, bez reklam. Co zostaje na Twoim urządzeniu, co może je opuścić i jak działają raporty awarii.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

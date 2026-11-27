@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Порівняння кривих поруч - NexusDeck</title>
-<meta name="description" content="Виберіть дві криві в NexusDeck і порівняйте їх накладеними або поруч, із таблицею різниці за смугами та смугами дельти. Порівняння - функція Pro." />
+<title>Порівняйте дві криві поруч у Curve Studio | NexusDeck</title>
+<meta name="description" content="Порівняйте дві криві в NexusDeck Curve Studio: виберіть A і B, накладання або поруч, смуга різниці, аналіз A / B за смугами, CSV і запис на пресет." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Порівняння кривих поруч - NexusDeck" />
-<meta property="og:description" content="Виберіть дві криві в NexusDeck і порівняйте їх накладеними або поруч, із таблицею різниці за смугами та смугами дельти. Порівняння - функція Pro." />
+<meta property="og:title" content="Порівняйте дві криві поруч у Curve Studio | NexusDeck" />
+<meta property="og:description" content="Порівняйте дві криві в NexusDeck Curve Studio: виберіть A і B, накладання або поруч, смуга різниці, аналіз A / B за смугами, CSV і запис на пресет." />
 <meta property="og:url" content="https://nexusdeck.app/uk/guide/compare-curves/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Порівняння кривих поруч - NexusDeck" />
-<meta name="twitter:description" content="Виберіть дві криві в NexusDeck і порівняйте їх накладеними або поруч, із таблицею різниці за смугами та смугами дельти. Порівняння - функція Pro." />
+<meta name="twitter:title" content="Порівняйте дві криві поруч у Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Порівняйте дві криві в NexusDeck Curve Studio: виберіть A і B, накладання або поруч, смуга різниці, аналіз A / B за смугами, CSV і запис на пресет." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Бібліотека файлів калібрування для AV-ресиверів Denon і Marantz.",
+      "description": "Бібліотека калібрувальних файлів .ady, .oca, Dirac Live і MultEQ-X для AV-ресиверів Denon і Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/compare-curves/#article",
-      "headline": "Побачте, чим насправді відрізняються дві криві",
-      "description": "Виберіть дві криві в NexusDeck і порівняйте їх накладеними або поруч, із таблицею різниці за смугами та смугами дельти. Порівняння - функція Pro.",
+      "headline": "Подивіться, чим відрізняються дві криві, смуга за смугою",
+      "description": "Порівняйте дві криві в NexusDeck Curve Studio: виберіть A і B, накладання або поруч, смуга різниці, аналіз A / B за смугами, CSV і запис на пресет.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "uk",
-      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+      "image": "https://nexusdeck.app/screenshots/compare-00-top.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Чи безкоштовне порівняння?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ні. Порівняння кількох кривих входить до Pro."
+        "text": "Ні. Порівняння кількох кривих - це функція Pro. Free може переглядати одну криву за раз у режимі «Крива»."
       }
     },
     {
@@ -176,19 +176,67 @@
     },
     {
       "@type": "Question",
-      "name": "Чи можна порівнювати більше ніж дві криві?",
+      "name": "У який бік рахується різниця?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Порівняння працює з парою: крива A і крива B."
+        "text": "Кожна різниця зі знаком - це B мінус A. «Поміняти A і B» змінює знаки на протилежні."
       }
     },
     {
       "@type": "Question",
-      "name": "Що каже підсумок?",
+      "name": "Чи каже «Порівняння», яка крива краща?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Він показує найбільшу різницю (B мінус A) і де вона припадає, а також середню різницю на вибіркових частотах."
+        "text": "Ні. Воно дає числа за смугами й частотами, а не вердикт, яка звучить краще."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна надіслати порівнювану криву?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. «Записати A на пресет 1» і «Записати B на пресет 2» запускають звичайне надсилання цього файлу зі звичайним вікном і підтвердженням."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#howto",
+  "name": "Як порівняти дві криві",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Відкрийте Curve Studio",
+      "text": "Відкрийте криву й відкрийте Curve Studio з рядка «Порівняння та Batch Map»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Перемкніться на «Порівняння»",
+      "text": "Торкніться «Порівняння». Відкритий файл - це крива A."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Виберіть криву B",
+      "text": "Торкніться файлу в списку або виберіть його у виборі B."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Виберіть канал і вигляд",
+      "text": "Виберіть канал і «Накладання» або «Поруч»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Прочитайте аналіз",
+      "text": "Прокрутіть до «Аналіз A / B», щоб побачити загальну різницю, середні значення за смугами й фіксовані частоти."
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/uk/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Меню" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Пошук у посібнику..." data-i18n-empty="Немає збігів для" data-i18n-language="Мова">
+      <a href="/uk/features/">Можливості</a>
       <a href="/uk/guide/">Посібник користувача</a>
       <a href="/uk/guide/free-and-pro/">Безкоштовно та Pro</a>
       <a href="/uk/guide/supported-receivers/">Ресивери</a>
@@ -242,47 +291,67 @@
   <div class="wrap">
     <div class="crumb"><a href="/uk/">Головна</a> &rsaquo; <a href="/uk/guide/">Посібник користувача</a> &rsaquo; Порівняння кривих</div>
     <div class="eyebrow">Порівняння</div>
-    <h1>Побачте, чим дві криві <span class="g">насправді відрізняються</span></h1>
-    <p>Порівняння виводить дві криві калібрування на один екран і показує різницю смуга за смугою. Потрібен Pro.</p>
+    <h1>Подивіться, чим дві криві <span class="g">відрізняються, смуга за смугою</span></h1>
+    <p>Порівняння кладе два файли кривих на один графік, показує розмір різниці й розбиває її за смугами й частотами. Воно читає обидва файли й не змінює жодного. Потребує Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Відкрийте його</div>
-      <h2>Почніть порівняння</h2>
-    </div>
-<p class="lead">Торкніться <strong>Порівняти</strong> на сторінці кривої або відкрийте рядок <strong>Порівняння та Batch Map</strong> на вкладці Криві й виберіть Порівняти. Потім виберіть криву A і криву B. Різниця завжди читається як B мінус A, тож порядок вибору впливає на знак.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="Екран порівняння NexusDeck на комп'ютері" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>Екран порівняння</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Вигляди</div>
-      <h2>Накладення або поруч</h2>
-    </div>
-<ul><li><strong>Накладення</strong> малює обидві криві на одному графіку.</li><li><strong>Поруч</strong> показує їх одну біля одної.</li><li>Картка аналізу перелічує різницю за смугами. Смуга показує <strong>немає даних</strong>, де крива її не охоплює.</li><li>Смуги дельти показують розмір кожної різниці.</li><li>Підсумок називає найбільшу різницю (B мінус A), де вона припадає, і середній розмір на вибіркових частотах від 20 Hz до 20 kHz.</li><li><strong>CSV</strong> експортує порівняння.</li></ul><p class="lead">Порівняння - лише аналіз. Воно не об'єднує криві й не створює нової. NexusDeck ніколи не створює фільтр, якого немає в збереженому файлі.</p><p class="lead">Обидві криві вже мають бути у вашій бібліотеці, тож спершу імпортуйте їх. Див. <a href="/uk/guide/library-and-import/">Бібліотека та імпорт</a>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Як читати</div>
-      <h2>Що вам каже підсумок</h2>
-    </div>
-<p class="lead">Коли дві криві збігаються, підсумок каже, що A і B відрізняються не більше ніж на 0.1 дБ на всіх вибіркових частотах від 20 Hz до 20 kHz.</p><p class="lead">Коли вони різняться, він називає найбільшу різницю як B мінус A і частоту, де вона припадає, а потім середній розмір різниці.</p><p class="lead">Якщо файл охоплює лише частину діапазону, підсумок враховує лише частоти, які охоплюють обидва файли, і каже, скільки їх. Смуги, до яких крива не сягає, читаються як <strong>немає даних</strong>, а не нуль.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pro</div>
-      <h2>Безкоштовно та Pro</h2>
-    </div>
-<p class="lead">Порівняння кількох кривих - функція Pro. У Free воно заблоковане. Pro - це одноразова покупка в застосунку за 19.99. Порівняння має власну кнопку <strong>CSV</strong>, тож числа можна забрати в електронну таблицю. Див. <a href="/uk/guide/free-and-pro/">Free і Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Відкрийте «Порівняння»</div><h2>Відкрийте «Порівняння» в Curve Studio</h2></div>
+<div class="feat"><div><p class="lead">Порівняння кладе два файли кривих на один графік і показує, де вони відрізняються. Користуйтеся ним, щоб побачити, що змінилося між двома калібруваннями, наприклад для двох місць прослуховування або двох прогонів вашого інструмента калібрування. Воно читає обидва файли й не змінює жодного.</p>
+<ol class="steps"><li><b>Відкрийте криву</b> на <a href="/uk/guide/library-and-import/">вкладці «Криві»</a>, а потім відкрийте Curve Studio з рядка <b>Порівняння та Batch Map</b>.</li><li><b>Торкніться «Порівняння»</b> у перемикачі вгорі, що читається <b>Крива</b>, <b>Порівняння</b>, <b>Batch Map</b>.</li><li><b>Прочитайте заголовок.</b> Файл, який ви мали відкритим, - це A. «Торкання файлу в списку кладе його в B.» Заголовок показує «ВИБРАНО 2 КРИВІ», коли задано обидві.</li></ol>
+<p>Інший шлях: у бібліотеці довго натисніть криву, щоб почати вибір, виберіть другу, а потім торкніться «Порівняння».</p></div>
+<div class="shots one"><img alt="Curve Studio у режимі порівняння з Living Room Main Seat як A, Living Room Front Row як B та елементами керування записом, обміном і виглядом" srcset="/screenshots/compare-00-top-662.webp 662w, /screenshots/compare-00-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-00-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Порівняння - це Pro; у Free ви бачите замок, про що йдеться наприкінці цієї сторінки. Знімки на цій сторінці походять із демо-бібліотеки, що використовується з вбудованим демо-ресивером «Marantz CINEMA 30 (DEMO)».</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Вибір</div><h2>Виберіть криву A і криву B</h2></div>
+<div class="feat rev"><div><p class="lead">І A, і B мають вибір у заголовку. Відкрийте його, щоб вибрати будь-який .ady чи .oca у вашій бібліотеці, або торкніться рядка в списку під графіком, щоб покласти цей файл у B.</p>
+<ol class="steps"><li><b>Відкрийте вибір B.</b> Він перелічує інші криві, як-от «Media Room», «Living Room - A1 Evo» і «Living Room - Front Row».</li><li><b>Торкніться файлу.</b> Графік перемальовується з обома кривими.</li><li><b>Змініть A так само</b>, якщо хочете іншу першу криву.</li></ol>
+<p>Кожен рядок у списку дає формат, назву, інструмент, що створив файл, кількість каналів і дату, наприклад «ADY | Living Room - Front Row | Audyssey MultEQ Editor · 13 каналів · 26 лист.».</p></div>
+<div class="shots one"><img alt="Вибір кривої, відкритий у «Порівнянні», з переліком Media Room, файлу A1 Evo, Front Row і зразка як варіантів для B" srcset="/screenshots/compare-01-pick-662.webp 662w, /screenshots/compare-01-pick.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-01-pick.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> «NexusDeck не зміг відкрити «name». Порівняння не змінилося.» означає, що вибраний файл не вдалося прочитати. «Порівнювати нічого. Вибрані криві не мають даних фільтра, які можна намалювати.» означає, що жоден файл не має фільтра для малювання.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Накладання</div><h2>Прочитайте графік накладання</h2></div>
+<div class="feat"><div><p class="lead">У режимі <b>Накладання</b> обидві криві ділять один графік, по одному каналу за раз. «Суцільна лінія - це A, пунктирна - B. Смуга внизу показує розмір різниці, а кожна різниця зі знаком - це B мінус A.»</p>
+<ol class="steps"><li><b>Виберіть канал.</b> <b>Канал</b> починається з <b>Front Left</b>. Заголовок читається «КАНАЛ FRONT LEFT - НАКЛАДАННЯ».</li><li><b>Задайте діапазон.</b> У розділі <b>Показаний діапазон частот</b> пересуньте <b>Від 20 Hz</b> і <b>До 20 kHz</b>, щоб збільшити частину смуги. <b>Скинути масштаб</b> повертає від 20 Hz до 20 kHz.</li><li><b>Експортуйте.</b> <b>CSV</b> відкриває «Експортувати намальовану криву» з варіантами «Кома», «Крапка з комою» або «Табуляція», і ви можете скопіювати чи поділитися файлом.</li></ol></div>
+<div class="shots one"><img alt="Накладання двох кривих на Front Left, де A суцільна, а B пунктирна, вибір каналу, CSV і повзунки діапазону частот" srcset="/screenshots/compare-02-two-curves-662.webp 662w, /screenshots/compare-02-two-curves.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-02-two-curves.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> «Немає що експортувати між 20 Hz і 20 kHz», коли намальований канал не містить даних. Коли дві криві близькі, прочитайте числа в аналізі A / B нижче. Подробиці про CSV є в розділі <a href="/uk/guide/curve-page-and-charts/">Сторінка кривої та графіки</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Різниця</div><h2>Смуга різниці</h2></div>
+<div class="feat rev"><div><p class="lead">Під накладанням смуга від 20 Hz до 20 kHz показує розмір різниці між A і B уздовж діапазону. Користуйтеся нею, щоб побачити, де два калібрування розходяться, перш ніж читати числа.</p>
+<ol class="steps"><li><b>Прокрутіть</b> трохи нижче графіка до смуги з підписом «Розмір різниці між A і B».</li><li><b>Читайте зліва направо</b>, від 20 Hz до 20 kHz.</li><li><b>Збільште діапазон</b> через <b>Показаний діапазон частот</b>, щоб придивитися до однієї частини.</li></ol></div>
+<div class="shots one"><img alt="Смуга різниці під графіком накладання від 20 Hz до 20 kHz, що показує розмір різниці між кривою A і кривою B" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Смуга показує розмір, а не напрям. Щоб побачити знак, читайте B мінус A в аналізі.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Аналіз</div><h2>Аналіз A / B</h2></div>
+<div class="feat"><div><p class="lead">Із рівно двома кривими «Порівняння» додає <b>АНАЛІЗ A / B</b>. «A - перша крива, B - друга. Кожна різниця - це B мінус A.»</p>
+<ol class="steps"><li><b>ЗАГАЛЬНА РІЗНИЦЯ.</b> Один рядок за 200 вибраними частотами. Тут: «A і B відрізняються не більш ніж на 0.1 dB на всіх 200 вибраних частотах від 20 Hz до 20 kHz.» Коли вони відрізняються, він указує найбільшу різницю, де вона припадає, і середній розмір.</li><li><b>КУРСОР ЧАСТОТИ.</b> «Торкніться графіка, щоб поставити курсор, або утримуйте й тягніть уздовж нього. Повзунок пересуває той самий курсор.» Плитки показують ЧАСТОТА, КРИВА A, КРИВА B і B МІНУС A.</li><li><b>СЕРЕДНІ ЗНАЧЕННЯ ЗА СМУГАМИ.</b> Суббас від 20 Hz до 60 Hz, Бас від 60 Hz до 250 Hz, Середина від 250 Hz до 800 Hz, Присутність від 800 Hz до 4 kHz, Високі від 4 kHz до 20 kHz.</li><li><b>НА ФІКСОВАНИХ ЧАСТОТАХ.</b> Таблиця A, B і різниці в 12 точках від 20 Hz до 20 kHz.</li></ol></div>
+<div class="shots one"><img alt="Аналіз A і B із рядком загальної різниці, курсором частоти на 1 kHz і середніми значеннями за смугами від суббасу до високих" srcset="/screenshots/compare-04-ab-analysis-662.webp 662w, /screenshots/compare-04-ab-analysis.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-04-ab-analysis.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Смуга може показувати «немає даних» (файл нічого там не містить), «немає спільної частини» (A і B охоплюють різні її частини) або «не читається» (значення там не є числом). Канал, якого немає в одному файлі, показується як «немає у файлі». Аналіз дає лише числа; він не каже, яка крива звучить краще.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Вигляд</div><h2>Пліч-о-пліч</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Поруч</b> малює A і B на двох графіках, кожен із заголовком свого файлу, наприклад «LIVING ROOM - MAIN SEAT» і «Audyssey .ady • Front Left». Користуйтеся цим, коли дві накладені лінії важко розрізнити.</p>
+<ol class="steps"><li><b>Торкніться «Поруч»</b> поруч із <b>Накладання</b>.</li><li><b>Виберіть канал</b> через <b>Канал</b>. Обидва графіки йдуть за ним.</li><li><b>Торкніться «Накладання»</b>, щоб повернутися до одного графіка та смуги різниці.</li></ol></div>
+<div class="shots one"><img alt="Вигляд «Поруч» із Living Room Main Seat і Living Room Front Row, кожен на власному графіку Front Left" srcset="/screenshots/compare-05-side-by-side-662.webp 662w, /screenshots/compare-05-side-by-side.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-05-side-by-side.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> У вигляді «Поруч» немає смуги різниці. Поверніться до «Накладання», щоб її побачити.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Дії</div><h2>Обмін і запис A або B на пресет</h2></div>
+<p class="lead">Три кнопки розташовані під вибором A і B.</p>
+<ol class="steps"><li><b>Поміняти A і B</b> міняє їх місцями, тож кожне значення B мінус A змінює знак.</li><li><b>Записати A на пресет 1</b> запускає звичайне надсилання файлу A на пресет акустики 1 з тим самим вікном, підтвердженням і ходом виконання, що й <a href="/uk/guide/send-to-receiver/">Надіслати на ресивер</a>.</li><li><b>Записати B на пресет 2</b> робить те саме для файлу B і пресета акустики 2.</li></ol>
+<p>Щоб записати обидва одним підтвердженням, скористайтеся <a href="/uk/guide/batch-map/">Batch Map</a>. Щоб порівняти те, що ви востаннє надсилали на кожен пресет, скористайтеся «Порівняти останнє надіслане» на вкладці «Пресети»; вона використовує власні записи програми й нічого не читає з ресивера. Див. <a href="/uk/guide/presets-and-backups/">Пресети та резервні копії</a>.</p>
+<div class="note"><b>Що може піти не так.</b> Кнопки запису замінюють калібрування в цьому пресеті. Кожен запис спершу підтверджується, а копія пресета зберігається в розділі «Резервні копії».</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Планшет</div><h2>Порівняння на планшеті</h2></div>
+<div class="feat"><div><p class="lead">На планшеті, утримуваному горизонтально, у «Порівнянні» вистачає місця для вибору, кнопок запису й обміну та графіка на одному екрані.</p>
+<ol class="steps"><li><b>Поверніть планшет набік.</b></li><li><b>Користуйтеся тими самими елементами</b>: <b>Накладання</b>, <b>Поруч</b>, <b>Канал</b> і <b>CSV</b>.</li></ol></div>
+<div class="shots one"><img alt="Порівняння на планшеті в альбомній орієнтації з обома вибраними кривими, кнопками запису й обміну та графіком накладання поруч" srcset="/screenshots/tablet-05-compare-landscape-662.webp 662w, /screenshots/tablet-05-compare-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-05-compare-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Порівняння - це функція Pro</h2></div>
+<div class="feat rev"><div><p class="lead">У Free режим «Порівняння» показує <b>Порівняння кількох кривих - це Pro</b>: «Користувачі Free можуть відкрити будь-який окремий запис бібліотеки, щоб переглянути його частотну характеристику. Накладання двох або більше кривих, щоб точно побачити, що змінилося між калібруваннями, розблоковується з Pro.»</p>
+<ol class="steps"><li><b>Торкніться «Розблокувати Pro»</b>, щоб купити Pro, одноразова покупка.</li><li><b>Або торкніться «Крива»</b>, щоб і далі переглядати по одній кривій, що безкоштовно.</li></ol>
+<p>Див. <a href="/uk/guide/free-and-pro/">Free і Pro</a>.</p></div>
+<div class="shots one"><img alt="Порівняння, заблоковане у Free, з повідомленням про Pro, кнопкою «Розблокувати Pro» та списком бібліотеки внизу" srcset="/screenshots/free-08-compare-locked-662.webp 662w, /screenshots/free-08-compare-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-08-compare-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Якщо ви купили Pro, а замок усе одно видно, скористайтеся «Відновити покупки» під NexusDeck Pro в налаштуваннях. Див. <a href="/uk/guide/troubleshooting/">Усунення несправностей</a> і <a href="/uk/guide/settings-and-about/">Налаштування та «Про програму»</a>.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +359,20 @@
       <div class="eyebrow">Поширені запитання</div>
       <h2>Питання і відповіді</h2>
     </div>
-    <details open><summary>Чи безкоштовне порівняння?</summary><div class="body">Ні. Порівняння кількох кривих входить до Pro.</div></details>
+    <details open><summary>Чи безкоштовне порівняння?</summary><div class="body">Ні. Порівняння кількох кривих - це функція Pro. Free може переглядати одну криву за раз у режимі «Крива».</div></details>
     <details><summary>Чи змінює порівняння мої криві?</summary><div class="body">Ні. Воно читає обидва файли й показує різницю. Жоден файл не змінюється.</div></details>
-    <details><summary>Чи можна порівнювати більше ніж дві криві?</summary><div class="body">Порівняння працює з парою: крива A і крива B.</div></details>
-    <details><summary>Що каже підсумок?</summary><div class="body">Він показує найбільшу різницю (B мінус A) і де вона припадає, а також середню різницю на вибіркових частотах.</div></details>
+    <details><summary>У який бік рахується різниця?</summary><div class="body">Кожна різниця зі знаком - це B мінус A. «Поміняти A і B» змінює знаки на протилежні.</div></details>
+    <details><summary>Чи каже «Порівняння», яка крива краща?</summary><div class="body">Ні. Воно дає числа за смугами й частотами, а не вердикт, яка звучить краще.</div></details>
+    <details><summary>Чи можна надіслати порівнювану криву?</summary><div class="body">Так. «Записати A на пресет 1» і «Записати B на пресет 2» запускають звичайне надсилання цього файлу зі звичайним вікном і підтвердженням.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Читайте далі</div><h2>Пов'язані посібники</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/uk/guide/batch-map/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Batch Map</h3><p>Pro: запишіть один файл у пресет акустики 1 і один у пресет 2 одним підтвердженням.</p></a>
+    </div>
   </div>
 </section>
 
@@ -321,9 +400,9 @@
       <a href="/uk/guide/privacy-and-data/">Конфіденційність і дані</a>
       <a href="https://www.miyarahub.com/privacy.html">Політика конфіденційності</a>
       <a href="https://www.miyarahub.com/terms.html">Умови використання</a>
-      <a href="/uk/legal/">Правова інформація і торговельні марки</a>
+      <a href="/uk/legal/">Юридична інформація та торгові марки</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - це незалежний застосунок, не пов'язаний з Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft чи будь-якою іншою компанією або розробником, згаданими на цьому сайті, не схвалений і не спонсорований ними. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon і Marantz є зареєстрованими торговельними марками Sound United LLC. Dirac і Dirac Live є зареєстрованими торговельними марками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS і App Store є торговельними марками Apple Inc. Google Play, Android і Firebase є торговельними марками Google LLC. Microsoft, Windows і Microsoft Store є торговельними марками групи компаній Microsoft. A1 Evo, AcoustiX і REW - інструменти незалежних розробників. Усі назви використовуються лише для того, щоб указати, які файли читає NexusDeck та з якими ресиверами й платформами він працює.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - незалежна програма, яка не пов’язана з Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft чи будь-якою іншою компанією або розробником, згаданими на цьому сайті, не схвалена й не спонсорована ними. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon і Marantz - зареєстровані торгові марки Sound United LLC. Dirac і Dirac Live - зареєстровані торгові марки Dirac Research AB. Apple, iPhone, iPad, Mac, macOS і App Store - торгові марки Apple Inc. Google Play, Android і Firebase - торгові марки Google LLC. Microsoft, Windows і Microsoft Store - торгові марки групи компаній Microsoft. A1 Evo, AcoustiX і REW - інструменти незалежних розробників. Усі назви використано лише для того, щоб указати файли, які читає NexusDeck, а також ресивери й платформи, з якими він працює.</div>
   </div>
 </footer>
 

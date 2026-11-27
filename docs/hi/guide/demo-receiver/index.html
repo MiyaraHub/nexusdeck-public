@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>डेमो रिसीवर: AVR के बिना NexusDeck आज़माएँ | NexusDeck</title>
+<meta name="description" content="बिल्ट-इन डेमो रिसीवर जोड़ें, ऐप के अंदर एक CINEMA 30। देखें कि उस पर क्या काम करता है, उसके सेंड मुफ़्त सेंड क्यों नहीं गिनते, और उसे सेटिंग्स में कैसे हटाएँ।" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="hi_IN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="डेमो रिसीवर: AVR के बिना NexusDeck आज़माएँ | NexusDeck" />
+<meta property="og:description" content="बिल्ट-इन डेमो रिसीवर जोड़ें, ऐप के अंदर एक CINEMA 30। देखें कि उस पर क्या काम करता है, उसके सेंड मुफ़्त सेंड क्यों नहीं गिनते, और उसे सेटिंग्स में कैसे हटाएँ।" />
+<meta property="og:url" content="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="डेमो रिसीवर: AVR के बिना NexusDeck आज़माएँ | NexusDeck" />
+<meta name="twitter:description" content="बिल्ट-इन डेमो रिसीवर जोड़ें, ऐप के अंदर एक CINEMA 30। देखें कि उस पर क्या काम करता है, उसके सेंड मुफ़्त सेंड क्यों नहीं गिनते, और उसे सेटिंग्स में कैसे हटाएँ।" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon और Marantz AV रिसीवर के लिए .ady, .oca, Dirac Live और MultEQ-X फ़ाइलों की कैलिब्रेशन लाइब्रेरी।",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "hi"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "डेमो रिसीवर",
+      "description": "बिल्ट-इन डेमो रिसीवर जोड़ें, ऐप के अंदर एक CINEMA 30। देखें कि उस पर क्या काम करता है, उसके सेंड मुफ़्त सेंड क्यों नहीं गिनते, और उसे सेटिंग्स में कैसे हटाएँ।",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "hi",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "क्या डेमो रिसीवर मेरे नेटवर्क पर कुछ भेजता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। वह ऐप के अंदर रहता है। उसकी पते की पंक्ति में \"इस ऐप के अंदर, कोई नेटवर्क नहीं\" लिखा है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या डेमो को सेंड मेरे 15 मुफ़्त सेंड इस्तेमाल करते हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। डेमो को सेंड मुफ़्त सेंड की गिनती छोड़ देता है, और वह हर Speaker Preset पर खुला है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या डेमो मेरा भेजा हुआ रखता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "वह दूरी और ट्रिम रखता है, फ़िल्टर नहीं, और ऐप बंद होने पर सब भूल जाता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "डेमो पर Smart Select क्यों नहीं है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "डेमो असली CINEMA 30 से सहेजे जवाब दोहराता है, और उन जवाबों में इनपुट, वॉल्यूम या साउंड मोड नहीं है, इसलिए सहेजने या याद करने के लिए कुछ नहीं है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या डेमो Free रिसीवर की सीमा में गिना जाता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। NexusDeck Free डेमो के अलावा एक रिसीवर जोड़ता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "इसे कैसे हटाऊँ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "सेटिंग्स में \"डेमो रिसीवर हटाएँ\" टैप करें, या उसके रिसीवर पेज के मेनू में हटाएँ।"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "डेमो रिसीवर के साथ NexusDeck कैसे आज़माएँ",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "कनेक्ट खोलें",
+      "text": "कनेक्ट टैब टैप करें। कुछ जुड़ा न होने पर उसमें अभी कोई रिसीवर नहीं दिखता है।"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "डेमो जोड़ें",
+      "text": "डेमो रिसीवर आज़माएँ टैप करें, या सेटिंग्स का डेमो रिसीवर सेक्शन इस्तेमाल करें।"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "इसे उपयोग करें",
+      "text": "अगर कोई दूसरा रिसीवर उपयोग में है, तो पुष्टि पर इसे उपयोग करें टैप करें।"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "सेंड आज़माएँ",
+      "text": "कोई कर्व खोलें और उसे डेमो के किसी Speaker Preset को भेजें। इसमें मुफ़्त सेंड खर्च नहीं होता।"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "इसे हटाएँ",
+      "text": "काम पूरा होने पर सेटिंग्स में डेमो रिसीवर हटाएँ टैप करें।"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "होम",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "उपयोगकर्ता गाइड",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "डेमो रिसीवर",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">सामग्री पर जाएँ</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/hi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="मेन्यू" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="गाइड में खोजें..." data-i18n-empty="कोई परिणाम नहीं मिला:" data-i18n-language="भाषा">
+      <a href="/hi/features/">फ़ीचर</a>
+      <a href="/hi/guide/">उपयोगकर्ता गाइड</a>
+      <a href="/hi/guide/free-and-pro/">मुफ़्त और Pro</a>
+      <a href="/hi/guide/supported-receivers/">रिसीवर</a>
+      <a href="/hi/faq/">FAQ</a>
+      <a href="/hi/download/" class="cta">डाउनलोड करें</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/hi/">होम</a> &rsaquo; <a href="/hi/guide/">उपयोगकर्ता गाइड</a> &rsaquo; डेमो रिसीवर</div>
+    <div class="eyebrow">शुरुआत करें</div>
+    <h1><span class="g">डेमो रिसीवर</span></h1>
+    <p>ऐप में बना Marantz CINEMA 30, जो असली रिसीवर के पढ़े हुए जवाबों से बना है। आपके नेटवर्क पर कुछ नहीं भेजा जाता, और जो आप बदलते हैं वह ऐप बंद होने पर भुला दिया जाता है।</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">यह क्या है</div><h2>ऐप के अंदर का रिसीवर</h2></div>
+<div class="feat"><div><p class="lead">डेमो रिसीवर आपको समर्थित रिसीवर खरीदने से पहले, या अपने रिसीवर को छुए बिना, हर स्क्रीन आज़माने देता है। सेटिंग्स उसका वर्णन करती हैं: "इस ऐप के अंदर एक Marantz&reg; CINEMA 30, जो असली रिसीवर के पढ़े हुए जवाबों से बना है। रिसीवर या आपके नेटवर्क को कुछ नहीं भेजा जाता, और उसमें जो आप बदलते हैं वह ऐप बंद होने पर भुला दिया जाता है।" इस गाइड के स्क्रीनशॉट उसी से हैं।</p><ol class="steps"><li><b>पहचानें।</b> वह <b>Marantz CINEMA 30 (DEMO)</b> के रूप में सूचीबद्ध है, पते की पंक्ति <b>इस ऐप के अंदर, कोई नेटवर्क नहीं</b> के साथ।</li><li><b>बैज जाँचें।</b> रिसीवर शीट उसके लिए <b>DEMO</b> बैज दिखाती है, और असली रिसीवर के लिए <b>LIVE</b>।</li><li><b>प्रीसेट टैब इस्तेमाल करें।</b> डेमो उपयोग में होने पर टैब दो Speaker Preset, बैकअप, प्रीसेट की तुलना करें और स्पीकर सेटिंग्स दिखाता है।</li></ol></div><div class="shots one"><img alt="फ़ोन का प्रीसेट टैब, जिसमें डेमो रिसीवर उपयोग में है, Preset 2 सक्रिय है, Preset 1 पर सक्रिय करें है, और बैकअप, तुलना व स्पीकर सेटिंग्स की पंक्तियाँ हैं" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> डेमो असली CINEMA 30 के सहेजे गए रीड से जवाब देता है। वह आपका रिसीवर नहीं है, इसलिए उसके मान आपके कमरे के बारे में कुछ नहीं बताते। ऐप बंद होने पर उसमें आपके बदलाव चले जाते हैं।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">फ़र्क पहचानें</div><h2>डेमो को असली रिसीवर से कैसे अलग पहचानें</h2></div>
+<div><p class="lead">ऐप डेमो को हर उस जगह चिह्नित करता है जहाँ वह दिखता है, ताकि आपको हमेशा पता रहे कि सेंड किसी रिसीवर तक नहीं जा रहा।</p><ol class="steps"><li><b>कनेक्ट टैब।</b> उसकी पंक्ति में <b>इस ऐप के अंदर, कोई नेटवर्क नहीं</b> लिखा है, उसके बाद सक्रिय प्रीसेट।</li><li><b>रिसीवर शीट।</b> <b>DEMO</b> बैज का टूलटिप है "इस ऐप में बना डेमो रिसीवर। नेटवर्क पर कुछ नहीं भेजा जाता।" असली रिसीवर <b>LIVE</b> दिखाता है।</li><li><b>रिसीवर पेज।</b> कार्ड की शुरुआत <b>बिल्ट-इन डेमो ने जवाब दिया</b> से होती है। <a href="/hi/guide/receiver-page/">रिसीवर का विवरण</a> देखें।</li><li><b>सेंड और बैकअप के लक्ष्य।</b> डेमो का नाम "Marantz CINEMA 30 (DEMO, इस ऐप के अंदर, कोई नेटवर्क नहीं)" है।</li></ol></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> अगर किसी शीट या पेज पर इनमें से कोई निशान नहीं दिखता, तो आप असली रिसीवर देख रहे हैं। भेजने से पहले <a href="/hi/guide/top-bar/">टॉप बार</a> का रिसीवर बैज जाँचें।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">इसे जोड़ें</div><h2>कनेक्ट टैब से डेमो जोड़ें</h2></div>
+<div class="feat rev"><div><p class="lead">सबसे तेज़ रास्ता खाली कनेक्ट टैब है, या प्रीसेट और कर्व पर शुरुआत कार्ड।</p><ol class="steps"><li><b>कनेक्ट खोलें।</b> <b>कनेक्ट</b> टैब टैप करें। कुछ जुड़ा न होने पर वह <b>अभी कोई रिसीवर नहीं</b> दिखाता है।</li><li><b>डेमो रिसीवर आज़माएँ टैप करें।</b> वह <b>मेरा रिसीवर ढूँढें</b> के नीचे है। शुरुआत कार्ड पर भी यही बटन है।</li><li><b>संदेश पढ़ें।</b> "डेमो रिसीवर जोड़ा गया। वह इस ऐप के अंदर रहता है; किसी असली रिसीवर को कुछ नहीं भेजा जाता।"</li><li><b>प्रीसेट खोलें।</b> डेमो अब उपयोग में है। शुरुआत कार्ड पर चरण 2 बदलकर <b>अपना रिसीवर जोड़ें</b> हो जाता है।</li></ol></div><div class="shots one"><img alt="डेमो जोड़ने के तुरंत बाद फ़ोन का प्रीसेट टैब, जिसमें डेमो रिसीवर जोड़ा गया संदेश है और शुरुआत का चरण 2 अपना रिसीवर जोड़ें लिखा है" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> अगर डेमो पहले से जुड़ा है तो आपको "डेमो रिसीवर पहले से आपकी सूची में है।" दिखता है। असफल होने पर "डेमो रिसीवर जोड़ा नहीं जा सका।" दिखता है। सेटिंग्स के डेमो रिसीवर सेक्शन से फिर कोशिश करें।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">इसे सेटिंग्स से जोड़ें</div><h2>सेटिंग्स में डेमो जोड़ें या हटाएँ</h2></div>
+<div class="feat"><div><p class="lead">सेटिंग्स में एक <b>डेमो रिसीवर</b> सेक्शन है। वह डेमो का वर्णन और एक बटन दिखाता है। डेमो न जुड़ा हो तो बटन <b>डेमो रिसीवर आज़माएँ</b> है। डेमो जुड़ा हो तो वह <b>डेमो रिसीवर हटाएँ</b> है।</p><ol class="steps"><li><b>सेटिंग्स खोलें।</b> टॉप बार की दाईं ओर का गियर टैप करें।</li><li><b>डेमो रिसीवर तक स्क्रॉल करें।</b> वह NexusDeck Pro सेक्शन के बाद आता है।</li><li><b>बटन टैप करें।</b> जोड़ने पर वही संदेश दिखता है जो कनेक्ट पर दिखता है। हटाने पर "डेमो रिसीवर हटा दिया गया।" दिखता है।</li></ol></div><div class="shots one"><img alt="Free में फ़ोन की सेटिंग्स, जिसमें NexusDeck Pro तालिका और उसके नीचे डेमो रिसीवर कार्ड पर डेमो रिसीवर हटाएँ दिख रहा है" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> Free प्लान एक रिसीवर के साथ डेमो जोड़ता है। उस गिनती में डेमो कभी आपके अपने रिसीवर की जगह नहीं लेता। <a href="/hi/guide/free-and-pro/">Free और Pro</a> और <a href="/hi/guide/settings-and-about/">सेटिंग और परिचय</a> देखें।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">पहले से जुड़ा</div><h2>जब आपका अपना रिसीवर उपयोग में हो</h2></div>
+<div><p class="lead">अगर आप किसी दूसरे रिसीवर के उपयोग में रहते डेमो जोड़ते हैं, तो डेमो उसकी जगह नहीं लेता। पुष्टि करने वाले संदेश में <b>इसे उपयोग करें</b> बटन होता है।</p><ol class="steps"><li><b>डेमो जोड़ें।</b> सेटिंग्स या कनेक्ट टैब इस्तेमाल करें।</li><li><b>इसे उपयोग करें टैप करें।</b> आपको "डेमो रिसीवर अब उपयोग वाला रिसीवर है।" दिखता है।</li><li><b>वापस बदलें।</b> टॉप बार का रिसीवर बैज खोलकर अपना रिसीवर चुनें, या कनेक्ट में उसकी पंक्ति पर <b>इस रिसीवर को उपयोग करें</b> इस्तेमाल करें। <a href="/hi/guide/top-bar/">टॉप बार और रिसीवर शीट</a> देखें।</li></ol></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> कुछ भी भेजने से पहले जाँचें कि कौन-सा रिसीवर उपयोग में है। सेंड शीट डेमो को "Marantz CINEMA 30 (DEMO, इस ऐप के अंदर, कोई नेटवर्क नहीं)" के रूप में पहले सूचीबद्ध करती है, और असली रिसीवर LIVE चिह्न के साथ।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">क्या काम करता है</div><h2>डेमो पर आप क्या कर सकते हैं</h2></div>
+<div><p class="lead">अपलोड, प्रीसेट स्विच, रीफ़्रेश और Dirac Live कार्ड डेमो पर वही कोड चलाते हैं जो असली रिसीवर पर। आप कर्व भेज सकते हैं, उससे बना बैकअप देख सकते हैं, प्रीसेट की तुलना करें खोल सकते हैं और स्पीकर सेटिंग्स पढ़ सकते हैं।</p><ol class="steps"><li><b>कर्व भेजें।</b> कोई फ़ाइल खोलें और उसे किसी Speaker Preset को भेजें। पुष्टि का टेक्स्ट कहता है कि सेंड ऐप के अंदर रहता है और किसी रिसीवर तक नहीं पहुँचता। <a href="/hi/guide/send-to-receiver/">रिसीवर को कर्व भेजें</a> देखें।</li><li><b>बैकअप देखें।</b> हर .ady या .oca भेजने से पहले एक बैकअप सहेजा जाता है। प्रीसेट में <b>बैकअप</b> खोलें। <a href="/hi/guide/presets-and-backups/">स्पीकर प्रीसेट और बैकअप</a> देखें।</li><li><b>स्पीकर पढ़ें।</b> <b>स्पीकर सेटिंग्स</b> डेमो के मान दिखाती है, जिन पर "बिल्ट-इन डेमो से" लिखा होता है। <a href="/hi/guide/speaker-settings/">स्पीकर सेटिंग्स</a> देखें।</li></ol></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> डेमो दूरी और ट्रिम रखता है, फ़िल्टर नहीं। आपका भेजा कर्व फ़िल्टर के रूप में सहेजा नहीं जाता, और ऐप बंद होने पर सब भुला दिया जाता है।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">मुफ़्त सेंड</div><h2>डेमो को सेंड आपके मुफ़्त सेंड खर्च नहीं करते</h2></div>
+<div><p class="lead">NexusDeck Free अपने जीवनकाल में 15 सेंड की अनुमति देता है, केवल Speaker Preset 1 को। डेमो रिसीवर को सेंड उस गिनती को छोड़ देता है। वह Preset 1 की सीमा भी छोड़ देता है, इसलिए डेमो हर Speaker Preset पर खुला है।</p><ol class="steps"><li><b>खुलकर अभ्यास करें।</b> डेमो के Preset 1 या Preset 2 को जितनी बार चाहें भेजें।</li><li><b>काउंटर जाँचें।</b> सेटिंग्स दिखाती है कि 15 मुफ़्त सेंड में से कितने इस्तेमाल हुए। डेमो सेंड उसे नहीं बदलता।</li><li><b>अपने रिसीवर को भेजें।</b> असली रिसीवर को हर पूरा हुआ सेंड Free में एक बार गिना जाता है।</li></ol></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> डेमो सेंड से शुरुआत का चरण 3 पूरा नहीं माना जाता। आपका असली रिसीवर Free की सीमाएँ रखता है। <a href="/hi/guide/free-and-pro/">Free और Pro</a> देखें।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">डेमो पर नहीं</div><h2>डेमो क्या नहीं देता</h2></div>
+<div class="feat rev"><div><p class="lead">कुछ सुविधाओं को असली रिसीवर चाहिए और डेमो के लिए वे नहीं दी जातीं: डायग्नोस्टिक प्रोब, <b>इस रिसीवर को ढूँढें</b> और Quick / Smart Select। डेमो पर Smart Select खोलने पर "Smart Select डेमो रिसीवर पर नहीं है" दिखता है।</p><ol class="steps"><li><b>कारण पढ़ें।</b> "डेमो रिसीवर असली CINEMA 30 से सहेजे जवाब दोहराता है। उन जवाबों में इनपुट, वॉल्यूम या साउंड मोड नहीं है, इसलिए यहाँ सहेजने या याद करने के लिए कुछ नहीं है।"</li><li><b>अपना जोड़ें।</b> कनेक्ट पर जाने के लिए <b>अपना रिसीवर जोड़ें</b> टैप करें। <a href="/hi/guide/connect-a-receiver/">रिसीवर कनेक्ट करें</a> देखें।</li></ol></div><div class="shots one"><img alt="डेमो के लिए फ़ोन की Smart Select स्क्रीन, जो समझाती है कि वह डेमो रिसीवर पर नहीं है, और अपना रिसीवर जोड़ें बटन के साथ" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> डेमो उपयोग में होने पर भी टॉप बार से स्पीकर प्रीसेट बदलना Pro सुविधा है। Free में प्रीसेट बैज Pro शीट खोलता है। डेमो के बारे में कुछ भी Pro सुविधाएँ अनलॉक नहीं करता।</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">इसे हटाएँ</div><h2>डेमो रिसीवर हटाएँ</h2></div>
+<div><p class="lead">आप डेमो को कभी भी हटा सकते हैं। उसे हटाने से किसी असली रिसीवर पर कुछ नहीं बदलता।</p><ol class="steps"><li><b>सेटिंग्स से।</b> गियर खोलें और डेमो रिसीवर सेक्शन में <b>डेमो रिसीवर हटाएँ</b> टैप करें।</li><li><b>या उसके रिसीवर पेज से।</b> कनेक्ट पर जोड़े गए रिसीवर के नीचे डेमो पंक्ति खोलें, मेनू खोलें और <b>हटाएँ</b> टैप करें। <a href="/hi/guide/receiver-page/">रिसीवर का विवरण</a> देखें।</li><li><b>संदेश जाँचें।</b> आपको "डेमो रिसीवर हटा दिया गया।" दिखता है। उसे उसी तरह वापस जोड़ें जैसे जोड़ा था।</li></ol></div>
+<div class="note"><b>क्या गड़बड़ हो सकती है।</b> डेमो पर बने बैकअप उसके हटने के बाद नहीं खोले जा सकते, भले ही आप उसे फिर जोड़ें। वे कभी किसी असली रिसीवर पर नहीं थे।</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">आम सवाल</div>
+      <h2>सवाल, जवाब सहित</h2>
+    </div>
+    <details open><summary>क्या डेमो रिसीवर मेरे नेटवर्क पर कुछ भेजता है?</summary><div class="body">नहीं। वह ऐप के अंदर रहता है। उसकी पते की पंक्ति में "इस ऐप के अंदर, कोई नेटवर्क नहीं" लिखा है।</div></details>
+    <details><summary>क्या डेमो को सेंड मेरे 15 मुफ़्त सेंड इस्तेमाल करते हैं?</summary><div class="body">नहीं। डेमो को सेंड मुफ़्त सेंड की गिनती छोड़ देता है, और वह हर Speaker Preset पर खुला है।</div></details>
+    <details><summary>क्या डेमो मेरा भेजा हुआ रखता है?</summary><div class="body">वह दूरी और ट्रिम रखता है, फ़िल्टर नहीं, और ऐप बंद होने पर सब भूल जाता है।</div></details>
+    <details><summary>डेमो पर Smart Select क्यों नहीं है?</summary><div class="body">डेमो असली CINEMA 30 से सहेजे जवाब दोहराता है, और उन जवाबों में इनपुट, वॉल्यूम या साउंड मोड नहीं है, इसलिए सहेजने या याद करने के लिए कुछ नहीं है।</div></details>
+    <details><summary>क्या डेमो Free रिसीवर की सीमा में गिना जाता है?</summary><div class="body">नहीं। NexusDeck Free डेमो के अलावा एक रिसीवर जोड़ता है।</div></details>
+    <details><summary>इसे कैसे हटाऊँ?</summary><div class="body">सेटिंग्स में "डेमो रिसीवर हटाएँ" टैप करें, या उसके रिसीवर पेज के मेनू में हटाएँ।</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">और पढ़ें</div><h2>संबंधित गाइड</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/hi/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>इंस्टॉल और पहली बार चलाना</h3><p>ऐप इंस्टॉल करें, क्रैश रिपोर्ट का सवाल हल करें और शुरुआत कार्ड व सहायता इस्तेमाल करें।</p></a>
+      <a class="gcard" href="/hi/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>चार टैब</h3><p>प्रीसेट, कर्व, बैकअप और कनेक्ट, गियर, टॉप बार, और टैबलेट पर लेआउट कैसे बदलता है।</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>हर कैलिब्रेशन एक ही जगह रखें</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck Android, iPhone, iPad, Mac और Windows के लिए आ रहा है। देखें कि हर स्टोर कहाँ तक पहुँचा है।</p>
+    <div class="badges">
+      <a class="store" href="/hi/download/#google-play" data-store="google-play"><span class="sk">जल्द आ रहा है</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hi/download/#app-store" data-store="app-store"><span class="sk">जल्द आ रहा है</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">जल्द आ रहा है</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">जल्द आ रहा है</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/hi/guide/">यूज़र गाइड</a>
+      <a href="/hi/faq/">FAQ</a>
+      <a href="/hi/download/">डाउनलोड करें</a>
+      <a href="/hi/guide/troubleshooting/">समस्या निवारण</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">सपोर्ट</a>
+      <a href="/hi/guide/privacy-and-data/">गोपनीयता और डेटा</a>
+      <a href="https://www.miyarahub.com/privacy.html">गोपनीयता नीति</a>
+      <a href="https://www.miyarahub.com/terms.html">उपयोग की शर्तें</a>
+      <a href="/hi/legal/">कानूनी जानकारी और ट्रेडमार्क</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck एक स्वतंत्र ऐप है और इस साइट पर नामित Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft या किसी अन्य कंपनी या डेवलपर से संबद्ध नहीं है, न ही उनके द्वारा समर्थित या प्रायोजित है। Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon और Marantz, Sound United LLC के पंजीकृत ट्रेडमार्क हैं। Dirac और Dirac Live, Dirac Research AB के पंजीकृत ट्रेडमार्क हैं। Apple, iPhone, iPad, Mac, macOS और App Store, Apple Inc. के ट्रेडमार्क हैं। Google Play, Android और Firebase, Google LLC के ट्रेडमार्क हैं। Microsoft, Windows और Microsoft Store, Microsoft समूह की कंपनियों के ट्रेडमार्क हैं। A1 Evo, AcoustiX और REW स्वतंत्र डेवलपरों के टूल हैं। सभी नामों का उपयोग केवल उन फ़ाइलों, रिसीवरों और प्लेटफ़ॉर्म की पहचान के लिए किया गया है जिनके साथ NexusDeck काम करता है।</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

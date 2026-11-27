@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Speaker Presets and Backups - NexusDeck</title>
-<meta name="description" content="See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0." />
+<title>Presets Tab: Speaker Presets on Your Receiver | NexusDeck</title>
+<meta name="description" content="Use the NexusDeck Presets tab: the speaker preset list, the ACTIVE badge, Send a curve to Preset N, the Backups rows and the More actions menu." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Speaker Presets and Backups - NexusDeck" />
-<meta property="og:description" content="See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0." />
+<meta property="og:title" content="Presets Tab: Speaker Presets on Your Receiver | NexusDeck" />
+<meta property="og:description" content="Use the NexusDeck Presets tab: the speaker preset list, the ACTIVE badge, Send a curve to Preset N, the Backups rows and the More actions menu." />
 <meta property="og:url" content="https://nexusdeck.app/guide/presets-and-backups/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Speaker Presets and Backups - NexusDeck" />
-<meta name="twitter:description" content="See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0." />
+<meta name="twitter:title" content="Presets Tab: Speaker Presets on Your Receiver | NexusDeck" />
+<meta name="twitter:description" content="Use the NexusDeck Presets tab: the speaker preset list, the ACTIVE badge, Send a curve to Preset N, the Backups rows and the More actions menu." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
-      "headline": "Speaker presets and backups",
-      "description": "See your receiver's speaker presets in NexusDeck, the backup saved before every send, what a backup holds, and why restore is unavailable in 1.0.0.",
+      "headline": "The Presets tab",
+      "description": "Use the NexusDeck Presets tab: the speaker preset list, the ACTIVE badge, Send a curve to Preset N, the Backups rows and the More actions menu.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
     }
   ]
 }
@@ -160,35 +160,77 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does a backup contain?",
+      "name": "Why does only the active preset show its room correction?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The target preset's speaker settings and receiver status. It does not contain the calibration filters."
+        "text": "The receiver reports room correction for the active preset only. Other rows read \"Shown when this preset is active.\""
       }
     },
     {
       "@type": "Question",
-      "name": "Can I restore a backup?",
+      "name": "What does Send a curve to Preset N send?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not in 1.0.0. Restore is unavailable on every receiver, so nothing is written back."
+        "text": "A stored .ady or .oca file from your library. Files that will not fit the receiver are greyed out, and a copy of the preset is saved first under Backups."
       }
     },
     {
       "@type": "Question",
-      "name": "How do I get an earlier curve back?",
+      "name": "Can NexusDeck Free send to Preset 2?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Send its stored file to the preset again from the library. That counts as a send."
+        "text": "Not on a real receiver. Free sends go to Speaker Preset 1 only, 15 in the app's lifetime. The demo receiver is open on every preset."
       }
     },
     {
       "@type": "Question",
-      "name": "Does renaming a preset change the receiver?",
+      "name": "What is in the More actions menu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The nickname lives in this app only."
+        "text": "Batch Map and Quick / Smart Select. Both are Pro, and Quick / Smart Select is not offered for the demo receiver."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the Presets tab change my speaker levels or distances?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It reads them only. AVR Maestro is the app for changing levels, distances and crossovers."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#howto",
+  "name": "How to send a curve to a speaker preset from the Presets tab",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Pick the preset",
+      "text": "Tap the preset row so the button reads Send a curve to Preset 1 or Preset 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tap the button",
+      "text": "The app lists the .ady and .oca files in your library and greys out the ones that will not fit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Choose a file",
+      "text": "The upload sheet opens with the compatibility check and a confirm naming the file, preset and receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Confirm",
+      "text": "A copy of the preset is saved under Backups first, then the file is written."
     }
   ]
 }
@@ -213,7 +255,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Presets and backups",
+      "name": "The Presets tab",
       "item": "https://nexusdeck.app/guide/presets-and-backups/"
     }
   ]
@@ -228,6 +270,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -240,24 +283,57 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Presets and backups</div>
-    <div class="eyebrow">Presets tab</div>
-    <h1>Speaker presets and <span class="g">backups</span></h1>
-    <p>The Presets tab shows your receiver's speaker presets and the backup taken before every send. A backup holds settings, not the calibration filters.</p>
+    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; The Presets tab</div>
+    <div class="eyebrow">Speaker presets</div>
+    <h1>The <span class="g">Presets</span> tab</h1>
+    <p>The Presets tab lists your receiver's speaker presets, marks the active one, sends a stored curve to a preset and leads to backups, comparison and speaker settings.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">The Presets tab</div><h2>Your receiver's presets in one place</h2></div>
-<p class="lead">The Presets tab shows the receiver's speaker presets, the backup taken before every send, and your saved Quick and Smart Select setups. With no receiver paired it asks you to add one on the Connect tab.</p><p class="lead">You can give a preset a nickname. The name is kept in this app only. Nothing is sent to the receiver, and the receiver keeps calling it by its number. A preset shows "Last backup before a send", or says nothing was sent to it yet.</p><p class="lead">Compare shows the last curves this app finished sending. They are not read from the receiver.</p><div class="gallery"><figure><img alt="The Presets tab on a phone showing the demo receiver's speaker presets" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>The Presets tab on a phone.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Overview</div><h2>What the Presets tab shows</h2></div>
+<div class="feat"><div><p class="lead">Presets is the first of the four tabs, and the app opens on it. It shows the speaker presets of the receiver in use, which one is active, and the rows that lead to backups, comparison and speaker settings. The screenshots on this page come from the built-in demo receiver, shown as "Marantz CINEMA 30 (DEMO)".</p>
+<ol class="steps"><li><b>Pair a receiver.</b> With no receiver paired, the tab asks you to add one on the Connect tab. See <a href="/guide/connect-a-receiver/">Connect a receiver</a>, or try the demo receiver first.</li><li><b>Open the tab.</b> Tap <b>Presets</b> in the bottom bar on a phone, or in the side rail on a tablet.</li><li><b>Read the list.</b> Under <b>SPEAKER PRESETS</b> the active preset comes first, with an <b>ACTIVE</b> badge.</li><li><b>Pick a preset.</b> Tap a preset row to choose it. The send button and the <b>Speaker settings</b> row below then work on that preset.</li></ol></div>
+<div class="shots one"><img alt="The Presets tab for the demo Marantz CINEMA 30 with Preset 2 active, Preset 1 below it and the Backups, Compare and Speaker settings rows" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the receiver has not reported how many speaker presets it has, only Preset 1 is offered, and the app says: "{model} has not reported how many speaker presets it has, so only Preset 1 is offered. Refresh it on Connect to read that again." Refresh the receiver details from its menu on Connect.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups</div><h2>Saved before every send</h2></div>
-<p class="lead">Before each send the app saves the target preset's settings. Open <b>Preset backups</b> to see them. Each row names the preset and time, and says what replaced it: a named file, a library file, or a file no longer in the library.</p><p class="lead">A backup that is incomplete is kept, and the app asks whether to send anyway. The backups are kept on this device and are included in the library export. A row shows "{model} (different model)" when it came from another model, and <b>Delete</b> removes one.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">The preset list</div><h2>Preset rows and the ACTIVE badge</h2></div>
+<div class="feat rev"><div><p class="lead">Each Speaker Preset on the receiver gets one row. The active one carries the <b>ACTIVE</b> badge and a line about its room correction, for example "Dirac Live is off. The receiver engine is Audyssey MultEQ XT32."</p>
+<p>A preset that is not active reads "Shown when this preset is active. The receiver reports room correction for the active preset only." That is the receiver's limit, not the app's. It also carries a <b>Make active</b> button, which switches the receiver to that preset after a confirm. The full flow is on <a href="/guide/switch-speaker-preset/">Switch the speaker preset</a>.</p>
+<ol class="steps"><li><b>Find the active preset.</b> It is the top row, with the <b>ACTIVE</b> badge.</li><li><b>Check its room correction.</b> The line under it names the engine and says whether Dirac Live is on.</li><li><b>See a name.</b> A preset you named in the app shows its name, such as "Movies". Names are set on <a href="/guide/speaker-settings/">Speaker settings</a> and stay in the app.</li></ol></div>
+<div class="shots one"><img alt="The Presets tab after a switch, with Preset 1 at the top marked ACTIVE and the Send a curve to Preset 1 button below the list" srcset="/screenshots/presets-04-preset1-active-662.webp 662w, /screenshots/presets-04-preset1-active.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-04-preset1-active.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the receiver does not answer which preset is active, no row gets the badge and the top bar pill reads "Preset ?". Check that the receiver is on and on the same network, then reopen the tab.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">What a backup holds</div><h2>Settings, not the curve</h2></div>
-<p class="lead">A backup holds speaker settings and receiver status. It does not hold the calibration filters. The app says so plainly: it does not restore the previous calibration curve, because that was overwritten. To get a curve back, send its source file again from the library.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Send</div><h2>Send a curve to Preset N</h2></div>
+<div class="feat"><div><p class="lead">The large button under the list reads <b>Send a curve to Preset 1</b> or <b>Send a curve to Preset 2</b>, following the preset you picked. It is the quickest way to put a stored .ady or .oca file into a preset.</p>
+<ol class="steps"><li><b>Pick the preset.</b> Tap its row so the button names it.</li><li><b>Tap the button.</b> It lists the .ady and .oca files in your library and greys out the ones that will not fit this receiver.</li><li><b>Choose a file.</b> The usual upload sheet opens, with the compatibility check and a confirm that names the file, the preset and the receiver.</li><li><b>Confirm.</b> A copy of the preset is saved first, under <b>Backups</b>, then the file is written.</li></ol>
+<p>Every detail of the upload sheet is on <a href="/guide/send-to-receiver/">Send a curve to the receiver</a>. To send an edited curve instead, see <a href="/guide/send-an-edit/">Send an edit</a>.</p></div>
+<div class="shots one"><img alt="The Presets tab after a backup, with Backups showing 1 saved and Speaker settings showing 13 channels for Preset 1" srcset="/screenshots/presets-06-after-backup-662.webp 662w, /screenshots/presets-06-after-backup.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-06-after-backup.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> On NexusDeck Free, sending to Preset 2 of a real receiver is Pro. The button shows a lock and the line "Sending to Speaker Preset 2 is a Pro feature. Unlock Pro to send to any Speaker Preset." The demo receiver is open on every preset. Measurements (.frd, .txt, .liveproject, .mqx) are never offered here, because the app does not send measurements.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restore</div><h2>Unavailable in 1.0.0</h2></div>
-<p class="lead">Every backup shows "Restore unavailable". Restoring would mean writing speaker settings the app cannot write without inventing values, so nothing is sent. For that reason the confirm button on a send reads "Send without a restorable backup".</p><p class="lead">Speaker levels, distances and crossovers are read only here. To change them, use AVR Maestro. For sending, see <a href="/guide/send-to-receiver/">Send to receiver</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rows</div><h2>Backups, Compare presets and Speaker settings</h2></div>
+<div class="feat rev"><div><p class="lead">Three rows sit under the send button. Each opens its own screen, and each shows a short value on the right.</p>
+<ol class="steps"><li><b>Backups.</b> Shows how many backups are saved, such as "0 saved" or "1 saved". It opens <a href="/guide/preset-backups/">Preset backups</a>, where you can also tap <b>Back up now</b>.</li><li><b>Compare presets.</b> Shows "1 vs 2". It opens <a href="/guide/compare-presets/">Compare presets</a>, which compares the last curves this app finished sending to each preset.</li><li><b>Speaker settings.</b> Shows the channel count from the latest backup of the preset, such as "13 channels". It opens <a href="/guide/speaker-settings/">Speaker settings</a> for the preset you picked, with the Dirac Live and Audyssey cards at the bottom.</li></ol></div>
+<div class="shots one"><img alt="The Presets tab on NexusDeck Free with Preset 2 active, Preset 1 named Movies, Backups showing 6 saved and 13 channels" srcset="/screenshots/free-01-presets-662.webp 662w, /screenshots/free-01-presets.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-01-presets.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> <b>Speaker settings</b> shows no channel count until a backup of that preset exists. That is expected: the count comes from a backup, not from a live read. Opening the screen still reads the active preset from the receiver.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">More actions</div><h2>The More actions menu: Batch Map and Smart Select</h2></div>
+<div class="feat"><div><p class="lead">The <b>More actions</b> button in the top bar opens a short menu with two items. Both are Pro.</p>
+<ol class="steps"><li><b>Open the menu.</b> Tap <b>More actions</b> in the top bar of the Presets tab.</li><li><b>Batch Map.</b> Writes one library file into Speaker Preset 1 and one into Speaker Preset 2 on a single confirm. Each preset is backed up first, Preset 1 is written first, and the receiver is put back on its original preset. It is hidden on a receiver with one preset. See <a href="/guide/batch-map/">Batch Map</a>.</li><li><b>Smart Select.</b> Opens the Quick / Smart Select screen. Marantz calls it Smart Select and Denon calls it Quick Select, so the label follows your receiver's brand. It is not offered for the demo receiver.</li></ol></div>
+<div class="shots one"><img alt="The More actions menu open on the Presets tab, listing Batch Map and Smart Select" srcset="/screenshots/presets-02-more-menu-662.webp 662w, /screenshots/presets-02-more-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-02-more-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> On Free, Batch Map shows a lock and opens the Pro sheet: "Batch Map writes one file into each speaker preset on one confirm. It is a Pro feature." When receiver writes are turned off, Batch Map says "Receiver writes are turned off on this device, so nothing can be written."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free and Pro</div><h2>The Presets tab on NexusDeck Free</h2></div>
+<div class="feat rev"><div><p class="lead">Free reads every speaker preset, so the list, the badges, the backups and the speaker settings all work. What Free limits is writing.</p>
+<ol class="steps"><li><b>Sends.</b> Free has 15 sends in its lifetime, to Speaker Preset 1 only. Dirac Live sends count too.</li><li><b>Switching.</b> <b>Make active</b> and the top bar pill open the Pro sheet on Free. Nothing is sent.</li><li><b>Backups.</b> The backup before a send and <b>Back up now</b> work on Free and Pro.</li><li><b>Menu items.</b> Batch Map and Quick / Smart Select are Pro.</li></ol>
+<p>The full table is on <a href="/guide/free-and-pro/">Free and Pro</a>.</p></div>
+<div class="shots one"><img alt="The NexusDeck Pro sheet on Free saying preset switching from the top bar is Pro, with the Free and Pro feature table" srcset="/screenshots/free-07-preset-switch-locked-662.webp 662w, /screenshots/free-07-preset-switch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-07-preset-switch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the free send count cannot be read, sending is paused: "Your free send count could not be read, so sending is paused. Check again in a moment, or unlock Pro for unlimited sends." The count is never treated as zero.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limits</div><h2>What the Presets tab does not do</h2></div>
+<div class="feat"><div><p class="lead">Some things a reader might expect here are not part of the app.</p>
+<ol class="steps"><li><b>No speaker setup changes.</b> Levels, distances and crossovers are read, never written. AVR Maestro is the app for changing them.</li><li><b>No curves made.</b> The app does not measure your room or generate a curve. It sends files made by MultEQ Editor, A1 Evo or a similar tool.</li><li><b>No preset restore.</b> Every backup shows "Restore unavailable", and the dialog explains why. See <a href="/guide/preset-backups/">Preset backups</a>.</li><li><b>No Dirac filters made.</b> The Dirac Live card switches slots and replays your own recorded send. See <a href="/guide/dirac-live/">Dirac Live</a>.</li></ol></div>
+<div class="shots one"><img alt="The Switch to Speaker Preset 1 confirm dialog for the demo receiver, with Cancel and Switch to Preset 1 buttons" srcset="/screenshots/presets-03-switch-confirm-662.webp 662w, /screenshots/presets-03-switch-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-03-switch-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the tab looks empty or stale, check the top bar. A receiver in standby or off the network cannot report its active preset. The <a href="/guide/troubleshooting/">Troubleshooting</a> page lists the messages and what to do.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +342,23 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>What does a backup contain?</summary><div class="body">The target preset's speaker settings and receiver status. It does not contain the calibration filters.</div></details>
-    <details><summary>Can I restore a backup?</summary><div class="body">Not in 1.0.0. Restore is unavailable on every receiver, so nothing is written back.</div></details>
-    <details><summary>How do I get an earlier curve back?</summary><div class="body">Send its stored file to the preset again from the library. That counts as a send.</div></details>
-    <details><summary>Does renaming a preset change the receiver?</summary><div class="body">No. The nickname lives in this app only.</div></details>
+    <details open><summary>Why does only the active preset show its room correction?</summary><div class="body">The receiver reports room correction for the active preset only. Other rows read "Shown when this preset is active."</div></details>
+    <details><summary>What does Send a curve to Preset N send?</summary><div class="body">A stored .ady or .oca file from your library. Files that will not fit the receiver are greyed out, and a copy of the preset is saved first under Backups.</div></details>
+    <details><summary>Can NexusDeck Free send to Preset 2?</summary><div class="body">Not on a real receiver. Free sends go to Speaker Preset 1 only, 15 in the app's lifetime. The demo receiver is open on every preset.</div></details>
+    <details><summary>What is in the More actions menu?</summary><div class="body">Batch Map and Quick / Smart Select. Both are Pro, and Quick / Smart Select is not offered for the demo receiver.</div></details>
+    <details><summary>Does the Presets tab change my speaker levels or distances?</summary><div class="body">No. It reads them only. AVR Maestro is the app for changing levels, distances and crossovers.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Switch the speaker preset</h3><p>Make another Speaker Preset active, confirm the switch and read what the receiver reports.</p></a>
+      <a class="gcard" href="/guide/speaker-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Speaker settings</h3><p>Read distances, trims and crossovers for a preset, name the preset and refresh the read.</p></a>
+      <a class="gcard" href="/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Preset backups</h3><p>Back up a Speaker Preset by hand or before every .ady or .oca send, read the rows, and see why restore is unavailable.</p></a>
+      <a class="gcard" href="/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Compare presets</h3><p>See which curves this app last sent to Preset 1 and Preset 2, and compare them with Compare last sent.</p></a>
+    </div>
   </div>
 </section>
 

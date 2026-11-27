@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>เครื่องรับสาธิต: ลอง NexusDeck โดยไม่ต้องมี AVR | NexusDeck</title>
+<meta name="description" content="เพิ่มเครื่องรับสาธิตในตัว คือ CINEMA 30 ภายในแอป ดูว่าใช้อะไรได้ ทำไมการส่งไม่ใช้การส่งฟรี และวิธีลบในการตั้งค่า" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="th_TH" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="เครื่องรับสาธิต: ลอง NexusDeck โดยไม่ต้องมี AVR | NexusDeck" />
+<meta property="og:description" content="เพิ่มเครื่องรับสาธิตในตัว คือ CINEMA 30 ภายในแอป ดูว่าใช้อะไรได้ ทำไมการส่งไม่ใช้การส่งฟรี และวิธีลบในการตั้งค่า" />
+<meta property="og:url" content="https://nexusdeck.app/th/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="เครื่องรับสาธิต: ลอง NexusDeck โดยไม่ต้องมี AVR | NexusDeck" />
+<meta name="twitter:description" content="เพิ่มเครื่องรับสาธิตในตัว คือ CINEMA 30 ภายในแอป ดูว่าใช้อะไรได้ ทำไมการส่งไม่ใช้การส่งฟรี และวิธีลบในการตั้งค่า" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "คลังเก็บการปรับเทียบสำหรับไฟล์ .ady, .oca, Dirac Live และ MultEQ-X สำหรับเครื่องรับ AV ของ Denon และ Marantz",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "th"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "เครื่องรับสาธิต",
+      "description": "เพิ่มเครื่องรับสาธิตในตัว คือ CINEMA 30 ภายในแอป ดูว่าใช้อะไรได้ ทำไมการส่งไม่ใช้การส่งฟรี และวิธีลบในการตั้งค่า",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "th",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "เครื่องรับสาธิตส่งอะไรไปยังเครือข่ายของฉันไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ อยู่ภายในแอป บรรทัดที่อยู่เขียนว่า “ในแอปนี้ ไม่ใช้เครือข่าย”"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "การส่งไปยังเครื่องสาธิตใช้การส่งฟรี 15 ครั้งของฉันไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ การส่งไปยังเครื่องสาธิตข้ามการนับการส่งฟรี และเปิดให้ทุกชุดตั้งค่าลำโพง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "เครื่องสาธิตเก็บสิ่งที่ฉันส่งไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "เก็บระยะทางและทริมแต่ไม่เก็บฟิลเตอร์ และลืมทุกอย่างเมื่อปิดแอป"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ทำไม Smart Select ไม่มีบนเครื่องสาธิต",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "เครื่องสาธิตเล่นคำตอบที่บันทึกจาก CINEMA 30 จริง และคำตอบเหล่านั้นไม่รวมอินพุต ระดับเสียง หรือโหมดเสียง จึงไม่มีอะไรให้บันทึกหรือเรียกคืน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "เครื่องสาธิตนับรวมในขีดจำกัดเครื่องรับของ Free ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ NexusDeck Free จับคู่เครื่องรับได้หนึ่งเครื่อง บวกเครื่องสาธิต"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ลบออกได้อย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "แตะ “ลบเครื่องรับสาธิต” ในการตั้งค่า หรือลบในเมนูบนหน้าเครื่องรับ"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "วิธีลอง NexusDeck ด้วยเครื่องรับสาธิต",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "เปิดเชื่อมต่อ",
+      "text": "แตะแท็บเชื่อมต่อ เมื่อยังไม่ได้จับคู่อะไร จะแสดงยังไม่มีเครื่องรับ"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "เพิ่มเครื่องสาธิต",
+      "text": "แตะลองเครื่องรับสาธิต หรือใช้ส่วนเครื่องรับสาธิตในการตั้งค่า"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "ใช้งาน",
+      "text": "หากมีเครื่องรับอื่นใช้อยู่ ให้แตะใช้เลยในข้อความยืนยัน"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "ลองส่ง",
+      "text": "เปิดเส้นโค้งแล้วส่งไปยังชุดตั้งค่าลำโพงของเครื่องสาธิต ไม่ใช้การส่งฟรี"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "ลบออก",
+      "text": "แตะลบเครื่องรับสาธิตในการตั้งค่าเมื่อใช้เสร็จ"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "หน้าแรก",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "คู่มือผู้ใช้",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "เครื่องรับสาธิต",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/th/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="เมนู" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ค้นหาในคู่มือ..." data-i18n-empty="ไม่พบผลลัพธ์สำหรับ" data-i18n-language="ภาษา">
+      <a href="/th/features/">ฟีเจอร์</a>
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/guide/free-and-pro/">ฟรีและ Pro</a>
+      <a href="/th/guide/supported-receivers/">เครื่องรับ</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/" class="cta">ดาวน์โหลด</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/th/">หน้าแรก</a> &rsaquo; <a href="/th/guide/">คู่มือผู้ใช้</a> &rsaquo; เครื่องรับสาธิต</div>
+    <div class="eyebrow">เริ่มต้นใช้งาน</div>
+    <h1><span class="g">เครื่องรับสาธิต</span></h1>
+    <p>Marantz CINEMA 30 ที่สร้างในแอปจากการอ่านเครื่องจริง ไม่มีอะไรถูกส่งไปยังเครือข่ายของคุณ และสิ่งที่คุณเปลี่ยนจะถูกลืมเมื่อปิดแอป</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">แอปนี้คืออะไร</div><h2>เครื่องรับภายในแอป</h2></div>
+<div class="feat"><div><p class="lead">เครื่องรับสาธิตให้คุณลองทุกหน้าจอก่อนที่จะมีเครื่องรับที่รองรับ หรือโดยไม่ต้องแตะเครื่องของคุณ การตั้งค่าอธิบายว่า “Marantz&reg; CINEMA 30 ภายในแอปนี้ สร้างจากการอ่านเครื่องจริง ไม่มีอะไรถูกส่งไปยังเครื่องรับหรือเครือข่ายของคุณ และสิ่งที่คุณเปลี่ยนในนั้นจะถูกลืมเมื่อปิดแอป” ภาพหน้าจอในคู่มือนี้มาจากเครื่องนี้</p><ol class="steps"><li><b>สังเกต</b> แสดงเป็น<b>Marantz CINEMA 30 (DEMO)</b> พร้อมบรรทัดที่อยู่<b>ในแอปนี้ ไม่ใช้เครือข่าย</b></li><li><b>ตรวจป้าย</b> หน้าต่างเครื่องรับแสดงป้าย<b>DEMO</b>สำหรับเครื่องนี้ และ<b>LIVE</b>สำหรับเครื่องรับจริง</li><li><b>ใช้แท็บพรีเซ็ต</b> เมื่อใช้เครื่องสาธิต แท็บแสดงสองชุดตั้งค่าลำโพง ข้อมูลสำรอง เปรียบเทียบพรีเซ็ต และการตั้งค่าลำโพง</li></ol></div><div class="shots one"><img alt="แท็บพรีเซ็ตบนโทรศัพท์โดยใช้เครื่องรับสาธิต พรีเซ็ต 2 ใช้งานอยู่ พรีเซ็ต 1 มีทำให้ใช้งาน และแถวข้อมูลสำรอง เปรียบเทียบ และการตั้งค่าลำโพง" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> เครื่องสาธิตตอบจากการอ่าน CINEMA 30 จริงที่บันทึกไว้ ไม่ใช่เครื่องรับของคุณ ค่าของมันจึงไม่บอกอะไรเกี่ยวกับห้องของคุณ เมื่อปิดแอป สิ่งที่คุณเปลี่ยนในนั้นจะหายไป</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">แยกแยะ</div><h2>วิธีแยกเครื่องสาธิตจากเครื่องรับจริง</h2></div>
+<div><p class="lead">แอปทำเครื่องหมายเครื่องสาธิตทุกที่ที่ปรากฏ คุณจึงรู้เสมอว่าเมื่อไรที่การส่งไม่ไปยังเครื่องรับใดเลย</p><ol class="steps"><li><b>แท็บเชื่อมต่อ</b> แถวเขียนว่า<b>ในแอปนี้ ไม่ใช้เครือข่าย</b> ตามด้วยพรีเซ็ตที่ใช้งานอยู่</li><li><b>หน้าต่างเครื่องรับ</b> ป้าย<b>DEMO</b>มีคำอธิบายว่า “เครื่องรับสาธิตในตัวแอปนี้ ไม่มีอะไรถูกส่งผ่านเครือข่าย” เครื่องรับจริงแสดง<b>LIVE</b></li><li><b>หน้าเครื่องรับ</b> การ์ดเริ่มด้วย<b>เครื่องสาธิตในตัวตอบแล้ว</b> ดู<a href="/th/guide/receiver-page/">รายละเอียดเครื่องรับ</a></li><li><b>เป้าหมายการส่งและการสำรอง</b> เครื่องสาธิตชื่อ “Marantz CINEMA 30 (DEMO ในแอปนี้ ไม่ใช้เครือข่าย)”</li></ol></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> หากหน้าต่างหรือหน้าไม่แสดงเครื่องหมายเหล่านี้ แสดงว่าคุณกำลังดูเครื่องรับจริง ตรวจชิปเครื่องรับใน<a href="/th/guide/top-bar/">แถบด้านบน</a>ก่อนส่ง</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">เพิ่ม</div><h2>เพิ่มเครื่องสาธิตจากแท็บเชื่อมต่อ</h2></div>
+<div class="feat rev"><div><p class="lead">ทางที่เร็วที่สุดคือแท็บเชื่อมต่อที่ว่าง หรือการ์ดเริ่มต้นใช้งานบนพรีเซ็ตและเส้นโค้ง</p><ol class="steps"><li><b>เปิดเชื่อมต่อ</b> แตะแท็บ<b>เชื่อมต่อ</b> เมื่อยังไม่ได้จับคู่อะไรจะแสดง<b>ยังไม่มีเครื่องรับ</b></li><li><b>แตะลองเครื่องรับสาธิต</b> อยู่ใต้<b>หาเครื่องรับของฉัน</b> การ์ดเริ่มต้นใช้งานมีปุ่มเดียวกัน</li><li><b>อ่านข้อความ</b> “เพิ่มเครื่องรับสาธิตแล้ว อยู่ภายในแอปนี้ ไม่มีอะไรถูกส่งไปยังเครื่องรับจริง”</li><li><b>เปิดพรีเซ็ต</b> ตอนนี้ใช้เครื่องสาธิตอยู่ ในการ์ดเริ่มต้นใช้งาน ขั้นตอนที่ 2 เปลี่ยนเป็น<b>จับคู่เครื่องรับของคุณเอง</b></li></ol></div><div class="shots one"><img alt="แท็บพรีเซ็ตบนโทรศัพท์หลังเพิ่มเครื่องสาธิตทันที พร้อมข้อความเพิ่มเครื่องรับสาธิตแล้ว และขั้นตอนที่ 2 ของเริ่มต้นใช้งานเขียนว่าจับคู่เครื่องรับของคุณเอง" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> หากจับคู่เครื่องสาธิตแล้ว คุณจะเห็น “เครื่องรับสาธิตอยู่ในรายการของคุณแล้ว” หากล้มเหลวจะเห็น “เพิ่มเครื่องรับสาธิตไม่ได้” ลองอีกครั้งจากส่วนเครื่องรับสาธิตในการตั้งค่า</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">เพิ่มจากการตั้งค่า</div><h2>เพิ่มหรือลบเครื่องสาธิตในการตั้งค่า</h2></div>
+<div class="feat"><div><p class="lead">การตั้งค่ามีส่วน<b>เครื่องรับสาธิต</b> แสดงคำอธิบายของเครื่องสาธิตและหนึ่งปุ่ม เมื่อยังไม่ได้จับคู่เครื่องสาธิต ปุ่มคือ<b>ลองเครื่องรับสาธิต</b> เมื่อจับคู่แล้วคือ<b>ลบเครื่องรับสาธิต</b></p><ol class="steps"><li><b>เปิดการตั้งค่า</b> แตะรูปเฟืองทางขวาของแถบด้านบน</li><li><b>เลื่อนไปที่เครื่องรับสาธิต</b> อยู่หลังส่วน NexusDeck Pro</li><li><b>แตะปุ่ม</b> การเพิ่มแสดงข้อความเดียวกับบนเชื่อมต่อ การลบแสดง “ลบเครื่องรับสาธิตแล้ว”</li></ol></div><div class="shots one"><img alt="การตั้งค่าบนโทรศัพท์ใน Free แสดงตาราง NexusDeck Pro และด้านล่างเป็นการ์ดเครื่องรับสาธิตพร้อมลบเครื่องรับสาธิต" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> แผน Free จับคู่เครื่องรับได้หนึ่งเครื่อง บวกเครื่องสาธิต เครื่องสาธิตไม่เคยเข้าแทนที่เครื่องรับของคุณเองในการนับนั้น ดู<a href="/th/guide/free-and-pro/">Free และ Pro</a>และ<a href="/th/guide/settings-and-about/">การตั้งค่าและเกี่ยวกับ</a></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">จับคู่แล้ว</div><h2>เมื่อใช้เครื่องรับของคุณเองอยู่</h2></div>
+<div><p class="lead">หากคุณเพิ่มเครื่องสาธิตขณะที่ใช้เครื่องรับอื่นอยู่ เครื่องสาธิตจะไม่เข้ามาแทน ข้อความยืนยันมีปุ่ม<b>ใช้เลย</b></p><ol class="steps"><li><b>เพิ่มเครื่องสาธิต</b> ใช้การตั้งค่าหรือแท็บเชื่อมต่อ</li><li><b>แตะใช้เลย</b> คุณจะเห็น “ตอนนี้เครื่องรับสาธิตคือเครื่องรับที่ใช้อยู่”</li><li><b>สลับกลับ</b> เปิดชิปเครื่องรับในแถบด้านบนแล้วเลือกเครื่องรับของคุณ หรือใช้<b>ใช้เครื่องรับนี้</b>บนแถวของเครื่องในเชื่อมต่อ ดู<a href="/th/guide/top-bar/">แถบด้านบนและหน้าต่างเครื่องรับ</a></li></ol></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ก่อนส่งอะไร ให้ตรวจว่าเครื่องรับใดใช้อยู่ หน้าต่างการส่งแสดงเครื่องสาธิตเป็นอันแรกว่า “Marantz CINEMA 30 (DEMO ในแอปนี้ ไม่ใช้เครือข่าย)” และเครื่องรับจริงมีป้าย LIVE</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">สิ่งที่ใช้ได้</div><h2>สิ่งที่ทำได้บนเครื่องสาธิต</h2></div>
+<div><p class="lead">การอัปโหลด การสลับพรีเซ็ต รีเฟรช และการ์ด Dirac Live รันโค้ดเดียวกันกับเครื่องสาธิตเหมือนกับเครื่องรับจริง คุณส่งเส้นโค้ง ดูข้อมูลสำรองที่สร้าง เปิดเปรียบเทียบพรีเซ็ต และอ่านการตั้งค่าลำโพงได้</p><ol class="steps"><li><b>ส่งเส้นโค้ง</b> เปิดไฟล์แล้วส่งไปยังชุดตั้งค่าลำโพง ข้อความยืนยันบอกว่าการส่งอยู่ภายในแอปและไม่ถึงเครื่องรับใด ดู<a href="/th/guide/send-to-receiver/">ส่งเส้นโค้งไปยังเครื่องรับ</a></li><li><b>ดูข้อมูลสำรอง</b> การส่ง .ady หรือ .oca ทุกครั้งจะบันทึกข้อมูลสำรองก่อน เปิด <b>ข้อมูลสำรอง</b> ในพรีเซ็ต ดู <a href="/th/guide/presets-and-backups/">ชุดตั้งค่าลำโพงและข้อมูลสำรอง</a></li><li><b>อ่านลำโพง</b> <b>การตั้งค่าลำโพง</b>แสดงค่าของเครื่องสาธิต ทำเครื่องหมาย “จากเครื่องสาธิตในตัว” ดู<a href="/th/guide/speaker-settings/">การตั้งค่าลำโพง</a></li></ol></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> เครื่องสาธิตเก็บระยะทางและทริม แต่ไม่เก็บฟิลเตอร์ เส้นโค้งที่คุณส่งไม่ถูกเก็บเป็นฟิลเตอร์ และทุกอย่างถูกลืมเมื่อปิดแอป</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การส่งฟรี</div><h2>การส่งไปยังเครื่องสาธิตไม่ใช้การส่งฟรีของคุณ</h2></div>
+<div><p class="lead">NexusDeck Free อนุญาตการส่ง 15 ครั้งตลอดอายุการใช้งาน ไปยังชุดตั้งค่าลำโพง 1 เท่านั้น การส่งไปยังเครื่องรับสาธิตข้ามการนับนั้น และข้ามขีดจำกัดพรีเซ็ต 1 ด้วย เครื่องสาธิตจึงเปิดให้ทุกชุดตั้งค่าลำโพง</p><ol class="steps"><li><b>ฝึกได้เต็มที่</b> ส่งไปยังพรีเซ็ต 1 หรือพรีเซ็ต 2 ของเครื่องสาธิตกี่ครั้งก็ได้</li><li><b>ตรวจตัวนับ</b> การตั้งค่าแสดงว่าใช้การส่งฟรีไปกี่ครั้งจาก 15 ครั้ง การส่งไปยังเครื่องสาธิตไม่เปลี่ยนค่านี้</li><li><b>ส่งไปยังเครื่องรับของคุณเอง</b> การส่งที่เสร็จไปยังเครื่องรับจริงแต่ละครั้งนับหนึ่งครั้งใน Free</li></ol></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ขั้นตอนที่ 3 ของเริ่มต้นใช้งานไม่ถูกทำเครื่องหมายว่าเสร็จจากการส่งไปยังเครื่องสาธิต เครื่องรับจริงของคุณยังคงมีขีดจำกัดของ Free ดู<a href="/th/guide/free-and-pro/">Free และ Pro</a></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ไม่มีบนเครื่องสาธิต</div><h2>สิ่งที่เครื่องสาธิตไม่มี</h2></div>
+<div class="feat rev"><div><p class="lead">บางฟีเจอร์ต้องใช้เครื่องรับจริงและไม่มีให้บนเครื่องสาธิต: การตรวจวินิจฉัย <b>หาเครื่องรับนี้</b> และ Quick / Smart Select การเปิด Smart Select บนเครื่องสาธิตแสดง “Smart Select ไม่มีบนเครื่องรับสาธิต”</p><ol class="steps"><li><b>อ่านเหตุผล</b> “เครื่องรับสาธิตเล่นคำตอบที่บันทึกจาก CINEMA 30 จริง คำตอบเหล่านั้นไม่รวมอินพุต ระดับเสียง หรือโหมดเสียง จึงไม่มีอะไรให้บันทึกหรือเรียกคืนที่นี่”</li><li><b>จับคู่ของคุณเอง</b> แตะ<b>จับคู่เครื่องรับของคุณเอง</b>เพื่อไปที่เชื่อมต่อ ดู<a href="/th/guide/connect-a-receiver/">เชื่อมต่อเครื่องรับ</a></li></ol></div><div class="shots one"><img alt="หน้าจอ Smart Select บนโทรศัพท์สำหรับเครื่องสาธิต อธิบายว่าไม่มีบนเครื่องรับสาธิต พร้อมปุ่มจับคู่เครื่องรับของคุณเอง" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> การสลับชุดตั้งค่าลำโพงจากแถบด้านบนยังเป็นฟีเจอร์ Pro แม้ใช้เครื่องสาธิต ใน Free ชิปพรีเซ็ตเปิดหน้าต่าง Pro เครื่องสาธิตไม่ปลดล็อกฟีเจอร์ Pro ใด ๆ</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ลบออก</div><h2>ลบเครื่องรับสาธิต</h2></div>
+<div><p class="lead">คุณลบเครื่องสาธิตได้ทุกเมื่อ การลบไม่เปลี่ยนอะไรบนเครื่องรับจริงใด ๆ</p><ol class="steps"><li><b>จากการตั้งค่า</b> เปิดรูปเฟืองแล้วแตะ<b>ลบเครื่องรับสาธิต</b>ในส่วนเครื่องรับสาธิต</li><li><b>หรือจากหน้าเครื่องรับ</b> ในเชื่อมต่อ เปิดแถวเครื่องสาธิตใต้เครื่องรับที่จับคู่แล้ว เปิดเมนูแล้วแตะ<b>ลบ</b> ดู<a href="/th/guide/receiver-page/">รายละเอียดเครื่องรับ</a></li><li><b>ตรวจข้อความ</b> คุณจะเห็น “ลบเครื่องรับสาธิตแล้ว” เพิ่มกลับด้วยวิธีเดียวกับที่เพิ่ม</li></ol></div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ข้อมูลสำรองที่ทำบนเครื่องสาธิตเปิดไม่ได้เมื่อลบแล้ว แม้เพิ่มอีกครั้ง เพราะไม่เคยอยู่บนเครื่องรับจริง</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">คำถามที่พบบ่อย</div>
+      <h2>คำถามพร้อมคำตอบ</h2>
+    </div>
+    <details open><summary>เครื่องรับสาธิตส่งอะไรไปยังเครือข่ายของฉันไหม</summary><div class="body">ไม่ อยู่ภายในแอป บรรทัดที่อยู่เขียนว่า “ในแอปนี้ ไม่ใช้เครือข่าย”</div></details>
+    <details><summary>การส่งไปยังเครื่องสาธิตใช้การส่งฟรี 15 ครั้งของฉันไหม</summary><div class="body">ไม่ การส่งไปยังเครื่องสาธิตข้ามการนับการส่งฟรี และเปิดให้ทุกชุดตั้งค่าลำโพง</div></details>
+    <details><summary>เครื่องสาธิตเก็บสิ่งที่ฉันส่งไหม</summary><div class="body">เก็บระยะทางและทริมแต่ไม่เก็บฟิลเตอร์ และลืมทุกอย่างเมื่อปิดแอป</div></details>
+    <details><summary>ทำไม Smart Select ไม่มีบนเครื่องสาธิต</summary><div class="body">เครื่องสาธิตเล่นคำตอบที่บันทึกจาก CINEMA 30 จริง และคำตอบเหล่านั้นไม่รวมอินพุต ระดับเสียง หรือโหมดเสียง จึงไม่มีอะไรให้บันทึกหรือเรียกคืน</div></details>
+    <details><summary>เครื่องสาธิตนับรวมในขีดจำกัดเครื่องรับของ Free ไหม</summary><div class="body">ไม่ NexusDeck Free จับคู่เครื่องรับได้หนึ่งเครื่อง บวกเครื่องสาธิต</div></details>
+    <details><summary>ลบออกได้อย่างไร</summary><div class="body">แตะ “ลบเครื่องรับสาธิต” ในการตั้งค่า หรือลบในเมนูบนหน้าเครื่องรับ</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">อ่านต่อ</div><h2>คู่มือที่เกี่ยวข้อง</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/th/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>ติดตั้งและเปิดครั้งแรก</h3><p>ติดตั้งแอป ตอบคำถามรายงานการแครช และใช้การ์ดเริ่มต้นใช้งานและความช่วยเหลือ</p></a>
+      <a class="gcard" href="/th/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>สี่แท็บ</h3><p>พรีเซ็ต เส้นโค้ง ข้อมูลสำรอง และเชื่อมต่อ รูปเฟือง แถบด้านบน และเลย์เอาต์ที่เปลี่ยนบนแท็บเล็ต</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>เก็บการปรับเทียบทั้งหมดไว้ในที่เดียว</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck กำลังจะมาบน Android, iPhone, iPad, Mac และ Windows ดูว่าแต่ละสโตร์อยู่ที่ขั้นไหน</p>
+    <div class="badges">
+      <a class="store" href="/th/download/#google-play" data-store="google-play"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/th/download/#app-store" data-store="app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">App Store</span></a>
+      <a class="store" href="/th/download/#mac-app-store" data-store="mac-app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/th/download/#microsoft-store" data-store="microsoft-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/">ดาวน์โหลด</a>
+      <a href="/th/guide/troubleshooting/">การแก้ไขปัญหา</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">ฝ่ายสนับสนุน</a>
+      <a href="/th/guide/privacy-and-data/">ความเป็นส่วนตัวและข้อมูล</a>
+      <a href="https://www.miyarahub.com/privacy.html">นโยบายความเป็นส่วนตัว</a>
+      <a href="https://www.miyarahub.com/terms.html">ข้อกำหนดการใช้งาน</a>
+      <a href="/th/legal/">ข้อมูลทางกฎหมายและเครื่องหมายการค้า</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC NexusDeck เป็นแอปอิสระ ไม่มีส่วนเกี่ยวข้อง ไม่ได้รับการรับรอง และไม่ได้รับการสนับสนุนจาก Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft หรือบริษัทและนักพัฒนารายอื่นที่ระบุชื่อในเว็บไซต์นี้ Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon และ Marantz เป็นเครื่องหมายการค้าจดทะเบียนของ Sound United LLC Dirac และ Dirac Live เป็นเครื่องหมายการค้าจดทะเบียนของ Dirac Research AB Apple, iPhone, iPad, Mac, macOS และ App Store เป็นเครื่องหมายการค้าของ Apple Inc. Google Play, Android และ Firebase เป็นเครื่องหมายการค้าของ Google LLC Microsoft, Windows และ Microsoft Store เป็นเครื่องหมายการค้าของกลุ่มบริษัท Microsoft A1 Evo, AcoustiX และ REW เป็นเครื่องมือจากนักพัฒนาอิสระ ชื่อทั้งหมดใช้เพื่อระบุไฟล์ที่ NexusDeck อ่าน และเครื่องรับกับแพลตฟอร์มที่ใช้งานร่วมกันได้เท่านั้น</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

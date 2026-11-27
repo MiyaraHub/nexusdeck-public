@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Curveversterking bewerken - NexusDeck</title>
-<meta name="description" content="Verlaag de versterking van een opgeslagen Audyssey-curve in NexusDeck: 0 tot -12 dB, tot 16 punten per kanaal, naast je bestand bewaard, dat nooit verandert." />
+<title>Curvegains bewerken, stap voor stap in NexusDeck | NexusDeck</title>
+<meta name="description" content="Bewerk een opgeslagen .ady- of .oca-curve in NexusDeck: voeg verlagingen van 0 tot -12 dB toe, verschuif en kopieer ze, sla de bewerking naast het bestand op, open hem opnieuw of gooi wijzigingen weg." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Curveversterking bewerken - NexusDeck" />
-<meta property="og:description" content="Verlaag de versterking van een opgeslagen Audyssey-curve in NexusDeck: 0 tot -12 dB, tot 16 punten per kanaal, naast je bestand bewaard, dat nooit verandert." />
+<meta property="og:title" content="Curvegains bewerken, stap voor stap in NexusDeck | NexusDeck" />
+<meta property="og:description" content="Bewerk een opgeslagen .ady- of .oca-curve in NexusDeck: voeg verlagingen van 0 tot -12 dB toe, verschuif en kopieer ze, sla de bewerking naast het bestand op, open hem opnieuw of gooi wijzigingen weg." />
 <meta property="og:url" content="https://nexusdeck.app/nl/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Curveversterking bewerken - NexusDeck" />
-<meta name="twitter:description" content="Verlaag de versterking van een opgeslagen Audyssey-curve in NexusDeck: 0 tot -12 dB, tot 16 punten per kanaal, naast je bestand bewaard, dat nooit verandert." />
+<meta name="twitter:title" content="Curvegains bewerken, stap voor stap in NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Bewerk een opgeslagen .ady- of .oca-curve in NexusDeck: voeg verlagingen van 0 tot -12 dB toe, verschuif en kopieer ze, sla de bewerking naast het bestand op, open hem opnieuw of gooi wijzigingen weg." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Een bibliotheek voor kalibratiebestanden van Denon- en Marantz-AV-receivers.",
+      "description": "Een kalibratiebibliotheek voor .ady-, .oca-, Dirac Live- en MultEQ-X-bestanden, voor Denon- en Marantz-AV-receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Verlaag de versterking van een opgeslagen curve, naast het bestand",
-      "description": "Verlaag de versterking van een opgeslagen Audyssey-curve in NexusDeck: 0 tot -12 dB, tot 16 punten per kanaal, naast je bestand bewaard, dat nooit verandert.",
+      "description": "Bewerk een opgeslagen .ady- of .oca-curve in NexusDeck: voeg verlagingen van 0 tot -12 dB toe, verschuif en kopieer ze, sla de bewerking naast het bestand op, open hem opnieuw of gooi wijzigingen weg.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "nl",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Verandert bewerken mijn oorspronkelijke bestand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nee. De bewerking wordt in deze app naast het bestand bewaard en het opgeslagen bestand blijft onaangeroerd."
+        "text": "Nee. De bewerking wordt in deze app naast de curve opgeslagen en het opgeslagen bestand wordt nooit gewijzigd. Als je de curve verwijdert, verdwijnen ook zijn bewerkingen."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Kan ik een frequentie versterken?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nee. Bewerkingen zijn alleen verlagingen, van 0 dB tot -12 dB, tussen 20 Hz en 20 kHz."
+        "text": "Nee. Bewerkingen zijn alleen verlagingen, van 0 dB tot -12 dB, tussen 20 Hz en 20 kHz. Een punt dat boven 0 dB wordt geduwd, stopt bij 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Waarom zegt de editor dat het filter niet gebouwd kan worden?",
+      "name": "Hoe nauw volgt het bewerkte filter mijn punten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Het gebouwde filter moet je punten binnen 0.5 dB volgen. De melding noemt de reden. Je kunt de bewerking nog steeds opslaan."
+        "text": "De statusregel zegt het per bewerking, bijvoorbeeld \"Het volgt je punten binnen 0.01 dB van 20 Hz tot 20 kHz.\" Kan het filter niet worden gebouwd, dan geeft hij de reden en kan de bewerking nog steeds worden opgeslagen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hoeveel punten kan een kanaal bevatten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hooguit 16 punten per kanaal, minstens 1/12 octaaf uit elkaar."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Kan ik een subwooferkanaal bewerken?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nee. De app verstuurt geen subwooferfilters, dus die kanalen kunnen niet worden bewerkt."
+        "text": "Nee. De app verzendt geen subwooferfilters, dus subwooferkanalen zijn in de editor vergrendeld."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Wat gebeurt er als ik weggaan zonder op te slaan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De app vraagt \"Wijzigingen weggooien?\". Doorgaan met bewerken brengt je terug naar de editor, en Weggooien laat de wijzigingen sinds de laatste keer opslaan vallen."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Zo bewerk je de gains van een opgeslagen curve",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open de editor",
+      "text": "Open een curve en tik op Gains bewerken, of open Bewerkingen en tik op Nieuwe bewerking."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Voeg een punt toe",
+      "text": "Dubbeltik op de grafiek of tik op Punt toevoegen. Een nieuw punt begint op -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Pas het punt aan",
+      "text": "Selecteer het en tik op 0.5 dB omlaag of 0.5 dB omhoog, of sleep het. Punt verwijderen verwijdert het."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Bewerk andere kanalen",
+      "text": "Tik op een kanaalchip, of kopieer de punten van het huidige kanaal naar een groep kanalen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Geef de bewerking een naam",
+      "text": "Typ een naam in Naam van de bewerking, of behoud de standaardnaam."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Opslaan",
+      "text": "Tik op Opslaan. De app zegt dat de bewerking in deze app is opgeslagen en brengt je terug naar de curve."
     }
   ]
 }
@@ -228,7 +290,8 @@
     <a class="brand" href="/nl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Zoek in de handleiding..." data-i18n-empty="Geen resultaten voor" data-i18n-language="Taal">
-      <a href="/nl/guide/">Gebruikershandleiding</a>
+      <a href="/nl/features/">Functies</a>
+      <a href="/nl/guide/">Handleiding</a>
       <a href="/nl/guide/free-and-pro/">Gratis en Pro</a>
       <a href="/nl/guide/supported-receivers/">Receivers</a>
       <a href="/nl/faq/">FAQ</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/nl/">Start</a> &rsaquo; <a href="/nl/guide/">Gebruikershandleiding</a> &rsaquo; Curveversterking bewerken</div>
     <div class="eyebrow">Curve-editor</div>
     <h1>Verlaag de versterking van een opgeslagen curve, <span class="g">naast het bestand</span></h1>
-    <p>Met de curve-editor trek je de respons van een kanaal tot 12 dB omlaag. Je bewerking wordt naast het bestand bewaard. Het bestand zelf verandert nooit.</p>
+    <p>De curve-editor plaatst verlagingen van maximaal 12 dB op een filter dat je opgeslagen bestand al bevat. De bewerking wordt in deze app opgeslagen en het bestand zelf wordt nooit gewijzigd.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wat de editor doet</div><h2>Alleen verlagingen, op een filter dat het bestand al bevat</h2></div>
-<p class="lead">NexusDeck maakt geen curves en meet niets. De editor past versterkingsverlagingen toe op een filter dat je opgeslagen bestand al bevat. Hij bouwt nooit een curve uit een meting, voegt nooit een filter toe dat het bestand mist en vervangt nooit het opgeslagen bestand.</p><table class="t"><thead><tr><th>Limiet</th><th>Waarde</th></tr></thead><tbody><tr><td>Versterking</td><td>0 dB tot -12 dB. De legenda luidt "Toegestane bewerkingen: 0 dB tot -12 dB"</td></tr><tr><td>Frequentie</td><td>20 Hz tot 20 kHz</td></tr><tr><td>Punten per kanaal</td><td>Maximaal 16</td></tr><tr><td>Afstand</td><td>Punten liggen minstens 1/12 octaaf uit elkaar</td></tr><tr><td>Ongedaan maken</td><td>50 stappen</td></tr></tbody></table><p class="lead">Probeer je te versterken, dan zegt de editor "Versterken is niet toegestaan" en stopt het punt bovenaan het bereik. Sleep je een punt voorbij het bereik, dan komt het op de dichtstbijzijnde toegestane waarde terecht.</p><div class="gallery"><figure><img alt="Het scherm Curve bewerken op een telefoon, met een grafiek van de opgeslagen respons en bewerkingsknoppen" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>De curve-editor op een telefoon.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Begin hier</div><h2>Wat de curve-editor doet</h2></div>
+<div class="feat"><div><p class="lead">De curve-editor plaatst gain-verlagingen op een filter dat je opgeslagen .ady- of .oca-bestand al bevat. Gebruik hem als één kanaal een piek heeft die je omlaag wilt halen zonder een nieuwe kalibratie uit te voeren.</p>
+<p>NexusDeck meet niet en maakt geen curves. De editor bouwt nooit een curve uit een meting, voegt nooit een filter toe dat het bestand mist en wijzigt nooit het opgeslagen bestand. Je bewerking wordt in deze app naast het bestand opgeslagen.</p>
+<ul><li>Alleen verlagingen, van 0 dB tot -12 dB. De legenda zegt <b>Toegestane bewerkingen: 0 dB tot -12 dB</b>.</li><li>Van 20 Hz tot 20 kHz.</li><li>Hooguit 16 punten per kanaal, minstens 1/12 octaaf uit elkaar.</li><li>Subwooferkanalen zijn vergrendeld: "Deze app verzendt geen subwooferfilters, dus ze kunnen niet worden bewerkt".</li></ul>
+<ol class="steps"><li><b>Open een curve.</b> Open in het <a href="/nl/guide/library-and-import/">tabblad Curves</a> een .ady- of .oca-bestand.</li><li><b>Start een bewerking.</b> Tik op <b>Gains bewerken</b>, of open de rij <b>Bewerkingen</b> en tik op <b>Nieuwe bewerking</b>.</li></ol></div>
+<div class="shots one"><img alt="Scherm Nieuwe bewerking voor Front Left zonder punten, met de draaitip bovenaan en Opslaan uit totdat er een punt is" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> Als geen kanaal kan worden bewerkt, zegt de editor "Geen kanaal in dit bestand kan worden bewerkt" en geeft hij elke reden. Een filterindeling die de app niet kent wordt vergrendeld met "Dit filter heeft een indeling die de app niet kent, dus het kan niet worden bewerkt". De schermafbeeldingen op deze pagina komen van de ingebouwde demoreceiver, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Een bewerking maken</div><h2>Plaats punten en vorm de verlaging</h2></div>
-<ol><li>Open een curve uit de bibliotheek en kies om hem te bewerken. Het scherm heet "Curve bewerken".</li><li>Tik dubbel op de grafiek om een punt toe te voegen, of druk op <b>Punt toevoegen</b>. Een nieuw punt begint op -3 dB in de breedste vrije ruimte.</li><li>Sleep een punt, of gebruik <b>0.5 dB omlaag</b> en <b>0.5 dB omhoog</b>. De fijne stap is 0.1 dB.</li><li>Gebruik <b>Punt verwijderen</b> om één punt te verwijderen, of <b>Wissen</b> voor een kanaal om dat kanaal opnieuw te beginnen.</li><li>Typ een naam in <b>Naam bewerken</b> en sla op. De standaardnaam is "{name} bewerking".</li></ol><p class="lead">De grafieklegenda onderscheidt "Opgeslagen in het bestand", "Jouw versterkingswijziging" en "Voorbeeld: opgeslagen respons plus je punten". Knijp om te zoomen en sleep bij zoomen over de lege grafiek om te verschuiven. Draai een telefoon op zijn zij voor een grafiek op volledig scherm.</p><p class="lead">Met de knoppen <b>Kopiëren</b> kopieer je de punten van een kanaal naar een groep of naar alle andere kanalen. Met de keuzelijst <b>Referentiecurve</b> teken je een tweede curve alleen ter vergelijking. Die wordt niet met de bewerking opgeslagen.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nieuwe bewerking</div><h2>Het bewerkscherm</h2></div>
+<div class="feat rev"><div><p class="lead">Een nieuwe bewerking opent op het eerste kanaal, met de titel <b>Nieuwe bewerking</b>. De grafiek toont drie lijnen, en de statusregel onder de grafiek vertelt of het bewerkte filter kan worden gebouwd.</p>
+<ul><li><b>Opgeslagen in het bestand</b>: het filter zoals het bestand het bevat.</li><li><b>Jouw gainwijziging</b>: de verlagingen die je plaatst.</li><li><b>Voorbeeld: opgeslagen respons plus je punten</b>: de twee samen.</li></ul>
+<p>Op een telefoon toont de bovenkant van het scherm "Draai voor volledig beeld: houd de telefoon zijwaarts en de grafiek vult het scherm." Tik op <b>Sluiten</b> om de tip te verbergen. Totdat je een punt toevoegt, staat <b>Opslaan</b> uit en zegt het scherm "Voeg minstens één punt toe voor het opslaan". De statusregel zegt "Geen punten op Front Left, dus er is geen bewerkt filter om te bouwen."</p>
+<ol class="steps"><li><b>Lees de hint.</b> "Dubbeltik op de grafiek om een punt toe te voegen. Sleep een punt om het te verplaatsen. Alleen verlagingen, tot -12 dB. Knijp om te zoomen. Sleep bij inzoomen over de lege grafiek om je te verplaatsen."</li><li><b>Controleer het kanaal.</b> De chiprij onder de grafiek toont op welk kanaal je zit.</li></ol></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> "Het opgeslagen bestand komt niet overeen met zijn bibliotheekrecord, dus het kan niet worden bewerkt. Importeer het bestand opnieuw" betekent dat het bestand op het apparaat na het importeren is gewijzigd. Importeer het opnieuw vanuit de <a href="/nl/guide/library-and-import/">bibliotheek</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Waar het wordt opgeslagen</div><h2>Naast het bestand, nooit erin</h2></div>
-<p class="lead">De bewerking wordt in deze app naast de curve bewaard, gekoppeld aan precies dat bestand. Als je een gewijzigde versie van het bestand importeert, geldt de oude bewerking niet meer en meldt de app dat ze is gemaakt voor een andere versie. Een curve verwijderen verwijdert ook de bewerkingen ervan. Bewerkingen reizen mee in de back-upexport van de bibliotheek.</p><p class="lead">Opslaan schrijft niets naar een receiver. De gewone verzendknoppen gebruiken de curve zoals opgeslagen, zonder je bewerkingen. Om een bewerking te versturen, zie <a href="/nl/guide/send-an-edit/">Een bewerking versturen</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Punten</div><h2>Voeg een punt toe</h2></div>
+<div class="feat"><div><p class="lead">Een punt is één verlaging bij één frequentie. De editor bouwt een filter dat je punten volgt en controleert het onderweg.</p>
+<ol class="steps"><li><b>Dubbeltik op de grafiek</b> waar je de verlaging wilt, of tik op <b>Punt toevoegen</b>. Een nieuw punt begint op -3 dB.</li><li><b>Lees het punt.</b> De lijst onder <b>PUNTEN OP FRONT LEFT (1)</b> toont het, bijvoorbeeld "632 Hz, -3.0 dB", en markeert het als "Geselecteerd".</li><li><b>Lees de statusregel.</b> Als het filter kan worden gebouwd, zegt hij "Het bewerkte filter kan worden gebouwd. Het volgt je punten binnen 0.01 dB van 20 Hz tot 20 kHz. Het is niet naar een receiver verzonden."</li></ol>
+<p>Het getal in die regel is hoe nauw het gebouwde filter je punten volgt voor deze bewerking. Tijdens het slepen zegt de regel "Het filter wordt opnieuw gebouwd als je het punt loslaat."</p></div>
+<div class="shots one"><img alt="Front Left met één punt op 632 Hz en -3.0 dB, en de statusregel die zegt dat het filter de punten binnen 0.01 dB volgt" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> "Een kanaal bevat hooguit 16 punten" als het kanaal vol is. "Te dicht bij een ander punt. Punten staan minstens 1/12 octaaf uit elkaar" als een nieuw punt naast een bestaand punt landt. "Het bewerkte filter kan niet worden gebouwd" geeft een reden, en de bewerking kan nog steeds worden opgeslagen.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">De bouwcontrole</div><h2>De editor vertelt je of de bewerking kan worden verstuurd</h2></div>
-<p class="lead">Terwijl je bewerkt, probeert de app het bewerkte filter te bouwen en toont het resultaat. Lukt dat, dan zegt de app dat het filter je punten volgt binnen een genoemd aantal dB en dat het niet is verstuurd. Lukt het niet, dan geeft de app de reden, en je kunt de bewerking nog steeds opslaan.</p><p class="lead">De controle is streng. Het gebouwde filter wordt geweigerd als het ergens meer dan 0.5 dB van je punten afwijkt, of meer dan 0.25 dB luider is dan het opgeslagen filter.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fijnafstemming</div><h2>Een punt verplaatsen, verschuiven en verwijderen</h2></div>
+<div class="feat rev"><div><p class="lead">Zodra een punt is geselecteerd, wijzigen de knoppen onder de lijst het in stappen. Gebruik ze als slepen op een klein scherm te grof is.</p>
+<ol class="steps"><li><b>Selecteer het punt.</b> Tik erop in de grafiek of in de lijst. Zonder selectie zegt de lijst "Tik op een punt in de grafiek of in de lijst om het te selecteren. De pijlen verplaatsen het dan met 0.5 dB."</li><li><b>Verschuif het.</b> Tik op <b>0.5 dB omlaag</b> of <b>0.5 dB omhoog</b>.</li><li><b>Of sleep het</b> over de grafiek om zowel frequentie als diepte te wijzigen.</li><li><b>Verwijder het.</b> Tik op <b>Punt verwijderen</b>, of tik op <b>Front Left wissen</b> om dat kanaal opnieuw te beginnen.</li><li><b>Stap terug.</b> Gebruik <b>Ongedaan maken</b> en <b>Opnieuw</b> in de balk boven de grafiek. Na een knijpzoom brengt <b>De hele curve tonen</b> het volledige bereik terug.</li></ol></div>
+<div class="shots one"><img alt="Het punt op Front Left verschoven van -3.0 dB naar -4.0 dB, nog steeds geselecteerd, met 0.5 dB omlaag, 0.5 dB omhoog en Punt verwijderen eronder" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> Een verhoging wordt nooit geplaatst. Duw je een punt boven 0 dB, dan zegt de editor "Verhogingen zijn niet toegestaan. Bewerkingen verlagen alleen, van 0 dB tot -12 dB, dus het punt stopt bij 0 dB." Sleep je voorbij -12 dB, dan zegt de notitie dat het punt op de dichtstbijzijnde waarde is geplaatst.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wat niet bewerkt kan worden</div><h2>Vergrendelingen die je kunt tegenkomen</h2></div>
-<ul><li>Subwooferkanalen. De app verstuurt geen subwooferfilters, dus ze kunnen niet worden bewerkt.</li><li>Een filter met een indeling die de app niet kent.</li><li>Een bestand dat niet meer overeenkomt met zijn bibliotheekrecord. Importeer het bestand opnieuw.</li><li>Het ingebouwde voorbeeld kan worden bewerkt en opgeslagen, maar wordt nooit naar een receiver verstuurd.</li></ul><p class="lead">Weggaan met niet-opgeslagen wijzigingen vraagt eerst "Wijzigingen negeren?"</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanalen</div><h2>Bewerk een ander kanaal</h2></div>
+<div class="feat"><div><p class="lead">Elk kanaal heeft zijn eigen punten. De chiprij onder de grafiek wisselt van kanaal, en een chip toont zijn aantal punten, zoals <b>Front Left (1)</b>.</p>
+<ol class="steps"><li><b>Tik op een kanaalchip</b>, bijvoorbeeld <b>Center</b>.</li><li><b>Voeg punten toe</b> op dezelfde manier. De kop verandert in <b>CENTER-FILTER</b> en de lijst in <b>PUNTEN OP CENTER</b>.</li><li><b>Ga terug</b> naar een willekeurige chip om aan dat kanaal verder te werken.</li></ol>
+<p>Een kiezer <b>Referentiecurve</b> kan een andere bibliotheekcurve achter deze tekenen. "De referentiecurve wordt alleen ter vergelijking getekend. Hij wordt niet met de bewerking opgeslagen." Gebruik <a href="/nl/guide/compare-curves/">Vergelijken</a> om twee hele bestanden te vergelijken.</p></div>
+<div class="shots one"><img alt="Center geselecteerd in de kanaalchips met één punt op 632 Hz, terwijl de chip Front Left nog zijn eigen aantal punten toont" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> Een vergrendeld kanaal toont zijn reden als regel, bijvoorbeeld een subwoofer. Heeft het referentiebestand zo'n kanaal niet, dan zegt de editor dat en tekent hij daar geen referentie.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Naam en kopiëren</div><h2>Geef de bewerking een naam en kopieer punten</h2></div>
+<div class="feat rev"><div><p class="lead">Onder de puntenlijst staan het veld <b>Naam van de bewerking</b>, de kopieerknoppen en de verzendknop. Scrol omlaag om ze te bereiken.</p>
+<ol class="steps"><li><b>Geef een naam.</b> De standaardnaam is de curvenaam plus "bewerking", hier "Living Room - Main Seat bewerking". Typ erover, of tik op <b>Naam wissen</b>. Een teller toont de resterende tekens.</li><li><b>Kopieer punten.</b> Tik op een kopieerknop om de punten van het huidige kanaal op andere kanalen te zetten: <b>Front Left kopiëren naar Front L/R</b>, <b>Front Left kopiëren naar Center</b>, <b>Front Left kopiëren naar Surrounds</b>, <b>Front Left kopiëren naar Heights</b> of <b>Front Left kopiëren naar alle andere kanalen</b>.</li><li><b>Verzend, als je wilt.</b> <b>Deze bewerking naar Preset 1 verzenden</b> staat bij <a href="/nl/guide/send-an-edit/">Een bewerking verzenden</a>.</li></ol></div>
+<div class="shots one"><img alt="Onderste deel van de editor met het veld Naam van de bewerking, de kopieerknoppen van Front Left voor elke groep en Deze bewerking naar Preset 1 verzenden" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> "Geef de bewerking een naam voor het opslaan" als de naam leeg is. "Er zijn geen punten op dit kanaal om te kopiëren" als het kanaal waarvan je kopieert er geen heeft.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Opslaan</div><h2>Sla de bewerking op</h2></div>
+<div class="feat"><div><p class="lead">Opslaan bewaart de bewerking in deze app, naast de curve. Het schrijft niets naar een receiver en wijzigt het bestand niet.</p>
+<ol class="steps"><li><b>Tik op Opslaan</b> rechtsboven. Er is een naam en minstens één punt nodig.</li><li><b>Lees de melding.</b> De app zegt "\"Living Room - Main Seat bewerking\" opgeslagen in deze app" en sluit de editor.</li><li><b>Controleer de curvepagina.</b> De rij <b>Bewerkingen</b> toont nu een aantal van 1.</li></ol>
+<p>De gewone knop <b>Naar Preset 1 verzenden</b> op de curvepagina verzendt het bestand nog steeds zoals opgeslagen, zonder je bewerkingen. Zie <a href="/nl/guide/send-to-receiver/">Naar een receiver verzenden</a>.</p></div>
+<div class="shots one"><img alt="Curvepagina na het opslaan, met de rij Bewerkingen die 1 toont en de knoppen Naar Preset 1 verzenden, Vergelijken, Gains bewerken en Exporteren" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> "De bewerking is niet opgeslagen." of "Niet opgeslagen:" met een reden betekent dat er niets is bewaard. Je punten blijven op het scherm staan, dus probeer het opnieuw. Als je de curve uit de bibliotheek verwijdert, verdwijnen ook zijn bewerkingen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lijst met bewerkingen</div><h2>Een bewerking zoeken, openen of verwijderen</h2></div>
+<div class="feat rev"><div><p class="lead">De rij <b>Bewerkingen</b> op de curvepagina opent de lijst met bewerkingen die voor die curve zijn opgeslagen. Elke rij toont de naam, het aantal punten per kanaal en wanneer hij is opgeslagen.</p>
+<p>De lijst begint met de melding: "Een bewerking is een set gain-verlagingen die je op deze curve plaatst. Bewerkingen worden in deze app opgeslagen. Een bewerkte .ady of .oca kan alleen naar Speaker Preset 1 worden verzonden, als berekend filter, niet gemeten."</p>
+<ol class="steps"><li><b>Tik op Bewerkingen</b> op de curvepagina.</li><li><b>Lees een rij</b>, bijvoorbeeld "2 punten: FL 1, C 1".</li><li><b>Open hem</b> door op de rij te tikken, of start een andere met <b>Nieuwe bewerking</b>.</li><li><b>Verwijder hem</b> met <b>Bewerking verwijderen</b>. Het dialoogvenster <b>Bewerking verwijderen?</b> zegt dat de bewerking "uit deze app wordt verwijderd. Het curvebestand wordt niet aangeraakt."</li></ol></div>
+<div class="shots one"><img alt="Venster Bewerkingen met één opgeslagen bewerking met twee punten, FL 1 en C 1, zijn opslagtijd, Bewerking verwijderen en Nieuwe bewerking" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> "De bewerkingen zijn niet geladen." betekent dat de lijst niet kon worden gelezen; sluit hem en open hem opnieuw. Een lege lijst zegt "Nog geen bewerkingen van deze curve."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Heropenen</div><h2>Een opgeslagen bewerking heropenen</h2></div>
+<div class="feat"><div><p class="lead">Een opgeslagen bewerking opent met de titel <b>Curve bewerken</b>, met elk punt waar je het hebt achtergelaten. Het scherm zegt "Er is niets gewijzigd sinds deze bewerking is opgeslagen" en Opslaan heeft niets te doen.</p>
+<ol class="steps"><li><b>Open de bewerking</b> vanuit de lijst Bewerkingen.</li><li><b>Controleer de chips.</b> Kanalen met punten tonen een aantal, hier <b>Front Left (1)</b> en <b>Center (1)</b>.</li><li><b>Wijzig hem</b> en tik op <b>Opslaan</b>, of ga weg met Terug als er niets is gewijzigd.</li></ol></div>
+<div class="shots one"><img alt="Opgeslagen bewerking heropend als Curve bewerken, met Front Left en Center elk met één punt en de melding dat er niets is gewijzigd" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> "Deze bewerking is gemaakt op een andere versie van het curvebestand, dus zijn punten worden hier niet toegepast" verschijnt wanneer de curve opnieuw in gewijzigde vorm is geïmporteerd. Een bewerking is gebonden aan het exacte bestand waarop hij is gemaakt.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Weggaan</div><h2>Wijzigingen weggooien</h2></div>
+<div class="feat rev"><div><p class="lead">Als je de editor verlaat met wijzigingen die je niet hebt opgeslagen, vraagt de app dat eerst.</p>
+<ol class="steps"><li><b>Tik op Terug</b> met niet-opgeslagen wijzigingen.</li><li><b>Lees het dialoogvenster.</b> "Wijzigingen weggooien?" met "De wijzigingen in deze bewerking zijn niet opgeslagen."</li><li><b>Kies.</b> <b>Doorgaan met bewerken</b> brengt je terug naar de editor. <b>Weggooien</b> verlaat de editor en laat de wijzigingen sinds de laatste keer opslaan vallen.</li></ol></div>
+<div class="shots one"><img alt="Dialoogvenster Wijzigingen weggooien op een tablet met de melding dat de wijzigingen in deze bewerking niet zijn opgeslagen, met Doorgaan met bewerken en Weggooien" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> Weggooien kan niet ongedaan worden gemaakt. Een opgeslagen versie van de bewerking, als die er is, blijft zoals hij was.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Staand en liggend op een tablet</h2></div>
+<div class="feat"><div><p class="lead">Op een tablet gebruikt de editor dezelfde besturing met meer ruimte. Staand staat de grafiek boven de puntenlijst en het naamveld, net als op een telefoon.</p>
+<ol class="steps"><li><b>Houd hem rechtop</b> voor de gestapelde indeling.</li><li><b>Draai hem zijwaarts</b> voor het volledige beeld. De grafiek vult de linkerkant en een zijpaneel bevat de puntenlijst, de verschuifknoppen, <b>CURVECONFIGURATIE</b>, de naam van de bewerking en een kiezer <b>Kanaal</b>.</li><li><b>Lees de notitie in het zijpaneel:</b> "Bewerkingen worden alleen in deze app opgeslagen. Verzenden gebruikt de curve zoals opgeslagen, zonder je bewerkingen."</li></ol></div>
+<div class="gallery"><figure><img alt="Editor op een tablet in staande stand met de grafiek boven de puntenlijst van Front Left, de verschuifknoppen en het naamveld van de bewerking" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Stap 1: staand.</figcaption></figure><figure><img alt="Volledig beeld op een tablet in liggende stand met de grafiek links en een zijpaneel met punten, curveconfiguratie en kanaalkiezer" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Stap 2: liggend volledig beeld.</figcaption></figure></div></div>
+<div class="note"><b>Wat kan er misgaan.</b> Het volledige beeld vereist dat het apparaat zijwaarts is gedraaid. Voor de volgende stap, zie <a href="/nl/guide/send-an-edit/">Een bewerking verzenden</a> en <a href="/nl/guide/undo-an-edit/">Een bewerkte verzending ongedaan maken</a>. De limieten van Free en Pro staan bij <a href="/nl/guide/free-and-pro/">Free en Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Veelgestelde vragen</div>
       <h2>Vragen en antwoorden</h2>
     </div>
-    <details open><summary>Verandert bewerken mijn oorspronkelijke bestand?</summary><div class="body">Nee. De bewerking wordt in deze app naast het bestand bewaard en het opgeslagen bestand blijft onaangeroerd.</div></details>
-    <details><summary>Kan ik een frequentie versterken?</summary><div class="body">Nee. Bewerkingen zijn alleen verlagingen, van 0 dB tot -12 dB, tussen 20 Hz en 20 kHz.</div></details>
-    <details><summary>Waarom zegt de editor dat het filter niet gebouwd kan worden?</summary><div class="body">Het gebouwde filter moet je punten binnen 0.5 dB volgen. De melding noemt de reden. Je kunt de bewerking nog steeds opslaan.</div></details>
-    <details><summary>Kan ik een subwooferkanaal bewerken?</summary><div class="body">Nee. De app verstuurt geen subwooferfilters, dus die kanalen kunnen niet worden bewerkt.</div></details>
+    <details open><summary>Verandert bewerken mijn oorspronkelijke bestand?</summary><div class="body">Nee. De bewerking wordt in deze app naast de curve opgeslagen en het opgeslagen bestand wordt nooit gewijzigd. Als je de curve verwijdert, verdwijnen ook zijn bewerkingen.</div></details>
+    <details><summary>Kan ik een frequentie versterken?</summary><div class="body">Nee. Bewerkingen zijn alleen verlagingen, van 0 dB tot -12 dB, tussen 20 Hz en 20 kHz. Een punt dat boven 0 dB wordt geduwd, stopt bij 0 dB.</div></details>
+    <details><summary>Hoe nauw volgt het bewerkte filter mijn punten?</summary><div class="body">De statusregel zegt het per bewerking, bijvoorbeeld "Het volgt je punten binnen 0.01 dB van 20 Hz tot 20 kHz." Kan het filter niet worden gebouwd, dan geeft hij de reden en kan de bewerking nog steeds worden opgeslagen.</div></details>
+    <details><summary>Hoeveel punten kan een kanaal bevatten?</summary><div class="body">Hooguit 16 punten per kanaal, minstens 1/12 octaaf uit elkaar.</div></details>
+    <details><summary>Kan ik een subwooferkanaal bewerken?</summary><div class="body">Nee. De app verzendt geen subwooferfilters, dus subwooferkanalen zijn in de editor vergrendeld.</div></details>
+    <details><summary>Wat gebeurt er als ik weggaan zonder op te slaan?</summary><div class="body">De app vraagt "Wijzigingen weggooien?". Doorgaan met bewerken brengt je terug naar de editor, en Weggooien laat de wijzigingen sinds de laatste keer opslaan vallen.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Lees verder</div><h2>Gerelateerde gidsen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/nl/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Een bewerking versturen</h3><p>Verzend een opgeslagen bewerking naar Speaker Preset 1 als berekend filter, bevestig en zie hem klaar komen.</p></a>
+      <a class="gcard" href="/nl/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Een bewerkte verzending ongedaan maken</h3><p>Maak een bewerkte verzending ongedaan door het opgeslagen bestand opnieuw naar Preset 1 te verzenden. Het telt als een verzending.</p></a>
+      <a class="gcard" href="/nl/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Naar receiver sturen</h3><p>Verzend een opgeslagen .ady of .oca naar een Speaker Preset: kies, controleer, bevestig en zie hem klaar komen.</p></a>
+    </div>
   </div>
 </section>
 
@@ -300,9 +434,9 @@
       <a href="/nl/guide/privacy-and-data/">Privacy en gegevens</a>
       <a href="https://www.miyarahub.com/privacy.html">Privacybeleid</a>
       <a href="https://www.miyarahub.com/terms.html">Gebruiksvoorwaarden</a>
-      <a href="/nl/legal/">Juridische informatie en handelsmerken</a>
+      <a href="/nl/legal/">Juridisch en handelsmerken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck is een onafhankelijke app en is niet verbonden aan, goedgekeurd door of gesponsord door Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft of enig ander bedrijf of enige andere ontwikkelaar die op deze site wordt genoemd. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon en Marantz zijn geregistreerde handelsmerken van Sound United LLC. Dirac en Dirac Live zijn geregistreerde handelsmerken van Dirac Research AB. Apple, iPhone, iPad, Mac, macOS en App Store zijn handelsmerken van Apple Inc. Google Play, Android en Firebase zijn handelsmerken van Google LLC. Microsoft, Windows en Microsoft Store zijn handelsmerken van de Microsoft-bedrijvengroep. A1 Evo, AcoustiX en REW zijn hulpmiddelen van onafhankelijke ontwikkelaars. Alle namen worden uitsluitend gebruikt om de bestanden aan te duiden die NexusDeck leest en de receivers en platforms waarmee de app werkt.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck is een onafhankelijke app en is niet gelieerd aan, goedgekeurd door of gesponsord door Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft of enig ander bedrijf of enige andere ontwikkelaar die op deze site wordt genoemd. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon en Marantz zijn gedeponeerde handelsmerken van Sound United LLC. Dirac en Dirac Live zijn gedeponeerde handelsmerken van Dirac Research AB. Apple, iPhone, iPad, Mac, macOS en App Store zijn handelsmerken van Apple Inc. Google Play, Android en Firebase zijn handelsmerken van Google LLC. Microsoft, Windows en Microsoft Store zijn handelsmerken van de Microsoft-bedrijvengroep. A1 Evo, AcoustiX en REW zijn tools van onafhankelijke ontwikkelaars. Alle namen worden alleen gebruikt om de bestanden aan te duiden die NexusDeck leest en de receivers en platforms waarmee het werkt.</div>
   </div>
 </footer>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>NexusDeck FAQ - Questions About the App</title>
-<meta name="description" content="Answers about NexusDeck: what it does and does not do, which files it sends, Dirac Live, Free versus Pro, supported receivers, privacy and the demo receiver." />
+<title>NexusDeck FAQ: Questions About Curves, Sends and Pro</title>
+<meta name="description" content="Answers about NexusDeck: what it does and does not do, receivers, files, sends, curve edits, Dirac Live, backups, Free versus Pro, privacy and support." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="NexusDeck FAQ - Questions About the App" />
-<meta property="og:description" content="Answers about NexusDeck: what it does and does not do, which files it sends, Dirac Live, Free versus Pro, supported receivers, privacy and the demo receiver." />
+<meta property="og:title" content="NexusDeck FAQ: Questions About Curves, Sends and Pro" />
+<meta property="og:description" content="Answers about NexusDeck: what it does and does not do, receivers, files, sends, curve edits, Dirac Live, backups, Free versus Pro, privacy and support." />
 <meta property="og:url" content="https://nexusdeck.app/faq/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="NexusDeck FAQ - Questions About the App" />
-<meta name="twitter:description" content="Answers about NexusDeck: what it does and does not do, which files it sends, Dirac Live, Free versus Pro, supported receivers, privacy and the demo receiver." />
+<meta name="twitter:title" content="NexusDeck FAQ: Questions About Curves, Sends and Pro" />
+<meta name="twitter:description" content="Answers about NexusDeck: what it does and does not do, receivers, files, sends, curve edits, Dirac Live, backups, Free versus Pro, privacy and support." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -131,7 +131,7 @@
       "@id": "https://nexusdeck.app/faq/#page",
       "url": "https://nexusdeck.app/faq/",
       "name": "Questions, answered",
-      "description": "Answers about NexusDeck: what it does and does not do, which files it sends, Dirac Live, Free versus Pro, supported receivers, privacy and the demo receiver.",
+      "description": "Answers about NexusDeck: what it does and does not do, receivers, files, sends, curve edits, Dirac Live, backups, Free versus Pro, privacy and support.",
       "isPartOf": {
         "@id": "https://nexusdeck.app/#website"
       },
@@ -170,7 +170,7 @@
       "name": "Which files can it send?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Calibration curves in .ady and .oca, plus a Dirac Live send you recorded yourself. Measurements such as .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx are view only and never sent. REW .mdat is not read."
+        "text": "Calibration curves in .ady and .oca, plus a Dirac Live send you recorded yourself. Measurements such as .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx open in their own viewer. They hold no filters, so a file to send is an .ady or .oca. REW .mdat is not read."
       }
     },
     {
@@ -178,7 +178,7 @@
       "name": "Does it work with Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, to read and switch slots and to replay your own recorded send. It does not make or edit Dirac Live filters. A replayed slot is staged on the receiver, not saved. See Dirac Live."
+        "text": "Yes, to read and switch slots and to replay your own recorded send. It does not make or edit Dirac Live filters. The send writes the filter set into the chosen slot and selects it, and the result says kept, not kept or unknown. See Dirac Live."
       }
     },
     {
@@ -186,7 +186,7 @@
       "name": "Which receivers work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For .ady and .oca, networked Denon and Marantz models with Audyssey MultEQ XT or XT32, with network standby on. .ady sends are tested on a Marantz Cinema 30. Other models are supported by file format, not guaranteed."
+        "text": "For .ady, networked Denon and Marantz models with Audyssey MultEQ XT or XT32. For .oca, MultEQ XT32 only. See Supported receivers."
       }
     },
     {
@@ -218,7 +218,7 @@
       "name": "Can I change speaker levels, distances or crossovers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Not in NexusDeck. Speaker settings are read only. Use AVR Maestro for those changes."
+        "text": "Those are set in AVR Maestro. Speaker settings in NexusDeck shows them."
       }
     },
     {
@@ -234,7 +234,15 @@
       "name": "Can I try it without a receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The demo receiver, a Marantz Cinema 30 inside the app, runs the whole flow and never uses up a send."
+        "text": "Yes. The demo receiver, Marantz CINEMA 30 (DEMO) inside the app, runs the whole flow and never uses up a send."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I restore a preset backup to the receiver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not today. Every preset backup shows Restore unavailable, because writing it back would mean inventing values. Nothing is sent to the receiver."
       }
     }
   ]
@@ -269,6 +277,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -284,15 +293,62 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; FAQ</div>
     <div class="eyebrow">FAQ</div>
     <h1>Questions, <span class="g">answered</span></h1>
-    <p>The short version of what NexusDeck is, what it sends and what it leaves alone.</p>
+    <p>The short version of what NexusDeck is, what it sends and what it leaves alone, in 33 questions grouped by topic.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <p class="lead">Short answers, each linked to the guide page that explains it. For a step-by-step view start at the <a href="/guide/">User Guide</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><p class="lead">Short answers, grouped by topic and each linked to the guide page that explains it. For a step by step view start at the <a href="/guide/">User Guide</a>.</p></div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">What it is</div><h2>What NexusDeck does</h2></div>
+<details><summary>What is NexusDeck?</summary><div class="body">A calibration file manager for networked Denon and Marantz receivers. Keep .ady and .oca calibration files, Dirac Live projects and MultEQ-X .mqx files in one library. Compare curves, place gain cuts on .ady and .oca, send them to a speaker preset on your Denon or Marantz receiver, and send a Dirac Live capture you recorded yourself into a Dirac slot. See the <a href="/guide/app-tour/">App tour</a>.</div></details>
+<details><summary>Does NexusDeck make calibration curves?</summary><div class="body">No. Other tools make the files: MultEQ Editor, A1 Evo / AcoustiX, Dirac Live and others. NexusDeck stores, browses, compares and sends what they produce. It never builds a curve from a measurement.</div></details>
+<details><summary>Does it replace MultEQ Editor or A1 Evo?</summary><div class="body">No. Those tools make the files. NexusDeck keeps, compares and sends them, and is not affiliated with their makers.</div></details>
+<details><summary>Can I change speaker levels, distances or crossovers?</summary><div class="body">Not in NexusDeck. <a href="/guide/speaker-settings/">Speaker settings</a> only reads them. Use AVR Maestro, or the receiver's own menu, for those changes.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Receivers</div><h2>Receivers and connecting</h2></div>
+<details><summary>Which receivers work?</summary><div class="body">Networked Denon and Marantz receivers with Audyssey MultEQ XT or XT32 for .ady files, and MultEQ XT32 only for .oca files. See <a href="/guide/supported-receivers/">Supported receivers</a>.</div></details>
+<details><summary>Does it work with Onkyo, Yamaha or Anthem receivers?</summary><div class="body">No. They do not use Audyssey, so they cannot accept an .ady or .oca file at all. That is a limit of the receivers, not a setting in the app.</div></details>
+<details><summary>How does the app find my receiver?</summary><div class="body">It scans your network for Denon and Marantz receivers announcing themselves. If none answers, type its IP address and tap Add by IP address. See <a href="/guide/connect-a-receiver/">Connect a receiver</a>.</div></details>
+<details><summary>Why does the scan find nothing?</summary><div class="body">The receiver may be on another network or not announcing itself. Check the device is on the same Wi-Fi, turn on the receiver's network control, or add it by IP address. More on <a href="/guide/troubleshooting/">Troubleshooting</a>.</div></details>
+<details><summary>Can I try it without a receiver?</summary><div class="body">Yes. The demo receiver, shown as Marantz CINEMA 30 (DEMO), runs the whole flow inside the app and never uses up a send. See <a href="/guide/demo-receiver/">The demo receiver</a>.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Files</div><h2>Files and the library</h2></div>
+<details><summary>Which files can it import?</summary><div class="body">Curves in .ady and .oca, and measurements in .frd, REW .txt, Dirac Live .liveproject and MultEQ-X .mqx, up to 100 MB each. See <a href="/guide/library-and-import/">Library and import</a>.</div></details>
+<details><summary>Why is my REW .mdat file refused?</summary><div class="body">NexusDeck does not read REW .mdat projects. In REW, export the measurement as .frd or text, then import that.</div></details>
+<details><summary>Can it send a measurement to the receiver?</summary><div class="body">No. You can open measurements, chart them and, with Pro, compare them. A measurement holds no filters, so only .ady and .oca curves, and your own recorded Dirac Live send, go to a receiver. See <a href="/guide/measurements/">Measurements</a>.</div></details>
+<details><summary>Can I import a file from email or a website?</summary><div class="body">There is no email or web importer. Open the attachment or download and pick NexusDeck from the share sheet or Open in, or save the file and import it from the Curves tab.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sending</div><h2>Sending to a receiver</h2></div>
+<details><summary>How do I load an .ady file on a Denon receiver?</summary><div class="body">Import the file into the library, pair the receiver, pick a Speaker Preset and send. See <a href="/guide/send-to-receiver/">Send to a receiver</a>.</div></details>
+<details><summary>Why is a file marked Blocked?</summary><div class="body">It was made for another receiver model or MultEQ version, or a value the check needs was not read. The receiver itself refuses a file made for another chassis, so the app stops first and says why.</div></details>
+<details><summary>Is my current preset saved before a send?</summary><div class="body">Yes. The app backs up the Speaker Preset before it sends, on Free and Pro. The backup is a record you can open later in the app.</div></details>
+<details><summary>What if the receiver is in standby?</summary><div class="body">The app asks to power it on. Nothing is sent to the receiver until it is on.</div></details>
+<details><summary>Can I send to Speaker Preset 2?</summary><div class="body">On Pro, yes. Free sends to Speaker Preset 1 only. See <a href="/guide/switch-speaker-preset/">Switch speaker preset</a>.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Editing</div><h2>Editing a curve</h2></div>
+<details><summary>Can I edit a curve?</summary><div class="body">You can place gain cuts from 0 to -12 dB on a filter the file already holds. The result is stored beside the file, which never changes. See <a href="/guide/edit-gains/">Edit gains</a>.</div></details>
+<details><summary>Where can an edited curve be sent?</summary><div class="body">To Speaker Preset 1 only, as a computed filter, not measured. See <a href="/guide/send-an-edit/">Send an edit</a>.</div></details>
+<details><summary>How do I undo an edited send?</summary><div class="body">One tap sends the stored file again. The app confirms the preset after the send and reports the undo as sent, not verified. See <a href="/guide/undo-an-edit/">Undo an edit</a>.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live</h2></div>
+<details><summary>Does it work with Dirac Live?</summary><div class="body">Yes, to read and switch slots and to replay your own recorded send. It does not make or edit Dirac Live filters. See <a href="/guide/dirac-live/">Dirac Live</a>.</div></details>
+<details><summary>What is a recorded Dirac Live send?</summary><div class="body">A pcap or pcapng capture of a send you made from Dirac Live yourself, kept on your device. NexusDeck replays it with only the slot details changed.</div></details>
+<details><summary>Is a replayed Dirac Live slot saved?</summary><div class="body">When the result says Kept. The send writes the filter set into the slot you chose and selects that slot, then reads back. The result says Kept, Not kept or Not known, and only Kept means saved. Measured on a Cinema 30, Speaker Preset 1: a kept slot stayed through two Speaker Preset round trips and 70 seconds in standby. That preset then uses Dirac Live instead of Audyssey. The app switches no preset on its own.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups</div><h2>Backups</h2></div>
+<details><summary>Can I restore a preset backup to the receiver?</summary><div class="body">Not today. Every preset backup shows Restore unavailable, because writing it back would mean inventing values the receiver did not report. Nothing is sent. See <a href="/guide/preset-backups/">Preset backups</a>.</div></details>
+<details><summary>What does a library backup hold?</summary><div class="body">A .ndbackup file holds your library and its preset backup records. Restoring it puts them back in the app; it writes nothing to a receiver. It is a Pro feature. See <a href="/guide/library-backup/">The Backup tab</a>.</div></details>
+<details><summary>Is my library in my phone's cloud backup?</summary><div class="body">No. Android app backup is off for NexusDeck. Export a .ndbackup file to keep a copy.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free and Pro</div><h2>Free and Pro</h2></div>
+<details><summary>What does Pro cost and add?</summary><div class="body">Pro is a one-time in-app purchase of $19.99. It adds unlimited sends to any preset, unlimited receivers and curve files, multi-curve comparison, library backups and more. See <a href="/guide/free-and-pro/">Free and Pro</a>.</div></details>
+<details><summary>How many sends does Free get?</summary><div class="body">15 in the app's lifetime, to Speaker Preset 1 only. Dirac Live sends count; sends to the demo receiver do not.</div></details>
+<details><summary>Does reinstalling refill the free sends?</summary><div class="body">The count is kept outside the app. On iPhone, iPad, Mac and Windows the count survives a reinstall. On Android it survives one when Google Backup is on, and Clear storage resets it. Delete all data keeps the count on every platform.</div></details>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Privacy and help</div><h2>Privacy and help</h2></div>
+<details><summary>Do I need an account, and what does it collect?</summary><div class="body">No account. Files stay on your device. Crash reports go to Firebase Crashlytics only if you allow them, on Android and iOS. No ad or analytics packages ship in the app. See <a href="/guide/privacy-and-data/">Privacy and data</a>.</div></details>
+<details><summary>Is there a search in Settings?</summary><div class="body">No. Settings is one short list of cards. Search in the app is for your library. See <a href="/guide/settings-and-about/">Settings</a>.</div></details>
+<details><summary>How do I get help?</summary><div class="body">Send All Relevant Logs from About to admin@miyarahub.com, or ask on the Discord community. See <a href="/guide/logs-and-support/">Logs and support</a>.</div></details>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -302,15 +358,16 @@
     </div>
     <details open><summary>How do I load an .ady file on a Denon receiver?</summary><div class="body">Import the file into the library, find the receiver on your network, pick a speaker preset and send. See <a href="/guide/send-to-receiver/">Send to a receiver</a>.</div></details>
     <details><summary>Does NexusDeck replace MultEQ Editor or A1 Evo?</summary><div class="body">No. Those tools make the files. NexusDeck keeps, compares and sends them.</div></details>
-    <details><summary>Which files can it send?</summary><div class="body">Calibration curves in .ady and .oca, plus a Dirac Live send you recorded yourself. Measurements such as .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx are view only and never sent. REW .mdat is not read.</div></details>
-    <details><summary>Does it work with Dirac Live?</summary><div class="body">Yes, to read and switch slots and to replay your own recorded send. It does not make or edit Dirac Live filters. A replayed slot is staged on the receiver, not saved. See <a href="/guide/dirac-live/">Dirac Live</a>.</div></details>
-    <details><summary>Which receivers work?</summary><div class="body">For .ady and .oca, networked Denon and Marantz models with Audyssey MultEQ XT or XT32, with network standby on. .ady sends are tested on a Marantz Cinema 30. Other models are supported by file format, not guaranteed.</div></details>
+    <details><summary>Which files can it send?</summary><div class="body">Calibration curves in .ady and .oca, plus a Dirac Live send you recorded yourself. Measurements such as .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx open in their own viewer. They hold no filters, so a file to send is an .ady or .oca. REW .mdat is not read.</div></details>
+    <details><summary>Does it work with Dirac Live?</summary><div class="body">Yes, to read and switch slots and to replay your own recorded send. It does not make or edit Dirac Live filters. The send writes the filter set into the chosen slot and selects it, and the result says kept, not kept or unknown. See <a href="/guide/dirac-live/">Dirac Live</a>.</div></details>
+    <details><summary>Which receivers work?</summary><div class="body">For .ady, networked Denon and Marantz models with Audyssey MultEQ XT or XT32. For .oca, MultEQ XT32 only. See <a href="/guide/supported-receivers/">Supported receivers</a>.</div></details>
     <details><summary>Can I edit a curve?</summary><div class="body">You can place gain cuts from 0 to -12 dB on a filter the file already holds. The result is stored beside the file, which never changes. See <a href="/guide/edit-gains/">Edit gains</a>.</div></details>
     <details><summary>Where can an edited curve be sent?</summary><div class="body">To Speaker Preset 1 only, as a computed filter, not measured. See <a href="/guide/send-an-edit/">Send an edit</a>.</div></details>
     <details><summary>What does Pro cost and add?</summary><div class="body">Pro is a one-time in-app purchase of $19.99. It adds unlimited sends to any preset, unlimited receivers and curve files, multi-curve comparison, library backups and more. See <a href="/guide/free-and-pro/">Free and Pro</a>.</div></details>
-    <details><summary>Can I change speaker levels, distances or crossovers?</summary><div class="body">Not in NexusDeck. Speaker settings are read only. Use AVR Maestro for those changes.</div></details>
+    <details><summary>Can I change speaker levels, distances or crossovers?</summary><div class="body">Those are set in AVR Maestro. Speaker settings in NexusDeck shows them.</div></details>
     <details><summary>Do I need an account, and what does it collect?</summary><div class="body">No account. Files stay on your device. Crash reports go to Firebase Crashlytics only if you allow them, on Android and iOS. No ad or analytics packages ship in the app. See <a href="/guide/privacy-and-data/">Privacy and data</a>.</div></details>
-    <details><summary>Can I try it without a receiver?</summary><div class="body">Yes. The demo receiver, a Marantz Cinema 30 inside the app, runs the whole flow and never uses up a send.</div></details>
+    <details><summary>Can I try it without a receiver?</summary><div class="body">Yes. The demo receiver, Marantz CINEMA 30 (DEMO) inside the app, runs the whole flow and never uses up a send.</div></details>
+    <details><summary>Can I restore a preset backup to the receiver?</summary><div class="body">Not today. Every preset backup shows Restore unavailable, because writing it back would mean inventing values. Nothing is sent to the receiver.</div></details>
   </div>
 </section>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Préréglages d'enceintes et sauvegardes - NexusDeck</title>
-<meta name="description" content="Voyez les préréglages d'enceintes de votre récepteur dans NexusDeck, la sauvegarde enregistrée avant chaque envoi, ce que contient une sauvegarde, et pourquoi la restauration est indisponible en 1.0.0." />
+<title>L'onglet Presets : Speaker Presets de votre récepteur | NexusDeck</title>
+<meta name="description" content="Utilisez l'onglet Presets de NexusDeck : la liste des Speaker Presets, le badge ACTIF, Envoyer une courbe vers le Preset N, les lignes Sauvegardes et le menu Plus d'actions." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Préréglages d'enceintes et sauvegardes - NexusDeck" />
-<meta property="og:description" content="Voyez les préréglages d'enceintes de votre récepteur dans NexusDeck, la sauvegarde enregistrée avant chaque envoi, ce que contient une sauvegarde, et pourquoi la restauration est indisponible en 1.0.0." />
+<meta property="og:title" content="L'onglet Presets : Speaker Presets de votre récepteur | NexusDeck" />
+<meta property="og:description" content="Utilisez l'onglet Presets de NexusDeck : la liste des Speaker Presets, le badge ACTIF, Envoyer une courbe vers le Preset N, les lignes Sauvegardes et le menu Plus d'actions." />
 <meta property="og:url" content="https://nexusdeck.app/fr/guide/presets-and-backups/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Préréglages d'enceintes et sauvegardes - NexusDeck" />
-<meta name="twitter:description" content="Voyez les préréglages d'enceintes de votre récepteur dans NexusDeck, la sauvegarde enregistrée avant chaque envoi, ce que contient une sauvegarde, et pourquoi la restauration est indisponible en 1.0.0." />
+<meta name="twitter:title" content="L'onglet Presets : Speaker Presets de votre récepteur | NexusDeck" />
+<meta name="twitter:description" content="Utilisez l'onglet Presets de NexusDeck : la liste des Speaker Presets, le badge ACTIF, Envoyer une courbe vers le Preset N, les lignes Sauvegardes et le menu Plus d'actions." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Une bibliothèque de fichiers de calibrage pour les récepteurs AV Denon et Marantz.",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
-      "headline": "Préréglages d'enceintes et sauvegardes",
-      "description": "Voyez les préréglages d'enceintes de votre récepteur dans NexusDeck, la sauvegarde enregistrée avant chaque envoi, ce que contient une sauvegarde, et pourquoi la restauration est indisponible en 1.0.0.",
+      "headline": "L'onglet Préréglages",
+      "description": "Utilisez l'onglet Presets de NexusDeck : la liste des Speaker Presets, le badge ACTIF, Envoyer une courbe vers le Preset N, les lignes Sauvegardes et le menu Plus d'actions.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "fr",
-      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
     }
   ]
 }
@@ -160,35 +160,77 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Que contient une sauvegarde ?",
+      "name": "Pourquoi seul le preset actif affiche-t-il sa correction acoustique ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Les réglages d'enceintes du préréglage cible et l'état du récepteur. Elle ne contient pas les filtres de calibrage."
+        "text": "Le récepteur ne signale la correction acoustique que pour le preset actif. Les autres lignes indiquent « Affiché lorsque ce preset est actif. »"
       }
     },
     {
       "@type": "Question",
-      "name": "Puis-je restaurer une sauvegarde ?",
+      "name": "Qu'envoie Envoyer une courbe vers le Preset N ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pas en 1.0.0. La restauration est indisponible sur tous les récepteurs, rien n'est donc réécrit."
+        "text": "Un fichier .ady ou .oca stocké de votre bibliothèque. Les fichiers qui ne conviennent pas au récepteur sont grisés, et une copie du preset est d'abord enregistrée sous Sauvegardes."
       }
     },
     {
       "@type": "Question",
-      "name": "Comment récupérer une courbe précédente ?",
+      "name": "NexusDeck Free peut-il envoyer vers le Preset 2 ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Renvoyez son fichier conservé vers le préréglage depuis la bibliothèque. Cela compte comme un envoi."
+        "text": "Pas sur un vrai récepteur. Les envois Free vont uniquement vers le Speaker Preset 1, 15 pendant toute la durée de vie de l'app. Le récepteur de démonstration est ouvert sur tous les presets."
       }
     },
     {
       "@type": "Question",
-      "name": "Renommer un préréglage change-t-il le récepteur ?",
+      "name": "Que contient le menu Plus d'actions ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Le surnom n'existe que dans cette application."
+        "text": "Batch Map et Quick / Smart Select. Les deux sont Pro, et Quick / Smart Select n'est pas proposé pour le récepteur de démonstration."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "L'onglet Presets modifie-t-il mes niveaux ou distances d'enceintes ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Il ne fait que les lire. AVR Maestro est l'app pour modifier niveaux, distances et fréquences de coupure."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#howto",
+  "name": "Comment envoyer une courbe vers un Speaker Preset depuis l'onglet Presets",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Choisissez le preset",
+      "text": "Touchez la ligne du preset pour que le bouton indique Envoyer une courbe vers le Preset 1 ou Preset 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Touchez le bouton",
+      "text": "L'app liste les fichiers .ady et .oca de votre bibliothèque et grise ceux qui ne conviennent pas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Choisissez un fichier",
+      "text": "La fiche d'envoi s'ouvre avec la vérification de compatibilité et une confirmation nommant le fichier, le preset et le récepteur."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Confirmer",
+      "text": "Une copie du preset est d'abord enregistrée sous Sauvegardes, puis le fichier est écrit."
     }
   ]
 }
@@ -213,7 +255,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Préréglages et sauvegardes",
+      "name": "L'onglet Préréglages",
       "item": "https://nexusdeck.app/guide/presets-and-backups/"
     }
   ]
@@ -228,7 +270,8 @@
     <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
-      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/features/">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
       <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
       <a href="/fr/guide/supported-receivers/">Récepteurs</a>
       <a href="/fr/faq/">FAQ</a>
@@ -240,24 +283,57 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; Préréglages et sauvegardes</div>
-    <div class="eyebrow">Onglet Préréglages</div>
-    <h1>Préréglages d'enceintes et <span class="g">sauvegardes</span></h1>
-    <p>L'onglet Préréglages montre les préréglages d'enceintes de votre récepteur et la sauvegarde faite avant chaque envoi. Une sauvegarde contient des réglages, pas les filtres de calibrage.</p>
+    <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; L'onglet Presets</div>
+    <div class="eyebrow">Speaker presets</div>
+    <h1>L'onglet <span class="g">Presets</span></h1>
+    <p>L'onglet Presets liste les Speaker Presets de votre récepteur, marque l'actif, envoie une courbe stockée vers un preset et mène aux sauvegardes, à la comparaison et aux réglages des enceintes.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">L'onglet Préréglages</div><h2>Les préréglages de votre récepteur au même endroit</h2></div>
-<p class="lead">L'onglet Préréglages montre les préréglages d'enceintes du récepteur, la sauvegarde faite avant chaque envoi, et vos configurations Quick et Smart Select enregistrées. Sans récepteur appairé, il vous invite à en ajouter un dans l'onglet Connexion.</p><p class="lead">Vous pouvez donner un surnom à un préréglage. Le nom n'est conservé que dans cette application. Rien n'est envoyé au récepteur, et le récepteur continue de l'appeler par son numéro. Un préréglage affiche « Dernière sauvegarde avant un envoi », ou indique que rien ne lui a encore été envoyé.</p><p class="lead">Comparer montre les dernières courbes que cette application a fini d'envoyer. Elles ne sont pas lues depuis le récepteur.</p><div class="gallery"><figure><img alt="L'onglet Préréglages sur un téléphone montrant les préréglages d'enceintes du récepteur de démonstration" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>L'onglet Préréglages sur un téléphone.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vue d'ensemble</div><h2>Ce que montre l'onglet Presets</h2></div>
+<div class="feat"><div><p class="lead">Presets est le premier des quatre onglets, et l'app s'ouvre dessus. Il montre les Speaker Presets du récepteur en cours, lequel est actif, et les lignes qui mènent aux sauvegardes, à la comparaison et aux réglages des enceintes. Les captures d'écran de cette page proviennent du récepteur de démonstration intégré, affiché comme « Marantz CINEMA 30 (DEMO) ».</p>
+<ol class="steps"><li><b>Associez un récepteur.</b> Sans récepteur associé, l'onglet vous invite à en ajouter un dans l'onglet Connexion. Voir <a href="/fr/guide/connect-a-receiver/">Connecter un récepteur</a>, ou essayez d'abord le récepteur de démonstration.</li><li><b>Ouvrez l'onglet.</b> Touchez <b>Presets</b> dans la barre du bas sur un téléphone, ou dans le rail latéral sur une tablette.</li><li><b>Lisez la liste.</b> Sous <b>SPEAKER PRESETS</b>, le preset actif vient en premier, avec un badge <b>ACTIF</b>.</li><li><b>Choisissez un preset.</b> Touchez une ligne de preset pour le sélectionner. Le bouton d'envoi et la ligne <b>Réglages des enceintes</b> en dessous agissent alors sur ce preset.</li></ol></div>
+<div class="shots one"><img alt="L'onglet Presets du Marantz CINEMA 30 de démonstration avec le Preset 2 actif, le Preset 1 en dessous et les lignes Sauvegardes, Comparer et Réglages des enceintes" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si le récepteur n'a pas indiqué combien de Speaker Presets il possède, seul le Preset 1 est proposé, et l'app indique : « {model} n'a pas indiqué combien de Speaker Presets il possède, donc seul le Preset 1 est proposé. Actualisez-le dans Connexion pour le relire. » Actualisez les détails du récepteur depuis son menu dans Connexion.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sauvegardes</div><h2>Enregistrées avant chaque envoi</h2></div>
-<p class="lead">Avant chaque envoi, l'application enregistre les réglages du préréglage cible. Ouvrez <b>Sauvegardes de préréglages</b> pour les voir. Chaque ligne nomme le préréglage et l'heure, et dit ce qui l'a remplacé : un fichier nommé, un fichier de la bibliothèque, ou un fichier qui n'est plus dans la bibliothèque.</p><p class="lead">Une sauvegarde incomplète est conservée, et l'application demande s'il faut envoyer quand même. Les sauvegardes sont conservées sur cet appareil et incluses dans l'export de la bibliothèque. Une ligne affiche « {model} (autre modèle) » quand elle provient d'un autre modèle, et <b>Supprimer</b> en retire une.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">La liste des presets</div><h2>Lignes de presets et badge ACTIF</h2></div>
+<div class="feat rev"><div><p class="lead">Chaque Speaker Preset du récepteur a une ligne. Le preset actif porte le badge <b>ACTIF</b> et une ligne sur sa correction acoustique, par exemple « Dirac Live est désactivé. Le moteur du récepteur est Audyssey MultEQ XT32. »</p>
+<p>Un preset qui n'est pas actif indique « Affiché lorsque ce preset est actif. Le récepteur ne signale la correction acoustique que pour le preset actif. » C'est la limite du récepteur, pas celle de l'app. Il porte aussi un bouton <b>Activer</b>, qui bascule le récepteur sur ce preset après une confirmation. Le déroulement complet est sur <a href="/fr/guide/switch-speaker-preset/">Changer de Speaker Preset</a>.</p>
+<ol class="steps"><li><b>Trouvez le preset actif.</b> C'est la ligne du haut, avec le badge <b>ACTIF</b>.</li><li><b>Vérifiez sa correction acoustique.</b> La ligne en dessous nomme le moteur et indique si Dirac Live est activé.</li><li><b>Voyez un nom.</b> Un preset que vous avez nommé dans l'app affiche son nom, comme « Movies ». Les noms se définissent dans <a href="/fr/guide/speaker-settings/">Réglages des enceintes</a> et restent dans l'app.</li></ol></div>
+<div class="shots one"><img alt="L'onglet Presets après un changement, avec le Preset 1 en haut marqué ACTIF et le bouton Envoyer une courbe vers le Preset 1 sous la liste" srcset="/screenshots/presets-04-preset1-active-662.webp 662w, /screenshots/presets-04-preset1-active.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-04-preset1-active.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si le récepteur ne répond pas sur le preset actif, aucune ligne n'a le badge et la pastille de la barre du haut indique « Preset ? ». Vérifiez que le récepteur est allumé et sur le même réseau, puis rouvrez l'onglet.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce que contient une sauvegarde</div><h2>Des réglages, pas la courbe</h2></div>
-<p class="lead">Une sauvegarde contient les réglages d'enceintes et l'état du récepteur. Elle ne contient pas les filtres de calibrage. L'application le dit clairement : elle ne restaure pas la courbe de calibrage précédente, car celle-ci a été écrasée. Pour récupérer une courbe, renvoyez son fichier source depuis la bibliothèque.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envoyer</div><h2>Envoyer une courbe vers le Preset N</h2></div>
+<div class="feat"><div><p class="lead">Le grand bouton sous la liste indique <b>Envoyer une courbe vers le Preset 1</b> ou <b>Envoyer une courbe vers le Preset 2</b>, selon le preset choisi. C'est le moyen le plus rapide de placer un fichier .ady ou .oca stocké dans un preset.</p>
+<ol class="steps"><li><b>Choisissez le preset.</b> Touchez sa ligne pour que le bouton le nomme.</li><li><b>Touchez le bouton.</b> Il liste les fichiers .ady et .oca de votre bibliothèque et grise ceux qui ne conviennent pas à ce récepteur.</li><li><b>Choisissez un fichier.</b> La fiche d'envoi habituelle s'ouvre, avec la vérification de compatibilité et une confirmation qui nomme le fichier, le preset et le récepteur.</li><li><b>Confirmez.</b> Une copie du preset est d'abord enregistrée sous <b>Sauvegardes</b>, puis le fichier est écrit.</li></ol>
+<p>Tous les détails de la fiche d'envoi sont sur <a href="/fr/guide/send-to-receiver/">Envoyer une courbe vers le récepteur</a>. Pour envoyer plutôt une courbe modifiée, voir <a href="/fr/guide/send-an-edit/">Envoyer une modification</a>.</p></div>
+<div class="shots one"><img alt="L'onglet Presets après une sauvegarde, avec Sauvegardes indiquant 1 enregistrée et Réglages des enceintes indiquant 13 canaux pour le Preset 1" srcset="/screenshots/presets-06-after-backup-662.webp 662w, /screenshots/presets-06-after-backup.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-06-after-backup.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Avec NexusDeck Free, envoyer vers le Preset 2 d'un vrai récepteur est Pro. Le bouton montre un cadenas et la ligne « Envoyer vers le Speaker Preset 2 est une fonction Pro. Débloquez Pro pour envoyer vers n'importe quel Speaker Preset. » Le récepteur de démonstration est ouvert sur tous les presets. Les mesures (.frd, .txt, .liveproject, .mqx) ne sont jamais proposées ici, car l'app n'envoie pas de mesures.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restaurer</div><h2>Indisponible en 1.0.0</h2></div>
-<p class="lead">Chaque sauvegarde affiche « Restauration indisponible ». Restaurer reviendrait à écrire des réglages d'enceintes que l'application ne peut pas écrire sans inventer de valeurs, rien n'est donc envoyé. Pour cette raison, le bouton de confirmation d'un envoi indique « Envoyer sans sauvegarde restaurable ».</p><p class="lead">Les niveaux, distances et fréquences de coupure des enceintes sont en lecture seule ici. Pour les changer, utilisez AVR Maestro. Pour l'envoi, voir <a href="/fr/guide/send-to-receiver/">Envoyer vers un récepteur</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lignes</div><h2>Sauvegardes, Comparer les presets et Réglages des enceintes</h2></div>
+<div class="feat rev"><div><p class="lead">Trois lignes se trouvent sous le bouton d'envoi. Chacune ouvre son propre écran, et chacune affiche une courte valeur à droite.</p>
+<ol class="steps"><li><b>Sauvegardes.</b> Indique combien de sauvegardes sont enregistrées, comme « 0 enregistrée » ou « 1 enregistrée ». Ouvre <a href="/fr/guide/preset-backups/">Sauvegardes de presets</a>, où vous pouvez aussi toucher <b>Sauvegarder maintenant</b>.</li><li><b>Comparer les presets.</b> Indique « 1 vs 2 ». Ouvre <a href="/fr/guide/compare-presets/">Comparer les presets</a>, qui compare les dernières courbes que cette app a fini d'envoyer vers chaque preset.</li><li><b>Réglages des enceintes.</b> Indique le nombre de canaux de la dernière sauvegarde du preset, comme « 13 canaux ». Ouvre <a href="/fr/guide/speaker-settings/">Réglages des enceintes</a> pour le preset choisi, avec les cartes Dirac Live et Audyssey en bas.</li></ol></div>
+<div class="shots one"><img alt="L'onglet Presets de NexusDeck Free avec le Preset 2 actif, le Preset 1 nommé Movies, Sauvegardes indiquant 6 enregistrées et 13 canaux" srcset="/screenshots/free-01-presets-662.webp 662w, /screenshots/free-01-presets.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-01-presets.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> <b>Réglages des enceintes</b> n'affiche aucun nombre de canaux tant qu'il n'existe pas de sauvegarde de ce preset. C'est normal : le nombre vient d'une sauvegarde, pas d'une lecture en direct. Ouvrir l'écran lit quand même le preset actif depuis le récepteur.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Plus d'actions</div><h2>Le menu Plus d'actions : Batch Map et Smart Select</h2></div>
+<div class="feat"><div><p class="lead">Le bouton <b>Plus d'actions</b> de la barre du haut ouvre un court menu de deux éléments. Les deux sont Pro.</p>
+<ol class="steps"><li><b>Ouvrez le menu.</b> Touchez <b>Plus d'actions</b> dans la barre du haut de l'onglet Presets.</li><li><b>Batch Map.</b> Écrit un fichier de la bibliothèque dans le Speaker Preset 1 et un dans le Speaker Preset 2 en une seule confirmation. Chaque preset est d'abord sauvegardé, le Preset 1 est écrit en premier, et le récepteur est remis sur son preset d'origine. Il est masqué sur un récepteur n'ayant qu'un preset. Voir <a href="/fr/guide/batch-map/">Batch Map</a>.</li><li><b>Smart Select.</b> Ouvre l'écran Quick / Smart Select. Marantz l'appelle Smart Select et Denon l'appelle Quick Select, donc le libellé suit la marque de votre récepteur. Il n'est pas proposé pour le récepteur de démonstration.</li></ol></div>
+<div class="shots one"><img alt="Le menu Plus d'actions ouvert sur l'onglet Presets, listant Batch Map et Smart Select" srcset="/screenshots/presets-02-more-menu-662.webp 662w, /screenshots/presets-02-more-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-02-more-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Avec Free, Batch Map affiche un cadenas et ouvre la fiche Pro : « Batch Map écrit un fichier dans chaque Speaker Preset en une seule confirmation. C'est une fonction Pro. » Quand les écritures sur le récepteur sont désactivées, Batch Map indique « Les écritures sur le récepteur sont désactivées sur cet appareil, donc rien ne peut être écrit. »</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratuit et Pro</div><h2>L'onglet Presets avec NexusDeck Free</h2></div>
+<div class="feat rev"><div><p class="lead">Free lit chaque Speaker Preset, donc la liste, les badges, les sauvegardes et les réglages des enceintes fonctionnent tous. Ce que Free limite, c'est l'écriture.</p>
+<ol class="steps"><li><b>Envois.</b> Free a 15 envois pendant toute sa durée de vie, vers le Speaker Preset 1 uniquement. Les envois Dirac Live comptent aussi.</li><li><b>Changement de preset.</b> <b>Activer</b> et la pastille de la barre du haut ouvrent la fiche Pro avec Free. Rien n'est envoyé.</li><li><b>Sauvegardes.</b> La sauvegarde avant un envoi et <b>Sauvegarder maintenant</b> fonctionnent avec Free et Pro.</li><li><b>Éléments du menu.</b> Batch Map et Quick / Smart Select sont Pro.</li></ol>
+<p>Le tableau complet est sur <a href="/fr/guide/free-and-pro/">Free et Pro</a>.</p></div>
+<div class="shots one"><img alt="La fiche NexusDeck Pro avec Free indiquant que le changement de preset depuis la barre du haut est Pro, avec le tableau des fonctions Free et Pro" srcset="/screenshots/free-07-preset-switch-locked-662.webp 662w, /screenshots/free-07-preset-switch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-07-preset-switch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si le compteur d'envois gratuits ne peut pas être lu, l'envoi est suspendu : « Votre compteur d'envois gratuits n'a pas pu être lu, donc l'envoi est suspendu. Réessayez dans un instant, ou débloquez Pro pour des envois illimités. » Le compteur n'est jamais traité comme zéro.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limites</div><h2>Ce que l'onglet Presets ne fait pas</h2></div>
+<div class="feat"><div><p class="lead">Certaines choses qu'un lecteur pourrait attendre ici ne font pas partie de l'app.</p>
+<ol class="steps"><li><b>Aucune modification de la configuration des enceintes.</b> Niveaux, distances et fréquences de coupure sont lus, jamais écrits. AVR Maestro est l'app pour les modifier.</li><li><b>Aucune courbe créée.</b> L'app ne mesure pas votre pièce et ne génère pas de courbe. Elle envoie des fichiers produits par MultEQ Editor, A1 Evo ou un outil similaire.</li><li><b>Aucune restauration de preset.</b> Chaque sauvegarde affiche « Restauration indisponible », et la boîte de dialogue explique pourquoi. Voir <a href="/fr/guide/preset-backups/">Sauvegardes de presets</a>.</li><li><b>Aucun filtre Dirac créé.</b> La carte Dirac Live change de slot et rejoue votre propre envoi enregistré. Voir <a href="/fr/guide/dirac-live/">Dirac Live</a>.</li></ol></div>
+<div class="shots one"><img alt="La boîte de dialogue de confirmation Passer au Speaker Preset 1 pour le récepteur de démo, avec les boutons Annuler et Passer au Preset 1" srcset="/screenshots/presets-03-switch-confirm-662.webp 662w, /screenshots/presets-03-switch-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-03-switch-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si l'onglet semble vide ou périmé, vérifiez la barre du haut. Un récepteur en veille ou hors du réseau ne peut pas indiquer son preset actif. La page <a href="/fr/guide/troubleshooting/">Dépannage</a> liste les messages et la marche à suivre.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +342,23 @@
       <div class="eyebrow">Questions fréquentes</div>
       <h2>Vos questions, nos réponses</h2>
     </div>
-    <details open><summary>Que contient une sauvegarde ?</summary><div class="body">Les réglages d'enceintes du préréglage cible et l'état du récepteur. Elle ne contient pas les filtres de calibrage.</div></details>
-    <details><summary>Puis-je restaurer une sauvegarde ?</summary><div class="body">Pas en 1.0.0. La restauration est indisponible sur tous les récepteurs, rien n'est donc réécrit.</div></details>
-    <details><summary>Comment récupérer une courbe précédente ?</summary><div class="body">Renvoyez son fichier conservé vers le préréglage depuis la bibliothèque. Cela compte comme un envoi.</div></details>
-    <details><summary>Renommer un préréglage change-t-il le récepteur ?</summary><div class="body">Non. Le surnom n'existe que dans cette application.</div></details>
+    <details open><summary>Pourquoi seul le preset actif affiche-t-il sa correction acoustique ?</summary><div class="body">Le récepteur ne signale la correction acoustique que pour le preset actif. Les autres lignes indiquent « Affiché lorsque ce preset est actif. »</div></details>
+    <details><summary>Qu'envoie Envoyer une courbe vers le Preset N ?</summary><div class="body">Un fichier .ady ou .oca stocké de votre bibliothèque. Les fichiers qui ne conviennent pas au récepteur sont grisés, et une copie du preset est d'abord enregistrée sous Sauvegardes.</div></details>
+    <details><summary>NexusDeck Free peut-il envoyer vers le Preset 2 ?</summary><div class="body">Pas sur un vrai récepteur. Les envois Free vont uniquement vers le Speaker Preset 1, 15 pendant toute la durée de vie de l'app. Le récepteur de démonstration est ouvert sur tous les presets.</div></details>
+    <details><summary>Que contient le menu Plus d'actions ?</summary><div class="body">Batch Map et Quick / Smart Select. Les deux sont Pro, et Quick / Smart Select n'est pas proposé pour le récepteur de démonstration.</div></details>
+    <details><summary>L'onglet Presets modifie-t-il mes niveaux ou distances d'enceintes ?</summary><div class="body">Non. Il ne fait que les lire. AVR Maestro est l'app pour modifier niveaux, distances et fréquences de coupure.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Poursuivre la lecture</div><h2>Guides associés</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fr/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Changer de speaker preset</h3><p>Activez un autre Speaker Preset, confirmez le changement et lisez ce que rapporte le récepteur.</p></a>
+      <a class="gcard" href="/fr/guide/speaker-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Réglages des enceintes</h3><p>Lisez les distances, ajustements et fréquences de coupure d'un preset, nommez le preset et actualisez la lecture.</p></a>
+      <a class="gcard" href="/fr/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Sauvegardes de préréglages</h3><p>Sauvegardez un Speaker Preset à la main ou avant chaque envoi .ady ou .oca, lisez les lignes, et voyez pourquoi la restauration est indisponible.</p></a>
+      <a class="gcard" href="/fr/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Comparer les presets</h3><p>Voyez quelles courbes cette app a envoyées en dernier vers le Preset 1 et le Preset 2, et comparez-les avec Comparer les derniers envois.</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,7 +388,7 @@
       <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
       <a href="/fr/legal/">Mentions légales et marques</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une application indépendante et n'est ni affiliée à, ni approuvée par, ni sponsorisée par Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou toute autre société ou tout autre développeur cité sur ce site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous les noms sont utilisés uniquement pour identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
   </div>
 </footer>
 

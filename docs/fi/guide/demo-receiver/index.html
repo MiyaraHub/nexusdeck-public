@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Demovastaanotin: kokeile NexusDeckiä ilman AVR-vastaanotinta | NexusDeck</title>
+<meta name="description" content="Lisää sisäänrakennettu demovastaanotin, sovelluksen sisällä toimiva CINEMA 30. Katso, mikä siinä toimii, miksi sen lähetykset eivät kuluta ilmaisia lähetyksiä ja miten sen poistaa Asetuksissa." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="fi_FI" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Demovastaanotin: kokeile NexusDeckiä ilman AVR-vastaanotinta | NexusDeck" />
+<meta property="og:description" content="Lisää sisäänrakennettu demovastaanotin, sovelluksen sisällä toimiva CINEMA 30. Katso, mikä siinä toimii, miksi sen lähetykset eivät kuluta ilmaisia lähetyksiä ja miten sen poistaa Asetuksissa." />
+<meta property="og:url" content="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Demovastaanotin: kokeile NexusDeckiä ilman AVR-vastaanotinta | NexusDeck" />
+<meta name="twitter:description" content="Lisää sisäänrakennettu demovastaanotin, sovelluksen sisällä toimiva CINEMA 30. Katso, mikä siinä toimii, miksi sen lähetykset eivät kuluta ilmaisia lähetyksiä ja miten sen poistaa Asetuksissa." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrointikirjasto .ady-, .oca-, Dirac Live- ja MultEQ-X-tiedostoille, Denon- ja Marantz-AV-vastaanottimille.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "fi"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Demovastaanotin",
+      "description": "Lisää sisäänrakennettu demovastaanotin, sovelluksen sisällä toimiva CINEMA 30. Katso, mikä siinä toimii, miksi sen lähetykset eivät kuluta ilmaisia lähetyksiä ja miten sen poistaa Asetuksissa.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "fi",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Lähettääkö demovastaanotin mitään verkkooni?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. Se on sovelluksen sisällä. Sen osoiterivillä lukee \"tämän sovelluksen sisällä, ei verkkoa\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kuluttavatko lähetykset demoon 15 ilmaista lähetystäni?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. Demoon lähetys ohittaa ilmaisten lähetysten laskurin, ja se on avoinna jokaiselle kaiutinesiasetukselle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Säilyttääkö demo lähettämäni?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se säilyttää etäisyydet ja säädöt mutta ei suodattimia, ja se unohtaa kaiken, kun sovellus suljetaan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miksi Smart Select ei ole demossa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Demo toistaa oikealta CINEMA 30:ltä tallennettuja vastauksia, eivätkä ne sisällä tuloa, äänenvoimakkuutta tai äänitilaa, joten ei ole mitään tallennettavaa tai palautettavaa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lasketaanko demo Freen vastaanotinrajaan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ei. NexusDeck Free yhdistää yhden vastaanottimen sekä demon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miten poistan sen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Napauta Asetuksissa \"Poista demovastaanotin\" tai vastaanotinsivun valikosta Poista."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Näin kokeilet NexusDeckiä demovastaanottimella",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Avaa Yhdistä",
+      "text": "Napauta Yhdistä-välilehteä. Kun mitään ei ole yhdistetty, siinä lukee Ei vielä vastaanottimia."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Lisää demo",
+      "text": "Napauta Kokeile demovastaanotinta tai käytä Asetusten Demovastaanotin-osiota."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Ota käyttöön",
+      "text": "Jos toinen vastaanotin on käytössä, napauta vahvistuksessa Käytä sitä."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Kokeile lähetystä",
+      "text": "Avaa käyrä ja lähetä se demon kaiutinesiasetukseen. Se ei kuluta ilmaista lähetystä."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Poista se",
+      "text": "Napauta Asetuksissa Poista demovastaanotin, kun olet valmis."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Etusivu",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Käyttöopas",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Demovastaanotin",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Siirry sisältöön</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/fi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Valikko" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hae oppaasta..." data-i18n-empty="Ei osumia haulle" data-i18n-language="Kieli">
+      <a href="/fi/features/">Ominaisuudet</a>
+      <a href="/fi/guide/">Käyttöopas</a>
+      <a href="/fi/guide/free-and-pro/">Ilmainen ja Pro</a>
+      <a href="/fi/guide/supported-receivers/">Vastaanottimet</a>
+      <a href="/fi/faq/">FAQ</a>
+      <a href="/fi/download/" class="cta">Lataa</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/fi/">Etusivu</a> &rsaquo; <a href="/fi/guide/">Käyttöopas</a> &rsaquo; Demovastaanotin</div>
+    <div class="eyebrow">Aloitus</div>
+    <h1><span class="g">Demovastaanotin</span></h1>
+    <p>Sovellukseen rakennettu Marantz CINEMA 30, tehty oikean vastaanottimen lukemista. Mitään ei lähetetä verkkoosi, ja muutokset unohtuvat, kun sovellus suljetaan.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mikä se on</div><h2>Vastaanotin sovelluksen sisällä</h2></div>
+<div class="feat"><div><p class="lead">Demovastaanottimella voit kokeilla jokaista näyttöä ennen kuin omistat tuetun vastaanottimen tai koskematta omaasi. Asetukset kuvaa sen: "Marantz&reg; CINEMA 30 tämän sovelluksen sisällä, tehty oikean vastaanottimen lukemista. Mitään ei lähetetä vastaanottimeen tai verkkoosi, ja siihen tekemäsi muutokset unohtuvat, kun sovellus suljetaan." Tämän oppaan kuvakaappaukset ovat siitä.</p><ol class="steps"><li><b>Tunnista se.</b> Se on listattu nimellä <b>Marantz CINEMA 30 (DEMO)</b>, ja sen osoiterivillä lukee <b>tämän sovelluksen sisällä, ei verkkoa</b>.</li><li><b>Tarkista badge.</b> Vastaanotinnäkymässä sillä on <b>DEMO</b>-badge ja oikealla vastaanottimella <b>LIVE</b>.</li><li><b>Käytä Esiasetukset-välilehteä.</b> Kun demo on käytössä, välilehdellä on kaksi kaiutinesiasetusta, Varmuuskopiot, Vertaa esiasetuksia ja Kaiutinasetukset.</li></ol></div><div class="shots one"><img alt="Puhelimen Esiasetukset-välilehti demovastaanottimen ollessa käytössä, esiasetus 2 aktiivinen, esiasetus 1 ja Tee aktiiviseksi sekä Varmuuskopiot-, Vertaa- ja Kaiutinasetukset-rivit" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Demo vastaa oikean CINEMA 30:n tallennetuilla lukemilla. Se ei ole sinun vastaanottimesi, joten sen arvot eivät kerro mitään huoneestasi. Kun sovellus suljetaan, siihen tekemäsi muutokset katoavat.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Erota se</div><h2>Näin erotat demon oikeasta vastaanottimesta</h2></div>
+<div><p class="lead">Sovellus merkitsee demon kaikkialla, missä se näkyy, joten tiedät aina, milloin lähetys ei mene mihinkään vastaanottimeen.</p><ol class="steps"><li><b>Yhdistä-välilehti.</b> Sen rivillä lukee <b>tämän sovelluksen sisällä, ei verkkoa</b> ja sen perässä aktiivinen esiasetus.</li><li><b>Vastaanotinnäkymä.</b> <b>DEMO</b>-badgen työkaluvihje on "Tähän sovellukseen sisäänrakennettu demovastaanotin. Mitään ei lähetetä verkon yli." Oikealla vastaanottimella on <b>LIVE</b>.</li><li><b>Vastaanotinsivu.</b> Kortti alkaa tekstillä <b>Sisäänrakennettu demo vastasi</b>. Katso <a href="/fi/guide/receiver-page/">Vastaanottimen tiedot</a>.</li><li><b>Lähetys- ja varmuuskopiokohteet.</b> Demon nimi on "Marantz CINEMA 30 (DEMO, tämän sovelluksen sisällä, ei verkkoa)".</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Jos näkymässä tai sivulla ei ole yhtään näistä merkeistä, katsot oikeaa vastaanotinta. Tarkista <a href="/fi/guide/top-bar/">yläpalkin</a> vastaanotinbadge ennen lähetystä.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lisää se</div><h2>Lisää demo Yhdistä-välilehdeltä</h2></div>
+<div class="feat rev"><div><p class="lead">Nopein tapa on tyhjä Yhdistä-välilehti tai Esiasetusten ja Käyrien Aloitus-kortti.</p><ol class="steps"><li><b>Avaa Yhdistä.</b> Napauta <b>Yhdistä</b>-välilehteä. Kun mitään ei ole yhdistetty, siinä lukee <b>Ei vielä vastaanottimia</b>.</li><li><b>Napauta Kokeile demovastaanotinta.</b> Se on kohdan <b>Etsi vastaanottimeni</b> alla. Aloitus-kortilla on sama painike.</li><li><b>Lue viesti.</b> "Demovastaanotin lisätty. Se on tämän sovelluksen sisällä; mitään ei lähetetä oikeaan vastaanottimeen."</li><li><b>Avaa Esiasetukset.</b> Demo on nyt käytössä. Aloitus-kortilla vaihe 2 muuttuu muotoon <b>Yhdistä oma vastaanottimesi</b>.</li></ol></div><div class="shots one"><img alt="Puhelimen Esiasetukset-välilehti heti demon lisäämisen jälkeen, viestinä Demovastaanotin lisätty ja Aloitus-kortin vaiheessa 2 teksti Yhdistä oma vastaanottimesi" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Jos demo on jo yhdistetty, näet "Demovastaanotin on jo luettelossasi." Jos lisäys epäonnistuu, näet "Demovastaanotinta ei voitu lisätä." Yritä uudelleen Asetusten Demovastaanotin-osiosta.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lisää se Asetuksista</div><h2>Lisää tai poista demo Asetuksissa</h2></div>
+<div class="feat"><div><p class="lead">Asetuksissa on <b>Demovastaanotin</b>-osio. Siinä on demon kuvaus ja yksi painike. Kun demoa ei ole yhdistetty, painike on <b>Kokeile demovastaanotinta</b>. Kun demo on yhdistetty, se on <b>Poista demovastaanotin</b>.</p><ol class="steps"><li><b>Avaa Asetukset.</b> Napauta yläpalkin oikealla puolella olevaa rataskuvaketta.</li><li><b>Vieritä kohtaan Demovastaanotin.</b> Se tulee NexusDeck Pro -osion jälkeen.</li><li><b>Napauta painiketta.</b> Lisääminen näyttää saman viestin kuin Yhdistä-välilehdellä. Poistaminen näyttää "Demovastaanotin poistettu."</li></ol></div><div class="shots one"><img alt="Puhelimen Asetukset Freellä, jossa NexusDeck Pro -taulukko ja sen alla Demovastaanotin-kortti ja Poista demovastaanotin" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Free yhdistää yhden vastaanottimen sekä demon. Demo ei koskaan vie oman vastaanottimesi paikkaa tässä laskennassa. Katso <a href="/fi/guide/free-and-pro/">Free ja Pro</a> ja <a href="/fi/guide/settings-and-about/">Asetukset ja Tietoja</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Jo yhdistetty</div><h2>Kun oma vastaanottimesi on käytössä</h2></div>
+<div><p class="lead">Jos lisäät demon, kun toinen vastaanotin on käytössä, demo ei ota paikkaa. Sen vahvistava viesti sisältää <b>Käytä sitä</b> -painikkeen.</p><ol class="steps"><li><b>Lisää demo.</b> Käytä Asetuksia tai Yhdistä-välilehteä.</li><li><b>Napauta Käytä sitä.</b> Näet "Demovastaanotin on nyt käytössä oleva vastaanotin."</li><li><b>Vaihda takaisin.</b> Avaa yläpalkin vastaanotinbadge ja valitse oma vastaanottimesi tai käytä Yhdistä-välilehdellä sen rivin kohtaa <b>Käytä tätä vastaanotinta</b>. Katso <a href="/fi/guide/top-bar/">Yläpalkki ja vastaanotinnäkymä</a>.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Tarkista ennen lähetystä, mikä vastaanotin on käytössä. Lähetysnäkymä listaa demon ensin nimellä "Marantz CINEMA 30 (DEMO, tämän sovelluksen sisällä, ei verkkoa)" ja oikeat vastaanottimet LIVE-merkittyinä.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mikä toimii</div><h2>Mitä demolla voi tehdä</h2></div>
+<div><p class="lead">Lähetykset, esiasetuksen vaihto, Päivitä ja Dirac Live -kortti ajavat saman koodin demoa vastaan kuin oikeaa vastaanotinta vastaan. Voit lähettää käyrän, katsoa sen tekemän varmuuskopion, avata Vertaa esiasetuksia ja lukea Kaiutinasetukset.</p><ol class="steps"><li><b>Lähetä käyrä.</b> Avaa tiedosto ja lähetä se kaiutinesiasetukseen. Vahvistusteksti kertoo, että lähetys pysyy sovelluksen sisällä eikä tavoita mitään vastaanotinta. Katso <a href="/fi/guide/send-to-receiver/">Lähetä käyrä vastaanottimeen</a>.</li><li><b>Katso varmuuskopio.</b> Jokainen .ady- tai .oca-lähetys tallentaa ensin varmuuskopion. Avaa <b>Varmuuskopiot</b> kohdassa Esiasetukset. Katso <a href="/fi/guide/presets-and-backups/">Kaiutinesiasetukset ja varmuuskopiot</a>.</li><li><b>Lue kaiuttimet.</b> <b>Kaiutinasetukset</b> näyttää demon arvot merkittyinä "Sisäänrakennetusta demosta". Katso <a href="/fi/guide/speaker-settings/">Kaiutinasetukset</a>.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Demo säilyttää etäisyydet ja säädöt mutta ei suodattimia. Lähettämääsi käyrää ei tallenneta suodattimena, ja kaikki unohtuu, kun sovellus suljetaan.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ilmaiset lähetykset</div><h2>Demolähetykset eivät kuluta ilmaisia lähetyksiäsi</h2></div>
+<div><p class="lead">NexusDeck Free sallii 15 lähetystä koko elinaikanaan, vain kaiutinesiasetukseen 1. Demovastaanottimeen lähetys ohittaa tämän laskurin. Se ohittaa myös esiasetuksen 1 rajan, joten demo on avoinna jokaiselle kaiutinesiasetukselle.</p><ol class="steps"><li><b>Harjoittele vapaasti.</b> Lähetä demon esiasetukseen 1 tai esiasetukseen 2 niin usein kuin haluat.</li><li><b>Tarkista laskuri.</b> Asetukset näyttää, montako 15 ilmaisesta lähetyksestä on käytetty. Demolähetys ei muuta sitä.</li><li><b>Lähetä omaan vastaanottimeesi.</b> Jokainen valmis lähetys oikeaan vastaanottimeen lasketaan Freellä kerran.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Demolähetys ei merkitse Aloituksen vaihetta 3 tehdyksi. Oikea vastaanottimesi säilyttää Freen rajat. Katso <a href="/fi/guide/free-and-pro/">Free ja Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ei demossa</div><h2>Mitä demo ei tarjoa</h2></div>
+<div class="feat rev"><div><p class="lead">Jotkin ominaisuudet vaativat oikean vastaanottimen eikä niitä tarjota demolle: Diagnostiikkatutkimus, <b>Etsi tämä vastaanotin</b> ja Quick / Smart Select. Smart Selectin avaaminen demossa näyttää "Smart Select ei ole demovastaanottimessa".</p><ol class="steps"><li><b>Lue syy.</b> "Demovastaanotin toistaa oikealta CINEMA 30:ltä tallennettuja vastauksia. Ne eivät sisällä tuloa, äänenvoimakkuutta tai äänitilaa, joten täällä ei ole mitään tallennettavaa tai palautettavaa."</li><li><b>Yhdistä oma.</b> Napauta <b>Yhdistä oma vastaanottimesi</b> siirtyäksesi Yhdistä-välilehdelle. Katso <a href="/fi/guide/connect-a-receiver/">Yhdistä vastaanotin</a>.</li></ol></div><div class="shots one"><img alt="Puhelimen Smart Select -näyttö demolle, joka selittää, ettei se ole demovastaanottimessa, ja Yhdistä oma vastaanottimesi -painike" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Kaiutinesiasetuksen vaihto yläpalkista on edelleen Pro-ominaisuus, kun demo on käytössä. Freellä esiasetusbadge avaa Pro-näkymän. Demo ei avaa mitään Pro-ominaisuuksia.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Poista se</div><h2>Poista demovastaanotin</h2></div>
+<div><p class="lead">Voit poistaa demon milloin tahansa. Sen poistaminen ei muuta mitään oikeassa vastaanottimessa.</p><ol class="steps"><li><b>Asetuksista.</b> Avaa rataskuvake ja napauta Demovastaanotin-osiossa <b>Poista demovastaanotin</b>.</li><li><b>Tai sen vastaanotinsivulta.</b> Avaa Yhdistä-välilehdellä demorivi kohdassa Yhdistetyt vastaanottimet, avaa valikko ja napauta <b>Poista</b>. Katso <a href="/fi/guide/receiver-page/">Vastaanottimen tiedot</a>.</li><li><b>Tarkista viesti.</b> Näet "Demovastaanotin poistettu." Lisää se takaisin samalla tavalla kuin lisäsit sen.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Demolla tehtyjä varmuuskopioita ei voi avata, kun se on poistettu, vaikka lisäisit sen uudelleen. Ne eivät koskaan olleet oikeassa vastaanottimessa.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Usein kysyttyä</div>
+      <h2>Kysymyksiä ja vastauksia</h2>
+    </div>
+    <details open><summary>Lähettääkö demovastaanotin mitään verkkooni?</summary><div class="body">Ei. Se on sovelluksen sisällä. Sen osoiterivillä lukee "tämän sovelluksen sisällä, ei verkkoa".</div></details>
+    <details><summary>Kuluttavatko lähetykset demoon 15 ilmaista lähetystäni?</summary><div class="body">Ei. Demoon lähetys ohittaa ilmaisten lähetysten laskurin, ja se on avoinna jokaiselle kaiutinesiasetukselle.</div></details>
+    <details><summary>Säilyttääkö demo lähettämäni?</summary><div class="body">Se säilyttää etäisyydet ja säädöt mutta ei suodattimia, ja se unohtaa kaiken, kun sovellus suljetaan.</div></details>
+    <details><summary>Miksi Smart Select ei ole demossa?</summary><div class="body">Demo toistaa oikealta CINEMA 30:ltä tallennettuja vastauksia, eivätkä ne sisällä tuloa, äänenvoimakkuutta tai äänitilaa, joten ei ole mitään tallennettavaa tai palautettavaa.</div></details>
+    <details><summary>Lasketaanko demo Freen vastaanotinrajaan?</summary><div class="body">Ei. NexusDeck Free yhdistää yhden vastaanottimen sekä demon.</div></details>
+    <details><summary>Miten poistan sen?</summary><div class="body">Napauta Asetuksissa "Poista demovastaanotin" tai vastaanotinsivun valikosta Poista.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Lue lisää</div><h2>Aiheeseen liittyvät oppaat</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fi/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Asennus ja ensimmäinen käynnistys</h3><p>Asenna sovellus, vastaa kaatumisraporttikysymykseen ja käytä Aloitus-korttia ja Ohjetta.</p></a>
+      <a class="gcard" href="/fi/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Neljä välilehteä</h3><p>Esiasetukset, Käyrät, Varmuuskopio ja Yhdistä, rataskuvake, yläpalkki ja miten asettelu muuttuu tabletilla.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Kaikki kalibroinnit yhdessä paikassa</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck on tulossa Androidille, iPhonelle, iPadille, Macille ja Windowsille. Katso, missä vaiheessa kukin kauppa on.</p>
+    <div class="badges">
+      <a class="store" href="/fi/download/#google-play" data-store="google-play"><span class="sk">Tulossa pian</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/fi/download/#app-store" data-store="app-store"><span class="sk">Tulossa pian</span><span class="sn">App Store</span></a>
+      <a class="store" href="/fi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Tulossa pian</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/fi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Tulossa pian</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/fi/guide/">Käyttöopas</a>
+      <a href="/fi/faq/">FAQ</a>
+      <a href="/fi/download/">Lataa</a>
+      <a href="/fi/guide/troubleshooting/">Vianmääritys</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Tuki</a>
+      <a href="/fi/guide/privacy-and-data/">Tietosuoja ja tiedot</a>
+      <a href="https://www.miyarahub.com/privacy.html">Tietosuojakäytäntö</a>
+      <a href="https://www.miyarahub.com/terms.html">Käyttöehdot</a>
+      <a href="/fi/legal/">Oikeudelliset tiedot ja tavaramerkit</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck on itsenäinen sovellus, eikä Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft tai mikään muu tällä sivustolla mainittu yritys tai kehittäjä ole sen kanssa sidoksissa, tue sitä tai sponsoroi sitä. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ja Marantz ovat Sound United LLC:n rekisteröityjä tavaramerkkejä. Dirac ja Dirac Live ovat Dirac Research AB:n rekisteröityjä tavaramerkkejä. Apple, iPhone, iPad, Mac, macOS ja App Store ovat Apple Inc.:n tavaramerkkejä. Google Play, Android ja Firebase ovat Google LLC:n tavaramerkkejä. Microsoft, Windows ja Microsoft Store ovat Microsoft-yhtiöryhmän tavaramerkkejä. A1 Evo, AcoustiX ja REW ovat itsenäisten kehittäjien työkaluja. Kaikkia nimiä käytetään vain kertomaan, mitä tiedostoja NexusDeck lukee ja minkä vastaanottimien ja alustojen kanssa se toimii.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

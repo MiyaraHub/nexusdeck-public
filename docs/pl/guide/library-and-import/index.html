@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Import krzywych i przeglądanie biblioteki - NexusDeck</title>
-<meta name="description" content="Zaimportuj pliki kalibracji .ady i .oca na kartę Krzywe w NexusDeck, sprawdź, które pliki są przyjmowane, i najpierw wypróbuj krzywą próbki oraz amplituner demo." />
+<title>Importuj krzywe i zacznij budować bibliotekę krzywych | NexusDeck</title>
+<meta name="description" content="Zaimportuj krzywe .ady i .oca na kartę Krzywe w NexusDeck, otwieraj pliki pomiarów do porównania, dowiedz się, dlaczego .mdat jest odrzucany, i poznaj limit trzech plików w Free." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Import krzywych i przeglądanie biblioteki - NexusDeck" />
-<meta property="og:description" content="Zaimportuj pliki kalibracji .ady i .oca na kartę Krzywe w NexusDeck, sprawdź, które pliki są przyjmowane, i najpierw wypróbuj krzywą próbki oraz amplituner demo." />
+<meta property="og:title" content="Importuj krzywe i zacznij budować bibliotekę krzywych | NexusDeck" />
+<meta property="og:description" content="Zaimportuj krzywe .ady i .oca na kartę Krzywe w NexusDeck, otwieraj pliki pomiarów do porównania, dowiedz się, dlaczego .mdat jest odrzucany, i poznaj limit trzech plików w Free." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/library-and-import/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Import krzywych i przeglądanie biblioteki - NexusDeck" />
-<meta name="twitter:description" content="Zaimportuj pliki kalibracji .ady i .oca na kartę Krzywe w NexusDeck, sprawdź, które pliki są przyjmowane, i najpierw wypróbuj krzywą próbki oraz amplituner demo." />
+<meta name="twitter:title" content="Importuj krzywe i zacznij budować bibliotekę krzywych | NexusDeck" />
+<meta name="twitter:description" content="Zaimportuj krzywe .ady i .oca na kartę Krzywe w NexusDeck, otwieraj pliki pomiarów do porównania, dowiedz się, dlaczego .mdat jest odrzucany, i poznaj limit trzech plików w Free." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-and-import/#article",
-      "headline": "Importuj pliki i przeglądaj krzywe",
-      "description": "Zaimportuj pliki kalibracji .ady i .oca na kartę Krzywe w NexusDeck, sprawdź, które pliki są przyjmowane, i najpierw wypróbuj krzywą próbki oraz amplituner demo.",
+      "headline": "Importuj pliki i zacznij budować bibliotekę",
+      "description": "Zaimportuj krzywe .ady i .oca na kartę Krzywe w NexusDeck, otwieraj pliki pomiarów do porównania, dowiedz się, dlaczego .mdat jest odrzucany, i poznaj limit trzech plików w Free.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "pl",
-      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+      "image": "https://nexusdeck.app/screenshots/library-01-first-start.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Jakie pliki mogę zaimportować?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Krzywe .ady i .oca oraz pomiary tylko do podglądu: .frd, REW .txt, Dirac .liveproject i MultEQ-X .mqx. Plik .mdat jest odrzucany."
+        "text": "Krzywe w .ady i .oca oraz pomiary do otwierania i porównywania w .frd, REW .txt, Dirac Live .liveproject i MultEQ-X .mqx. Projekt REW .mdat jest odrzucany."
       }
     },
     {
@@ -179,16 +179,66 @@
       "name": "Co jeśli zaimportuję plik dwa razy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck porównuje zawartość plików i mówi \"This curve is already in your library.\" Nie dodaje drugiej kopii."
+        "text": "Aplikacja wyświetla komunikat Już w bibliotece i nie dodaje drugiej kopii. Przy powtórzonym pomiarze pyta, czy Pominąć, czy Zaimportować kopię."
       }
     },
     {
       "@type": "Question",
-      "name": "Czy mogę wypróbować aplikację bez amplitunera?",
+      "name": "Ile krzywych mogę przechowywać w Free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak. Try a demo receiver dodaje symulowany Marantz CINEMA 30, który nie używa sieci."
+        "text": "Trzy pliki krzywych oraz próbkę. Pomiary się nie liczą. Pro pozwala przechowywać dowolną liczbę."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę importować z poczty e-mail?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Najpierw zapisz załącznik na urządzeniu, a potem użyj Importuj. Nie ma importera z poczty ani z internetu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy jest limit rozmiaru?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Pliki większe niż 100 MB nie są odczytywane i nic nie zostanie zaimportowane."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#howto",
+  "name": "Jak zaimportować plik kalibracyjny do NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Umieść plik na urządzeniu",
+      "text": "Zapisz plik .ady lub .oca w folderze, do którego masz dostęp, na przykład w Pobranych."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Dotknij Importuj",
+      "text": "Otwórz kartę Krzywe i dotknij okrągłego przycisku Importuj w prawym dolnym rogu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Wybierz plik",
+      "text": "Przejdź do folderu w systemowym selektorze plików i dotknij pliku."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Poczekaj na powiadomienie",
+      "text": "Pojawi się wiersz Zaimportowano z nazwą pliku, a nowy wpis trafi na listę."
     }
   ]
 }
@@ -228,6 +278,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -241,39 +292,82 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Biblioteka i import</div>
-    <div class="eyebrow">Biblioteka</div>
-    <h1>Importuj pliki i <span class="g">przeglądaj krzywe</span></h1>
-    <p>Karta Krzywe to Twoja biblioteka. Wprowadzasz pliki utworzone przez inne narzędzia, a NexusDeck trzyma je na jednej liście.</p>
+    <div class="eyebrow">Twoja biblioteka</div>
+    <h1>Importuj pliki i <span class="g">zacznij budować bibliotekę</span></h1>
+    <p>Karta Krzywe przechowuje pliki kalibracyjne utworzone przez inne narzędzia. Dotknij Importuj, wybierz plik, a trafi na listę.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Karta Krzywe</div>
-      <h2>Twoja lista krzywych</h2>
-    </div>
-<p class="lead">Otwórz kartę <strong>Curves</strong>. Każdy wiersz pokazuje nazwę krzywej, a potem narzędzie źródłowe, liczbę kanałów i datę importu. Gwiazdka pojawia się w wierszu, gdy krzywa została oceniona. Dotknij wiersza, aby otworzyć <a href="/pl/guide/curve-page-and-charts/">stronę krzywej</a>.</p><p class="lead">Przytrzymaj wiersz, aby zaznaczyć kilka krzywych i działać na nich razem.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Karta Krzywe w NexusDeck z listą biblioteki" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Karta Krzywe</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Import</div>
-      <h2>Dodaj plik</h2>
-    </div>
-<p class="lead">Dotknij <strong>Import</strong> i wybierz plik. NexusDeck sortuje go według rozszerzenia i zawartości pliku.</p><table class="t" style="margin-top:14px"><thead><tr><th>Plik</th><th>Czym jest aplikacja</th><th>Co robi NexusDeck</th></tr></thead><tbody><tr><td>.ady</td><td>Krzywa Audyssey</td><td>Zapisuje ją jako krzywą</td></tr><tr><td>.oca</td><td>Krzywa A1 Evo lub AcoustiX</td><td>Zapisuje ją jako krzywą</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Pomiary</td><td>Zachowuje je tylko do podglądu. Zobacz <a href="/pl/guide/measurements/">Pomiary</a></td></tr><tr><td>.mdat</td><td>Nieobsługiwany</td><td>Odrzucany przy imporcie</td></tr></tbody></table><ul><li>Limit to 100 MB na plik. Większy plik jest odrzucany z komunikatem o tym.</li><li>Zaimportuj ten sam plik dwa razy, a NexusDeck powie, że już tam jest. Sprawdza bajty pliku, a nie nazwę.</li><li>NexusDeck pokazuje, które narzędzie utworzyło plik: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica lub REW.</li><li>Na Androidzie możesz udostępnić plik .ady, .oca, .liveproject lub .mqx aplikacji. W Windows możesz otworzyć plik w NexusDeck albo upuścić go na okno.</li></ul><p class="lead">Odrzucony plik podaje powód i nic nie jest dodawane do biblioteki.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pierwsze uruchomienie</div>
-      <h2>Krzywa próbki i amplituner demo</h2>
-    </div>
-<p class="lead">Przy pierwszym uruchomieniu biblioteka zawiera jedną krzywą oznaczoną <strong>Sample</strong>. Jest wymyślona, aby pokazać działanie aplikacji, a nie jest pomiarem. Nie można jej wysłać, można ją usunąć i nie wlicza się do limitu trzech plików krzywych w wersji Free.</p><p class="lead">Karta <strong>Get started</strong> prowadzi przez trzy kroki: <strong>Add a curve</strong>, <strong>Connect your receiver</strong> i <strong>Send it to a Speaker Preset</strong>. Dotknij <strong>Got it</strong>, aby ją ukryć.</p><p class="lead">Nie masz amplitunera pod ręką? Wybierz <strong>Try a demo receiver</strong>. To symulowany Marantz CINEMA 30 działający wewnątrz aplikacji. Nie używa sieci, nic nie trafia do prawdziwego amplitunera, a jego zmiany są zapominane po zamknięciu aplikacji. Nie zajmuje Twojego miejsca na amplituner w wersji Free. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Karta Krzywe</div><h2>Co widać przy pierwszym uruchomieniu</h2></div>
+<div class="feat"><div><p class="lead">Karta <b>Krzywe</b> to Twoja biblioteka. To druga karta na dole telefonu lub na bocznym pasku w tablecie. Otwórz ją, gdy chcesz wprowadzić plik kalibracyjny, znaleźć już posiadany albo otworzyć krzywą, by ją przeczytać lub wysłać.</p>
+<p>Po świeżej instalacji karta zawiera jeden plik, pole wyszukiwania brzmi <b>Szukaj 1 krzywej</b>, a pod nim są chipy filtrów <b>Wszystkie</b>, <b>.ady</b>, <b>.oca</b> i <b>Oznaczone gwiazdką</b>, a dalej chipy Twoich folderów. Pod listą znajdują się karta <b>Get started</b> i nagłówek <b>Pomiary</b>. Okrągły przycisk <b>Importuj</b> unosi się w prawym dolnym rogu.</p>
+<ol class="steps"><li><b>Otwórz kartę.</b> Dotknij <b>Krzywe</b> na pasku kart.</li><li><b>Przeczytaj kartę Get started.</b> Wymienia trzy kroki: <b>Dodaj krzywą</b>, <b>Połącz amplituner</b> i <b>Wyślij do Speaker Preset</b>. Dotknij <b>Rozumiem</b>, aby ją ukryć.</li><li><b>Obejrzyj próbkę.</b> Wiersz <b>NexusDeck sample (made up)</b> ma plakietkę <b>Sample</b>. Dotknij go, aby zobaczyć, jak wygląda strona krzywej, zanim cokolwiek zaimportujesz.</li></ol>
+<p>Zrzuty ekranu na tej stronie pochodzą z wbudowanego amplitunera demonstracyjnego, pokazanego jako Marantz CINEMA 30 (DEMO). Zobacz <a href="/pl/guide/connect-a-receiver/">Połącz amplituner</a>, aby dowiedzieć się, jak dodać demo lub własny amplituner.</p></div>
+<div class="shots one"><img alt="Karta Krzywe przy pierwszym uruchomieniu, z samą próbką NexusDeck, kartą Get started z trzema krokami i przyciskiem Importuj" srcset="/screenshots/library-01-first-start-662.webp 662w, /screenshots/library-01-first-start.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-01-first-start.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli karty Get started nie ma, została zamknięta. Przywrócisz ją w Ustawieniach, w Pomocy. Karta pozostaje do pierwszego zakończonego wysłania do prawdziwego amplitunera; wysłanie do dema nie kończy kroku 3.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Plik próbki</div><h2>Krzywa próbna</h2></div>
+<div class="feat rev"><div><p class="lead">Próbka jest po to, byś mógł wypróbować każdy ekran, zanim będziesz mieć własny plik. Jej podtytuł brzmi <b>Wymyślony, by pokazać działanie aplikacji, nie jest pomiarem</b>.</p>
+<ul><li>Nie można jej wysłać do amplitunera. Jej wiersz z docelowym amplitunerem brzmi <b>Brak, plik próbki, którego nie można wysłać</b>.</li><li>Możesz ją usunąć jak każdą inną krzywą, z menu strony krzywej lub przez <a href="/pl/guide/select-many/">zaznaczenie kilku krzywych</a>.</li><li>Nie wlicza się do limitu trzech plików krzywych w Free.</li><li>Jej nazwa zmienia się wraz z językiem aplikacji, dopóki jej nie zmienisz.</li></ul></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Próbka jest wymyślona. Nie oceniaj po niej swojego pomieszczenia i nie oczekuj, że przycisk Wyślij będzie na niej działał.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Importuj plik krzywej</h2></div>
+<div class="feat"><div><p class="lead">Import kopiuje plik do biblioteki. Użyj go dla pliku .ady z MultEQ Editor lub pliku .oca z A1 Evo albo AcoustiX. NexusDeck nie tworzy krzywych; przechowuje pliki utworzone przez inne narzędzia.</p>
+<ol class="steps"><li><b>Umieść plik na urządzeniu.</b> Zapisz go w folderze, do którego masz dostęp, na przykład w Pobranych.</li><li><b>Dotknij Importuj.</b> To okrągły przycisk w prawym dolnym rogu. Jeśli usunięto wszystkie krzywe, ekran informuje <b>Brak krzywych</b> i oferuje <b>Dodaj krzywą</b>, co robi to samo.</li><li><b>Wybierz plik.</b> Otworzy się systemowy selektor plików. Przejdź do folderu i dotknij pliku. Selektor pokazuje każdy plik, więc sprawdź rozszerzenie.</li><li><b>Poczekaj na powiadomienie.</b> Krótki wiersz informuje <b>Zaimportowano „nazwa”</b>, a nowy wpis trafia na listę.</li></ol>
+<p>Ten sam przycisk <b>Importuj</b> przyjmuje także pliki pomiarów. NexusDeck sprawdza nazwę pliku, a w przypadku projektu MultEQ-X także jego zawartość, i samodzielnie zalicza go jako krzywą lub pomiar.</p></div>
+<div class="shots one"><img alt="Systemowy selektor plików otwarty w Pobranych, w folderze NexusDeck, z listą plików .ady, .oca i .mqx z rozmiarami i godzinami" srcset="/screenshots/import-01-picker-662.webp 662w, /screenshots/import-01-picker.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-01-picker.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli zamkniesz selektor bez wyboru, aplikacja informuje <b>Anulowano import.</b> i nic się nie zmienia. Jeśli selektor nie poda lokalizacji pliku, aplikacja informuje, że nie udało się go odczytać. Skopiuj plik do folderu na urządzeniu i wybierz go ponownie.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pierwszy plik</div><h2>Po pierwszym imporcie</h2></div>
+<div class="feat rev"><div><p class="lead">Gdy krzywa jest już w bibliotece, zmieniają się zarówno biblioteka, jak i karta Get started.</p>
+<ol class="steps"><li><b>Znajdź nowy wiersz.</b> Pokazuje plakietkę formatu (<b>ADY</b> lub <b>OCA</b>), nazwę, a potem narzędzie źródłowe, liczbę kanałów i datę importu, na przykład <b>Audyssey MultEQ Editor - 13 kanałów - 26 lis</b>.</li><li><b>Sprawdź kartę.</b> Krok 1, <b>Dodaj krzywą</b>, brzmi teraz <b>Gotowe</b>.</li><li><b>Wybierz następny krok.</b> Dotknij wiersza, aby otworzyć jego <a href="/pl/guide/curve-page-and-charts/">stronę krzywej</a>, albo dotknij <b>Otwórz Połącz</b>, aby sparować amplituner.</li></ol>
+<p>Pole wyszukiwania liczy teraz dwie krzywe. Nazwa pochodzi z pliku; zmień ją w menu strony krzywej, jeśli chcesz mieć bardziej czytelną.</p></div>
+<div class="shots one"><img alt="Karta Krzywe po pierwszym imporcie, z wierszem Living Room - Main Seat nad próbką i krokiem Dodaj krzywą oznaczonym jako Gotowe" srcset="/screenshots/import-02-first-file-662.webp 662w, /screenshots/import-02-first-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-02-first-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli zaimportujesz tę samą krzywą dwa razy, powiadomienie brzmi <b>Już w bibliotece: „nazwa”</b>. Druga kopia nie powstaje. NexusDeck porównuje plik, a nie jego nazwę, więc zmiana nazwy kopii nie pomoże.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rodzaje plików</div><h2>Jakie rodzaje plików można importować</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck zalicza każdy plik do jednej z dwóch grup: krzywe, które amplituner może przyjąć, i pomiary, które można tylko oglądać.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Plik</th><th>Utworzone przez</th><th>Zaliczone jako</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey MultEQ Editor</td><td>Krzywa, można wysłać</td></tr><tr><td>.oca</td><td>A1 Evo lub AcoustiX</td><td>Krzywa, można wysłać do amplitunera XT32</td></tr><tr><td>.frd</td><td>Narzędzia pomiarowe</td><td>Pomiar, otwieranie i porównywanie</td></tr><tr><td>.txt</td><td>Eksport z REW</td><td>Pomiar, otwieranie i porównywanie</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Pomiar, otwieranie i porównywanie</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Pomiar, otwieranie i porównywanie</td></tr><tr><td>.mdat</td><td>Projekt REW</td><td>Odrzucony</td></tr></tbody></table>
+<p>Więcej w <a href="/pl/guide/measurements/">Pomiary</a> i <a href="/pl/guide/supported-receivers/">Obsługiwane amplitunery</a>.</p></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Plik z rozszerzeniem nieznanym NexusDeck jest odrzucany z komunikatem <b>Nie rozpoznano formatu pliku. Obsługiwane: .ady, .oca</b>. Pomiar o błędnym układzie jest odrzucany z podaniem powodu, na przykład wiersza, którego nie dało się odczytać jako liczb.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odrzucony</div><h2>Gdy import zostaje odrzucony</h2></div>
+<div class="feat rev"><div><p class="lead">Odrzucony plik nigdy nie jest importowany częściowo. Komunikat podaje powód, a biblioteka pozostaje taka, jak była.</p>
+<ul><li><b>REW .mdat.</b> <b>NexusDeck nie odczytuje projektów REW .mdat. W REW wyeksportuj pomiar jako .frd lub tekst, a potem zaimportuj ten plik.</b></li><li><b>Za duży.</b> Pliki większe niż 100 MB nie są odczytywane. Komunikat podaje nazwę pliku i jego rozmiar.</li><li><b>Nie projekt.</b> Plik o nazwie .liveproject lub .mqx, który nie odczytuje się jako taki projekt, jest odrzucany i nic nie jest importowane.</li><li><b>Ten sam pomiar ponownie.</b> Aplikacja pyta <b>Już zaimportowano</b> i oferuje <b>Pomiń</b> lub <b>Zaimportuj kopię</b>.</li><li><b>Cokolwiek innego.</b> Komunikat zaczyna się od <b>Import nie powiódł się:</b> i podaje powód.</li></ul></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli plik wciąż się nie importuje, otwórz go ponownie w narzędziu, które go utworzyło, zapisz lub wyeksportuj od nowa i zaimportuj nową kopię. Nadal nie działa? Zobacz <a href="/pl/guide/troubleshooting/">Rozwiązywanie problemów</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lista</div><h2>Czytanie listy biblioteki</h2></div>
+<div class="feat"><div><p class="lead">Gdy w bibliotece jest kilka plików, lista pokazuje jeden wiersz na krzywą, od najnowszej, dopóki nie ocenisz jakiejś krzywej. Ocenione krzywe pokazują liczbę gwiazdek po prawej stronie wiersza.</p>
+<ol class="steps"><li><b>Przejrzyj wiersze.</b> Plakietka od razu odróżnia .ady od .oca.</li><li><b>Otwórz krzywą.</b> Dotknij wiersza, aby otworzyć jego <a href="/pl/guide/curve-page-and-charts/">stronę krzywej</a>.</li><li><b>Działaj na kilku.</b> Przytrzymaj wiersz, aby rozpocząć zaznaczanie. Zobacz <a href="/pl/guide/select-many/">Zaznaczanie kilku krzywych</a>.</li><li><b>Znajdź szybko.</b> Wpisz tekst w polu wyszukiwania lub dotknij chipa. Zobacz <a href="/pl/guide/browse-and-search/">Przeglądanie, wyszukiwanie i sortowanie</a>.</li></ol>
+<p>Nagłówek <b>Pomiary</b> znajduje się pod krzywymi. Brzmi <b>Przechowywane tutaj do podglądu. Pomiar nie jest krzywą i nigdy nie jest wysyłany do amplitunera.</b></p></div>
+<div class="shots one"><img alt="Lista biblioteki z czterema krzywymi i próbką, plakietkami ADY i OCA, narzędziem źródłowym, liczbą kanałów, datą i oceną 4 gwiazdek" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Lista pokazuje nazwę zapisaną przez NexusDeck, a nie nazwę pliku na dysku. Jeśli dwa wiersze wyglądają podobnie, otwórz każdy i sprawdź narzędzie źródłowe oraz datę importu na jego <a href="/pl/guide/curve-details/">stronie Szczegóły</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limit Free</div><h2>Trzy pliki krzywych w Free</h2></div>
+<div class="feat rev"><div><p class="lead">NexusDeck Free przechowuje trzy pliki krzywych oraz próbkę. Pomiary się nie liczą.</p>
+<ol class="steps"><li><b>Zaimportuj czwartą krzywą.</b> Zamiast ją dodać, aplikacja otwiera arkusz <b>NexusDeck Pro</b>.</li><li><b>Przeczytaj górny wiersz.</b> Brzmi <b>NexusDeck Free przechowuje trzy pliki krzywych oraz próbkę. Usuń jeden lub odblokuj Pro, aby przechowywać więcej.</b></li><li><b>Wybierz.</b> Dotknij <b>Zamknij</b> i usuń krzywą, której już nie potrzebujesz, albo dotknij <b>Odblokuj Pro</b>. Jeśli Pro zostało kupione wcześniej, dotknij <b>Przywróć zakupy</b>.</li></ol>
+<p>Arkusz wymienia też, co jeszcze dodaje Pro. Pełna tabela jest na stronie <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</p></div>
+<div class="shots one"><img alt="Arkusz NexusDeck Pro z informacją, że Free przechowuje trzy pliki krzywych oraz próbkę, z tabelą Free i Pro oraz przyciskiem Odblokuj Pro" srcset="/screenshots/free-10-import-limit-662.webp 662w, /screenshots/free-10-import-limit.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-10-import-limit.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Plik, który próbowano dodać, nie zostaje dodany, dopóki limit jest osiągnięty. Usunięcie próbki nie zwalnia miejsca, ponieważ próbka nigdy go nie zajmowała. Jeśli planujesz coś usunąć, najpierw zrób kopię zapasową krzywych; zobacz <a href="/pl/guide/library-backup/">Kopia zapasowa biblioteki</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Inne sposoby dodawania</div><h2>Otwieranie pliku z innej aplikacji</h2></div>
+<div class="feat"><div><p class="lead">Przycisk Importuj działa na każdej platformie. Niektóre platformy pozwalają też innej aplikacji przekazać plik do NexusDeck.</p>
+<ul><li><b>Android.</b> Udostępnij plik .ady, .oca, .liveproject lub .mqx do NexusDeck albo otwórz go w NexusDeck.</li><li><b>Windows.</b> Otwórz plik w NexusDeck albo przeciągnij go na okno.</li><li><b>iPhone i iPad.</b> Użyj <b>Importuj</b>. Otwieranie pliku w NexusDeck z innej aplikacji nie zostało potwierdzone na iOS i może nic nie zaimportować.</li></ul></div>
+</div>
+<div class="note"><b>Co może pójść nie tak.</b> Nie ma importera z poczty ani z internetu. Najpierw zapisz załącznik lub pobrany plik na urządzeniu, a potem użyj <b>Importuj</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ograniczenia</div><h2>Czego biblioteka nie robi</h2></div>
+<div class="feat rev"><div><ul><li>Nie tworzy, nie mierzy ani nie przelicza krzywej. Przechowuje pliki utworzone przez inne narzędzia.</li><li>Nigdy nie wysyła pomiaru. Do amplitunera można wysłać tylko krzywe .ady i .oca; zobacz <a href="/pl/guide/send-to-receiver/">Wysyłanie do amplitunera</a>.</li><li>Nie zmienia zaimportowanego pliku. Notatki, oceny, foldery, tagi i edycje są przechowywane obok niego.</li><li>Usunięcie krzywej usuwa ją tylko z biblioteki. Oryginalny plik na urządzeniu pozostaje nietknięty.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +375,26 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Jakie pliki mogę zaimportować?</summary><div class="body">Krzywe .ady i .oca oraz pomiary tylko do podglądu: .frd, REW .txt, Dirac .liveproject i MultEQ-X .mqx. Plik .mdat jest odrzucany.</div></details>
+    <details open><summary>Jakie pliki mogę zaimportować?</summary><div class="body">Krzywe w .ady i .oca oraz pomiary do otwierania i porównywania w .frd, REW .txt, Dirac Live .liveproject i MultEQ-X .mqx. Projekt REW .mdat jest odrzucany.</div></details>
     <details><summary>Czy NexusDeck tworzy krzywe?</summary><div class="body">Nie. Przechowuje, wyświetla, porównuje i wysyła pliki tworzone przez inne narzędzia, takie jak MultEQ Editor, A1 Evo i AcoustiX.</div></details>
-    <details><summary>Co jeśli zaimportuję plik dwa razy?</summary><div class="body">NexusDeck porównuje zawartość plików i mówi "This curve is already in your library." Nie dodaje drugiej kopii.</div></details>
-    <details><summary>Czy mogę wypróbować aplikację bez amplitunera?</summary><div class="body">Tak. <strong>Try a demo receiver</strong> dodaje symulowany Marantz CINEMA 30, który nie używa sieci.</div></details>
+    <details><summary>Co jeśli zaimportuję plik dwa razy?</summary><div class="body">Aplikacja wyświetla komunikat Już w bibliotece i nie dodaje drugiej kopii. Przy powtórzonym pomiarze pyta, czy Pominąć, czy Zaimportować kopię.</div></details>
+    <details><summary>Ile krzywych mogę przechowywać w Free?</summary><div class="body">Trzy pliki krzywych oraz próbkę. Pomiary się nie liczą. Pro pozwala przechowywać dowolną liczbę.</div></details>
+    <details><summary>Czy mogę importować z poczty e-mail?</summary><div class="body">Nie. Najpierw zapisz załącznik na urządzeniu, a potem użyj Importuj. Nie ma importera z poczty ani z internetu.</div></details>
+    <details><summary>Czy jest limit rozmiaru?</summary><div class="body">Tak. Pliki większe niż 100 MB nie są odczytywane i nic nie zostanie zaimportowane.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Przeglądaj, szukaj i sortuj</h3><p>Wyszukiwanie, chipy filtrów, kolejność sortowania, filtr oceny oraz widok siatki lub listy na zakładce Krzywe.</p></a>
+      <a class="gcard" href="/pl/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Zaznacz kilka krzywych</h3><p>Przytrzymaj, aby zaznaczyć kilka krzywych, a potem porównaj je, usuń, przenieś do folderu lub otaguj naraz.</p></a>
+      <a class="gcard" href="/pl/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Foldery, tagi, oceny i notatki</h3><p>Umieść krzywą w folderze, otaguj ją, oceń i napisz notatki na jej stronie Szczegóły.</p></a>
+      <a class="gcard" href="/pl/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Strona krzywej i wykresy</h3><p>Strona krzywej: wykres, chipy kanałów, wysyłanie, porównywanie, edycja wzmocnienia, eksport, udostępnianie i Curve Studio.</p></a>
+      <a class="gcard" href="/pl/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Szczegóły krzywej</h3><p>Strona Szczegóły: fakty o pliku, Twoje karty oraz wykres filtra, odpowiedzi impulsowej i opóźnienia grupowego dla każdego kanału.</p></a>
+      <a class="gcard" href="/pl/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Pomiary</h3><p>Oglądaj pomiary .frd, tekst REW, Dirac .liveproject i MultEQ-X .mqx oraz oglądaj i porównuj ich krzywe.</p></a>
+    </div>
   </div>
 </section>
 
@@ -314,7 +424,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

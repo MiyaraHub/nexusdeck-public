@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Rediger kurveforsterkning - NexusDeck</title>
-<meta name="description" content="Kutt forsterkningen i en lagret Audyssey-kurve i NexusDeck: 0 til -12 dB, opptil 16 punkter per kanal, lagret ved siden av filen din, som aldri endres." />
+<title>Rediger kurveforsterkning trinn for trinn i NexusDeck | NexusDeck</title>
+<meta name="description" content="Rediger en lagret .ady- eller .oca-kurve i NexusDeck: legg inn, juster og kopier kutt fra 0 til -12 dB, lagre redigeringen ved siden av filen, åpne den igjen eller forkast endringer." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Rediger kurveforsterkning - NexusDeck" />
-<meta property="og:description" content="Kutt forsterkningen i en lagret Audyssey-kurve i NexusDeck: 0 til -12 dB, opptil 16 punkter per kanal, lagret ved siden av filen din, som aldri endres." />
+<meta property="og:title" content="Rediger kurveforsterkning trinn for trinn i NexusDeck | NexusDeck" />
+<meta property="og:description" content="Rediger en lagret .ady- eller .oca-kurve i NexusDeck: legg inn, juster og kopier kutt fra 0 til -12 dB, lagre redigeringen ved siden av filen, åpne den igjen eller forkast endringer." />
 <meta property="og:url" content="https://nexusdeck.app/nb/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Rediger kurveforsterkning - NexusDeck" />
-<meta name="twitter:description" content="Kutt forsterkningen i en lagret Audyssey-kurve i NexusDeck: 0 til -12 dB, opptil 16 punkter per kanal, lagret ved siden av filen din, som aldri endres." />
+<meta name="twitter:title" content="Rediger kurveforsterkning trinn for trinn i NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Rediger en lagret .ady- eller .oca-kurve i NexusDeck: legg inn, juster og kopier kutt fra 0 til -12 dB, lagre redigeringen ved siden av filen, åpne den igjen eller forkast endringer." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Et bibliotek for kalibreringsfiler til Denon- og Marantz-AV-mottakere.",
+      "description": "Et kalibreringsbibliotek for .ady-, .oca-, Dirac Live- og MultEQ-X-filer, for AV-receivere fra Denon og Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Kutt forsterkningen i en lagret kurve, ved siden av filen",
-      "description": "Kutt forsterkningen i en lagret Audyssey-kurve i NexusDeck: 0 til -12 dB, opptil 16 punkter per kanal, lagret ved siden av filen din, som aldri endres.",
+      "description": "Rediger en lagret .ady- eller .oca-kurve i NexusDeck: legg inn, juster og kopier kutt fra 0 til -12 dB, lagre redigeringen ved siden av filen, åpne den igjen eller forkast endringer.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "nb",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Endrer redigering den opprinnelige filen min?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Redigeringen lagres ved siden av filen i denne appen, og den lagrede filen er urørt."
+        "text": "Nei. Redigeringen lagres i denne appen ved siden av kurven, og den lagrede filen endres aldri. Å slette kurven sletter redigeringene dens."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Kan jeg øke en frekvens?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Redigeringer er bare kutt, fra 0 dB ned til -12 dB, mellom 20 Hz og 20 kHz."
+        "text": "Nei. Redigeringer er bare kutt, fra 0 dB ned til -12 dB, mellom 20 Hz og 20 kHz. Et punkt som skyves over 0 dB, stopper på 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Hvorfor sier redigeringsprogrammet at filteret ikke kan bygges?",
+      "name": "Hvor nøye følger det redigerte filteret punktene mine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Det bygde filteret må følge punktene dine innenfor 0.5 dB. Meldingen nevner årsaken. Du kan fortsatt lagre redigeringen."
+        "text": "Statuslinjen sier det for hver redigering, for eksempel \"Det følger punktene dine innenfor 0.01 dB fra 20 Hz til 20 kHz.\" Hvis filteret ikke kan bygges, gir den årsaken, og redigeringen kan fortsatt lagres."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor mange punkter kan en kanal ha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Høyst 16 punkter per kanal, minst 1/12 oktav fra hverandre."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Kan jeg redigere en subwooferkanal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Appen sender ikke subwooferfiltre, så de kanalene kan ikke redigeres."
+        "text": "Nei. Appen sender ikke subwooferfiltre, så subwooferkanaler er låst i editoren."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva skjer hvis jeg forlater uten å lagre?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appen spør \"Forkaste endringer?\". Fortsett å redigere tar deg tilbake til editoren, og Forkast dropper endringene siden forrige lagring."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Slik redigerer du forsterkningen til en lagret kurve",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Åpne editoren",
+      "text": "Åpne en kurve og trykk på Rediger forsterkning, eller åpne Redigeringer og trykk på Ny redigering."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Legg inn et punkt",
+      "text": "Dobbelttrykk på diagrammet eller trykk på Legg til punkt. Et nytt punkt starter på -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Juster punktet",
+      "text": "Velg det og trykk på 0.5 dB ned eller 0.5 dB opp, eller dra det. Fjern punkt sletter det."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Rediger andre kanaler",
+      "text": "Trykk på en kanalbrikke, eller kopier punktene til den gjeldende kanalen til en gruppe kanaler."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Gi redigeringen et navn",
+      "text": "Skriv et navn i Redigeringsnavn, eller behold standardnavnet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Lagre",
+      "text": "Trykk på Lagre. Appen sier at redigeringen ble lagret i denne appen og går tilbake til kurven."
     }
   ]
 }
@@ -228,7 +290,8 @@
     <a class="brand" href="/nb/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Søk i guiden..." data-i18n-empty="Ingen treff for" data-i18n-language="Språk">
-      <a href="/nb/guide/">Brukerveiledning</a>
+      <a href="/nb/features/">Funksjoner</a>
+      <a href="/nb/guide/">Brukerguide</a>
       <a href="/nb/guide/free-and-pro/">Gratis og Pro</a>
       <a href="/nb/guide/supported-receivers/">Mottakere</a>
       <a href="/nb/faq/">FAQ</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/nb/">Hjem</a> &rsaquo; <a href="/nb/guide/">Brukerveiledning</a> &rsaquo; Rediger kurveforsterkning</div>
     <div class="eyebrow">Kurveredigering</div>
     <h1>Kutt forsterkningen i en lagret kurve, <span class="g">ved siden av filen</span></h1>
-    <p>Kurveredigeringen lar deg trekke en kanals respons ned med opptil 12 dB. Redigeringen lagres ved siden av filen. Selve filen endres aldri.</p>
+    <p>Kurveeditoren legger inn kutt på opptil 12 dB på et filter den lagrede filen din allerede har. Redigeringen lagres i denne appen, og selve filen endres aldri.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hva redigeringsprogrammet gjør</div><h2>Bare kutt, på et filter filen allerede inneholder</h2></div>
-<p class="lead">NexusDeck lager ikke kurver og måler ingenting. Redigeringsprogrammet bruker forsterkningskutt på et filter som den lagrede filen din allerede inneholder. Det bygger aldri en kurve fra en måling, legger aldri til et filter filen mangler, og erstatter aldri den lagrede filen.</p><table class="t"><thead><tr><th>Grense</th><th>Verdi</th></tr></thead><tbody><tr><td>Forsterkning</td><td>0 dB ned til -12 dB. Tegnforklaringen lyder "Tillatte redigeringer: 0 dB til -12 dB"</td></tr><tr><td>Frekvens</td><td>20 Hz til 20 kHz</td></tr><tr><td>Punkter per kanal</td><td>Høyst 16</td></tr><tr><td>Avstand</td><td>Punkter ligger minst 1/12 oktav fra hverandre</td></tr><tr><td>Angre</td><td>50 trinn</td></tr></tbody></table><p class="lead">Prøver du å øke, sier redigeringsprogrammet "Økning er ikke tillatt" og stopper punktet øverst i området. Drar du et punkt forbi området, havner det på nærmeste tillatte verdi.</p><div class="gallery"><figure><img alt="Skjermen Rediger kurve på en telefon, med et diagram over den lagrede responsen og redigeringskontroller" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Kurveredigeringen på en telefon.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Start her</div><h2>Hva kurveeditoren gjør</h2></div>
+<div class="feat"><div><p class="lead">Kurveeditoren legger forsterkningskutt på et filter som din lagrede .ady- eller .oca-fil allerede har. Bruk den når én kanal har en topp du vil trekke ned uten å kjøre en ny kalibrering.</p>
+<p>NexusDeck måler ikke, og lager ikke kurver. Editoren bygger aldri en kurve ut fra en måling, legger aldri til et filter filen mangler, og endrer aldri den lagrede filen. Redigeringen din lagres i denne appen, ved siden av filen.</p>
+<ul><li>Bare kutt, fra 0 dB ned til -12 dB. Tegnforklaringen lyder <b>Tillatte redigeringer: 0 dB til -12 dB</b>.</li><li>Fra 20 Hz til 20 kHz.</li><li>Høyst 16 punkter per kanal, minst 1/12 oktav fra hverandre.</li><li>Subwooferkanaler er låst: "Denne appen sender ikke subwooferfiltre, så de kan ikke redigeres".</li></ul>
+<ol class="steps"><li><b>Åpne en kurve.</b> I <a href="/nb/guide/library-and-import/">fanen Kurver</a>, åpne en .ady- eller .oca-fil.</li><li><b>Start en redigering.</b> Trykk på <b>Rediger forsterkning</b>, eller åpne raden <b>Redigeringer</b> og trykk på <b>Ny redigering</b>.</li></ol></div>
+<div class="shots one"><img alt="Skjermen Ny redigering for Front venstre uten punkter ennå, rotasjonstipset øverst og Lagre slått av til et punkt finnes" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis ingen kanal kan redigeres, sier editoren "Ingen kanal i denne filen kan redigeres" og gir hver årsak. Et filteroppsett appen ikke kjenner, er låst med "Dette filteret har et oppsett appen ikke kjenner, så det kan ikke redigeres". Bildene på denne siden kommer fra den innebygde demomottakeren, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gjør en redigering</div><h2>Plasser punkter og form kuttet</h2></div>
-<ol><li>Åpne en kurve fra biblioteket og velg å redigere den. Skjermen har tittelen "Rediger kurve".</li><li>Dobbelttrykk på diagrammet for å legge til et punkt, eller trykk på <b>Legg til punkt</b>. Et nytt punkt starter på -3 dB i det bredeste ledige gapet.</li><li>Dra et punkt, eller bruk <b>0.5 dB ned</b> og <b>0.5 dB opp</b>. Det fine trinnet er 0.1 dB.</li><li>Bruk <b>Fjern punkt</b> for å slette ett punkt, eller <b>Tøm</b> for en kanal for å begynne på nytt med den kanalen.</li><li>Skriv et navn i <b>Redigeringsnavn</b> og lagre. Standardnavnet er "{name} redigering".</li></ol><p class="lead">Diagramtegnforklaringen skiller mellom "Lagret i filen", "Din forsterkningsendring" og "Forhåndsvisning: lagret respons pluss punktene dine". Knip for å zoome, og når du har zoomet, drar du det tomme diagrammet for å flytte deg rundt. På en telefon kan du snu den på siden for et fullskjermsdiagram.</p><p class="lead"><b>Kopier</b>-knapper kopierer punktene til en kanal til en gruppe eller til alle andre kanaler. En <b>Referansekurve</b>-velger tegner en andre kurve bare for sammenligning. Den lagres ikke sammen med redigeringen.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ny redigering</div><h2>Redigeringsskjermen</h2></div>
+<div class="feat rev"><div><p class="lead">En ny redigering åpnes på den første kanalen, med tittelen <b>Ny redigering</b>. Diagrammet viser tre linjer, og statuslinjen under diagrammet forteller om det redigerte filteret kan bygges.</p>
+<ul><li><b>Lagret i filen</b>: filteret slik filen har det.</li><li><b>Forsterkningsendringen din</b>: kuttene du legger inn.</li><li><b>Forhåndsvisning: lagret respons pluss punktene dine</b>: de to sammen.</li></ul>
+<p>På en telefon viser toppen av skjermen "Roter for full visning: vend telefonen sidelengs så fyller diagrammet skjermen." Trykk på <b>Lukk</b> for å skjule tipset. Til du legger til et punkt, er <b>Lagre</b> av og skjermen sier "Legg til minst ett punkt før du lagrer". Statuslinjen lyder "Ingen punkter på Front venstre, så det er ikke noe redigert filter å bygge."</p>
+<ol class="steps"><li><b>Les hintet.</b> "Dobbelttrykk på diagrammet for å legge til et punkt. Dra et punkt for å flytte det. Bare kutt, ned til -12 dB. Knip for å zoome. Når du har zoomet, dra det tomme diagrammet for å bevege deg rundt."</li><li><b>Sjekk kanalen.</b> Brikkeraden under diagrammet viser hvilken kanal du er på.</li></ol></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "Den lagrede filen samsvarer ikke med biblioteksoppføringen sin, så den kan ikke redigeres. Importer filen på nytt" betyr at filen på enheten endret seg etter importen. Importer den på nytt fra <a href="/nb/guide/library-and-import/">biblioteket</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hvor den lagres</div><h2>Ved siden av filen, aldri i den</h2></div>
-<p class="lead">Redigeringen lagres i denne appen ved siden av kurven, knyttet til akkurat den filen. Importerer du en endret versjon av filen, gjelder ikke den gamle redigeringen lenger, og appen sier at den ble laget mot en annen versjon. Sletter du en kurve, slettes redigeringene dens. Redigeringer følger med i eksporten av bibliotekssikkerhetskopien.</p><p class="lead">Lagring skriver ingenting til en mottaker. De vanlige sendeknappene bruker kurven slik den er lagret, uten redigeringene dine. For å sende en redigering, se <a href="/nb/guide/send-an-edit/">Send en redigering</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Punkter</div><h2>Legg inn et punkt</h2></div>
+<div class="feat"><div><p class="lead">Et punkt er ett kutt ved én frekvens. Editoren bygger et filter som følger punktene dine og sjekker det underveis.</p>
+<ol class="steps"><li><b>Dobbelttrykk på diagrammet</b> der du vil ha kuttet, eller trykk på <b>Legg til punkt</b>. Et nytt punkt starter på -3 dB.</li><li><b>Les punktet.</b> Listen under <b>PUNKTER PÅ FRONT VENSTRE (1)</b> viser det, for eksempel "632 Hz, -3.0 dB", og merker det "Valgt".</li><li><b>Les statuslinjen.</b> Når filteret kan bygges, sier den "Det redigerte filteret kan bygges. Det følger punktene dine innenfor 0.01 dB fra 20 Hz til 20 kHz. Det er ikke sendt til en mottaker."</li></ol>
+<p>Tallet i den linjen er hvor nøye det bygde filteret følger punktene dine for denne redigeringen. Mens du drar, lyder linjen "Filteret bygges på nytt når du slipper punktet."</p></div>
+<div class="shots one"><img alt="Front venstre med ett punkt ved 632 Hz og -3.0 dB, og statuslinjen som sier at filteret følger punktene innenfor 0.01 dB" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "En kanal har høyst 16 punkter" når kanalen er full. "For nær et annet punkt. Punkter ligger minst 1/12 oktav fra hverandre" når et nytt punkt havner ved siden av et du har. "Det redigerte filteret kan ikke bygges" gir en årsak, og redigeringen kan fortsatt lagres.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Byggekontrollen</div><h2>Redigeringsprogrammet forteller om redigeringen kan sendes</h2></div>
-<p class="lead">Mens du redigerer, prøver appen å bygge det redigerte filteret og viser resultatet. Når det går, sier den at filteret følger punktene dine innenfor et oppgitt antall dB, og at det ikke er sendt. Når det ikke går, oppgir den årsaken, og du kan fortsatt lagre redigeringen.</p><p class="lead">Kontrollen er streng. Det bygde filteret avvises hvis det avviker fra punktene dine med mer enn 0.5 dB noe sted, eller er mer enn 0.25 dB høyere enn det lagrede filteret.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Finjustering</div><h2>Flytt, juster og fjern et punkt</h2></div>
+<div class="feat rev"><div><p class="lead">Når et punkt er valgt, endrer knappene under listen det i trinn. Bruk dem når en dra-bevegelse er for grov på en liten skjerm.</p>
+<ol class="steps"><li><b>Velg punktet.</b> Trykk på det på diagrammet eller i listen. Når ingenting er valgt, sier listen "Trykk på et punkt på diagrammet eller i listen for å velge det. Pilene flytter det da 0.5 dB."</li><li><b>Juster det.</b> Trykk på <b>0.5 dB ned</b> eller <b>0.5 dB opp</b>.</li><li><b>Eller dra det</b> langs diagrammet for å endre både frekvens og dybde.</li><li><b>Fjern det.</b> Trykk på <b>Fjern punkt</b>, eller trykk på <b>Tøm Front venstre</b> for å starte den kanalen på nytt.</li><li><b>Gå et steg tilbake.</b> Bruk <b>Angre</b> og <b>Gjør om</b> i linjen over diagrammet. Etter en knipezoom henter <b>Vis hele kurven</b> tilbake hele området.</li></ol></div>
+<div class="shots one"><img alt="Front venstre-punktet justert fra -3.0 dB til -4.0 dB, fortsatt valgt, med 0.5 dB ned, 0.5 dB opp og Fjern punkt under" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> En økning blir aldri lagt inn. Skyv et punkt over 0 dB, og editoren sier "Økninger er ikke tillatt. Redigeringer kutter bare, fra 0 dB til -12 dB, så punktet stopper på 0 dB." Dra forbi -12 dB, og notatet sier at punktet ble plassert på nærmeste verdi.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hva som ikke kan redigeres</div><h2>Sperrer du kan møte</h2></div>
-<ul><li>Subwooferkanaler. Appen sender ikke subwooferfiltre, så de kan ikke redigeres.</li><li>Et filter med et oppsett appen ikke kjenner.</li><li>En fil som ikke lenger stemmer med bibliotekposten sin. Importer filen på nytt.</li><li>Det innebygde eksemplet kan redigeres og lagres, men sendes aldri til en mottaker.</li></ul><p class="lead">Hvis du går ut med ulagrede endringer, spør appen først "Forkaste endringer?".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanaler</div><h2>Rediger en annen kanal</h2></div>
+<div class="feat"><div><p class="lead">Hver kanal har sine egne punkter. Brikkeraden under diagrammet bytter kanal, og en brikke viser antall punkter, som <b>Front venstre (1)</b>.</p>
+<ol class="steps"><li><b>Trykk på en kanalbrikke</b>, for eksempel <b>Senter</b>.</li><li><b>Legg til punkter</b> på samme måte. Overskriften endres til <b>SENTERFILTER</b> og listen til <b>PUNKTER PÅ SENTER</b>.</li><li><b>Gå tilbake</b> til en hvilken som helst brikke for å fortsette på den kanalen.</li></ol>
+<p>En <b>Referansekurve</b>-velger kan tegne en annen bibliotekskurve bak denne. "Referansekurven tegnes bare for sammenligning. Den lagres ikke med redigeringen." For å sammenligne to hele filer, bruk <a href="/nb/guide/compare-curves/">Sammenlign</a>.</p></div>
+<div class="shots one"><img alt="Senter valgt i kanalbrikkene med ett punkt ved 632 Hz, mens brikken Front venstre fortsatt viser sitt eget antall punkter" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> En låst kanal viser årsaken som en linje, for eksempel en subwoofer. Hvis referansefilen ikke har en slik kanal, sier editoren det og tegner ingen referanse der.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Navn og kopier</div><h2>Gi redigeringen et navn og kopier punkter</h2></div>
+<div class="feat rev"><div><p class="lead">Under punktlisten står feltet <b>Redigeringsnavn</b>, kopiknappene og sendeknappen. Rull ned for å nå dem.</p>
+<ol class="steps"><li><b>Gi den et navn.</b> Standardnavnet er kurvenavnet pluss "redigering", her "Living Room - Main Seat redigering". Skriv over det, eller trykk på <b>Tøm navn</b>. En teller viser antall tegn som er igjen.</li><li><b>Kopier punkter.</b> Trykk på en kopiknapp for å legge punktene til den gjeldende kanalen på andre kanaler: <b>Kopier Front venstre til Front V/H</b>, <b>Kopier Front venstre til Senter</b>, <b>Kopier Front venstre til Surround</b>, <b>Kopier Front venstre til Høyde</b> eller <b>Kopier Front venstre til alle andre kanaler</b>.</li><li><b>Send, hvis du vil.</b> <b>Send denne redigeringen til Preset 1</b> er dekket under <a href="/nb/guide/send-an-edit/">Send en redigering</a>.</li></ol></div>
+<div class="shots one"><img alt="Nedre del av editoren med feltet Redigeringsnavn, kopiknappene for Front venstre for hver gruppe, og Send denne redigeringen til Preset 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "Gi redigeringen et navn før du lagrer" hvis navnet er tomt. "Det er ingen punkter å kopiere på denne kanalen" hvis kanalen du kopierer fra, ikke har noen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lagre</div><h2>Lagre redigeringen</h2></div>
+<div class="feat"><div><p class="lead">Lagre beholder redigeringen i denne appen, ved siden av kurven. Den skriver ingenting til en mottaker og endrer ikke filen.</p>
+<ol class="steps"><li><b>Trykk på Lagre</b> øverst til høyre. Den trenger et navn og minst ett punkt.</li><li><b>Les meldingen.</b> Appen sier "Lagret \"Living Room - Main Seat redigering\" i denne appen" og lukker editoren.</li><li><b>Sjekk kurvesiden.</b> Raden <b>Redigeringer</b> viser nå antallet 1.</li></ol>
+<p>Den vanlige knappen <b>Send til Preset 1</b> på kurvesiden sender fortsatt filen som lagret, uten redigeringene dine. Se <a href="/nb/guide/send-to-receiver/">Send til mottaker</a>.</p></div>
+<div class="shots one"><img alt="Kurvesiden etter lagring, med raden Redigeringer som viser 1 og knappene Send til Preset 1, Sammenlign, Rediger forsterkning og Eksporter" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "Redigeringen ble ikke lagret." eller "Ikke lagret:" med en årsak betyr at ingenting ble lagret. Punktene dine blir stående på skjermen, så prøv igjen. Å slette kurven fra biblioteket sletter redigeringene dens også.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redigeringslisten</div><h2>Finn, åpne eller slett en redigering</h2></div>
+<div class="feat rev"><div><p class="lead">Raden <b>Redigeringer</b> på kurvesiden åpner listen over redigeringer lagret for den kurven. Hver rad gir navnet, antall punkter per kanal og når den ble lagret.</p>
+<p>Listen starter med merknaden: "En redigering er et sett med forsterkningskutt du legger inn på denne kurven. Redigeringer lagres i denne appen. En redigert .ady eller .oca kan kun sendes til Høyttalerpreset 1, som et beregnet filter, ikke målt."</p>
+<ol class="steps"><li><b>Trykk på Redigeringer</b> på kurvesiden.</li><li><b>Les en rad</b>, for eksempel "2 punkter: FV 1, S 1".</li><li><b>Åpne den</b> ved å trykke på raden, eller start en ny med <b>Ny redigering</b>.</li><li><b>Slett den</b> med <b>Slett redigering</b>. Dialogen <b>Slette redigering?</b> sier at redigeringen "fjernes fra denne appen. Kurvefilen røres ikke."</li></ol></div>
+<div class="shots one"><img alt="Redigeringsarket som lister én lagret redigering med to punkter, FV 1 og S 1, lagringstidspunktet, Slett redigering og Ny redigering" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "Redigeringene ble ikke lastet." betyr at listen ikke kunne leses; lukk den og åpne den på nytt. En tom liste lyder "Ingen redigeringer av denne kurven ennå."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Åpne på nytt</div><h2>Åpne en lagret redigering på nytt</h2></div>
+<div class="feat"><div><p class="lead">En lagret redigering åpnes med tittelen <b>Rediger kurve</b>, med hvert punkt der du forlot det. Skjermen sier "Ingenting har endret seg siden denne redigeringen ble lagret" og Lagre har ingenting å gjøre.</p>
+<ol class="steps"><li><b>Åpne redigeringen</b> fra Redigeringslisten.</li><li><b>Sjekk brikkene.</b> Kanaler med punkter viser et antall, her <b>Front venstre (1)</b> og <b>Senter (1)</b>.</li><li><b>Endre den</b> og trykk på <b>Lagre</b>, eller gå ut med Tilbake hvis ingenting er endret.</li></ol></div>
+<div class="shots one"><img alt="Lagret redigering åpnet på nytt som Rediger kurve, med Front venstre og Senter som har ett punkt hver og merknaden om at ingenting har endret seg" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> "Denne redigeringen ble laget mot en annen versjon av kurvefilen, så punktene brukes ikke her" vises når kurven ble importert på nytt i endret form. En redigering er knyttet til den nøyaktige filen den ble laget på.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Forlate</div><h2>Forkast endringer</h2></div>
+<div class="feat rev"><div><p class="lead">Hvis du forlater editoren med endringer du ikke har lagret, spør appen først.</p>
+<ol class="steps"><li><b>Trykk på Tilbake</b> med ulagrede endringer.</li><li><b>Les dialogen.</b> "Forkaste endringer?" med "Endringene i denne redigeringen er ikke lagret."</li><li><b>Velg.</b> <b>Fortsett å redigere</b> tar deg tilbake til editoren. <b>Forkast</b> går ut og dropper endringene siden forrige lagring.</li></ol></div>
+<div class="shots one"><img alt="Dialogen Forkast endringer på et nettbrett som sier at endringene i denne redigeringen ikke er lagret, med Fortsett å redigere og Forkast" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hva kan gå galt.</b> Forkast kan ikke angres. En lagret versjon av redigeringen, hvis det finnes en, blir som den var.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nettbrett</div><h2>Stående og liggende på et nettbrett</h2></div>
+<div class="feat"><div><p class="lead">På et nettbrett bruker editoren de samme kontrollene med mer plass. Stående ligger diagrammet over punktlisten og navnefeltet, som på en telefon.</p>
+<ol class="steps"><li><b>Hold det oppreist</b> for det stablede oppsettet.</li><li><b>Vend det sidelengs</b> for full visning. Diagrammet fyller venstre side, og et sidepanel har punktlisten, justeringsknappene, <b>KURVEOPPSETT</b>, redigeringsnavnet og en <b>Kanal</b>-velger.</li><li><b>Les merknaden i sidepanelet:</b> "Redigeringer lagres bare i denne appen. Send bruker kurven som lagret, uten redigeringene dine."</li></ol></div>
+<div class="gallery"><figure><img alt="Nettbretteditor stående med diagrammet over punktlisten for Front venstre, justeringsknapper og redigeringsnavnfeltet" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Trinn 1: stående.</figcaption></figure><figure><img alt="Nettbrett liggende i full visning med diagrammet til venstre og et sidepanel med punkter, kurveoppsett og kanalvelger" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Trinn 2: liggende full visning.</figcaption></figure></div></div>
+<div class="note"><b>Hva kan gå galt.</b> Full visning trenger at enheten vendes sidelengs. For neste trinn, se <a href="/nb/guide/send-an-edit/">Send en redigering</a> og <a href="/nb/guide/undo-an-edit/">Angre en redigert sending</a>. Free- og Pro-grenser står under <a href="/nb/guide/free-and-pro/">Free og Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Vanlige spørsmål</div>
       <h2>Spørsmål og svar</h2>
     </div>
-    <details open><summary>Endrer redigering den opprinnelige filen min?</summary><div class="body">Nei. Redigeringen lagres ved siden av filen i denne appen, og den lagrede filen er urørt.</div></details>
-    <details><summary>Kan jeg øke en frekvens?</summary><div class="body">Nei. Redigeringer er bare kutt, fra 0 dB ned til -12 dB, mellom 20 Hz og 20 kHz.</div></details>
-    <details><summary>Hvorfor sier redigeringsprogrammet at filteret ikke kan bygges?</summary><div class="body">Det bygde filteret må følge punktene dine innenfor 0.5 dB. Meldingen nevner årsaken. Du kan fortsatt lagre redigeringen.</div></details>
-    <details><summary>Kan jeg redigere en subwooferkanal?</summary><div class="body">Nei. Appen sender ikke subwooferfiltre, så de kanalene kan ikke redigeres.</div></details>
+    <details open><summary>Endrer redigering den opprinnelige filen min?</summary><div class="body">Nei. Redigeringen lagres i denne appen ved siden av kurven, og den lagrede filen endres aldri. Å slette kurven sletter redigeringene dens.</div></details>
+    <details><summary>Kan jeg øke en frekvens?</summary><div class="body">Nei. Redigeringer er bare kutt, fra 0 dB ned til -12 dB, mellom 20 Hz og 20 kHz. Et punkt som skyves over 0 dB, stopper på 0 dB.</div></details>
+    <details><summary>Hvor nøye følger det redigerte filteret punktene mine?</summary><div class="body">Statuslinjen sier det for hver redigering, for eksempel "Det følger punktene dine innenfor 0.01 dB fra 20 Hz til 20 kHz." Hvis filteret ikke kan bygges, gir den årsaken, og redigeringen kan fortsatt lagres.</div></details>
+    <details><summary>Hvor mange punkter kan en kanal ha?</summary><div class="body">Høyst 16 punkter per kanal, minst 1/12 oktav fra hverandre.</div></details>
+    <details><summary>Kan jeg redigere en subwooferkanal?</summary><div class="body">Nei. Appen sender ikke subwooferfiltre, så subwooferkanaler er låst i editoren.</div></details>
+    <details><summary>Hva skjer hvis jeg forlater uten å lagre?</summary><div class="body">Appen spør "Forkaste endringer?". Fortsett å redigere tar deg tilbake til editoren, og Forkast dropper endringene siden forrige lagring.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Les videre</div><h2>Relaterte guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/nb/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Send en redigering</h3><p>Send en lagret redigering til Høyttalerpreset 1 som et beregnet filter, bekreft og se at den blir ferdig.</p></a>
+      <a class="gcard" href="/nb/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Angre en redigert sending</h3><p>Angre en redigert sending ved å sende den lagrede filen til Preset 1 igjen. Det teller som en sending.</p></a>
+      <a class="gcard" href="/nb/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Send til mottaker</h3><p>Send en lagret .ady eller .oca til et høyttalerpreset: velg, sjekk, bekreft og se at den blir ferdig.</p></a>
+    </div>
   </div>
 </section>
 
@@ -300,9 +434,9 @@
       <a href="/nb/guide/privacy-and-data/">Personvern og data</a>
       <a href="https://www.miyarahub.com/privacy.html">Personvernerklæring</a>
       <a href="https://www.miyarahub.com/terms.html">Vilkår for bruk</a>
-      <a href="/nb/legal/">Juridisk informasjon og varemerker</a>
+      <a href="/nb/legal/">Juridisk og varemerker</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy laget av uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent av eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy fra uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
   </div>
 </footer>
 

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kurvedetaljer: filfakta og kanaldiagrammer | NexusDeck</title>
+<meta name="description" content="Les en kurves detaljside i NexusDeck: målmottaker, MultEQ-nivå og målkurve, deretter hver kanals avstand, nivå, delefrekvens, filter og impuls." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/nb/guide/curve-details/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-details/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-details/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-details/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-details/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-details/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-details/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-details/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-details/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-details/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-details/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-details/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-details/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-details/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-details/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-details/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-details/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-details/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-details/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-details/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-details/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-details/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-details/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-details/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-details/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-details/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-details/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-details/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-details/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-details/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-details/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-details/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="nb_NO" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kurvedetaljer: filfakta og kanaldiagrammer | NexusDeck" />
+<meta property="og:description" content="Les en kurves detaljside i NexusDeck: målmottaker, MultEQ-nivå og målkurve, deretter hver kanals avstand, nivå, delefrekvens, filter og impuls." />
+<meta property="og:url" content="https://nexusdeck.app/nb/guide/curve-details/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kurvedetaljer: filfakta og kanaldiagrammer | NexusDeck" />
+<meta name="twitter:description" content="Les en kurves detaljside i NexusDeck: målmottaker, MultEQ-nivå og målkurve, deretter hver kanals avstand, nivå, delefrekvens, filter og impuls." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Et kalibreringsbibliotek for .ady-, .oca-, Dirac Live- og MultEQ-X-filer, for AV-receivere fra Denon og Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "nb"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-details/#article",
+      "headline": "Kurvedetaljer, kanal for kanal",
+      "description": "Les en kurves detaljside i NexusDeck: målmottaker, MultEQ-nivå og målkurve, deretter hver kanals avstand, nivå, delefrekvens, filter og impuls.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-details/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "nb",
+      "image": "https://nexusdeck.app/screenshots/detail-01-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-details/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hvordan åpner jeg detaljsiden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Åpne kurven fra fanen Kurver og trykk på raden Detaljer, som lyder Mål, notater, kanaler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva betyr nivå ukjent?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Filen har ikke et nivå appen kan lese for den kanalen. Det er ikke et nivå på null."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jeg endre en høyttalers avstand eller delefrekvens her?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Informasjon-siden leser dem bare fra filen. En sending skriver verdiene filen inneholder, og NexusDeck har ingen måte å redigere dem på; AVR Maestro er appen for det."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva er de to linjene på et kanaldiagram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Filter, heltrukket, er korreksjonen lagret i filen. Mikrofonposisjon 1, stiplet, er responsen målt ved den første mikrofonposisjonen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor kommer impuls og gruppeforsinkelse fra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De regnes ut fra filteret lagret i filen, ved 48 kHz. Trykk på Impuls eller Gruppeforsinkelse under hvert diagram."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-details/#howto",
+  "name": "Slik sjekker du en kurves detaljer i NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Åpne kurven",
+      "text": "Trykk på kurven på fanen Kurver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Trykk på Detaljer",
+      "text": "Trykk på raden Detaljer under handlingsknappene."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Sjekk filfaktaene",
+      "text": "Les Målmottaker, MultEQ-nivå og Målkurve i tabellen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Rull til en kanal",
+      "text": "Les linjen med avstand, nivå og delefrekvens, deretter diagrammet Filter og Mikrofonposisjon 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Bytt tidsvisning",
+      "text": "Trykk på Impuls eller Gruppeforsinkelse under diagrammet."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hjem",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brukerguide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Kurvedetaljer",
+      "item": "https://nexusdeck.app/guide/curve-details/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Hopp til innhold</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/nb/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Søk i guiden..." data-i18n-empty="Ingen treff for" data-i18n-language="Språk">
+      <a href="/nb/features/">Funksjoner</a>
+      <a href="/nb/guide/">Brukerguide</a>
+      <a href="/nb/guide/free-and-pro/">Gratis og Pro</a>
+      <a href="/nb/guide/supported-receivers/">Mottakere</a>
+      <a href="/nb/faq/">FAQ</a>
+      <a href="/nb/download/" class="cta">Last ned</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/nb/">Hjem</a> &rsaquo; <a href="/nb/guide/">Brukerveiledning</a> &rsaquo; Kurvedetaljer</div>
+    <div class="eyebrow">Biblioteket ditt</div>
+    <h1>Kurvedetaljer, <span class="g">kanal for kanal</span></h1>
+    <p>Detaljsiden leser opp hva en kalibreringsfil inneholder: hvem den ble laget for, hvordan, og hva hver kanal har.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Detaljsiden</div><h2>Åpne detaljsiden</h2></div>
+<div class="feat"><div><p class="lead">Detaljsiden viser hva som er inne i en kalibreringsfil, kanal for kanal, pluss din egen vurdering, notater, mappe og tagger. Bruk den til å sjekke en fil før du sender den: hvilken mottaker den ble laget for, hvilket MultEQ-nivå, hvilken målkurve, og hva hver kanal inneholder.</p>
+<ol class="steps"><li><b>Åpne en kurve.</b> Trykk på den på fanen <b>Kurver</b>. <a href="/nb/guide/curve-page-and-charts/">Kurvesiden</a> åpnes.</li><li><b>Trykk på Detaljer.</b> Raden lyder <b>Detaljer</b>, <b>Mål, notater, kanaler</b>.</li><li><b>Les fra toppen.</b> Siden har tittelen <b>Detaljer</b>. Det første kortet har kurvenavnet og en tabell med filfakta.</li></ol>
+<p>Skjermbildene på denne siden kommer fra den innebygde demomottakeren, vist som Marantz CINEMA 30 (DEMO), på .ady-filen Living Room - Main Seat.</p></div>
+<div class="shots one"><img alt="Toppen av detaljsiden med filfaktatabellen for Living Room - Main Seat, stjernevurderingen, det tomme notatkortet og Organiser" srcset="/screenshots/detail-01-top-662.webp 662w, /screenshots/detail-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-01-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis filen ikke kunne leses, sier siden det i stedet for tabellen. En .oca-fil viser sitt eget sett med rader, og en verdi filen ikke har, lyder <b>Ikke lagret i denne filen</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Filfakta</div><h2>Lese filfaktatabellen</h2></div>
+<div class="feat rev"><div><p class="lead">Tabellen gjentar det filen sier om seg selv. NexusDeck leser den; den regner ikke ut noe av det.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Rad</th><th>På bildet</th><th>Hva den forteller deg</th></tr></thead><tbody>
+<tr><td>Format</td><td>Audyssey .ady</td><td>Typen fil.</td></tr>
+<tr><td>Målmottaker</td><td>Marantz CINEMA 30</td><td>Modellen filen ble laget for.</td></tr>
+<tr><td>Versjon av kalibreringsformatet</td><td>00.08</td><td>Versjonen skrevet i filen.</td></tr>
+<tr><td>MultEQ-nivå</td><td>MultEQ XT32</td><td>Audyssey-nivået, som må samsvare med mottakeren.</td></tr>
+<tr><td>Målkurve</td><td>Audyssey Reference</td><td>Målet filen ble laget med.</td></tr>
+<tr><td>Kanaler</td><td>13</td><td>Hvor mange kanaler filen har.</td></tr>
+<tr><td>Dynamic EQ, Dynamic Volume, LFC, Auro-3D</td><td>On, Off, Off, On</td><td>Innstillingene lagret i filen.</td></tr>
+<tr><td>Kildeverktøy</td><td>Audyssey MultEQ Editor</td><td>Programmet som lagde filen.</td></tr>
+<tr><td>Filstørrelse, Importert</td><td>3.4 MB, 26. nov. 2026, 4:26 PM</td><td>Den lagrede størrelsen og når du importerte den.</td></tr>
+</tbody></table></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> En fil der MultEQ-nivået ikke samsvarer med mottakeren, blokkeres ved sending, og en annen målmottakermodell gir en advarsel først. Sjekk disse to radene før du sender. Se <a href="/nb/guide/send-to-receiver/">Send til en mottaker</a> og <a href="/nb/guide/supported-receivers/">Støttede mottakere</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kortene dine</div><h2>Vurdering, notater og organiser</h2></div>
+<div class="feat"><div><p class="lead">Under tabellen kommer tre kort som tilhører deg, ikke filen.</p>
+<ul><li><b>VURDERING</b>: én til fem stjerner. <b>Trykk på en stjerne for å gi denne kurven en score. Trykk på gjeldende vurdering for å fjerne den.</b></li><li><b>NOTATER</b>: fri tekst, med <b>Legg til notater</b> eller <b>Rediger notater</b>.</li><li><b>ORGANISER</b>: <b>Mappe og tagger</b>, med feltet <b>Mappe</b>, taggbrikkene dine og <b>Ny tagg</b>.</li></ul>
+<p>Trinn for trinn for alle tre står under <a href="/nb/guide/folders-tags-search/">Mapper, tagger, vurdering og notater</a>.</p></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Ingen av disse endrer filen eller når mottakeren. Søket leser notatene og taggene dine, så de hjelper deg også å finne kurven senere; se <a href="/nb/guide/browse-and-search/">Bla, søk og sorter</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanalkort</div><h2>Kanalkortene</h2></div>
+<div class="feat rev"><div><p class="lead">Under ORGANISER viser siden ett kort per kanal. Hvert kort åpner med kanalnavnet og én linje med høyttalerfakta fra filen.</p>
+<ol class="steps"><li><b>Rull ned</b> forbi ORGANISER. Det første kortet her er <b>FRONT VENSTRE</b>.</li><li><b>Les faktalinjen.</b> Den gir avstanden, nivået og delefrekvensen, for eksempel <b>avstand 2.43 m • nivå ukjent • delefrekvens fullt område</b>.</li><li><b>Les diagrammet</b> under den. Neste avsnitt forklarer linjene.</li></ol></div>
+<div class="shots one"><img alt="Detaljsiden rullet til kortet Front venstre med avstand 2.43 m, nivå ukjent, delefrekvens fullt område og filterdiagrammet" srcset="/screenshots/detail-04-scroll1-662.webp 662w, /screenshots/detail-04-scroll1.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-04-scroll1.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva som kan gå galt.</b> "nivå ukjent" betyr at filen ikke inneholder et nivå appen kan lese for den kanalen; det er ikke et nivå på null. "delefrekvens fullt register" betyr at filen ikke inneholder noen delefrekvens for den høyttaleren. Informasjon-siden viser dem fra filen. En sending skriver nivåene, avstandene og delefrekvensene filen inneholder; NexusDeck har ingen måte å redigere dem på. Bruk AVR Maestro til det. Se <a href="/nb/guide/speaker-settings/">Høyttalerinnstillinger</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Filterdiagram</div><h2>Filteret og mikrofonposisjonslinjen</h2></div>
+<div class="feat"><div><p class="lead">Hvert kanaldiagram kan ha to linjer, navngitt i tegnforklaringen under det.</p>
+<ul><li><b>Filter</b>, den heltrukne linjen: korreksjonsfilteret lagret i filen for den kanalen.</li><li><b>Mikrofonposisjon 1</b>, den stiplede linjen: responsen målt ved den første mikrofonposisjonen, når filen har den.</li></ul>
+<ol class="steps"><li><b>Finn tegnforklaringen</b> under diagrammet: <b>Filter</b> og <b>Mikrofonposisjon 1</b>.</li><li><b>Sammenlign de to linjene.</b> Den stiplede linjen er det mikrofonen hørte; den heltrukne linjen er det filen korrigerer med.</li><li><b>Gå videre</b> til neste kort, her <b>SENTER</b> ved <b>avstand 1.80 m</b>.</li></ol></div>
+<div class="shots one"><img alt="Impulsresponsdiagram for Front venstre og kortet Senter under med avstand 1.80 m og filterdiagrammet" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> En kanal uten noen av linjene viser <b>Ingen filter- eller måledata på denne kanalen.</b> Diagrammets nivåskala kan være ulik fra kort til kort, så les aksen før du sammenligner to kanaler med øyet. For å legge kanaler over hverandre på én skala, bruk <b>Alle</b> på <a href="/nb/guide/curve-page-and-charts/">kurvesiden</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Impuls og gruppeforsinkelse</div><h2>Impuls og gruppeforsinkelse</h2></div>
+<div class="feat rev"><div><p class="lead">Under hvert filterdiagram viser en bryter det samme filteret i tid. <b>Impuls</b> tegner impulsresponsen fra 0 til 8 ms. <b>Gruppeforsinkelse</b> tegner forsinkelsen mot frekvens. Begge regnes ut fra filteret lagret i filen, ved 48 kHz.</p>
+<ol class="steps"><li><b>Trykk på Impuls</b> for å se impulsresponsen. Den vises først.</li><li><b>Trykk på Gruppeforsinkelse</b> for å bytte.</li><li><b>Gjenta per kanal.</b> Hvert kort har sin egen bryter.</li></ol></div>
+<div class="shots one"><img alt="Impulsresponsdiagram for senterkanalen fra 0 til 8 ms og kortet Front høyre med avstand 2.19 m under" srcset="/screenshots/detail-06-scroll3-662.webp 662w, /screenshots/detail-06-scroll3.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-06-scroll3.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Disse diagrammene viser filteret, ikke rommet ditt. De er bare til lesing, og ingenting på dem kan endres eller sendes.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Flere kanaler</div><h2>Rulle gjennom hver kanal</h2></div>
+<div class="feat"><div><p class="lead">Kortene fortsetter for hver kanal i filen: <b>FRONT HØYRE</b> ved <b>avstand 2.19 m</b>, deretter <b>SURROUND VENSTRE</b> ved <b>avstand 2.43 m</b>, og så videre til den siste kanalen i filen.</p>
+<ol class="steps"><li><b>Fortsett å rulle</b> for å nå kanalen du vil ha.</li><li><b>Gå opp igjen</b> til toppen for tabellen og kortene dine.</li></ol></div>
+<div class="shots one"><img alt="Kortet Front høyre med tidsdiagrammet og kortet Surround venstre som starter under ved avstand 2.43 m" srcset="/screenshots/detail-07-scroll4-662.webp 662w, /screenshots/detail-07-scroll4.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-07-scroll4.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> En fil med 13 kanaler gir en lang side. Hvis du bare trenger formen på hver kanal, er overlegget <b>Alle</b> på kurvesiden raskere.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca-filer</div><h2>Detaljene til en .oca-fil</h2></div>
+<div class="feat rev"><div><p class="lead">En .oca-fil fra A1 Evo eller AcoustiX har andre fakta enn en .ady, så detaljsiden viser sine egne rader. Avhengig av filen inkluderer de <b>EQ-nivå</b>, <b>Preset for målkurve</b>, innstillingene for Dynamic EQ, Dynamic Volume og LFC, <b>Bassfyll</b>, <b>Myk avrulling</b>, <b>LFE LPF</b>, <b>Forsterkertilordning</b> og <b>Subwoofere</b>.</p>
+<p>Hvert .oca-kanalkort lister høyttaleren, avstanden og nivået filen har. En verdi filen utelater, lyder <b>Ikke lagret i denne filen</b>, og en kanal uten filter lyder <b>Fildata utilgjengelig på denne kanalen.</b></p></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> En .oca-fil blokkeres før sending på en mottaker der appen ikke kjenner filteroppsettet. Sjekk nivået før du sender; se <a href="/nb/guide/send-to-receiver/">Send til en mottaker</a> og <a href="/nb/guide/supported-receivers/">Støttede mottakere</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Topplinje</div><h2>Del fil og menyen</h2></div>
+<div class="feat"><div><p class="lead">Detaljsiden har de samme handlingene i topplinjen som kurvesiden.</p>
+<ul><li><b>Del fil</b> deler den lagrede filen, byte for byte.</li><li><b>Vis meny</b> har <b>Gi nytt navn</b> og <b>Slett</b>.</li><li><b>Tilbake</b> går tilbake til kurvesiden.</li></ul>
+<p>Knappene for send, sammenlign og rediger er på kurvesiden, ikke her. Se <a href="/nb/guide/send-to-receiver/">Send til en mottaker</a> og <a href="/nb/guide/edit-gains/">Rediger forsterkning</a>.</p></div>
+</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Vanlige spørsmål</div>
+      <h2>Spørsmål og svar</h2>
+    </div>
+    <details open><summary>Hvordan åpner jeg detaljsiden?</summary><div class="body">Åpne kurven fra fanen Kurver og trykk på raden Detaljer, som lyder Mål, notater, kanaler.</div></details>
+    <details><summary>Hva betyr nivå ukjent?</summary><div class="body">Filen har ikke et nivå appen kan lese for den kanalen. Det er ikke et nivå på null.</div></details>
+    <details><summary>Kan jeg endre en høyttalers avstand eller delefrekvens her?</summary><div class="body">Nei. Informasjon-siden leser dem bare fra filen. En sending skriver verdiene filen inneholder, og NexusDeck har ingen måte å redigere dem på; AVR Maestro er appen for det.</div></details>
+    <details><summary>Hva er de to linjene på et kanaldiagram?</summary><div class="body">Filter, heltrukket, er korreksjonen lagret i filen. Mikrofonposisjon 1, stiplet, er responsen målt ved den første mikrofonposisjonen.</div></details>
+    <details><summary>Hvor kommer impuls og gruppeforsinkelse fra?</summary><div class="body">De regnes ut fra filteret lagret i filen, ved 48 kHz. Trykk på Impuls eller Gruppeforsinkelse under hvert diagram.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Les videre</div><h2>Relaterte guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/nb/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Bibliotek og import</h3><p>Fanen Kurver, knappen Importer, hvilke filer som kan importeres, og Free-grensen på tre kurvefiler.</p></a>
+      <a class="gcard" href="/nb/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Bla, søk og sorter</h3><p>Søk, filterbrikker, sorteringsrekkefølge, vurderingsfilter og rutenett- eller listevisning på fanen Kurver.</p></a>
+      <a class="gcard" href="/nb/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Velg flere kurver</h3><p>Trykk og hold for å velge flere kurver, og sammenlign, slett, flytt til en mappe eller tagg dem samtidig.</p></a>
+      <a class="gcard" href="/nb/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Mapper, tagger, vurdering og notater</h3><p>Legg en kurve i en mappe, tagg den, vurder den og skriv notater på detaljsiden.</p></a>
+      <a class="gcard" href="/nb/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Kurveside og diagrammer</h3><p>Kurvesiden: diagram, kanalbrikker, send, sammenlign, rediger forsterkning, eksporter, del og Curve Studio.</p></a>
+      <a class="gcard" href="/nb/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Målinger</h3><p>Se .frd-, REW-tekst-, Dirac .liveproject- og MultEQ-X .mqx-målinger, og se og sammenlign kurvene deres.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ha alle kalibreringer på ett sted</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommer til Android, iPhone, iPad, Mac og Windows. Se hvor hver butikk står.</p>
+    <div class="badges">
+      <a class="store" href="/nb/download/#google-play" data-store="google-play"><span class="sk">Kommer snart til</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/nb/download/#app-store" data-store="app-store"><span class="sk">Kommer snart til</span><span class="sn">App Store</span></a>
+      <a class="store" href="/nb/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Kommer snart til</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/nb/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Kommer snart til</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/nb/guide/">Brukerveiledning</a>
+      <a href="/nb/faq/">FAQ</a>
+      <a href="/nb/download/">Last ned</a>
+      <a href="/nb/guide/troubleshooting/">Feilsøking</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/nb/guide/privacy-and-data/">Personvern og data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Personvernerklæring</a>
+      <a href="https://www.miyarahub.com/terms.html">Vilkår for bruk</a>
+      <a href="/nb/legal/">Juridisk og varemerker</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent av eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy fra uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

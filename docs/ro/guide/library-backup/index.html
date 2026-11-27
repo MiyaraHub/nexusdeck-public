@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Copia de rezervă a bibliotecii și restaurarea - NexusDeck</title>
-<meta name="description" content="Fă o copie de rezervă a bibliotecii NexusDeck într-un singur fișier .ndbackup și restaureaz-o cu Merge sau Replace. Copia de rezervă și restaurarea sunt o funcție Pro." />
+<title>Fă copii de rezervă și restaurează biblioteca de curbe | NexusDeck</title>
+<meta name="description" content="În fila Copie de rezervă din NexusDeck, Fă backup acum scrie un fișier .ndbackup, Restaurează din copia de rezervă îmbină sau înlocuiește biblioteca, iar Backupuri salvate listează copiile de rezervă ale presetărilor." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Copia de rezervă a bibliotecii și restaurarea - NexusDeck" />
-<meta property="og:description" content="Fă o copie de rezervă a bibliotecii NexusDeck într-un singur fișier .ndbackup și restaureaz-o cu Merge sau Replace. Copia de rezervă și restaurarea sunt o funcție Pro." />
+<meta property="og:title" content="Fă copii de rezervă și restaurează biblioteca de curbe | NexusDeck" />
+<meta property="og:description" content="În fila Copie de rezervă din NexusDeck, Fă backup acum scrie un fișier .ndbackup, Restaurează din copia de rezervă îmbină sau înlocuiește biblioteca, iar Backupuri salvate listează copiile de rezervă ale presetărilor." />
 <meta property="og:url" content="https://nexusdeck.app/ro/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Copia de rezervă a bibliotecii și restaurarea - NexusDeck" />
-<meta name="twitter:description" content="Fă o copie de rezervă a bibliotecii NexusDeck într-un singur fișier .ndbackup și restaureaz-o cu Merge sau Replace. Copia de rezervă și restaurarea sunt o funcție Pro." />
+<meta name="twitter:title" content="Fă copii de rezervă și restaurează biblioteca de curbe | NexusDeck" />
+<meta name="twitter:description" content="În fila Copie de rezervă din NexusDeck, Fă backup acum scrie un fișier .ndbackup, Restaurează din copia de rezervă îmbină sau înlocuiește biblioteca, iar Backupuri salvate listează copiile de rezervă ale presetărilor." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "O bibliotecă de fișiere de calibrare pentru receivere AV Denon și Marantz.",
+      "description": "O bibliotecă de calibrare pentru fișiere .ady, .oca, Dirac Live și MultEQ-X, pentru receivere AV Denon și Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Fă o copie de rezervă a bibliotecii într-un singur fișier",
-      "description": "Fă o copie de rezervă a bibliotecii NexusDeck într-un singur fișier .ndbackup și restaureaz-o cu Merge sau Replace. Copia de rezervă și restaurarea sunt o funcție Pro.",
+      "description": "În fila Copie de rezervă din NexusDeck, Fă backup acum scrie un fișier .ndbackup, Restaurează din copia de rezervă îmbină sau înlocuiește biblioteca, iar Backupuri salvate listează copiile de rezervă ale presetărilor.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "ro"
+      "inLanguage": "ro",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Ce fișier creează o copie de rezervă?",
+      "name": "Ce fișier creează Fă backup acum?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Un fișier .ndbackup care conține fișierele, măsurătorile, notele, dosarele și etichetele tale."
+        "text": "Un fișier .ndbackup cu fiecare curbă importată octet cu octet, fiecare măsurătoare, metadatele bibliotecii, dosarele și etichetele tale, editările curbelor, numele presetărilor și copiile de rezervă ale presetărilor."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Care este diferența dintre Merge și Replace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Merge păstrează biblioteca ta și adaugă ce este nou. Replace șterge mai întâi biblioteca, apoi o reconstruiește din copia de rezervă."
+        "text": "Îmbinarea păstrează biblioteca ta locală și adaugă tot ce este nou. Înlocuirea șterge mai întâi fiecare curbă, măsurătoare, dosar și etichetă de pe acest dispozitiv, apoi reconstruiește biblioteca din copia de rezervă. Înlocuirea nu poate fi anulată."
       }
     },
     {
       "@type": "Question",
-      "name": "Este copia de rezervă gratuită?",
+      "name": "Este copia de rezervă a bibliotecii gratuită?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nu. Exportul și restaurarea fișierelor .ndbackup fac parte din Pro."
+        "text": "Nu. Exportul și restaurarea fișierelor .ndbackup sunt o funcție Pro. Copia de rezervă făcută înainte de fiecare trimitere este disponibilă pe Free și Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Include o copie de rezervă măsurătorile mele?",
+      "name": "Pot restaura pe receiver o copie de rezervă a unui speaker preset?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Da, inclusiv proiectele Dirac Live și MultEQ-X."
+        "text": "Nu în prezent. Fiecare copie de rezervă a unei presetări arată Restaurare indisponibilă, cu lista valorilor pe care aplicația nu le poate scrie înapoi. O restaurare a bibliotecii pune înapoi doar înregistrările copiei de rezervă în aplicație."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "De ce nu au fost aplicate numele presetărilor după o restaurare?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Au nevoie de un receiver asociat de același model. Asociază-l în Conectare, apoi restaurează din nou cu Îmbinare."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Cum faci copii de rezervă și restaurezi biblioteca NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Deschide Copie de rezervă",
+      "text": "Atinge Copie de rezervă în bara de jos sau în bara laterală."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Atinge Fă backup acum",
+      "text": "Pe cardul EXPORTĂ BIBLIOTECA, atinge Fă backup acum și citește dialogul Exportă biblioteca."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Exportă fișierul",
+      "text": "Adaugă o notă opțională, atinge Exportă .ndbackup și alege unde merge fișierul în foaia de partajare."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Începe o restaurare",
+      "text": "Atinge Restaurează din copia de rezervă și alege Îmbină din .ndbackup sau Înlocuiește cu .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Alege și confirmă",
+      "text": "Alege fișierul .ndbackup, verifică previzualizarea Restaurați această copie de rezervă? și atinge Restaurează."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Citește raportul",
+      "text": "Verifică numărătorile și dacă numele presetărilor și copiile de rezervă ale presetărilor au fost aplicate."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Copia de rezervă a bibliotecii",
+      "name": "Fila Copie de rezervă",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,7 +282,8 @@
     <a class="brand" href="/ro/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meniu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Căutați în ghid..." data-i18n-empty="Niciun rezultat pentru" data-i18n-language="Limbă">
-      <a href="/ro/guide/">Ghidul utilizatorului</a>
+      <a href="/ro/features/">Funcții</a>
+      <a href="/ro/guide/">Ghid de utilizare</a>
       <a href="/ro/guide/free-and-pro/">Gratuit și Pro</a>
       <a href="/ro/guide/supported-receivers/">Receivere</a>
       <a href="/ro/faq/">Întrebări frecvente</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Copia de rezervă a bibliotecii</div>
+    <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Fila Copie de rezervă</div>
     <div class="eyebrow">Copie de rezervă</div>
     <h1>Fă o copie de rezervă a bibliotecii <span class="g">într-un singur fișier</span></h1>
-    <p>Un fișier .ndbackup conține curbele, măsurătorile, dosarele și etichetele tale. Copia de rezervă și restaurarea fac parte din Pro.</p>
+    <p>Fila Copie de rezervă scrie curbele, măsurătorile, dosarele, etichetele și copiile de rezervă ale presetărilor într-un singur fișier .ndbackup și îl citește înapoi cu Îmbinare sau Înlocuire. Ambele fac parte din Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Copie de rezervă</div>
-      <h2>Fă copia acum</h2>
-    </div>
-<p class="lead">Deschide fila <strong>Backup</strong> și atinge <strong>Back up now</strong>. Poți folosi și <strong>Export library</strong> și <strong>Export .ndbackup</strong>, apoi partaja fișierul către un drive, e-mail sau orice cloud.</p><p class="lead">Fișierul include:</p><ul><li>Fiecare fișier importat, octet cu octet.</li><li>Fiecare măsurătoare, inclusiv proiectele Dirac Live și MultEQ-X.</li><li>Detalii ale bibliotecii, precum numele afișat, instrumentul sursă și notele.</li><li>Dosarele și etichetele tale.</li><li>O versiune de format, ca o aplicație ulterioară să îl poată restaura.</li><li>Copiile de rezervă ale presetelor receiverului tău.</li></ul><p class="lead"><strong>Saved backups</strong> listează copiile de rezervă păstrate pe dispozitiv. Când fișierul este gata, aplicația spune <strong>Backup ready at</strong> urmat de locul unde se află.</p><p class="lead">Dacă fișierul nu este partajat, aplicația spune asta și avertizează că fișierul poate fi incomplet. Biblioteca ta nu se schimbă în niciun caz.</p><p class="lead">Settings are opțiunea <strong>Delete all data</strong>. Aceasta elimină biblioteca, dosarele, etichetele, măsurătorile și fișierele de copie de rezervă, așa că păstrează mai întâi o copie a .ndbackup într-un drive sau în cloud. Fă o copie de rezervă și înainte de a folosi Replace.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Restaurare</div>
-      <h2>Merge sau Replace</h2>
-    </div>
-<p class="lead">Atinge <strong>Pick .ndbackup</strong> și alege un fișier. Restaurarea întreabă mai întâi și arată ce se va schimba. Mesajul <strong>Restore this backup?</strong> arată când a fost făcută copia de rezervă.</p><ul><li><strong>Merge from .ndbackup</strong> păstrează biblioteca ta locală și adaugă tot ce este nou.</li><li><strong>Replace with .ndbackup</strong> șterge mai întâi totul. Un mesaj <strong>Replace library?</strong> avertizează că acest lucru nu poate fi anulat.</li></ul><p class="lead">Dacă o restaurare nu se termină, aplicația spune asta. Cu Replace, biblioteca ta poate fi deja golită sau restaurată doar parțial.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Presetele receiverului</div>
-      <h2>Copii de rezervă ale presetelor</h2>
-    </div>
-<p class="lead">Copiile de rezervă ale presetelor luate de pe un receiver sunt păstrate pe acest dispozitiv și călătoresc în interiorul .ndbackup. O restaurare le pune înapoi pe un receiver asociat de același model.</p><p class="lead">Copia de rezervă și restaurarea sunt o funcție Pro. Fără Pro, biblioteca ta de pe dispozitiv nu se schimbă. Vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fila Copie de rezervă</div><h2>Ce conține fila Copie de rezervă</h2></div>
+<div class="feat"><div><p class="lead">Copie de rezervă este a treia dintre cele patru file. Conține trei lucruri: cardul <b>EXPORTĂ BIBLIOTECA</b> care scrie toată biblioteca într-un singur fișier .ndbackup, o listă <b>BACKUPURI SALVATE</b> cu cea mai recentă copie de rezervă a unui speaker preset al receiverului în uz și două rânduri în partea de jos, <b>Deschide copiile de rezervă ale presetărilor</b> și <b>Restaurează din copia de rezervă</b>. Capturile de ecran de pe această pagină provin de la receiverul demo integrat, afișat ca Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Deschide fila.</b> Atinge <b>Copie de rezervă</b> în bara de jos pe un telefon sau în bara laterală pe o tabletă ori o fereastră lată.</li><li><b>Citește cardul de sus.</b> <b>EXPORTĂ BIBLIOTECA</b> spune „Curbe, măsurători, dosare, etichete și copii de rezervă ale presetărilor într-un singur fișier” și conține butonul <b>Fă backup acum</b>.</li><li><b>Verifică lista.</b> <b>BACKUPURI SALVATE</b> arată un rând pentru fiecare Speaker Preset al receiverului în uz, cu ora ultimei copii de rezervă.</li><li><b>Mergi mai departe.</b> Folosește <b>Deschide copiile de rezervă ale presetărilor</b> pentru istoricul complet sau <b>Restaurează din copia de rezervă</b> pentru a citi înapoi un fișier .ndbackup.</li></ol></div>
+<div class="shots one"><img alt="Fila Copie de rezervă cu cardul Exportă biblioteca, butonul Fă backup acum, două rânduri de Speaker Preset salvate și rândul Deschide copiile de rezervă ale presetărilor" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce poate merge prost.</b> Butonul înapoi al sistemului din fila Copie de rezervă te duce la Presetări, nu la ecranul de unde ai venit. Aici două lucruri diferite se numesc copie de rezervă: fișierul .ndbackup este o copie a bibliotecii tale, în timp ce o copie de rezervă a unei presetări este o copie a setărilor unui speaker preset al receiverului. Sunt explicate pe această pagină și la <a href="/ro/guide/presets-and-backups/">Presetări și copii de rezervă</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Export</div><h2>Fă backup acum: exportă biblioteca</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Fă backup acum</b> scrie un fișier .ndbackup și îl predă foii de partajare a dispozitivului, ca să îl poți salva pe un disc, într-un dosar cloud sau într-o altă aplicație. Folosește-l înainte de a trece la un telefon nou, înainte de <a href="/ro/guide/settings-and-about/">Șterge toate datele</a> sau oricând ai adăugat fișiere pe care ți-ar părea rău să le pierzi.</p><ol class="steps"><li><b>Atinge Fă backup acum.</b> Se află pe cardul <b>EXPORTĂ BIBLIOTECA</b> din partea de sus a filei.</li><li><b>Citește dialogul.</b> <b>Exportă biblioteca</b> spune că va „Împacheta fiecare curbă, măsurătoare, dosar și etichetă într-un fișier .ndbackup” și listează ce este inclus.</li><li><b>Adaugă o notă dacă vrei.</b> Câmpul <b>Notă pentru această copie de rezervă (opțional)</b> acceptă până la 280 de caractere. Contorul de sub el arată câte au rămas.</li><li><b>Atinge Exportă .ndbackup.</b> Aplicația afișează „Copia de rezervă este gata la” cu locația fișierului, apoi deschide foaia de partajare. <b>Anulează</b> închide dialogul fără a scrie nimic.</li><li><b>Alege unde merge.</b> Alege un disc, o aplicație cloud, o aplicație de e-mail sau un manager de fișiere în foaia de partajare.</li></ol></div>
+<div class="shots one"><img alt="Dialogul Exportă biblioteca care listează ce conține un .ndbackup, nota despre copiile de rezervă ale presetărilor, un câmp de notă gol și butonul Exportă .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce poate merge prost.</b> Dacă partajarea nu se încheie, aplicația spune „Copia de rezervă nu a fost partajată, iar fișierul ei poate fi incomplet. Biblioteca ta nu a fost modificată.” Rulează din nou <b>Fă backup acum</b>. Pe iPhone, iPad și Mac, dialogul menționează și AirDrop ca loc unde poți trimite fișierul.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Conținut</div><h2>Ce include un fișier .ndbackup</h2></div>
+<div><p class="lead">Dialogul <b>Exportă biblioteca</b> listează conținutul în cuvintele aplicației. Fiecare element este o copie; biblioteca ta de pe dispozitiv nu este modificată de un export.</p><table class="t" style="margin-top:14px"><thead><tr><th>Linia din dialog</th><th>Ce acoperă</th></tr></thead><tbody><tr><td>Fiecare fișier importat, octet cu octet</td><td>Curbele tale .ady și .oca exact așa cum au fost importate</td></tr><tr><td>Fiecare măsurătoare, inclusiv proiectele Dirac Live și MultEQ-X</td><td>Fișierele .frd, REW .txt, .liveproject și .mqx din <a href="/ro/guide/measurements/">Măsurători</a></td></tr><tr><td>Metadatele bibliotecii (nume afișat, instrument sursă, note)</td><td>Numele și notele pe care le-ai setat pe <a href="/ro/guide/curve-page-and-charts/">pagina curbei</a></td></tr><tr><td>Dosarele și etichetele tale</td><td>Tot ce se află la <a href="/ro/guide/folders-tags-search/">Dosare, etichete și căutare</a></td></tr><tr><td>O versiune de format, ca o aplicație mai nouă să o poată restaura</td><td>Permite unui NexusDeck mai nou să citească o copie de rezervă mai veche</td></tr></tbody></table><p style="margin-top:14px">Editările curbelor călătoresc cu curba căreia îi aparțin, deci reducerile de câștig salvate în <a href="/ro/guide/edit-gains/">Editează câștigurile</a> revin odată cu fișierul. Numele speaker preset-urilor și copiile de rezervă ale presetărilor călătoresc și ele, asociate după modelul receiverului. Sub listă, dialogul spune: „Acestea sunt păstrate pe acest dispozitiv și sunt salvate și în exportul .ndbackup de mai sus. O restaurare le pune înapoi pe un receiver asociat de același model.” Aceasta este formularea aplicației. În practică, o restaurare a bibliotecii pune acele înregistrări de copie de rezervă înapoi în lista aplicației pentru un receiver asociat de același model. Nu scrie nimic pe receiver, iar scrierea unei copii de rezervă a unei presetări înapoi pe un receiver nu este disponibilă în prezent.</p></div>
+<div class="note"><b>Ce poate merge prost.</b> Un .ndbackup conține fișiere, nu achiziția ta. Pro este legat de contul tău din magazin și revine cu <b>Restaurează achizițiile</b>, vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a>. Nici contorul trimiterilor gratuite nu este în fișier.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backupuri salvate</div><h2>Lista Backupuri salvate</h2></div>
+<div><p class="lead"><b>BACKUPURI SALVATE</b> este o vedere scurtă a receiverului în uz. Fiecare Speaker Preset primește un rând cu cea mai recentă copie de rezervă, de exemplu „Speaker Preset 1” și un marcaj de timp urmat de „setările difuzoarelor sunt salvate”. Aplicația face una înainte de fiecare trimitere de .ady sau .oca, iar tu poți face una singur cu <b>Fă backup acum</b> pe ecranul copiilor de rezervă ale presetărilor.</p><ol class="steps"><li><b>Alege receiverul.</b> Lista urmează receiverul numit în bara de sus. Atinge numele pentru a alege altul când sunt asociate mai multe.</li><li><b>Citește rândurile.</b> Fiecare rând numește presetarea și când a fost salvată.</li><li><b>Citește controlul de restaurare.</b> În prezent fiecare copie de rezervă a unei presetări arată <b>Restaurare indisponibilă</b>. Atinge-l pentru a vedea lista valorilor pe care aplicația nu le poate scrie înapoi fără a le inventa.</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> Fără niciun receiver asociat, cardul spune „Încă niciun receiver nu este asociat. Aplicația salvează o copie de rezervă a setărilor unui speaker preset înainte de fiecare trimitere pe care o face.” Cu un receiver și fără trimiteri încă, spune „Încă nicio copie de rezervă. Aplicația salvează una înainte de fiecare trimitere pe care o face la acest receiver.” Linia de subsol „Restaurarea întreabă mai întâi și arată ce se va schimba.” descrie cum este menită să funcționeze o restaurare; nu înseamnă că o restaurare este oferită. Vezi <a href="/ro/guide/troubleshooting/">Depanare</a> pentru Restaurare indisponibilă.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Istoric</div><h2>Deschide copiile de rezervă ale presetărilor</h2></div>
+<div><p class="lead"><b>Deschide copiile de rezervă ale presetărilor</b> deschide istoricul complet al copiilor de rezervă ale receiverului în uz. Valoarea lui arată câte sunt stocate, de exemplu „6 salvate”. Același ecran se deschide din Presetări > <b>Copii rezervă</b> și din meniul receiverului din Conectare.</p><ol class="steps"><li><b>Atinge Deschide copiile de rezervă ale presetărilor.</b> Rândul apare doar când un receiver este asociat.</li><li><b>Parcurge istoricul.</b> Fiecare copie de rezervă arată presetarea, ora și, după o trimitere, ce fișier din bibliotecă a înlocuit-o.</li><li><b>Fă una acum.</b> Folosește <b>Fă backup acum</b> pe acel ecran pentru a salva presetarea activă fără a trimite nimic. Spune „Salvează setările speaker preset-ului activ. Nu se trimite nimic, iar presetarea nu este modificată.”</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> O copie de rezervă a unei presetări se citește de pe receiver, deci receiverul trebuie să fie pornit și conectat. Nu trezește un receiver aflat în standby. Dacă elimini un receiver din aplicație, copiile lui de rezervă ale presetărilor nu mai pot fi deschise aici, nici dacă îl asociezi din nou. Detalii sunt la <a href="/ro/guide/presets-and-backups/">Presetări și copii de rezervă</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restaurare</div><h2>Restaurează din copia de rezervă: Îmbinare sau Înlocuire</h2></div>
+<div class="feat"><div><p class="lead"><b>Restaurează din copia de rezervă</b> citește un fișier .ndbackup în bibliotecă. Folosește <b>Îmbinare</b> pentru a adăuga o copie de rezervă la ce ai și <b>Înlocuire</b> pentru ca acest dispozitiv să corespundă exact copiei de rezervă, de exemplu pe un telefon nou.</p><ol class="steps"><li><b>Atinge Restaurează din copia de rezervă.</b> Este ultimul rând din filă.</li><li><b>Alege un mod.</b> Dialogul spune „Îmbinarea păstrează biblioteca ta locală și adaugă tot ce este nou. Înlocuirea șterge mai întâi totul.” Atinge <b>Îmbină din .ndbackup</b> sau <b>Înlocuiește cu .ndbackup</b>.</li><li><b>Confirmă Înlocuirea.</b> Înlocuirea întreabă „Înlocuiești biblioteca?” și avertizează că „șterge fiecare curbă, măsurătoare, dosar și etichetă de pe acest dispozitiv și reconstruiește biblioteca din copia de rezervă. Acest lucru nu poate fi anulat.” Atinge <b>Înlocuiește</b> pentru a continua.</li><li><b>Alege fișierul.</b> Selectorul de fișiere se deschide cu titlul <b>Alege .ndbackup</b>.</li><li><b>Verifică previzualizarea.</b> <b>Restaurați această copie de rezervă?</b> arată când a fost făcută și câte curbe, măsurători, dosare și etichete conține. Atinge <b>Restaurează</b> sau <b>Anulează</b> pentru a opri.</li></ol></div>
+<div class="shots one"><img alt="Dialogul Restaurează din copia de rezervă cu butonul Îmbină din .ndbackup deasupra butonului roșu Înlocuiește cu .ndbackup și Anulează" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce poate merge prost.</b> Dacă o restaurare se oprește pe parcurs, aplicația spune acest lucru. După Îmbinare: „Restaurarea nu s-a încheiat. O parte din copia de rezervă poate fi deja adăugată în biblioteca ta.” După Înlocuire: „Restaurarea nu s-a încheiat. Biblioteca ta poate fi deja golită sau restaurată doar parțial.” Păstrează fișierul .ndbackup până ai verificat biblioteca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rezultat</div><h2>Ce îți spune raportul de restaurare</h2></div>
+<div><p class="lead">Când o restaurare se încheie, aplicația arată un raport dintr-o linie. Citește-l înainte de a închide fila; este singurul rezumat al ce a intrat.</p><ul><li><b>Numărători.</b> „Importate {n}, omise {n}, +{n} dosare, +{n} etichete.”</li><li><b>Numele presetărilor.</b> „Numele presetărilor restaurate: {n}.” sau „Numele presetărilor nu au fost aplicate, niciun receiver asociat de acest model: {models}.”</li><li><b>Copiile de rezervă ale presetărilor.</b> „Copiile de rezervă ale presetărilor receiverului restaurate: {n}.” sau „Copiile de rezervă ale presetărilor receiverului nu au fost aplicate, niciun receiver asociat de acest model: {models}.”</li></ul></div>
+<div class="note"><b>Ce poate merge prost.</b> Numele și copiile de rezervă ale presetărilor au nevoie de un receiver asociat de același model. Asociază-l mai întâi în <a href="/ro/guide/connect-a-receiver/">Conectare</a>, apoi restaurează din nou cu Îmbinare.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratuit</div><h2>Copia de rezervă a bibliotecii pe Free</h2></div>
+<div><p class="lead">Pe NexusDeck Free, fila Copie de rezervă arată la fel, iar <b>BACKUPURI SALVATE</b> și <b>Deschide copiile de rezervă ale presetărilor</b> funcționează ca mai sus. <b>Fă backup acum</b>, <b>Îmbină din .ndbackup</b> și <b>Înlocuiește cu .ndbackup</b> poartă o pictogramă de lacăt, deoarece fișierele .ndbackup sunt o funcție Pro.</p><ol class="steps"><li><b>Atinge Fă backup acum sau Restaurează din copia de rezervă.</b> Se deschide în schimb foaia <b>NexusDeck Pro</b>.</li><li><b>Citește motivul.</b> Spune „Exportul și restaurarea fișierelor .ndbackup sunt o funcție Pro. Biblioteca ta de pe acest dispozitiv nu este modificată.” și arată tabelul Free și Pro.</li><li><b>Deblochează sau închide.</b> Atinge <b>Deblochează Pro - $19.99</b>, <b>Restaurează achizițiile</b> dacă ai cumpărat deja Pro sau <b>Închide</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Fila Copie de rezervă pe Free cu butonul Fă backup acum blocat și copiile de rezervă ale presetărilor salvate pentru receiverul demo" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Pasul 1: fila Copie de rezervă pe Free. Butoanele poartă un lacăt.</figcaption></figure><figure><img alt="Foaia NexusDeck Pro care spune că exportul și restaurarea .ndbackup sunt Pro, cu tabelul Free și Pro și Deblochează Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Pasul 2: foaia NexusDeck Pro care se deschide în schimb.</figcaption></figure></div>
+<div class="note"><b>Ce poate merge prost.</b> Lacătul acoperă doar fișierele .ndbackup. Copia de rezervă pe care aplicația o salvează înainte de fiecare trimitere se face la fel pe Free și pe Pro. Vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a> pentru tabelul complet.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limite</div><h2>Ce nu face fila Copie de rezervă</h2></div>
+<div><p class="lead">Câteva lucruri pe care un cititor le-ar putea aștepta nu sunt aici.</p><ul><li>Nu face copii de rezervă după un program și nici într-un cloud, de la sine. Fiecare .ndbackup este unul pe care îl faci tu cu <b>Fă backup acum</b>.</li><li>Nu restaurează un speaker preset pe receiver. Fiecare copie de rezervă a unei presetări arată în prezent <b>Restaurare indisponibilă</b>.</li><li>Nu îți modifică fișierele. Un export le copiază, iar Îmbinarea doar adaugă.</li><li>Nu transportă Pro și nici contorul trimiterilor gratuite. Vezi <a href="/ro/guide/privacy-and-data/">Confidențialitate și date</a> pentru locul unde se află contorul.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Întrebări frecvente</div>
       <h2>Întrebări și răspunsuri</h2>
     </div>
-    <details open><summary>Ce fișier creează o copie de rezervă?</summary><div class="body">Un fișier .ndbackup care conține fișierele, măsurătorile, notele, dosarele și etichetele tale.</div></details>
-    <details><summary>Care este diferența dintre Merge și Replace?</summary><div class="body">Merge păstrează biblioteca ta și adaugă ce este nou. Replace șterge mai întâi biblioteca, apoi o reconstruiește din copia de rezervă.</div></details>
-    <details><summary>Este copia de rezervă gratuită?</summary><div class="body">Nu. Exportul și restaurarea fișierelor .ndbackup fac parte din Pro.</div></details>
-    <details><summary>Include o copie de rezervă măsurătorile mele?</summary><div class="body">Da, inclusiv proiectele Dirac Live și MultEQ-X.</div></details>
+    <details open><summary>Ce fișier creează Fă backup acum?</summary><div class="body">Un fișier .ndbackup cu fiecare curbă importată octet cu octet, fiecare măsurătoare, metadatele bibliotecii, dosarele și etichetele tale, editările curbelor, numele presetărilor și copiile de rezervă ale presetărilor.</div></details>
+    <details><summary>Care este diferența dintre Merge și Replace?</summary><div class="body">Îmbinarea păstrează biblioteca ta locală și adaugă tot ce este nou. Înlocuirea șterge mai întâi fiecare curbă, măsurătoare, dosar și etichetă de pe acest dispozitiv, apoi reconstruiește biblioteca din copia de rezervă. Înlocuirea nu poate fi anulată.</div></details>
+    <details><summary>Este copia de rezervă a bibliotecii gratuită?</summary><div class="body">Nu. Exportul și restaurarea fișierelor .ndbackup sunt o funcție Pro. Copia de rezervă făcută înainte de fiecare trimitere este disponibilă pe Free și Pro.</div></details>
+    <details><summary>Pot restaura pe receiver o copie de rezervă a unui speaker preset?</summary><div class="body">Nu în prezent. Fiecare copie de rezervă a unei presetări arată Restaurare indisponibilă, cu lista valorilor pe care aplicația nu le poate scrie înapoi. O restaurare a bibliotecii pune înapoi doar înregistrările copiei de rezervă în aplicație.</div></details>
+    <details><summary>De ce nu au fost aplicate numele presetărilor după o restaurare?</summary><div class="body">Au nevoie de un receiver asociat de același model. Asociază-l în Conectare, apoi restaurează din nou cu Îmbinare.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continuă lectura</div><h2>Ghiduri conexe</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ro/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Setări</h3><p>Temă, accent, dimensiunea textului, limbă, cardul Pro, receiverul demo, dosare și etichete și Șterge toate datele.</p></a>
+    </div>
   </div>
 </section>
 
@@ -311,9 +389,9 @@
       <a href="/ro/guide/privacy-and-data/">Confidențialitate și date</a>
       <a href="https://www.miyarahub.com/privacy.html">Politica de confidențialitate</a>
       <a href="https://www.miyarahub.com/terms.html">Termenii de utilizare</a>
-      <a href="/ro/legal/">Informații juridice și mărci comerciale</a>
+      <a href="/ro/legal/">Informații legale și mărci comerciale</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată, aprobată sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau de orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate denumirile sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck și receiverele și platformele cu care funcționează.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată cu, aprobată de sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci comerciale înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci comerciale înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate numele sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck, precum și receiverele și platformele cu care funcționează.</div>
   </div>
 </footer>
 

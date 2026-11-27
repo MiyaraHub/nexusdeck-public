@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Bibliotheks-Backup und Wiederherstellung - NexusDeck</title>
-<meta name="description" content="Sichern Sie Ihre NexusDeck-Bibliothek in einer .ndbackup-Datei und stellen Sie sie mit Zusammenführen oder Ersetzen wieder her. Backup und Wiederherstellung sind eine Pro-Funktion." />
+<title>Kurvenbibliothek sichern und wiederherstellen | NexusDeck</title>
+<meta name="description" content="Im NexusDeck-Tab Sicherung schreibt Jetzt sichern eine .ndbackup-Datei, Aus Sicherung wiederherstellen führt Ihre Bibliothek zusammen oder ersetzt sie, und Gespeicherte Sicherungen listet Preset-Sicherungen auf." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Bibliotheks-Backup und Wiederherstellung - NexusDeck" />
-<meta property="og:description" content="Sichern Sie Ihre NexusDeck-Bibliothek in einer .ndbackup-Datei und stellen Sie sie mit Zusammenführen oder Ersetzen wieder her. Backup und Wiederherstellung sind eine Pro-Funktion." />
+<meta property="og:title" content="Kurvenbibliothek sichern und wiederherstellen | NexusDeck" />
+<meta property="og:description" content="Im NexusDeck-Tab Sicherung schreibt Jetzt sichern eine .ndbackup-Datei, Aus Sicherung wiederherstellen führt Ihre Bibliothek zusammen oder ersetzt sie, und Gespeicherte Sicherungen listet Preset-Sicherungen auf." />
 <meta property="og:url" content="https://nexusdeck.app/de/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Bibliotheks-Backup und Wiederherstellung - NexusDeck" />
-<meta name="twitter:description" content="Sichern Sie Ihre NexusDeck-Bibliothek in einer .ndbackup-Datei und stellen Sie sie mit Zusammenführen oder Ersetzen wieder her. Backup und Wiederherstellung sind eine Pro-Funktion." />
+<meta name="twitter:title" content="Kurvenbibliothek sichern und wiederherstellen | NexusDeck" />
+<meta name="twitter:description" content="Im NexusDeck-Tab Sicherung schreibt Jetzt sichern eine .ndbackup-Datei, Aus Sicherung wiederherstellen führt Ihre Bibliothek zusammen oder ersetzt sie, und Gespeicherte Sicherungen listet Preset-Sicherungen auf." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "description": "Eine Kalibrierungsbibliothek für .ady-, .oca-, Dirac Live- und MultEQ-X-Dateien, für AV-Receiver von Denon und Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Ihre Bibliothek in einer Datei sichern",
-      "description": "Sichern Sie Ihre NexusDeck-Bibliothek in einer .ndbackup-Datei und stellen Sie sie mit Zusammenführen oder Ersetzen wieder her. Backup und Wiederherstellung sind eine Pro-Funktion.",
+      "description": "Im NexusDeck-Tab Sicherung schreibt Jetzt sichern eine .ndbackup-Datei, Aus Sicherung wiederherstellen führt Ihre Bibliothek zusammen oder ersetzt sie, und Gespeicherte Sicherungen listet Preset-Sicherungen auf.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "de"
+      "inLanguage": "de",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Welche Datei erzeugt ein Backup?",
+      "name": "Welche Datei erzeugt Jetzt sichern?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Eine .ndbackup-Datei, die Ihre Dateien, Messungen, Notizen, Ordner und Tags enthält."
+        "text": "Eine .ndbackup-Datei mit jeder importierten Kurve Byte für Byte, jeder Messung, den Bibliotheks-Metadaten, Ihren Ordnern und Tags, Kurvenbearbeitungen, Preset-Namen und Preset-Sicherungen."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Was ist der Unterschied zwischen Zusammenführen und Ersetzen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zusammenführen behält Ihre Bibliothek und fügt hinzu, was neu ist. Ersetzen löscht zuerst die Bibliothek und baut sie dann aus dem Backup neu auf."
+        "text": "Zusammenführen behält Ihre lokale Bibliothek und fügt alles Neue hinzu. Ersetzen löscht zuerst jede Kurve, Messung, jeden Ordner und Tag auf diesem Gerät und baut die Bibliothek dann aus der Sicherung neu auf. Ersetzen lässt sich nicht rückgängig machen."
       }
     },
     {
       "@type": "Question",
-      "name": "Ist das Backup kostenlos?",
+      "name": "Ist die Bibliothekssicherung kostenlos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Das Exportieren und Wiederherstellen von .ndbackup-Dateien gehört zu Pro."
+        "text": "Nein. Das Exportieren und Wiederherstellen von .ndbackup-Dateien ist eine Pro-Funktion. Die Sicherung vor jedem Senden gibt es in Free und Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Enthält ein Backup meine Messungen?",
+      "name": "Kann ich eine Lautsprecher-Preset-Sicherung auf meinen Receiver zurückspielen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja, auch Dirac-Live- und MultEQ-X-Projekte."
+        "text": "Heute nicht. Jede Preset-Sicherung zeigt Wiederherstellung nicht verfügbar mit der Liste der Werte, die die App nicht zurückschreiben kann. Eine Bibliothekswiederherstellung legt die Sicherungsdaten nur in der App zurück."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum wurden meine Preset-Namen nach einer Wiederherstellung nicht übernommen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dafür ist ein gekoppelter Receiver desselben Modells nötig. Koppeln Sie ihn unter Verbinden und stellen Sie dann erneut mit Zusammenführen wieder her."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "So sichern und stellen Sie Ihre NexusDeck-Bibliothek wieder her",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Sicherung öffnen",
+      "text": "Tippen Sie in der unteren Leiste oder der Seitenleiste auf Sicherung."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Auf Jetzt sichern tippen",
+      "text": "Tippen Sie auf der Karte BIBLIOTHEK EXPORTIEREN auf Jetzt sichern und lesen Sie den Dialog Bibliothek exportieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Die Datei exportieren",
+      "text": "Fügen Sie optional eine Notiz hinzu, tippen Sie auf .ndbackup exportieren und wählen Sie im Teilen-Blatt das Ziel der Datei."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Eine Wiederherstellung starten",
+      "text": "Tippen Sie auf Aus Sicherung wiederherstellen und wählen Sie Aus .ndbackup zusammenführen oder Durch .ndbackup ersetzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Auswählen und bestätigen",
+      "text": "Wählen Sie die .ndbackup-Datei, prüfen Sie die Vorschau Diese Sicherung wiederherstellen? und tippen Sie auf Wiederherstellen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Den Bericht lesen",
+      "text": "Prüfen Sie die Zahlen und ob Preset-Namen und Preset-Sicherungen übernommen wurden."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Bibliotheks-Backup",
+      "name": "Der Tab Backup",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/features/">Funktionen</a>
       <a href="/de/guide/">Benutzerhandbuch</a>
       <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
       <a href="/de/guide/supported-receivers/">Receiver</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Bibliotheks-Backup</div>
+    <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Der Tab Sicherung</div>
     <div class="eyebrow">Sicherung</div>
     <h1>Ihre Bibliothek <span class="g">in einer Datei</span> sichern</h1>
-    <p>Eine .ndbackup-Datei enthält Ihre Kurven, Messungen, Ordner und Tags. Backup und Wiederherstellung gehören zu Pro.</p>
+    <p>Der Tab Sicherung schreibt Ihre Kurven, Messungen, Ordner, Tags und Preset-Sicherungen in eine .ndbackup-Datei und liest sie mit Zusammenführen oder Ersetzen wieder ein. Beides gehört zu Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Sichern</div>
-      <h2>Jetzt sichern</h2>
-    </div>
-<p class="lead">Öffnen Sie den Tab <strong>Backup</strong> und tippen Sie auf <strong>Jetzt sichern</strong>. Sie können auch <strong>Bibliothek exportieren</strong> und <strong>.ndbackup exportieren</strong> nutzen und die Datei dann an ein Laufwerk, eine E-Mail oder eine beliebige Cloud teilen.</p><p class="lead">Die Datei enthält:</p><ul><li>Jede importierte Datei, Byte für Byte.</li><li>Jede Messung, auch Dirac-Live- und MultEQ-X-Projekte.</li><li>Bibliotheksdetails wie Anzeigename, Quelltool und Notizen.</li><li>Ihre Ordner und Tags.</li><li>Eine Formatversion, damit eine spätere App sie wiederherstellen kann.</li><li>Die Preset-Backups Ihres Receivers.</li></ul><p class="lead"><strong>Gespeicherte Backups</strong> listet die auf dem Gerät gespeicherten Backups auf. Ist die Datei fertig, meldet die App <strong>Backup bereit unter</strong> gefolgt vom Speicherort.</p><p class="lead">Wird die Datei nicht geteilt, sagt die App das und warnt, dass die Datei unvollständig sein könnte. Ihre Bibliothek bleibt in beiden Fällen unverändert.</p><p class="lead">In den Einstellungen gibt es die Option <strong>Alle Daten löschen</strong>. Sie entfernt die Bibliothek, Ordner, Tags, Messungen und Backup-Dateien. Bewahren Sie daher zuerst eine Kopie Ihrer .ndbackup in einem Laufwerk oder in der Cloud auf. Sichern Sie auch, bevor Sie Ersetzen verwenden.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Wiederherstellen</div>
-      <h2>Zusammenführen oder Ersetzen</h2>
-    </div>
-<p class="lead">Tippen Sie auf <strong>.ndbackup auswählen</strong> und wählen Sie eine Datei. Vor dem Wiederherstellen fragt die App nach und zeigt, was sich ändern wird. Die Abfrage <strong>Dieses Backup wiederherstellen?</strong> zeigt, wann das Backup erstellt wurde.</p><ul><li><strong>Mit .ndbackup zusammenführen</strong> behält Ihre lokale Bibliothek und fügt alles Neue hinzu.</li><li><strong>Durch .ndbackup ersetzen</strong> löscht zuerst alles. Eine Abfrage <strong>Bibliothek ersetzen?</strong> warnt, dass sich das nicht rückgängig machen lässt.</li></ul><p class="lead">Wenn eine Wiederherstellung nicht abgeschlossen wird, sagt die App das. Beim Ersetzen kann Ihre Bibliothek bereits geleert oder nur teilweise wiederhergestellt sein.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Receiver-Presets</div>
-      <h2>Preset-Backups</h2>
-    </div>
-<p class="lead">Preset-Backups, die von einem Receiver erstellt wurden, werden auf diesem Gerät gehalten und reisen im .ndbackup mit. Eine Wiederherstellung legt sie auf einem gekoppelten Receiver desselben Modells wieder ab.</p><p class="lead">Backup und Wiederherstellung sind eine Pro-Funktion. Ohne Pro bleibt Ihre Bibliothek auf dem Gerät unverändert. Siehe <a href="/de/guide/free-and-pro/">Free und Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Der Tab Backup</div><h2>Was der Tab Sicherung enthält</h2></div>
+<div class="feat"><div><p class="lead">Sicherung ist der dritte der vier Tabs. Er enthält drei Dinge: die Karte <b>BIBLIOTHEK EXPORTIEREN</b>, die Ihre ganze Bibliothek in eine .ndbackup-Datei schreibt, eine Liste <b>GESPEICHERTE SICHERUNGEN</b> mit der neuesten Lautsprecher-Preset-Sicherung des verwendeten Receivers und zwei Zeilen am Ende, <b>Preset-Sicherungen öffnen</b> und <b>Aus Sicherung wiederherstellen</b>. Die Screenshots auf dieser Seite stammen vom integrierten Demo-Receiver, angezeigt als Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Den Tab öffnen.</b> Tippen Sie auf dem Smartphone in der unteren Leiste, auf dem Tablet oder in einem breiten Fenster in der Seitenleiste auf <b>Sicherung</b>.</li><li><b>Die obere Karte lesen.</b> <b>BIBLIOTHEK EXPORTIEREN</b> lautet „Kurven, Messungen, Ordner, Tags und Preset-Sicherungen in einer Datei“ und trägt die Schaltfläche <b>Jetzt sichern</b>.</li><li><b>Die Liste prüfen.</b> <b>GESPEICHERTE SICHERUNGEN</b> zeigt eine Zeile pro Lautsprecher-Preset des verwendeten Receivers mit der Zeit der letzten Sicherung.</li><li><b>Weitergehen.</b> Nutzen Sie <b>Preset-Sicherungen öffnen</b> für den ganzen Verlauf oder <b>Aus Sicherung wiederherstellen</b>, um eine .ndbackup-Datei wieder einzulesen.</li></ol></div>
+<div class="shots one"><img alt="Tab Sicherung mit der Karte Bibliothek exportieren, der Schaltfläche Jetzt sichern, zwei gespeicherten Lautsprecher-Preset-Zeilen und der Zeile Preset-Sicherungen öffnen" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Zurück im Tab Sicherung bringt Sie zu Presets, nicht zum Bildschirm, von dem Sie kamen. Hier heißen zwei verschiedene Dinge Sicherung: Die .ndbackup-Datei ist eine Kopie Ihrer Bibliothek, eine Preset-Sicherung ist eine Kopie der Lautsprecher-Preset-Einstellungen eines Receivers. Sie werden auf dieser Seite und unter <a href="/de/guide/presets-and-backups/">Presets und Sicherungen</a> erklärt.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Export</div><h2>Jetzt sichern: Ihre Bibliothek exportieren</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Jetzt sichern</b> schreibt eine .ndbackup-Datei und übergibt sie an das Teilen-Blatt Ihres Geräts, sodass Sie sie auf einem Laufwerk, in einem Cloud-Ordner oder in einer anderen App ablegen können. Nutzen Sie es vor dem Umzug auf ein neues Smartphone, vor <a href="/de/guide/settings-and-about/">Alle Daten löschen</a> oder immer, wenn Sie Dateien hinzugefügt haben, die Sie ungern verlieren würden.</p><ol class="steps"><li><b>Auf Jetzt sichern tippen.</b> Die Schaltfläche steht oben im Tab auf der Karte <b>BIBLIOTHEK EXPORTIEREN</b>.</li><li><b>Den Dialog lesen.</b> <b>Bibliothek exportieren</b> sagt, dass „jede Kurve, Messung, jeder Ordner und Tag in einer .ndbackup-Datei gebündelt“ wird, und listet den Inhalt auf.</li><li><b>Nach Wunsch eine Notiz hinzufügen.</b> Das Feld <b>Notiz zu dieser Sicherung (optional)</b> nimmt bis zu 280 Zeichen auf. Der Zähler darunter zeigt, wie viele noch frei sind.</li><li><b>Auf .ndbackup exportieren tippen.</b> Die App zeigt „Sicherung bereit unter“ mit dem Speicherort der Datei und öffnet dann das Teilen-Blatt. <b>Abbrechen</b> schließt den Dialog, ohne etwas zu schreiben.</li><li><b>Das Ziel wählen.</b> Wählen Sie im Teilen-Blatt ein Laufwerk, eine Cloud-App, eine Mail-App oder einen Dateimanager.</li></ol></div>
+<div class="shots one"><img alt="Dialog Bibliothek exportieren mit der Liste dessen, was eine .ndbackup enthält, dem Hinweis zur Preset-Sicherung, einem leeren Notizfeld und der Schaltfläche .ndbackup exportieren" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Wird das Teilen nicht abgeschlossen, meldet die App „Die Sicherung wurde nicht geteilt, und ihre Datei ist möglicherweise unvollständig. Ihre Bibliothek wurde nicht geändert.“ Führen Sie <b>Jetzt sichern</b> erneut aus. Auf iPhone, iPad und Mac nennt der Dialog außerdem AirDrop als Ziel für die Datei.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Inhalt</div><h2>Was eine .ndbackup-Datei enthält</h2></div>
+<div><p class="lead">Der Dialog <b>Bibliothek exportieren</b> listet den Inhalt in der Wortwahl der App auf. Jeder Eintrag ist eine Kopie; Ihre Bibliothek auf dem Gerät wird durch einen Export nicht verändert.</p><table class="t" style="margin-top:14px"><thead><tr><th>Dialogzeile</th><th>Was sie abdeckt</th></tr></thead><tbody><tr><td>Jede importierte Datei, Byte für Byte</td><td>Ihre .ady- und .oca-Kurven genau so, wie sie importiert wurden</td></tr><tr><td>Jede Messung, auch Dirac Live- und MultEQ-X-Projekte</td><td>.frd-, REW-.txt-, .liveproject- und .mqx-Dateien aus <a href="/de/guide/measurements/">Messungen</a></td></tr><tr><td>Bibliotheks-Metadaten (Anzeigename, Quell-Tool, Notizen)</td><td>Namen und Notizen, die Sie auf der <a href="/de/guide/curve-page-and-charts/">Kurvenseite</a> vergeben haben</td></tr><tr><td>Ihre Ordner und Tags</td><td>Alles aus <a href="/de/guide/folders-tags-search/">Ordner, Tags und Suche</a></td></tr><tr><td>Eine Formatversion, damit eine spätere App sie wiederherstellen kann</td><td>Lässt ein neueres NexusDeck eine ältere Sicherung lesen</td></tr></tbody></table><p style="margin-top:14px">Kurvenbearbeitungen wandern mit der Kurve, zu der sie gehören, daher kommen die Pegelabsenkungen, die Sie in <a href="/de/guide/edit-gains/">Pegel bearbeiten</a> gespeichert haben, mit der Datei zurück. Auch Lautsprecher-Preset-Namen und Preset-Sicherungen wandern mit, nach Receiver-Modell geordnet. Unter der Liste sagt der Dialog: „Diese werden auf diesem Gerät aufbewahrt und auch im .ndbackup-Export oben gesichert. Eine Wiederherstellung legt sie auf einem gekoppelten Receiver desselben Modells zurück.“ Das ist die Wortwahl der App. In der Praxis legt eine Bibliothekswiederherstellung diese Sicherungsdaten für einen gekoppelten Receiver desselben Modells wieder in die Liste der App. Sie schreibt nichts auf den Receiver, und das Zurückschreiben einer Preset-Sicherung auf einen Receiver ist heute nicht verfügbar.</p></div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine .ndbackup enthält Dateien, nicht Ihren Kauf. Pro ist an Ihr Store-Konto gebunden und kehrt mit <b>Käufe wiederherstellen</b> zurück, siehe <a href="/de/guide/free-and-pro/">Free und Pro</a>. Auch der Zähler der kostenlosen Sendungen steckt nicht in der Datei.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gespeicherte Sicherungen</div><h2>Die Liste Gespeicherte Sicherungen</h2></div>
+<div><p class="lead"><b>GESPEICHERTE SICHERUNGEN</b> ist eine kurze Ansicht des verwendeten Receivers. Jedes Lautsprecher-Preset bekommt eine Zeile mit seiner neuesten Sicherung, zum Beispiel „Lautsprecher-Preset 1“ und einem Zeitstempel gefolgt von „Lautsprechereinstellungen gespeichert“. Die App legt vor jedem Versand einer .ady- oder .oca-Datei eine an, und Sie können selbst eine anlegen mit <b>Jetzt sichern</b> im Bildschirm der Preset-Sicherungen.</p><ol class="steps"><li><b>Den Receiver wählen.</b> Die Liste folgt dem Receiver, der in der oberen Leiste steht. Tippen Sie auf den Namen, um einen anderen zu wählen, wenn mehr als einer gekoppelt ist.</li><li><b>Die Zeilen lesen.</b> Jede Zeile nennt das Preset und wann es gespeichert wurde.</li><li><b>Die Wiederherstellungssteuerung lesen.</b> Heute zeigt jede Preset-Sicherung <b>Wiederherstellung nicht verfügbar</b>. Tippen Sie darauf, um die Liste der Werte zu sehen, die die App nicht zurückschreiben kann, ohne sie zu erfinden.</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Ist kein Receiver gekoppelt, sagt die Karte „Noch kein Receiver gekoppelt. Die App sichert die Einstellungen eines Lautsprecher-Presets vor jedem Senden.“ Mit Receiver, aber ohne bisheriges Senden sagt sie „Noch keine Sicherungen. Die App legt vor jedem Senden an diesen Receiver eine an.“ Die Fußzeile „Das Wiederherstellen fragt zuerst nach und zeigt, was sich ändert.“ beschreibt, wie eine Wiederherstellung gedacht ist; sie bedeutet nicht, dass eine angeboten wird. Zu Wiederherstellung nicht verfügbar siehe <a href="/de/guide/troubleshooting/">Fehlerbehebung</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verlauf</div><h2>Preset-Sicherungen öffnen</h2></div>
+<div><p class="lead"><b>Preset-Sicherungen öffnen</b> öffnet den vollständigen Sicherungsverlauf des verwendeten Receivers. Der Wert zeigt, wie viele gespeichert sind, etwa „6 gespeichert“. Derselbe Bildschirm öffnet sich über Presets > <b>Sicherungen</b> und über das Receiver-Menü unter Verbinden.</p><ol class="steps"><li><b>Auf Preset-Sicherungen öffnen tippen.</b> Die Zeile erscheint nur, wenn ein Receiver gekoppelt ist.</li><li><b>Den Verlauf durchsehen.</b> Jede Sicherung zeigt das Preset, die Zeit und nach einem Senden, welche Bibliotheksdatei es ersetzt hat.</li><li><b>Jetzt eine anlegen.</b> Nutzen Sie <b>Jetzt sichern</b> auf diesem Bildschirm, um das aktive Preset zu speichern, ohne etwas zu senden. Dort steht „Speichert die Einstellungen des aktiven Lautsprecher-Presets. Es wird nichts gesendet, und das Preset wird nicht geändert.“</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine Preset-Sicherung wird vom Receiver gelesen, daher muss er eingeschaltet und verbunden sein. Sie weckt keinen Receiver im Standby. Wird ein Receiver aus der App entfernt, lassen sich seine Preset-Sicherungen hier nicht mehr öffnen, auch wenn Sie ihn erneut koppeln. Details stehen unter <a href="/de/guide/presets-and-backups/">Presets und Sicherungen</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wiederherstellen</div><h2>Aus Sicherung wiederherstellen: Zusammenführen oder Ersetzen</h2></div>
+<div class="feat"><div><p class="lead"><b>Aus Sicherung wiederherstellen</b> liest eine .ndbackup-Datei in die Bibliothek ein. Nutzen Sie <b>Zusammenführen</b>, um eine Sicherung zu dem hinzuzufügen, was Sie haben, und <b>Ersetzen</b>, damit dieses Gerät genau der Sicherung entspricht, zum Beispiel auf einem neuen Smartphone.</p><ol class="steps"><li><b>Auf Aus Sicherung wiederherstellen tippen.</b> Es ist die letzte Zeile im Tab.</li><li><b>Einen Modus wählen.</b> Der Dialog sagt „Zusammenführen behält Ihre lokale Bibliothek und fügt alles Neue hinzu. Ersetzen löscht zuerst alles.“ Tippen Sie auf <b>Aus .ndbackup zusammenführen</b> oder <b>Durch .ndbackup ersetzen</b>.</li><li><b>Ersetzen bestätigen.</b> Ersetzen fragt „Bibliothek ersetzen?“ und warnt, dass es „jede Kurve, Messung, jeden Ordner und Tag auf diesem Gerät löscht und die Bibliothek aus der Sicherung neu aufbaut. Das lässt sich nicht rückgängig machen.“ Tippen Sie auf <b>Ersetzen</b>, um fortzufahren.</li><li><b>Die Datei wählen.</b> Die Dateiauswahl öffnet sich mit dem Titel <b>.ndbackup wählen</b>.</li><li><b>Die Vorschau prüfen.</b> <b>Diese Sicherung wiederherstellen?</b> zeigt, wann sie erstellt wurde und wie viele Kurven, Messungen, Ordner und Tags sie enthält. Tippen Sie auf <b>Wiederherstellen</b> oder auf <b>Abbrechen</b>, um aufzuhören.</li></ol></div>
+<div class="shots one"><img alt="Dialog Aus Sicherung wiederherstellen mit der Schaltfläche Aus .ndbackup zusammenführen über der roten Schaltfläche Durch .ndbackup ersetzen und Abbrechen" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Bricht eine Wiederherstellung mittendrin ab, sagt die App das. Nach Zusammenführen: „Die Wiederherstellung wurde nicht abgeschlossen. Ein Teil der Sicherung wurde möglicherweise bereits zu Ihrer Bibliothek hinzugefügt.“ Nach Ersetzen: „Die Wiederherstellung wurde nicht abgeschlossen. Ihre Bibliothek wurde möglicherweise bereits geleert oder nur teilweise wiederhergestellt.“ Behalten Sie die .ndbackup-Datei, bis Sie die Bibliothek geprüft haben.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ergebnis</div><h2>Was der Wiederherstellungsbericht sagt</h2></div>
+<div><p class="lead">Wenn eine Wiederherstellung fertig ist, zeigt die App einen einzeiligen Bericht. Lesen Sie ihn, bevor Sie den Tab schließen; er ist die einzige Zusammenfassung dessen, was hereingekommen ist.</p><ul><li><b>Zahlen.</b> „{n} importiert, {n} übersprungen, +{n} Ordner, +{n} Tags.“</li><li><b>Preset-Namen.</b> „Preset-Namen wiederhergestellt: {n}.“ oder „Preset-Namen nicht übernommen, kein gekoppelter Receiver dieses Modells: {models}.“</li><li><b>Preset-Sicherungen.</b> „Receiver-Preset-Sicherungen wiederhergestellt: {n}.“ oder „Receiver-Preset-Sicherungen nicht übernommen, kein gekoppelter Receiver dieses Modells: {models}.“</li></ul></div>
+<div class="note"><b>Was schiefgehen kann.</b> Namen und Preset-Sicherungen brauchen einen gekoppelten Receiver desselben Modells. Koppeln Sie ihn zuerst unter <a href="/de/guide/connect-a-receiver/">Verbinden</a> und stellen Sie dann erneut mit Zusammenführen wieder her.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kostenlos</div><h2>Bibliothekssicherung mit Free</h2></div>
+<div><p class="lead">In NexusDeck Free sieht der Tab Sicherung gleich aus, und <b>GESPEICHERTE SICHERUNGEN</b> sowie <b>Preset-Sicherungen öffnen</b> funktionieren wie oben. <b>Jetzt sichern</b>, <b>Aus .ndbackup zusammenführen</b> und <b>Durch .ndbackup ersetzen</b> tragen ein Schloss-Symbol, weil .ndbackup-Dateien eine Pro-Funktion sind.</p><ol class="steps"><li><b>Auf Jetzt sichern oder Aus Sicherung wiederherstellen tippen.</b> Stattdessen öffnet sich das Blatt <b>NexusDeck Pro</b>.</li><li><b>Den Grund lesen.</b> Er lautet „Das Exportieren und Wiederherstellen von .ndbackup-Dateien ist eine Pro-Funktion. Ihre Bibliothek auf diesem Gerät wird nicht geändert.“ und zeigt die Tabelle Free und Pro.</li><li><b>Freischalten oder schließen.</b> Tippen Sie auf <b>Pro freischalten - $19.99</b>, auf <b>Käufe wiederherstellen</b>, wenn Sie Pro schon gekauft haben, oder auf <b>Schließen</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Tab Sicherung mit Free, mit gesperrter Schaltfläche Jetzt sichern und gespeicherten Preset-Sicherungen für den Demo-Receiver" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Schritt 1: der Tab Sicherung mit Free. Die Schaltflächen tragen ein Schloss.</figcaption></figure><figure><img alt="Blatt NexusDeck Pro mit dem Hinweis, dass .ndbackup-Export und -Wiederherstellung Pro sind, mit der Tabelle Free und Pro und Pro freischalten - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Schritt 2: das Blatt NexusDeck Pro, das sich stattdessen öffnet.</figcaption></figure></div>
+<div class="note"><b>Was schiefgehen kann.</b> Das Schloss betrifft nur .ndbackup-Dateien. Die Sicherung, die die App vor jedem Senden anlegt, entsteht in Free und Pro gleichermaßen. Die vollständige Tabelle steht unter <a href="/de/guide/free-and-pro/">Free und Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grenzen</div><h2>Was der Tab Sicherung nicht tut</h2></div>
+<div><p class="lead">Einiges, was man hier erwarten könnte, gibt es nicht.</p><ul><li>Er sichert weder nach Zeitplan noch von selbst in eine Cloud. Jede .ndbackup ist eine, die Sie mit <b>Jetzt sichern</b> anlegen.</li><li>Er stellt kein Lautsprecher-Preset auf dem Receiver wieder her. Jede Preset-Sicherung zeigt heute <b>Wiederherstellung nicht verfügbar</b>.</li><li>Er ändert Ihre Dateien nicht. Ein Export kopiert sie, und Zusammenführen fügt nur hinzu.</li><li>Er überträgt weder Pro noch den Zähler der kostenlosen Sendungen. Wo der Zähler liegt, steht unter <a href="/de/guide/privacy-and-data/">Datenschutz und Daten</a>.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Häufige Fragen</div>
       <h2>Fragen und Antworten</h2>
     </div>
-    <details open><summary>Welche Datei erzeugt ein Backup?</summary><div class="body">Eine .ndbackup-Datei, die Ihre Dateien, Messungen, Notizen, Ordner und Tags enthält.</div></details>
-    <details><summary>Was ist der Unterschied zwischen Zusammenführen und Ersetzen?</summary><div class="body">Zusammenführen behält Ihre Bibliothek und fügt hinzu, was neu ist. Ersetzen löscht zuerst die Bibliothek und baut sie dann aus dem Backup neu auf.</div></details>
-    <details><summary>Ist das Backup kostenlos?</summary><div class="body">Nein. Das Exportieren und Wiederherstellen von .ndbackup-Dateien gehört zu Pro.</div></details>
-    <details><summary>Enthält ein Backup meine Messungen?</summary><div class="body">Ja, auch Dirac-Live- und MultEQ-X-Projekte.</div></details>
+    <details open><summary>Welche Datei erzeugt Jetzt sichern?</summary><div class="body">Eine .ndbackup-Datei mit jeder importierten Kurve Byte für Byte, jeder Messung, den Bibliotheks-Metadaten, Ihren Ordnern und Tags, Kurvenbearbeitungen, Preset-Namen und Preset-Sicherungen.</div></details>
+    <details><summary>Was ist der Unterschied zwischen Zusammenführen und Ersetzen?</summary><div class="body">Zusammenführen behält Ihre lokale Bibliothek und fügt alles Neue hinzu. Ersetzen löscht zuerst jede Kurve, Messung, jeden Ordner und Tag auf diesem Gerät und baut die Bibliothek dann aus der Sicherung neu auf. Ersetzen lässt sich nicht rückgängig machen.</div></details>
+    <details><summary>Ist die Bibliothekssicherung kostenlos?</summary><div class="body">Nein. Das Exportieren und Wiederherstellen von .ndbackup-Dateien ist eine Pro-Funktion. Die Sicherung vor jedem Senden gibt es in Free und Pro.</div></details>
+    <details><summary>Kann ich eine Lautsprecher-Preset-Sicherung auf meinen Receiver zurückspielen?</summary><div class="body">Heute nicht. Jede Preset-Sicherung zeigt Wiederherstellung nicht verfügbar mit der Liste der Werte, die die App nicht zurückschreiben kann. Eine Bibliothekswiederherstellung legt die Sicherungsdaten nur in der App zurück.</div></details>
+    <details><summary>Warum wurden meine Preset-Namen nach einer Wiederherstellung nicht übernommen?</summary><div class="body">Dafür ist ein gekoppelter Receiver desselben Modells nötig. Koppeln Sie ihn unter Verbinden und stellen Sie dann erneut mit Zusammenführen wieder her.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Weiterlesen</div><h2>Verwandte Anleitungen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/de/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Einstellungen</h3><p>Design, Akzentfarbe, Textgröße, Sprache, die Pro-Karte, der Demo-Receiver, Ordner und Tags und Alle Daten löschen.</p></a>
+    </div>
   </div>
 </section>
 
@@ -313,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
       <a href="/de/legal/">Rechtliches und Marken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder anderen auf dieser Website genannten Unternehmen oder Entwicklern und wird weder von ihnen empfohlen noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken von Sound United LLC. Dirac und Dirac Live sind eingetragene Marken von Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken von Apple Inc. Google Play, Android und Firebase sind Marken von Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden nur verwendet, um die Dateien zu bezeichnen, die NexusDeck liest, sowie die Receiver und Plattformen, mit denen es funktioniert.</div>
   </div>
 </footer>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Edit Curve Gains - NexusDeck</title>
-<meta name="description" content="Cut the gain of a stored Audyssey curve in NexusDeck: 0 to -12 dB, up to 16 points per channel, saved beside your file, which is never changed." />
+<title>Edit Curve Gains Step by Step in NexusDeck | NexusDeck</title>
+<meta name="description" content="Edit a stored .ady or .oca curve in NexusDeck: add, nudge and copy cuts from 0 to -12 dB, save the edit beside the file, reopen it or discard changes." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Edit Curve Gains - NexusDeck" />
-<meta property="og:description" content="Cut the gain of a stored Audyssey curve in NexusDeck: 0 to -12 dB, up to 16 points per channel, saved beside your file, which is never changed." />
+<meta property="og:title" content="Edit Curve Gains Step by Step in NexusDeck | NexusDeck" />
+<meta property="og:description" content="Edit a stored .ady or .oca curve in NexusDeck: add, nudge and copy cuts from 0 to -12 dB, save the edit beside the file, reopen it or discard changes." />
 <meta property="og:url" content="https://nexusdeck.app/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Edit Curve Gains - NexusDeck" />
-<meta name="twitter:description" content="Cut the gain of a stored Audyssey curve in NexusDeck: 0 to -12 dB, up to 16 points per channel, saved beside your file, which is never changed." />
+<meta name="twitter:title" content="Edit Curve Gains Step by Step in NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Edit a stored .ady or .oca curve in NexusDeck: add, nudge and copy cuts from 0 to -12 dB, save the edit beside the file, reopen it or discard changes." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Cut the gain of a stored curve, beside the file",
-      "description": "Cut the gain of a stored Audyssey curve in NexusDeck: 0 to -12 dB, up to 16 points per channel, saved beside your file, which is never changed.",
+      "description": "Edit a stored .ady or .oca curve in NexusDeck: add, nudge and copy cuts from 0 to -12 dB, save the edit beside the file, reopen it or discard changes.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Does editing change my original file?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The edit is saved beside the file in this app, and the stored file is untouched."
+        "text": "No. The edit is saved in this app beside the curve, and the stored file is never changed. Deleting the curve deletes its edits."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Can I boost a frequency?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Edits are cuts only, from 0 dB down to -12 dB, between 20 Hz and 20 kHz."
+        "text": "No. Edits are cuts only, from 0 dB down to -12 dB, between 20 Hz and 20 kHz. A point pushed above 0 dB stops at 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Why does the editor say the filter cannot be built?",
+      "name": "How closely does the edited filter follow my points?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The built filter must follow your points within 0.5 dB. The message names the reason. You can still save the edit."
+        "text": "The status line says so for each edit, for example \"It follows your points within 0.01 dB from 20 Hz to 20 kHz.\" If the filter cannot be built, it gives the reason and the edit can still be saved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many points can a channel hold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At most 16 points per channel, at least 1/12 octave apart."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Can I edit a subwoofer channel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The app does not send subwoofer filters, so those channels cannot be edited."
+        "text": "No. The app does not send subwoofer filters, so subwoofer channels are locked in the editor."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I leave without saving?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app asks \"Discard changes?\". Keep editing returns you to the editor, and Discard drops the changes since the last save."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "How to edit the gains of a stored curve",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open the editor",
+      "text": "Open a curve and tap Edit gains, or open Edits and tap New edit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Add a point",
+      "text": "Double-tap the chart or tap Add point. A new point starts at -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Adjust the point",
+      "text": "Select it and tap 0.5 dB down or 0.5 dB up, or drag it. Remove point deletes it."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Edit other channels",
+      "text": "Tap a channel chip, or copy the current channel's points to a group of channels."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Name the edit",
+      "text": "Type a name in Edit name, or keep the default name."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Save",
+      "text": "Tap Save. The app says the edit was saved in this app and returns to the curve."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Edit curve gains</div>
     <div class="eyebrow">Curve editor</div>
     <h1>Cut the gain of a stored curve, <span class="g">beside the file</span></h1>
-    <p>The curve editor lets you pull a channel's response down by up to 12 dB. Your edit is saved next to the file. The file itself is never changed.</p>
+    <p>The curve editor places cuts of up to 12 dB on a filter your stored file already holds. The edit is saved in this app, and the file itself is never changed.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">What the editor does</div><h2>Cuts only, on a filter the file already holds</h2></div>
-<p class="lead">NexusDeck does not make curves and does not measure anything. The editor applies gain cuts to a filter that your stored file already contains. It never builds a curve from a measurement, never adds a filter the file lacks, and never replaces the stored file.</p><table class="t"><thead><tr><th>Limit</th><th>Value</th></tr></thead><tbody><tr><td>Gain</td><td>0 dB down to -12 dB. The legend reads "Allowed edits: 0 dB to -12 dB"</td></tr><tr><td>Frequency</td><td>20 Hz to 20 kHz</td></tr><tr><td>Points per channel</td><td>At most 16</td></tr><tr><td>Spacing</td><td>Points sit at least 1/12 octave apart</td></tr><tr><td>Undo</td><td>50 steps</td></tr></tbody></table><p class="lead">Try to boost and the editor says "Boosts are not allowed" and stops the point at the top of the range. Drag a point past the range and it lands on the nearest allowed value.</p><div class="gallery"><figure><img alt="The Edit curve screen on a phone, showing a chart with the stored response and edit controls" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>The curve editor on a phone.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Start here</div><h2>What the curve editor does</h2></div>
+<div class="feat"><div><p class="lead">The curve editor places gain cuts on a filter that your stored .ady or .oca file already holds. Use it when one channel has a peak you want to pull down without running a new calibration.</p>
+<p>NexusDeck does not measure, and it does not make curves. The editor never builds a curve from a measurement, never adds a filter the file lacks, and never changes the stored file. Your edit is saved in this app, beside the file.</p>
+<ul><li>Cuts only, from 0 dB down to -12 dB. The legend reads <b>Allowed edits: 0 dB to -12 dB</b>.</li><li>From 20 Hz to 20 kHz.</li><li>At most 16 points per channel, at least 1/12 octave apart.</li><li>Subwoofer channels are locked: "This app does not send subwoofer filters, so they cannot be edited".</li></ul>
+<ol class="steps"><li><b>Open a curve.</b> In the <a href="/guide/library-and-import/">Curves tab</a>, open an .ady or .oca file.</li><li><b>Start an edit.</b> Tap <b>Edit gains</b>, or open the <b>Edits</b> row and tap <b>New edit</b>.</li></ol></div>
+<div class="shots one"><img alt="New edit screen for Front Left with no points yet, the rotate tip at the top and Save turned off until a point exists" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If no channel can be edited, the editor says "No channel in this file can be edited" and gives each reason. A filter layout the app does not know is locked with "This filter has a layout the app does not know, so it cannot be edited". The shots on this page come from the built-in demo receiver, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Make an edit</div><h2>Place points and shape the cut</h2></div>
-<ol><li>Open a curve from the library and choose to edit it. The screen is titled "Edit curve".</li><li>Double-tap the chart to add a point, or press <b>Add point</b>. A new point starts at -3 dB in the widest free gap.</li><li>Drag a point, or use <b>0.5 dB down</b> and <b>0.5 dB up</b>. The fine step is 0.1 dB.</li><li>Use <b>Remove point</b> to delete one point, or <b>Clear</b> for a channel to start that channel over.</li><li>Type a name in <b>Edit name</b> and save. The default name is "{name} edit".</li></ol><p class="lead">The chart legend separates "Stored in the file", "Your gain change" and "Preview: stored response plus your points". Pinch to zoom, and when zoomed drag the empty chart to move around. On a phone, turn it sideways for a full-screen chart.</p><p class="lead"><b>Copy</b> buttons copy a channel's points to a group or to all other channels. A <b>Reference curve</b> picker draws a second curve for comparison only. It is not saved with the edit.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">New edit</div><h2>The edit screen</h2></div>
+<div class="feat rev"><div><p class="lead">A new edit opens on the first channel, titled <b>New edit</b>. The chart shows three lines, and the status line under the chart tells you whether the edited filter can be built.</p>
+<ul><li><b>Stored in the file</b>: the filter as the file holds it.</li><li><b>Your gain change</b>: the cuts you place.</li><li><b>Preview: stored response plus your points</b>: the two together.</li></ul>
+<p>On a phone the top of the screen shows "Rotate for full view: turn the phone sideways and the chart fills the screen." Tap <b>Close</b> to hide the tip. Until you add a point, <b>Save</b> is off and the screen says "Add at least one point before saving". The status line reads "No points on Front Left, so there is no edited filter to build."</p>
+<ol class="steps"><li><b>Read the hint.</b> "Double-tap the chart to add a point. Drag a point to move it. Cuts only, down to -12 dB. Pinch to zoom. When zoomed, drag the empty chart to move around."</li><li><b>Check the channel.</b> The chip row under the chart shows which channel you are on.</li></ol></div></div>
+<div class="note"><b>What can go wrong.</b> "The stored file does not match its library record, so it cannot be edited. Import the file again" means the file on the device changed after import. Import it again from the <a href="/guide/library-and-import/">library</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Where it is saved</div><h2>Beside the file, never in it</h2></div>
-<p class="lead">The edit is stored in this app next to the curve, tied to that exact file. If you import a changed version of the file, the old edit does not apply and the app says it was made against a different version. Deleting a curve deletes its edits. Edits travel in the library backup export.</p><p class="lead">Saving writes nothing to a receiver. The ordinary send buttons use the curve as stored, without your edits. To send an edit, see <a href="/guide/send-an-edit/">Send an edit</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Points</div><h2>Add a point</h2></div>
+<div class="feat"><div><p class="lead">A point is one cut at one frequency. The editor builds a filter that follows your points and checks it as you go.</p>
+<ol class="steps"><li><b>Double-tap the chart</b> where you want the cut, or tap <b>Add point</b>. A new point starts at -3 dB.</li><li><b>Read the point.</b> The list under <b>POINTS ON FRONT LEFT (1)</b> shows it, for example "632 Hz, -3.0 dB", and marks it "Selected".</li><li><b>Read the status line.</b> When the filter can be built it says "The edited filter can be built. It follows your points within 0.01 dB from 20 Hz to 20 kHz. It has not been sent to a receiver."</li></ol>
+<p>The figure in that line is how closely the built filter follows your points for this edit. While you drag, the line reads "The filter is built again when you let go of the point."</p></div>
+<div class="shots one"><img alt="Front Left with one point at 632 Hz and -3.0 dB, and the status line saying the filter follows the points within 0.01 dB" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "A channel holds at most 16 points" when the channel is full. "Too close to another point. Points sit at least 1/12 octave apart" when a new point lands next to one you have. "The edited filter cannot be built" gives a reason, and the edit can still be saved.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">The build check</div><h2>The editor tells you if the edit can be sent</h2></div>
-<p class="lead">While you edit, the app tries to build the edited filter and shows the result. When it can, it says the filter follows your points within a stated number of dB and that it has not been sent. When it cannot, it gives the reason, and you can still save the edit.</p><p class="lead">The check is strict. The built filter is refused if it differs from your points by more than 0.5 dB anywhere, or is more than 0.25 dB louder than the stored filter.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fine tuning</div><h2>Move, nudge and remove a point</h2></div>
+<div class="feat rev"><div><p class="lead">Once a point is selected, the buttons under the list change it in steps. Use them when a drag is too coarse on a small screen.</p>
+<ol class="steps"><li><b>Select the point.</b> Tap it on the chart or in the list. With nothing selected the list says "Tap a point on the chart or in the list to select it. The arrows then move it by 0.5 dB."</li><li><b>Nudge it.</b> Tap <b>0.5 dB down</b> or <b>0.5 dB up</b>.</li><li><b>Or drag it</b> along the chart to change both frequency and depth.</li><li><b>Remove it.</b> Tap <b>Remove point</b>, or tap <b>Clear Front Left</b> to start that channel over.</li><li><b>Step back.</b> Use <b>Undo</b> and <b>Redo</b> in the bar over the chart. After a pinch zoom, <b>Show the whole curve</b> brings back the full range.</li></ol></div>
+<div class="shots one"><img alt="The Front Left point nudged from -3.0 dB to -4.0 dB, still selected, with 0.5 dB down, 0.5 dB up and Remove point below" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A boost is never placed. Push a point above 0 dB and the editor says "Boosts are not allowed. Edits only cut, from 0 dB to -12 dB, so the point stops at 0 dB." Drag past -12 dB and the note says the point was placed at the nearest value.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">What cannot be edited</div><h2>Locks you may meet</h2></div>
-<ul><li>Subwoofer channels. The app does not send subwoofer filters, so they cannot be edited.</li><li>A filter with a layout the app does not know.</li><li>A file that no longer matches its library record. Import the file again.</li><li>The built-in sample can be edited and saved, but it is never sent to a receiver.</li></ul><p class="lead">Leaving with unsaved changes asks "Discard changes?" first.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Channels</div><h2>Edit another channel</h2></div>
+<div class="feat"><div><p class="lead">Each channel has its own points. The chip row under the chart switches channel, and a chip shows its point count, such as <b>Front Left (1)</b>.</p>
+<ol class="steps"><li><b>Tap a channel chip</b>, for example <b>Center</b>.</li><li><b>Add points</b> the same way. The heading changes to <b>CENTER FILTER</b> and the list to <b>POINTS ON CENTER</b>.</li><li><b>Go back</b> to any chip to keep working on that channel.</li></ol>
+<p>A <b>Reference curve</b> picker can draw another library curve behind this one. "The reference curve is drawn for comparison only. It is not saved with the edit." To compare two whole files, use <a href="/guide/compare-curves/">Compare</a>.</p></div>
+<div class="shots one"><img alt="Center selected in the channel chips with one point at 632 Hz, while the Front Left chip still shows its own point count" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A locked channel shows its reason as a line, for example a subwoofer. If the reference file has no such channel, the editor says so and draws no reference there.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Name and copy</div><h2>Name the edit and copy points</h2></div>
+<div class="feat rev"><div><p class="lead">Below the point list are the <b>Edit name</b> field, the copy buttons, and the send button. Scroll down to reach them.</p>
+<ol class="steps"><li><b>Name it.</b> The default name is the curve name plus "edit", here "Living Room - Main Seat edit". Type over it, or tap <b>Clear name</b>. A counter shows the characters remaining.</li><li><b>Copy points.</b> Tap a copy button to put the current channel's points on other channels: <b>Copy Front Left to Front L/R</b>, <b>Copy Front Left to Center</b>, <b>Copy Front Left to Surrounds</b>, <b>Copy Front Left to Heights</b> or <b>Copy Front Left to all other channels</b>.</li><li><b>Send, if you want.</b> <b>Send this edit to Preset 1</b> is covered in <a href="/guide/send-an-edit/">Send an edit</a>.</li></ol></div>
+<div class="shots one"><img alt="Lower part of the editor with the Edit name field, the Front Left copy buttons for each group, and Send this edit to Preset 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "Give the edit a name before saving" if the name is empty. "There are no points on this channel to copy" if the channel you copy from has none.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Save</div><h2>Save the edit</h2></div>
+<div class="feat"><div><p class="lead">Save keeps the edit in this app, beside the curve. It writes nothing to a receiver and does not change the file.</p>
+<ol class="steps"><li><b>Tap Save</b> at the top right. It needs a name and at least one point.</li><li><b>Read the notice.</b> The app says "Saved \"Living Room - Main Seat edit\" in this app" and closes the editor.</li><li><b>Check the curve page.</b> The <b>Edits</b> row now shows a count of 1.</li></ol>
+<p>The ordinary <b>Send to Preset 1</b> button on the curve page still sends the file as stored, without your edits. See <a href="/guide/send-to-receiver/">Send to receiver</a>.</p></div>
+<div class="shots one"><img alt="Curve page after saving, with the Edits row showing 1 and the Send to Preset 1, Compare, Edit gains and Export buttons" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "The edit was not saved." or "Not saved:" with a reason means nothing was stored. Your points stay on screen, so try again. Deleting the curve from the library deletes its edits too.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Edits list</div><h2>Find, open or delete an edit</h2></div>
+<div class="feat rev"><div><p class="lead">The <b>Edits</b> row on the curve page opens the list of edits saved for that curve. Each row gives the name, the point count per channel, and when it was saved.</p>
+<p>The list starts with the notice: "An edit is a set of gain cuts you place on this curve. Edits are saved in this app. An edited .ady or .oca can be sent to Speaker Preset 1 only, as a computed filter, not measured."</p>
+<ol class="steps"><li><b>Tap Edits</b> on the curve page.</li><li><b>Read a row</b>, for example "2 points: FL 1, C 1".</li><li><b>Open it</b> by tapping the row, or start another with <b>New edit</b>.</li><li><b>Delete it</b> with <b>Delete edit</b>. The dialog <b>Delete edit?</b> says the edit "will be removed from this app. The curve file is not touched."</li></ol></div>
+<div class="shots one"><img alt="Edits sheet listing one saved edit with two points, FL 1 and C 1, its save time, Delete edit and New edit" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "The edits were not loaded." means the list could not be read; close it and open it again. An empty list reads "No edits of this curve yet."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Reopen</div><h2>Reopen a saved edit</h2></div>
+<div class="feat"><div><p class="lead">A saved edit opens titled <b>Edit curve</b>, with every point where you left it. The screen says "Nothing has changed since this edit was saved" and Save has nothing to do.</p>
+<ol class="steps"><li><b>Open the edit</b> from the Edits list.</li><li><b>Check the chips.</b> Channels with points show a count, here <b>Front Left (1)</b> and <b>Center (1)</b>.</li><li><b>Change it</b> and tap <b>Save</b>, or leave with Back if nothing changed.</li></ol></div>
+<div class="shots one"><img alt="Saved edit reopened as Edit curve, with Front Left and Center each holding one point and the note that nothing has changed" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "This edit was made against a different version of the curve file, so its points are not applied here" appears when the curve was imported again in a changed form. An edit is tied to the exact file it was made on.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Leaving</div><h2>Discard changes</h2></div>
+<div class="feat rev"><div><p class="lead">If you leave the editor with changes you have not saved, the app asks first.</p>
+<ol class="steps"><li><b>Tap Back</b> with unsaved changes.</li><li><b>Read the dialog.</b> "Discard changes?" with "The changes to this edit have not been saved."</li><li><b>Choose.</b> <b>Keep editing</b> returns you to the editor. <b>Discard</b> leaves and drops the changes since the last save.</li></ol></div>
+<div class="shots one"><img alt="Discard changes dialog on a tablet saying the changes to this edit have not been saved, with Keep editing and Discard" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> Discard cannot be undone. A saved version of the edit, if there is one, stays as it was.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Portrait and landscape on a tablet</h2></div>
+<div class="feat"><div><p class="lead">On a tablet the editor uses the same controls with more room. In portrait the chart sits above the point list and the name field, as on a phone.</p>
+<ol class="steps"><li><b>Hold it upright</b> for the stacked layout.</li><li><b>Turn it sideways</b> for the full view. The chart fills the left side and a side panel holds the point list, the nudge buttons, <b>CURVE CONFIGURATION</b>, the edit name and a <b>Channel</b> picker.</li><li><b>Read the side panel note:</b> "Edits are saved in this app only. Send uses the curve as stored, without your edits."</li></ol></div>
+<div class="gallery"><figure><img alt="Tablet portrait editor with the chart above the Front Left point list, nudge buttons and the edit name field" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Step 1: portrait.</figcaption></figure><figure><img alt="Tablet landscape full view with the chart on the left and a side panel with points, curve configuration and channel picker" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Step 2: landscape full view.</figcaption></figure></div></div>
+<div class="note"><b>What can go wrong.</b> The full view needs the device turned sideways. For the next step, see <a href="/guide/send-an-edit/">Send an edit</a> and <a href="/guide/undo-an-edit/">Undo an edited send</a>. Free and Pro limits are on <a href="/guide/free-and-pro/">Free and Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Does editing change my original file?</summary><div class="body">No. The edit is saved beside the file in this app, and the stored file is untouched.</div></details>
-    <details><summary>Can I boost a frequency?</summary><div class="body">No. Edits are cuts only, from 0 dB down to -12 dB, between 20 Hz and 20 kHz.</div></details>
-    <details><summary>Why does the editor say the filter cannot be built?</summary><div class="body">The built filter must follow your points within 0.5 dB. The message names the reason. You can still save the edit.</div></details>
-    <details><summary>Can I edit a subwoofer channel?</summary><div class="body">No. The app does not send subwoofer filters, so those channels cannot be edited.</div></details>
+    <details open><summary>Does editing change my original file?</summary><div class="body">No. The edit is saved in this app beside the curve, and the stored file is never changed. Deleting the curve deletes its edits.</div></details>
+    <details><summary>Can I boost a frequency?</summary><div class="body">No. Edits are cuts only, from 0 dB down to -12 dB, between 20 Hz and 20 kHz. A point pushed above 0 dB stops at 0 dB.</div></details>
+    <details><summary>How closely does the edited filter follow my points?</summary><div class="body">The status line says so for each edit, for example "It follows your points within 0.01 dB from 20 Hz to 20 kHz." If the filter cannot be built, it gives the reason and the edit can still be saved.</div></details>
+    <details><summary>How many points can a channel hold?</summary><div class="body">At most 16 points per channel, at least 1/12 octave apart.</div></details>
+    <details><summary>Can I edit a subwoofer channel?</summary><div class="body">No. The app does not send subwoofer filters, so subwoofer channels are locked in the editor.</div></details>
+    <details><summary>What happens if I leave without saving?</summary><div class="body">The app asks "Discard changes?". Keep editing returns you to the editor, and Discard drops the changes since the last save.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Send an edit</h3><p>Send a saved edit to Speaker Preset 1 as a computed filter, then confirm and watch it finish.</p></a>
+      <a class="gcard" href="/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Undo an edited send</h3><p>Undo an edited send by sending the stored file to Preset 1 again. It counts as a send.</p></a>
+      <a class="gcard" href="/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Send to receiver</h3><p>Send a stored .ady or .oca to a Speaker Preset: choose, check, confirm and watch it finish.</p></a>
+    </div>
   </div>
 </section>
 

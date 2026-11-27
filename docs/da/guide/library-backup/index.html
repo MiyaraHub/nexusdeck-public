@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Biblioteksbackup og gendannelse - NexusDeck</title>
-<meta name="description" content="Tag backup af dit NexusDeck-bibliotek i én .ndbackup-fil, og gendan det med Flet eller Erstat. Backup og gendannelse er en Pro-funktion." />
+<title>Tag sikkerhedskopi af og gendan dit kurvebibliotek | NexusDeck</title>
+<meta name="description" content="På fanen Sikkerhedskopi i NexusDeck skriver Sikkerhedskopiér nu en .ndbackup-fil, Gendan fra sikkerhedskopi fletter eller erstatter dit bibliotek, og Gemte sikkerhedskopier viser sikkerhedskopier af forudindstillinger." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Biblioteksbackup og gendannelse - NexusDeck" />
-<meta property="og:description" content="Tag backup af dit NexusDeck-bibliotek i én .ndbackup-fil, og gendan det med Flet eller Erstat. Backup og gendannelse er en Pro-funktion." />
+<meta property="og:title" content="Tag sikkerhedskopi af og gendan dit kurvebibliotek | NexusDeck" />
+<meta property="og:description" content="På fanen Sikkerhedskopi i NexusDeck skriver Sikkerhedskopiér nu en .ndbackup-fil, Gendan fra sikkerhedskopi fletter eller erstatter dit bibliotek, og Gemte sikkerhedskopier viser sikkerhedskopier af forudindstillinger." />
 <meta property="og:url" content="https://nexusdeck.app/da/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Biblioteksbackup og gendannelse - NexusDeck" />
-<meta name="twitter:description" content="Tag backup af dit NexusDeck-bibliotek i én .ndbackup-fil, og gendan det med Flet eller Erstat. Backup og gendannelse er en Pro-funktion." />
+<meta name="twitter:title" content="Tag sikkerhedskopi af og gendan dit kurvebibliotek | NexusDeck" />
+<meta name="twitter:description" content="På fanen Sikkerhedskopi i NexusDeck skriver Sikkerhedskopiér nu en .ndbackup-fil, Gendan fra sikkerhedskopi fletter eller erstatter dit bibliotek, og Gemte sikkerhedskopier viser sikkerhedskopier af forudindstillinger." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Et bibliotek til kalibreringsfiler til Denon- og Marantz-AV-receivere.",
+      "description": "Et kalibreringsbibliotek til .ady-, .oca-, Dirac Live- og MultEQ-X-filer, til AV-receivere fra Denon og Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Tag backup af dit bibliotek i én fil",
-      "description": "Tag backup af dit NexusDeck-bibliotek i én .ndbackup-fil, og gendan det med Flet eller Erstat. Backup og gendannelse er en Pro-funktion.",
+      "description": "På fanen Sikkerhedskopi i NexusDeck skriver Sikkerhedskopiér nu en .ndbackup-fil, Gendan fra sikkerhedskopi fletter eller erstatter dit bibliotek, og Gemte sikkerhedskopier viser sikkerhedskopier af forudindstillinger.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "da"
+      "inLanguage": "da",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hvilken fil laver en backup?",
+      "name": "Hvilken fil laver Sikkerhedskopiér nu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En .ndbackup-fil, der rummer dine filer, målinger, noter, mapper og tags."
+        "text": "En .ndbackup-fil med hver importeret kurve bit for bit, hver måling, bibliotekets metadata, dine mapper og mærker, kurveredigeringer, navne på forudindstillinger og sikkerhedskopier af forudindstillinger."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Hvad er forskellen på Flet og Erstat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Flet beholder dit bibliotek og tilføjer det, der er nyt. Erstat tømmer først biblioteket og bygger det så op igen fra backuppen."
+        "text": "Flet beholder dit lokale bibliotek og tilføjer alt nyt. Erstat sletter først alle kurver, målinger, mapper og mærker på denne enhed og genopbygger derefter biblioteket fra sikkerhedskopien. Erstat kan ikke fortrydes."
       }
     },
     {
       "@type": "Question",
-      "name": "Er backup gratis?",
+      "name": "Er sikkerhedskopi af biblioteket gratis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Eksport og gendannelse af .ndbackup-filer er en del af Pro."
+        "text": "Nej. Eksport og gendannelse af .ndbackup-filer er en Pro-funktion. Sikkerhedskopien, der laves før hver afsendelse, findes i både Free og Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Indeholder en backup mine målinger?",
+      "name": "Kan jeg gendanne en sikkerhedskopi af en højttalerforudindstilling til min receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja, også Dirac Live- og MultEQ-X-projekter."
+        "text": "Ikke i dag. Hver sikkerhedskopi af en forudindstilling viser Gendannelse ikke tilgængelig med en liste over de værdier, appen ikke kan skrive tilbage. En bibliotekgendannelse lægger kun sikkerhedskopiens poster tilbage i appen."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvorfor blev mine navne på forudindstillinger ikke anvendt efter en gendannelse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De kræver en parret receiver af samme model. Par den under Forbind, og gendan derefter igen med Flet."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Sådan tager du sikkerhedskopi af og gendanner dit NexusDeck-bibliotek",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Åbn Sikkerhedskopi",
+      "text": "Tryk på Sikkerhedskopi i bundlinjen eller sidepanelet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tryk på Sikkerhedskopiér nu",
+      "text": "Tryk på Sikkerhedskopiér nu på kortet EKSPORTÉR BIBLIOTEK, og læs dialogen Eksportér bibliotek."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Eksportér filen",
+      "text": "Tilføj en valgfri note, tryk på Eksportér .ndbackup, og vælg i delingsarket, hvor filen skal hen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Start en gendannelse",
+      "text": "Tryk på Gendan fra sikkerhedskopi, og vælg Flet fra .ndbackup eller Erstat med .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Vælg og bekræft",
+      "text": "Vælg .ndbackup-filen, tjek forhåndsvisningen Gendan denne sikkerhedskopi?, og tryk på Gendan."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Læs rapporten",
+      "text": "Tjek tallene, og om navne på forudindstillinger og sikkerhedskopier af forudindstillinger blev anvendt."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Biblioteksbackup",
+      "name": "Fanen Sikkerhedskopi",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/da/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Søg i guiden..." data-i18n-empty="Ingen resultater for" data-i18n-language="Sprog">
+      <a href="/da/features/">Funktioner</a>
       <a href="/da/guide/">Brugervejledning</a>
       <a href="/da/guide/free-and-pro/">Gratis og Pro</a>
       <a href="/da/guide/supported-receivers/">Receivere</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/da/">Forside</a> &rsaquo; <a href="/da/guide/">Brugervejledning</a> &rsaquo; Biblioteksbackup</div>
+    <div class="crumb"><a href="/da/">Forside</a> &rsaquo; <a href="/da/guide/">Brugervejledning</a> &rsaquo; Fanen Sikkerhedskopi</div>
     <div class="eyebrow">Backup</div>
     <h1>Tag backup af dit bibliotek <span class="g">i én fil</span></h1>
-    <p>Én .ndbackup-fil rummer dine kurver, målinger, mapper og tags. Backup og gendannelse er en del af Pro.</p>
+    <p>Fanen Sikkerhedskopi skriver dine kurver, målinger, mapper, mærker og sikkerhedskopier af forudindstillinger til én .ndbackup-fil og læser den tilbage med Flet eller Erstat. Begge dele er en del af Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Tag backup</div>
-      <h2>Tag backup nu</h2>
-    </div>
-<p class="lead">Åbn fanen <strong>Backup</strong>, og tryk på <strong>Tag backup nu</strong>. Du kan også bruge <strong>Eksportér bibliotek</strong> og <strong>Eksportér .ndbackup</strong> og derefter dele filen til et drev, en e-mail eller en hvilken som helst sky.</p><p class="lead">Filen indeholder:</p><ul><li>Hver importeret fil, byte for byte.</li><li>Hver måling, også Dirac Live- og MultEQ-X-projekter.</li><li>Biblioteksoplysninger som visningsnavn, kildeværktøj og noter.</li><li>Dine mapper og tags.</li><li>En formatversion, så en senere version af appen kan gendanne den.</li><li>Dine sikkerhedskopier af receiverpresets.</li></ul><p class="lead"><strong>Gemte backups</strong> viser de backups, der ligger på enheden. Når filen er klar, siger appen <strong>Backup klar på</strong> efterfulgt af, hvor den ligger.</p><p class="lead">Hvis filen ikke deles, siger appen det og advarer om, at filen kan være ufuldstændig. Dit bibliotek ændres ikke i begge tilfælde.</p><p class="lead">Indstillinger har en <strong>Slet alle data</strong>-mulighed. Den fjerner biblioteket, mapper, tags, målinger og backupfiler, så gem en kopi af din .ndbackup på et drev eller i skyen først. Tag også en backup, før du bruger Erstat.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Gendan</div>
-      <h2>Flet eller Erstat</h2>
-    </div>
-<p class="lead">Tryk på <strong>Vælg .ndbackup</strong>, og vælg en fil. Gendannelse spørger først og viser, hvad der ændres. Beskeden <strong>Gendan denne backup?</strong> viser, hvornår backuppen blev lavet.</p><ul><li><strong>Flet fra .ndbackup</strong> beholder dit lokale bibliotek og tilføjer alt, hvad der er nyt.</li><li><strong>Erstat med .ndbackup</strong> tømmer alt først. En advarsel, <strong>Erstat bibliotek?</strong>, siger, at det ikke kan fortrydes.</li></ul><p class="lead">Hvis en gendannelse ikke bliver færdig, siger appen det. Med Erstat kan dit bibliotek allerede være tømt eller kun delvist gendannet.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Receiverpresets</div>
-      <h2>Preset-sikkerhedskopier</h2>
-    </div>
-<p class="lead">Preset-sikkerhedskopier taget fra en receiver gemmes på denne enhed og følger med i .ndbackup. En gendannelse lægger dem tilbage på en parret receiver af samme model.</p><p class="lead">Backup og gendannelse er en Pro-funktion. Uden Pro ændres dit bibliotek på enheden ikke. Se <a href="/da/guide/free-and-pro/">Free og Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fanen Sikkerhedskopi</div><h2>Hvad fanen Sikkerhedskopi indeholder</h2></div>
+<div class="feat"><div><p class="lead">Sikkerhedskopi er den tredje af de fire faner. Den indeholder tre ting: kortet <b>EKSPORTÉR BIBLIOTEK</b>, der skriver hele dit bibliotek til én .ndbackup-fil, en liste <b>GEMTE SIKKERHEDSKOPIER</b> med den seneste sikkerhedskopi af højttalerforudindstillingerne på den receiver, der er i brug, og to rækker nederst, <b>Åbn sikkerhedskopier af forudindstillinger</b> og <b>Gendan fra sikkerhedskopi</b>. Skærmbillederne på denne side stammer fra den indbyggede demo-receiver, der vises som Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Åbn fanen.</b> Tryk på <b>Sikkerhedskopi</b> i bundlinjen på en telefon eller i sidepanelet på en tablet eller et bredt vindue.</li><li><b>Læs det øverste kort.</b> <b>EKSPORTÉR BIBLIOTEK</b> lyder "Kurver, målinger, mapper, mærker og sikkerhedskopier af forudindstillinger i én fil" og har knappen <b>Sikkerhedskopiér nu</b>.</li><li><b>Tjek listen.</b> <b>GEMTE SIKKERHEDSKOPIER</b> viser én række pr. højttalerforudindstilling på den receiver, der er i brug, med tidspunktet for den seneste sikkerhedskopi.</li><li><b>Gå videre.</b> Brug <b>Åbn sikkerhedskopier af forudindstillinger</b> for hele historikken, eller <b>Gendan fra sikkerhedskopi</b> for at læse en .ndbackup-fil ind igen.</li></ol></div>
+<div class="shots one"><img alt="Fanen Sikkerhedskopi med kortet Eksportér bibliotek, knappen Sikkerhedskopiér nu, to gemte rækker med højttalerforudindstillinger og rækken Åbn sikkerhedskopier af forudindstillinger" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Systemets tilbage-knap på fanen Sikkerhedskopi fører dig til Forudindstillinger, ikke til den skærm, du kom fra. To forskellige ting kaldes sikkerhedskopi her: .ndbackup-filen er en kopi af dit bibliotek, mens en sikkerhedskopi af en forudindstilling er en kopi af en receivers indstillinger for højttalerforudindstillinger. De forklares på denne side og under <a href="/da/guide/presets-and-backups/">Forudindstillinger og sikkerhedskopier</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eksporter</div><h2>Sikkerhedskopiér nu: eksportér dit bibliotek</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Sikkerhedskopiér nu</b> skriver én .ndbackup-fil og giver den til din enheds delingsark, så du kan gemme den på et drev, i en skymappe eller i en anden app. Brug det, før du skifter til en ny telefon, før <a href="/da/guide/settings-and-about/">Slet alle data</a>, eller når som helst du har tilføjet filer, du nødig vil miste.</p><ol class="steps"><li><b>Tryk på Sikkerhedskopiér nu.</b> Den findes på kortet <b>EKSPORTÉR BIBLIOTEK</b> øverst på fanen.</li><li><b>Læs dialogen.</b> <b>Eksportér bibliotek</b> siger, at den vil "Samle hver kurve, måling, mappe og mærke i en .ndbackup-fil", og viser, hvad der er med.</li><li><b>Tilføj en note, hvis du vil.</b> Feltet <b>Note til denne sikkerhedskopi (valgfrit)</b> tager op til 280 tegn. Tælleren under det viser, hvor mange der er tilbage.</li><li><b>Tryk på Eksportér .ndbackup.</b> Appen viser "Sikkerhedskopien er klar på" med filens placering og åbner derefter delingsarket. <b>Annuller</b> lukker dialogen uden at skrive noget.</li><li><b>Vælg, hvor den skal hen.</b> Vælg et drev, en cloud-app, en mailapp eller en filhåndtering i delingsarket.</li></ol></div>
+<div class="shots one"><img alt="Dialogen Eksportér bibliotek med en liste over, hvad en .ndbackup indeholder, noten om sikkerhedskopier af forudindstillinger, et tomt notefelt og knappen Eksportér .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Hvis delingen ikke gennemføres, siger appen "Sikkerhedskopien blev ikke delt, og dens fil kan være ufuldstændig. Dit bibliotek blev ikke ændret." Kør <b>Sikkerhedskopiér nu</b> igen. På iPhone, iPad og Mac nævner dialogen også AirDrop som et sted, filen kan sendes hen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Indhold</div><h2>Hvad en .ndbackup-fil indeholder</h2></div>
+<div><p class="lead">Dialogen <b>Eksportér bibliotek</b> viser indholdet med appens egne ord. Hvert punkt er en kopi. Dit bibliotek på enheden ændres ikke af en eksport.</p><table class="t" style="margin-top:14px"><thead><tr><th>Linje i dialogen</th><th>Hvad den dækker</th></tr></thead><tbody><tr><td>Hver importeret fil, bit for bit</td><td>Dine .ady- og .oca-kurver nøjagtigt som importeret</td></tr><tr><td>Hver måling, også Dirac Live- og MultEQ-X-projekter</td><td>.frd-, REW .txt-, .liveproject- og .mqx-filer fra <a href="/da/guide/measurements/">Målinger</a></td></tr><tr><td>Bibliotekets metadata (visningsnavn, kildeværktøj, noter)</td><td>Navne og noter, du har sat på <a href="/da/guide/curve-page-and-charts/">kurvesiden</a></td></tr><tr><td>Dine mapper og mærker</td><td>Alt fra <a href="/da/guide/folders-tags-search/">Mapper, mærker og søgning</a></td></tr><tr><td>En formatversion, så en senere app kan gendanne den</td><td>Lader en nyere NexusDeck læse en ældre sikkerhedskopi</td></tr></tbody></table><p style="margin-top:14px">Kurveredigeringer følger med den kurve, de hører til, så de gain-reduktioner, du gemte i <a href="/da/guide/edit-gains/">Rediger gain</a>, kommer tilbage sammen med filen. Navne på højttalerforudindstillinger og sikkerhedskopier af forudindstillinger følger også med, nøglet på receivermodel. Under listen siger dialogen: "Disse gemmes på denne enhed og er også gemt i .ndbackup-eksporten ovenfor. En gendannelse lægger dem tilbage på en parret receiver af samme model." Det er appens formulering. I praksis lægger en bibliotekgendannelse disse sikkerhedskopiposter tilbage i appens liste for en parret receiver af samme model. Den skriver intet til receiveren, og det er ikke muligt i dag at skrive en sikkerhedskopi af en forudindstilling tilbage til en receiver.</p></div>
+<div class="note"><b>Hvad kan gå galt.</b> En .ndbackup indeholder filer, ikke dit køb. Pro er knyttet til din butikskonto og kommer tilbage med <b>Gendan køb</b>, se <a href="/da/guide/free-and-pro/">Free og Pro</a>. Antallet af gratis afsendelser er heller ikke i filen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gemte sikkerhedskopier</div><h2>Listen Gemte sikkerhedskopier</h2></div>
+<div><p class="lead"><b>GEMTE SIKKERHEDSKOPIER</b> er en kort oversigt over den receiver, der er i brug. Hver højttalerforudindstilling får én række med sin seneste sikkerhedskopi, for eksempel "Højttalerforudindstilling 1" og et tidsstempel efterfulgt af "højttalerindstillinger gemt". Appen laver en før hver afsendelse af en .ady- eller .oca-fil, og du kan selv lave en med <b>Sikkerhedskopiér nu</b> på skærmen med sikkerhedskopier af forudindstillinger.</p><ol class="steps"><li><b>Vælg receiveren.</b> Listen følger den receiver, der er nævnt i topbjælken. Tryk på navnet for at vælge en anden, når der er parret mere end én.</li><li><b>Læs rækkerne.</b> Hver række nævner forudindstillingen og hvornår den blev gemt.</li><li><b>Læs gendannelseskontrollen.</b> I dag viser hver sikkerhedskopi af en forudindstilling <b>Gendannelse ikke tilgængelig</b>. Tryk på den for at se listen over de værdier, appen ikke kan skrive tilbage uden at opfinde dem.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Uden en parret receiver står der på kortet "Der er endnu ikke parret nogen receiver. Appen gemmer en sikkerhedskopi af en højttalerforudindstillings indstillinger før hver afsendelse, den foretager." Med en receiver og ingen afsendelser endnu står der "Ingen sikkerhedskopier endnu. Appen gemmer en før hver afsendelse, den foretager til denne receiver." Fodlinjen "Gendannelse spørger først og viser, hvad der ændres." beskriver, hvordan en gendannelse er tænkt at virke. Det betyder ikke, at en gendannelse tilbydes. Se <a href="/da/guide/troubleshooting/">Fejlfinding</a> for Gendannelse ikke tilgængelig.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Historik</div><h2>Åbn sikkerhedskopier af forudindstillinger</h2></div>
+<div><p class="lead"><b>Åbn sikkerhedskopier af forudindstillinger</b> åbner hele sikkerhedskopihistorikken for den receiver, der er i brug. Værdien viser, hvor mange der er gemt, for eksempel "6 gemt". Den samme skærm åbnes fra Forudindstillinger > <b>Sikkerhedskopier</b> og fra receivermenuen under Forbind.</p><ol class="steps"><li><b>Tryk på Åbn sikkerhedskopier af forudindstillinger.</b> Rækken vises kun, når en receiver er parret.</li><li><b>Gennemse historikken.</b> Hver sikkerhedskopi viser forudindstillingen, tidspunktet og efter en afsendelse, hvilken biblioteksfil der erstattede den.</li><li><b>Lav en nu.</b> Brug <b>Sikkerhedskopiér nu</b> på den skærm for at gemme den aktive forudindstilling uden at sende noget. Der står "Gemmer den aktive højttalerforudindstillings indstillinger. Intet sendes, og forudindstillingen ændres ikke."</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> En sikkerhedskopi af en forudindstilling læses fra receiveren, så receiveren skal være tændt og forbundet. Den vækker ikke en receiver i standby. Hvis du fjerner en receiver fra appen, kan dens sikkerhedskopier af forudindstillinger ikke længere åbnes her, selv om du parrer den igen. Detaljer findes under <a href="/da/guide/presets-and-backups/">Forudindstillinger og sikkerhedskopier</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gendan</div><h2>Gendan fra sikkerhedskopi: Flet eller Erstat</h2></div>
+<div class="feat"><div><p class="lead"><b>Gendan fra sikkerhedskopi</b> læser en .ndbackup-fil ind i biblioteket. Brug <b>Flet</b> til at føje en sikkerhedskopi til det, du har, og <b>Erstat</b> til at få denne enhed til at matche sikkerhedskopien nøjagtigt, for eksempel på en ny telefon.</p><ol class="steps"><li><b>Tryk på Gendan fra sikkerhedskopi.</b> Det er den sidste række på fanen.</li><li><b>Vælg en tilstand.</b> Dialogen siger "Flet beholder dit lokale bibliotek og tilføjer alt nyt. Erstat sletter alt først." Tryk på <b>Flet fra .ndbackup</b> eller <b>Erstat med .ndbackup</b>.</li><li><b>Bekræft Erstat.</b> Erstat spørger "Erstat bibliotek?" og advarer om, at det "sletter alle kurver, målinger, mapper og mærker på denne enhed og genopbygger biblioteket fra sikkerhedskopien. Det kan ikke fortrydes." Tryk på <b>Erstat</b> for at fortsætte.</li><li><b>Vælg filen.</b> Filvælgeren åbner med titlen <b>Vælg .ndbackup</b>.</li><li><b>Tjek forhåndsvisningen.</b> <b>Gendan denne sikkerhedskopi?</b> viser, hvornår den blev lavet, og hvor mange kurver, målinger, mapper og mærker den indeholder. Tryk på <b>Gendan</b>, eller på <b>Annuller</b> for at stoppe.</li></ol></div>
+<div class="shots one"><img alt="Dialogen Gendan fra sikkerhedskopi med knappen Flet fra .ndbackup over den røde knap Erstat med .ndbackup og Annuller" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Hvis en gendannelse stopper midtvejs, siger appen det. Efter Flet: "Gendannelsen blev ikke gennemført. En del af sikkerhedskopien kan allerede være føjet til dit bibliotek." Efter Erstat: "Gendannelsen blev ikke gennemført. Dit bibliotek kan allerede være tømt eller kun delvist gendannet." Behold .ndbackup-filen, indtil du har tjekket biblioteket.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultat</div><h2>Hvad gendannelsesrapporten fortæller dig</h2></div>
+<div><p class="lead">Når en gendannelse er færdig, viser appen en rapport på én linje. Læs den, før du lukker fanen. Det er den eneste oversigt over, hvad der kom ind.</p><ul><li><b>Antal.</b> "Importeret {n}, sprunget over {n}, +{n} mapper, +{n} mærker."</li><li><b>Navne på forudindstillinger.</b> "Navne på forudindstillinger gendannet: {n}." eller "Navne på forudindstillinger ikke anvendt, ingen parret receiver af denne model: {models}."</li><li><b>Sikkerhedskopier af forudindstillinger.</b> "Sikkerhedskopier af receiverens forudindstillinger gendannet: {n}." eller "Sikkerhedskopier af receiverens forudindstillinger ikke anvendt, ingen parret receiver af denne model: {models}."</li></ul></div>
+<div class="note"><b>Hvad kan gå galt.</b> Navne og sikkerhedskopier af forudindstillinger kræver en parret receiver af samme model. Par den først under <a href="/da/guide/connect-a-receiver/">Forbind</a>, og gendan derefter igen med Flet.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratis</div><h2>Sikkerhedskopi af biblioteket i Free</h2></div>
+<div><p class="lead">I NexusDeck Free ser fanen Sikkerhedskopi ens ud, og <b>GEMTE SIKKERHEDSKOPIER</b> og <b>Åbn sikkerhedskopier af forudindstillinger</b> virker som beskrevet ovenfor. <b>Sikkerhedskopiér nu</b>, <b>Flet fra .ndbackup</b> og <b>Erstat med .ndbackup</b> har et låseikon, fordi .ndbackup-filer er en Pro-funktion.</p><ol class="steps"><li><b>Tryk på Sikkerhedskopiér nu eller Gendan fra sikkerhedskopi.</b> Arket <b>NexusDeck Pro</b> åbner i stedet.</li><li><b>Læs årsagen.</b> Der står "Eksport og gendannelse af .ndbackup-filer er en Pro-funktion. Dit bibliotek på denne enhed ændres ikke.", og tabellen Free og Pro vises.</li><li><b>Lås op eller luk.</b> Tryk på <b>Lås Pro op - $19.99</b>, <b>Gendan køb</b>, hvis du allerede har købt Pro, eller <b>Luk</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Fanen Sikkerhedskopi i Free med den låste knap Sikkerhedskopiér nu og gemte sikkerhedskopier af forudindstillinger for demo-receiveren" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Trin 1: fanen Sikkerhedskopi i Free. Knapperne har en lås.</figcaption></figure><figure><img alt="Arket NexusDeck Pro, der siger, at eksport og gendannelse af .ndbackup er Pro, med tabellen Free og Pro og Lås Pro op - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Trin 2: arket NexusDeck Pro, der åbner i stedet.</figcaption></figure></div>
+<div class="note"><b>Hvad kan gå galt.</b> Låsen gælder kun .ndbackup-filer. Den sikkerhedskopi, appen gemmer før hver afsendelse, laves i både Free og Pro. Se <a href="/da/guide/free-and-pro/">Free og Pro</a> for den fulde tabel.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grænser</div><h2>Hvad fanen Sikkerhedskopi ikke gør</h2></div>
+<div><p class="lead">Nogle ting, en læser kunne forvente, er der ikke.</p><ul><li>Den tager ikke sikkerhedskopi efter en tidsplan eller til en sky af sig selv. Hver .ndbackup er en, du selv laver med <b>Sikkerhedskopiér nu</b>.</li><li>Den gendanner ikke en højttalerforudindstilling til receiveren. Hver sikkerhedskopi af en forudindstilling viser i dag <b>Gendannelse ikke tilgængelig</b>.</li><li>Den ændrer ikke dine filer. En eksport kopierer dem, og Flet tilføjer kun.</li><li>Den medbringer ikke Pro eller antallet af gratis afsendelser. Se <a href="/da/guide/privacy-and-data/">Privatliv og data</a> for, hvor antallet gemmes.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Ofte stillede spørgsmål</div>
       <h2>Spørgsmål og svar</h2>
     </div>
-    <details open><summary>Hvilken fil laver en backup?</summary><div class="body">En .ndbackup-fil, der rummer dine filer, målinger, noter, mapper og tags.</div></details>
-    <details><summary>Hvad er forskellen på Flet og Erstat?</summary><div class="body">Flet beholder dit bibliotek og tilføjer det, der er nyt. Erstat tømmer først biblioteket og bygger det så op igen fra backuppen.</div></details>
-    <details><summary>Er backup gratis?</summary><div class="body">Nej. Eksport og gendannelse af .ndbackup-filer er en del af Pro.</div></details>
-    <details><summary>Indeholder en backup mine målinger?</summary><div class="body">Ja, også Dirac Live- og MultEQ-X-projekter.</div></details>
+    <details open><summary>Hvilken fil laver Sikkerhedskopiér nu?</summary><div class="body">En .ndbackup-fil med hver importeret kurve bit for bit, hver måling, bibliotekets metadata, dine mapper og mærker, kurveredigeringer, navne på forudindstillinger og sikkerhedskopier af forudindstillinger.</div></details>
+    <details><summary>Hvad er forskellen på Flet og Erstat?</summary><div class="body">Flet beholder dit lokale bibliotek og tilføjer alt nyt. Erstat sletter først alle kurver, målinger, mapper og mærker på denne enhed og genopbygger derefter biblioteket fra sikkerhedskopien. Erstat kan ikke fortrydes.</div></details>
+    <details><summary>Er sikkerhedskopi af biblioteket gratis?</summary><div class="body">Nej. Eksport og gendannelse af .ndbackup-filer er en Pro-funktion. Sikkerhedskopien, der laves før hver afsendelse, findes i både Free og Pro.</div></details>
+    <details><summary>Kan jeg gendanne en sikkerhedskopi af en højttalerforudindstilling til min receiver?</summary><div class="body">Ikke i dag. Hver sikkerhedskopi af en forudindstilling viser Gendannelse ikke tilgængelig med en liste over de værdier, appen ikke kan skrive tilbage. En bibliotekgendannelse lægger kun sikkerhedskopiens poster tilbage i appen.</div></details>
+    <details><summary>Hvorfor blev mine navne på forudindstillinger ikke anvendt efter en gendannelse?</summary><div class="body">De kræver en parret receiver af samme model. Par den under Forbind, og gendan derefter igen med Flet.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Læs videre</div><h2>Relaterede guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/da/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Indstillinger</h3><p>Tema, accentfarve, tekststørrelse, sprog, Pro-kortet, demo-receiveren, mapper og mærker samt Slet alle data.</p></a>
+    </div>
   </div>
 </section>
 
@@ -311,9 +389,9 @@
       <a href="/da/guide/privacy-and-data/">Privatliv og data</a>
       <a href="https://www.miyarahub.com/privacy.html">Privatlivspolitik</a>
       <a href="https://www.miyarahub.com/terms.html">Brugsvilkår</a>
-      <a href="/da/legal/">Juridisk information og varemærker</a>
+      <a href="/da/legal/">Juridisk og varemærker</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uafhængig app og er ikke tilknyttet, godkendt eller sponsoreret af Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller nogen anden virksomhed eller udvikler, der er nævnt på dette websted. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerede varemærker tilhørende Sound United LLC. Dirac og Dirac Live er registrerede varemærker tilhørende Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemærker tilhørende Apple Inc. Google Play, Android og Firebase er varemærker tilhørende Google LLC. Microsoft, Windows og Microsoft Store er varemærker tilhørende Microsoft-koncernen. A1 Evo, AcoustiX og REW er værktøjer fra uafhængige udviklere. Alle navne bruges kun til at angive de filer, NexusDeck læser, og de receivere og platforme, den fungerer sammen med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uafhængig app og er ikke tilknyttet, godkendt eller sponsoreret af Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller andre virksomheder eller udviklere, der er nævnt på dette websted. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerede varemærker tilhørende Sound United LLC. Dirac og Dirac Live er registrerede varemærker tilhørende Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemærker tilhørende Apple Inc. Google Play, Android og Firebase er varemærker tilhørende Google LLC. Microsoft, Windows og Microsoft Store er varemærker tilhørende Microsoft-koncernen. A1 Evo, AcoustiX og REW er værktøjer fra uafhængige udviklere. Alle navne bruges kun til at angive de filer, NexusDeck læser, og de receivere og platforme, den fungerer sammen med.</div>
   </div>
 </footer>
 

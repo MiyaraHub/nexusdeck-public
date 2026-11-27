@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Bibliotekssäkerhetskopia och återställning - NexusDeck</title>
-<meta name="description" content="Säkerhetskopiera ditt NexusDeck-bibliotek till en .ndbackup-fil och återställ det med Merge eller Replace. Säkerhetskopiering och återställning är en Pro-funktion." />
+<title>Säkerhetskopiera och återställ ditt kurvbibliotek | NexusDeck</title>
+<meta name="description" content="På fliken Säkerhetskopia i NexusDeck skriver Säkerhetskopiera nu en .ndbackup-fil, Återställ från säkerhetskopia slår ihop eller ersätter ditt bibliotek och Sparade säkerhetskopior listar presetkopior." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Bibliotekssäkerhetskopia och återställning - NexusDeck" />
-<meta property="og:description" content="Säkerhetskopiera ditt NexusDeck-bibliotek till en .ndbackup-fil och återställ det med Merge eller Replace. Säkerhetskopiering och återställning är en Pro-funktion." />
+<meta property="og:title" content="Säkerhetskopiera och återställ ditt kurvbibliotek | NexusDeck" />
+<meta property="og:description" content="På fliken Säkerhetskopia i NexusDeck skriver Säkerhetskopiera nu en .ndbackup-fil, Återställ från säkerhetskopia slår ihop eller ersätter ditt bibliotek och Sparade säkerhetskopior listar presetkopior." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Bibliotekssäkerhetskopia och återställning - NexusDeck" />
-<meta name="twitter:description" content="Säkerhetskopiera ditt NexusDeck-bibliotek till en .ndbackup-fil och återställ det med Merge eller Replace. Säkerhetskopiering och återställning är en Pro-funktion." />
+<meta name="twitter:title" content="Säkerhetskopiera och återställ ditt kurvbibliotek | NexusDeck" />
+<meta name="twitter:description" content="På fliken Säkerhetskopia i NexusDeck skriver Säkerhetskopiera nu en .ndbackup-fil, Återställ från säkerhetskopia slår ihop eller ersätter ditt bibliotek och Sparade säkerhetskopior listar presetkopior." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Säkerhetskopiera ditt bibliotek till en fil",
-      "description": "Säkerhetskopiera ditt NexusDeck-bibliotek till en .ndbackup-fil och återställ det med Merge eller Replace. Säkerhetskopiering och återställning är en Pro-funktion.",
+      "description": "På fliken Säkerhetskopia i NexusDeck skriver Säkerhetskopiera nu en .ndbackup-fil, Återställ från säkerhetskopia slår ihop eller ersätter ditt bibliotek och Sparade säkerhetskopior listar presetkopior.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "sv"
+      "inLanguage": "sv",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Vilken fil skapar en säkerhetskopia?",
+      "name": "Vilken fil gör Säkerhetskopiera nu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "En .ndbackup-fil som innehåller dina filer, mätningar, anteckningar, mappar och taggar."
+        "text": "En .ndbackup-fil med varje importerad kurva byte för byte, varje mätning, biblioteksmetadata, dina mappar och taggar, kurvredigeringar, presetnamn och presetkopior."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Vad är skillnaden mellan Merge och Replace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Merge behåller ditt bibliotek och lägger till det som är nytt. Replace tömmer biblioteket först och bygger sedan upp det igen från säkerhetskopian."
+        "text": "Slå ihop behåller ditt lokala bibliotek och lägger till allt nytt. Ersätt rensar först varje kurva, mätning, mapp och tagg på den här enheten och bygger sedan upp biblioteket från säkerhetskopian. Ersätt kan inte ångras."
       }
     },
     {
       "@type": "Question",
-      "name": "Är säkerhetskopiering gratis?",
+      "name": "Är bibliotekssäkerhetskopia gratis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Att exportera och återställa .ndbackup-filer ingår i Pro."
+        "text": "Nej. Att exportera och återställa .ndbackup-filer är en Pro-funktion. Säkerhetskopian som görs före varje sändning finns i både Free och Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Ingår mina mätningar i en säkerhetskopia?",
+      "name": "Kan jag återställa en säkerhetskopia av ett speaker preset till min receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja, även Dirac Live- och MultEQ-X-projekt."
+        "text": "Inte i dag. Varje presetkopia visar Återställning ej tillgänglig med en lista över de värden som appen inte kan skriva tillbaka. En biblioteksåterställning lägger bara tillbaka kopiornas poster i appen."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Varför användes inte mina presetnamn efter en återställning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "De kräver en ihopparad receiver av samma modell. Para ihop den under Anslut och återställ sedan igen med Slå ihop."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Så säkerhetskopierar och återställer du ditt NexusDeck-bibliotek",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna Säkerhetskopia",
+      "text": "Tryck på Säkerhetskopia i det nedre fältet eller sidofältet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tryck på Säkerhetskopiera nu",
+      "text": "Tryck på Säkerhetskopiera nu på kortet EXPORTERA BIBLIOTEK och läs dialogrutan Exportera bibliotek."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Exportera filen",
+      "text": "Lägg till en valfri anteckning, tryck på Exportera .ndbackup och välj var filen ska hamna i delningsbladet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Starta en återställning",
+      "text": "Tryck på Återställ från säkerhetskopia och välj Slå ihop från .ndbackup eller Ersätt med .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Välj och bekräfta",
+      "text": "Välj .ndbackup-filen, kontrollera förhandsvisningen Återställa den här säkerhetskopian? och tryck på Återställ."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Läs rapporten",
+      "text": "Kontrollera antalen och om presetnamn och presetkopior användes."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Bibliotekssäkerhetskopia",
+      "name": "Fliken Säkerhetskopia",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Bibliotekssäkerhetskopia</div>
+    <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Fliken Säkerhetskopia</div>
     <div class="eyebrow">Säkerhetskopia</div>
     <h1>Säkerhetskopiera ditt bibliotek <span class="g">till en fil</span></h1>
-    <p>En .ndbackup-fil rymmer dina kurvor, mätningar, mappar och taggar. Säkerhetskopiering och återställning ingår i Pro.</p>
+    <p>Fliken Säkerhetskopia skriver dina kurvor, mätningar, mappar, taggar och presetkopior till en enda .ndbackup-fil och läser tillbaka den med Slå ihop eller Ersätt. Båda ingår i Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Säkerhetskopiera</div>
-      <h2>Säkerhetskopiera nu</h2>
-    </div>
-<p class="lead">Öppna fliken <strong>Backup</strong> och tryck på <strong>Back up now</strong>. Du kan också använda <strong>Export library</strong> och <strong>Export .ndbackup</strong> och sedan dela filen till en enhet, e-post eller valfritt moln.</p><p class="lead">Filen innehåller:</p><ul><li>Varje importerad fil, byte för byte.</li><li>Varje mätning, inklusive Dirac Live- och MultEQ-X-projekt.</li><li>Biblioteksuppgifter som visningsnamn, källverktyg och anteckningar.</li><li>Dina mappar och taggar.</li><li>En formatversion, så att en senare app kan återställa den.</li><li>Dina presetsäkerhetskopior från mottagaren.</li></ul><p class="lead"><strong>Saved backups</strong> listar de säkerhetskopior som finns på enheten. När filen är klar säger appen <strong>Backup ready at</strong> följt av var den finns.</p><p class="lead">Om filen inte delas säger appen det och varnar för att filen kan vara ofullständig. Ditt bibliotek ändras inte i något av fallen.</p><p class="lead">Settings har alternativet <strong>Delete all data</strong>. Det tar bort biblioteket, mapparna, taggarna, mätningarna och säkerhetskopiefilerna, så behåll en kopia av din .ndbackup på en enhet eller i molnet först. Säkerhetskopiera också innan du använder Replace.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Återställ</div>
-      <h2>Merge eller Replace</h2>
-    </div>
-<p class="lead">Tryck på <strong>Pick .ndbackup</strong> och välj en fil. Återställning frågar först och visar vad som kommer att ändras. Frågan <strong>Restore this backup?</strong> visar när säkerhetskopian gjordes.</p><ul><li><strong>Merge from .ndbackup</strong> behåller ditt lokala bibliotek och lägger till allt nytt.</li><li><strong>Replace with .ndbackup</strong> tömmer allt först. En fråga, <strong>Replace library?</strong>, varnar för att det inte går att ångra.</li></ul><p class="lead">Om en återställning inte slutförs säger appen det. Med Replace kan ditt bibliotek redan ha tömts eller bara delvis återställts.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Mottagarpresets</div>
-      <h2>Presetsäkerhetskopior</h2>
-    </div>
-<p class="lead">Presetsäkerhetskopior som tas från en mottagare sparas på den här enheten och följer med i .ndbackup. En återställning lägger tillbaka dem på en parkopplad mottagare av samma modell.</p><p class="lead">Säkerhetskopiering och återställning är en Pro-funktion. Utan Pro ändras inte ditt bibliotek på enheten. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fliken Säkerhetskopia</div><h2>Vad fliken Säkerhetskopia innehåller</h2></div>
+<div class="feat"><div><p class="lead">Säkerhetskopia är den tredje av de fyra flikarna. Den innehåller tre saker: kortet <b>EXPORTERA BIBLIOTEK</b> som skriver hela ditt bibliotek till en .ndbackup-fil, en lista <b>SPARADE SÄKERHETSKOPIOR</b> med den senaste säkerhetskopian av speaker preset för den receiver som används, och två rader längst ned, <b>Öppna presetkopior</b> och <b>Återställ från säkerhetskopia</b>. Skärmbilderna på den här sidan kommer från den inbyggda demoreceivern, som visas som Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Öppna fliken.</b> Tryck på <b>Säkerhetskopia</b> i det nedre fältet på en telefon, eller i sidofältet på en surfplatta eller ett brett fönster.</li><li><b>Läs översta kortet.</b> <b>EXPORTERA BIBLIOTEK</b> lyder "Kurvor, mätningar, mappar, taggar och presetkopior i en fil" och har knappen <b>Säkerhetskopiera nu</b>.</li><li><b>Kontrollera listan.</b> <b>SPARADE SÄKERHETSKOPIOR</b> visar en rad per Speaker Preset för den receiver som används, med tidpunkten för dess senaste säkerhetskopia.</li><li><b>Gå vidare.</b> Använd <b>Öppna presetkopior</b> för hela historiken, eller <b>Återställ från säkerhetskopia</b> för att läsa in en .ndbackup-fil igen.</li></ol></div>
+<div class="shots one"><img alt="Fliken Säkerhetskopia med kortet Exportera bibliotek, knappen Säkerhetskopiera nu, två sparade Speaker Preset-rader och raden Öppna presetkopior" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Systemets bakåtknapp på fliken Säkerhetskopia tar dig till Presets, inte till skärmen du kom från. Två olika saker kallas säkerhetskopia här: .ndbackup-filen är en kopia av ditt bibliotek, medan en presetkopia är en kopia av en receivers speaker preset-inställningar. De förklaras på den här sidan och på <a href="/sv/guide/presets-and-backups/">Presets och säkerhetskopior</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exportera</div><h2>Säkerhetskopiera nu: exportera ditt bibliotek</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Säkerhetskopiera nu</b> skriver en .ndbackup-fil och lämnar den till enhetens delningsblad, så att du kan spara den på en disk, i en molnmapp eller i en annan app. Använd det innan du byter till en ny telefon, före <a href="/sv/guide/settings-and-about/">Ta bort all data</a>, eller när du har lagt till filer du inte vill förlora.</p><ol class="steps"><li><b>Tryck på Säkerhetskopiera nu.</b> Knappen finns på kortet <b>EXPORTERA BIBLIOTEK</b> högst upp på fliken.</li><li><b>Läs dialogrutan.</b> <b>Exportera bibliotek</b> säger att den "Samlar alla kurvor, mätningar, mappar och taggar i en .ndbackup-fil" och listar vad som ingår.</li><li><b>Lägg till en anteckning om du vill.</b> Fältet <b>Anteckning för den här säkerhetskopian (valfritt)</b> tar upp till 280 tecken. Räknaren under det visar hur många som är kvar.</li><li><b>Tryck på Exportera .ndbackup.</b> Appen visar "Säkerhetskopian är klar på" med filens plats och öppnar sedan delningsbladet. <b>Avbryt</b> stänger dialogrutan utan att något skrivs.</li><li><b>Välj vart den ska.</b> Välj en disk, en molnapp, en e-postapp eller en filhanterare i delningsbladet.</li></ol></div>
+<div class="shots one"><img alt="Dialogrutan Exportera bibliotek som listar vad en .ndbackup innehåller, anteckningen om presetkopior, ett tomt anteckningsfält och knappen Exportera .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om delningen inte slutförs säger appen "Säkerhetskopian delades inte och dess fil kan vara ofullständig. Ditt bibliotek ändrades inte." Kör <b>Säkerhetskopiera nu</b> igen. På iPhone, iPad och Mac nämner dialogrutan även AirDrop som en plats att skicka filen till.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Innehåll</div><h2>Vad en .ndbackup-fil innehåller</h2></div>
+<div><p class="lead">Dialogrutan <b>Exportera bibliotek</b> listar innehållet med appens egna ord. Varje post är en kopia; ditt bibliotek på enheten ändras inte av en export.</p><table class="t" style="margin-top:14px"><thead><tr><th>Rad i dialogrutan</th><th>Vad den täcker</th></tr></thead><tbody><tr><td>Varje importerad fil, byte för byte</td><td>Dina .ady- och .oca-kurvor exakt som de importerades</td></tr><tr><td>Varje mätning, inklusive Dirac Live- och MultEQ-X-projekt</td><td>.frd-, REW .txt-, .liveproject- och .mqx-filer från <a href="/sv/guide/measurements/">Mätningar</a></td></tr><tr><td>Biblioteksmetadata (visningsnamn, källverktyg, anteckningar)</td><td>Namn och anteckningar du angav på <a href="/sv/guide/curve-page-and-charts/">kurvsidan</a></td></tr><tr><td>Dina mappar och taggar</td><td>Allt från <a href="/sv/guide/folders-tags-search/">Mappar, taggar och sökning</a></td></tr><tr><td>En formatversion, så att en senare app kan återställa den</td><td>Låter en nyare NexusDeck läsa en äldre säkerhetskopia</td></tr></tbody></table><p style="margin-top:14px">Kurvredigeringar följer med den kurva de hör till, så de förstärkningssänkningar du sparade i <a href="/sv/guide/edit-gains/">Redigera förstärkning</a> kommer tillbaka med filen. Speaker preset-namn och presetkopior följer också med, kopplade till receivermodell. Under listan säger dialogrutan: "Dessa behålls på den här enheten och sparas även i .ndbackup-exporten ovan. En återställning lägger tillbaka dem på en ihopparad receiver av samma modell." Det är appens formulering. I praktiken lägger en biblioteksåterställning tillbaka de kopieposterna i appens lista för en ihopparad receiver av samma modell. Den skriver ingenting till receivern, och att skriva tillbaka en presetkopia till en receiver är inte tillgängligt i dag.</p></div>
+<div class="note"><b>Vad kan gå fel.</b> En .ndbackup innehåller filer, inte ditt köp. Pro är knutet till ditt butikskonto och kommer tillbaka med <b>Återställ köp</b>, se <a href="/sv/guide/free-and-pro/">Free och Pro</a>. Antalet gratis sändningar finns inte heller i filen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sparade säkerhetskopior</div><h2>Listan Sparade säkerhetskopior</h2></div>
+<div><p class="lead"><b>SPARADE SÄKERHETSKOPIOR</b> är en kort vy över den receiver som används. Varje Speaker Preset får en rad med sin senaste säkerhetskopia, till exempel "Speaker Preset 1" och en tidsstämpel följd av "högtalarinställningar sparade". Appen gör en före varje sändning av .ady eller .oca, och du kan göra en själv med <b>Säkerhetskopiera nu</b> på skärmen för presetkopior.</p><ol class="steps"><li><b>Välj receiver.</b> Listan följer den receiver som anges i det övre fältet. Tryck på namnet för att välja en annan när fler än en är ihopparad.</li><li><b>Läs raderna.</b> Varje rad anger presetet och när det sparades.</li><li><b>Läs återställningsknappen.</b> I dag visar varje presetkopia <b>Återställning ej tillgänglig</b>. Tryck på den för att se listan över värden som appen inte kan skriva tillbaka utan att hitta på dem.</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> Utan ihopparad receiver säger kortet "Ingen receiver är ihopparad ännu. Appen sparar en säkerhetskopia av ett speaker presets inställningar före varje sändning den gör." Med en receiver men utan sändningar ännu står det "Inga säkerhetskopior ännu. Appen sparar en före varje sändning till den här receivern." Sidfotsraden "Återställning frågar först och visar vad som kommer att ändras." beskriver hur en återställning är tänkt att fungera; det betyder inte att en återställning erbjuds. Se <a href="/sv/guide/troubleshooting/">Felsökning</a> för Återställning ej tillgänglig.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Historik</div><h2>Öppna presetkopior</h2></div>
+<div><p class="lead"><b>Öppna presetkopior</b> öppnar hela säkerhetskopiehistoriken för den receiver som används. Dess värde visar hur många som är lagrade, till exempel "6 sparade". Samma skärm öppnas från Presets > <b>Säkerhetskopior</b> och från receivermenyn under Anslut.</p><ol class="steps"><li><b>Tryck på Öppna presetkopior.</b> Raden visas bara när en receiver är ihopparad.</li><li><b>Bläddra i historiken.</b> Varje säkerhetskopia visar presetet, tiden och, efter en sändning, vilken biblioteksfil som ersatte det.</li><li><b>Gör en nu.</b> Använd <b>Säkerhetskopiera nu</b> på den skärmen för att spara det aktiva presetet utan att skicka något. Där står "Sparar det aktiva speaker presetets inställningar. Inget skickas och presetet ändras inte."</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> En presetkopia läses från receivern, så receivern måste vara påslagen och ansluten. Den väcker inte en receiver i standby. Om du tar bort en receiver från appen går dess presetkopior inte längre att öppna här, inte ens om du parar ihop den igen. Detaljer finns på <a href="/sv/guide/presets-and-backups/">Presets och säkerhetskopior</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Återställ</div><h2>Återställ från säkerhetskopia: Slå ihop eller Ersätt</h2></div>
+<div class="feat"><div><p class="lead"><b>Återställ från säkerhetskopia</b> läser in en .ndbackup-fil i biblioteket. Använd <b>Slå ihop</b> för att lägga till en säkerhetskopia till det du har, och <b>Ersätt</b> för att få den här enheten att matcha säkerhetskopian exakt, till exempel på en ny telefon.</p><ol class="steps"><li><b>Tryck på Återställ från säkerhetskopia.</b> Det är den sista raden på fliken.</li><li><b>Välj läge.</b> Dialogrutan säger "Slå ihop behåller ditt lokala bibliotek och lägger till allt nytt. Ersätt rensar allt först." Tryck på <b>Slå ihop från .ndbackup</b> eller <b>Ersätt med .ndbackup</b>.</li><li><b>Bekräfta Ersätt.</b> Ersätt frågar "Ersätta biblioteket?" och varnar för att det "rensar varje kurva, mätning, mapp och tagg på den här enheten och bygger upp biblioteket från säkerhetskopian. Detta kan inte ångras." Tryck på <b>Ersätt</b> för att gå vidare.</li><li><b>Välj filen.</b> Filväljaren öppnas med titeln <b>Välj .ndbackup</b>.</li><li><b>Kontrollera förhandsvisningen.</b> <b>Återställa den här säkerhetskopian?</b> visar när den gjordes och hur många kurvor, mätningar, mappar och taggar den innehåller. Tryck på <b>Återställ</b>, eller <b>Avbryt</b> för att avbryta.</li></ol></div>
+<div class="shots one"><img alt="Dialogrutan Återställ från säkerhetskopia med knappen Slå ihop från .ndbackup ovanför den röda knappen Ersätt med .ndbackup och Avbryt" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om en återställning stannar halvvägs säger appen det. Efter Slå ihop: "Återställningen slutfördes inte. Delar av säkerhetskopian kan redan ha lagts till i ditt bibliotek." Efter Ersätt: "Återställningen slutfördes inte. Ditt bibliotek kan redan ha tömts eller bara delvis återställts." Behåll .ndbackup-filen tills du har kontrollerat biblioteket.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultat</div><h2>Vad återställningsrapporten berättar</h2></div>
+<div><p class="lead">När en återställning är klar visar appen en rapport på en rad. Läs den innan du stänger fliken; den är den enda sammanfattningen av vad som kom in.</p><ul><li><b>Antal.</b> "Importerade {n}, hoppade över {n}, +{n} mappar, +{n} taggar."</li><li><b>Presetnamn.</b> "Presetnamn återställda: {n}." eller "Presetnamn användes inte, ingen ihopparad receiver av den här modellen: {models}."</li><li><b>Presetkopior.</b> "Receiverns presetkopior återställda: {n}." eller "Receiverns presetkopior användes inte, ingen ihopparad receiver av den här modellen: {models}."</li></ul></div>
+<div class="note"><b>Vad kan gå fel.</b> Namn och presetkopior kräver en ihopparad receiver av samma modell. Para ihop den under <a href="/sv/guide/connect-a-receiver/">Anslut</a> först och återställ sedan igen med Slå ihop.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratis</div><h2>Bibliotekssäkerhetskopia på Free</h2></div>
+<div><p class="lead">På NexusDeck Free ser fliken Säkerhetskopia likadan ut, och <b>SPARADE SÄKERHETSKOPIOR</b> och <b>Öppna presetkopior</b> fungerar som ovan. <b>Säkerhetskopiera nu</b>, <b>Slå ihop från .ndbackup</b> och <b>Ersätt med .ndbackup</b> har en låsikon, eftersom .ndbackup-filer är en Pro-funktion.</p><ol class="steps"><li><b>Tryck på Säkerhetskopiera nu eller Återställ från säkerhetskopia.</b> Bladet <b>NexusDeck Pro</b> öppnas i stället.</li><li><b>Läs orsaken.</b> Där står "Att exportera och återställa .ndbackup-filer är en Pro-funktion. Ditt bibliotek på den här enheten ändras inte." och tabellen Free och Pro visas.</li><li><b>Lås upp eller stäng.</b> Tryck på <b>Lås upp Pro - $19.99</b>, <b>Återställ köp</b> om du redan har köpt Pro, eller <b>Stäng</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Fliken Säkerhetskopia på Free med den låsta knappen Säkerhetskopiera nu och sparade presetkopior för demoreceivern" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Steg 1: fliken Säkerhetskopia på Free. Knapparna har ett lås.</figcaption></figure><figure><img alt="Bladet NexusDeck Pro som säger att .ndbackup-export och återställning är Pro, med tabellen Free och Pro och Lås upp Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Steg 2: bladet NexusDeck Pro som öppnas i stället.</figcaption></figure></div>
+<div class="note"><b>Vad kan gå fel.</b> Låset gäller bara .ndbackup-filer. Säkerhetskopian som appen sparar före varje sändning görs lika på Free och Pro. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a> för hela tabellen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Begränsningar</div><h2>Vad fliken Säkerhetskopia inte gör</h2></div>
+<div><p class="lead">Några saker som en läsare kan vänta sig finns inte här.</p><ul><li>Den säkerhetskopierar inte enligt schema eller till ett moln på egen hand. Varje .ndbackup är en du gör med <b>Säkerhetskopiera nu</b>.</li><li>Den återställer inte ett speaker preset till receivern. Varje presetkopia visar <b>Återställning ej tillgänglig</b> i dag.</li><li>Den ändrar inte dina filer. En export kopierar dem och Slå ihop lägger bara till.</li><li>Den för inte med sig Pro eller antalet gratis sändningar. Se <a href="/sv/guide/privacy-and-data/">Integritet och data</a> för var räknaren finns.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Vilken fil skapar en säkerhetskopia?</summary><div class="body">En .ndbackup-fil som innehåller dina filer, mätningar, anteckningar, mappar och taggar.</div></details>
-    <details><summary>Vad är skillnaden mellan Merge och Replace?</summary><div class="body">Merge behåller ditt bibliotek och lägger till det som är nytt. Replace tömmer biblioteket först och bygger sedan upp det igen från säkerhetskopian.</div></details>
-    <details><summary>Är säkerhetskopiering gratis?</summary><div class="body">Nej. Att exportera och återställa .ndbackup-filer ingår i Pro.</div></details>
-    <details><summary>Ingår mina mätningar i en säkerhetskopia?</summary><div class="body">Ja, även Dirac Live- och MultEQ-X-projekt.</div></details>
+    <details open><summary>Vilken fil gör Säkerhetskopiera nu?</summary><div class="body">En .ndbackup-fil med varje importerad kurva byte för byte, varje mätning, biblioteksmetadata, dina mappar och taggar, kurvredigeringar, presetnamn och presetkopior.</div></details>
+    <details><summary>Vad är skillnaden mellan Merge och Replace?</summary><div class="body">Slå ihop behåller ditt lokala bibliotek och lägger till allt nytt. Ersätt rensar först varje kurva, mätning, mapp och tagg på den här enheten och bygger sedan upp biblioteket från säkerhetskopian. Ersätt kan inte ångras.</div></details>
+    <details><summary>Är bibliotekssäkerhetskopia gratis?</summary><div class="body">Nej. Att exportera och återställa .ndbackup-filer är en Pro-funktion. Säkerhetskopian som görs före varje sändning finns i både Free och Pro.</div></details>
+    <details><summary>Kan jag återställa en säkerhetskopia av ett speaker preset till min receiver?</summary><div class="body">Inte i dag. Varje presetkopia visar Återställning ej tillgänglig med en lista över de värden som appen inte kan skriva tillbaka. En biblioteksåterställning lägger bara tillbaka kopiornas poster i appen.</div></details>
+    <details><summary>Varför användes inte mina presetnamn efter en återställning?</summary><div class="body">De kräver en ihopparad receiver av samma modell. Para ihop den under Anslut och återställ sedan igen med Slå ihop.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Inställningar</h3><p>Tema, accentfärg, textstorlek, språk, kortet Pro, demoreceivern, mappar och taggar samt Radera all data.</p></a>
+    </div>
   </div>
 </section>
 
@@ -311,9 +389,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

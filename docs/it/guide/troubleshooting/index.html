@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Risoluzione dei problemi - NexusDeck</title>
-<meta name="description" content="Risolvi i problemi comuni di NexusDeck: un ricevitore non trovato, un invio bloccato, un ricevitore in standby, invii gratuiti esauriti e dettagli del ricevitore illeggibili." />
+<title>Risoluzione dei problemi di invii, associazione e Dirac Live | NexusDeck</title>
+<meta name="description" content="Risolvi i problemi di NexusDeck in base al messaggio che vedi: ricevitore non trovato, un file Bloccato, standby, invii gratuiti bloccati, Ripristino non disponibile ed errori della porta Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Risoluzione dei problemi - NexusDeck" />
-<meta property="og:description" content="Risolvi i problemi comuni di NexusDeck: un ricevitore non trovato, un invio bloccato, un ricevitore in standby, invii gratuiti esauriti e dettagli del ricevitore illeggibili." />
+<meta property="og:title" content="Risoluzione dei problemi di invii, associazione e Dirac Live | NexusDeck" />
+<meta property="og:description" content="Risolvi i problemi di NexusDeck in base al messaggio che vedi: ricevitore non trovato, un file Bloccato, standby, invii gratuiti bloccati, Ripristino non disponibile ed errori della porta Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/it/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Risoluzione dei problemi - NexusDeck" />
-<meta name="twitter:description" content="Risolvi i problemi comuni di NexusDeck: un ricevitore non trovato, un invio bloccato, un ricevitore in standby, invii gratuiti esauriti e dettagli del ricevitore illeggibili." />
+<meta name="twitter:title" content="Risoluzione dei problemi di invii, associazione e Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Risolvi i problemi di NexusDeck in base al messaggio che vedi: ricevitore non trovato, un file Bloccato, standby, invii gratuiti bloccati, Ripristino non disponibile ed errori della porta Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una libreria di file di calibrazione per ricevitori AV Denon e Marantz.",
+      "description": "Una libreria di calibrazione per file .ady, .oca, Dirac Live e MultEQ-X, per ricevitori AV Denon e Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Risoluzione dei problemi",
-      "description": "Risolvi i problemi comuni di NexusDeck: un ricevitore non trovato, un invio bloccato, un ricevitore in standby, invii gratuiti esauriti e dettagli del ricevitore illeggibili.",
+      "description": "Risolvi i problemi di NexusDeck in base al messaggio che vedi: ricevitore non trovato, un file Bloccato, standby, invii gratuiti bloccati, Ripristino non disponibile ed errori della porta Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "it"
+      "inLanguage": "it",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Perché un invio ha detto che non è stato inviato nulla?",
+      "name": "Perché la scansione non trova il mio ricevitore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L'app rifiuta di inviare quando non può essere sicura che sia sicuro, ad esempio quando il ricevitore è in standby o non ha riportato il suo modello. Leggi il messaggio, correggi la causa e riprova."
+        "text": "Potrebbe essere su un'altra rete o non annunciarsi. Attiva il controllo di rete sul ricevitore, oppure aggiungilo con l'indirizzo IP."
       }
     },
     {
       "@type": "Question",
-      "name": "Perché il Preset altoparlanti 2 è bloccato?",
+      "name": "Perché il mio file è Bloccato per il ricevitore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Free gli invii vanno solo al Preset altoparlanti 1, e le curve modificate vanno solo al Preset 1. Pro sblocca qualsiasi Preset altoparlanti per gli invii di file."
+        "text": "È stato creato per un altro modello o un'altra versione MultEQ. Il ricevitore rifiuta un file creato per un altro telaio. Invia un file creato per questo ricevitore."
       }
     },
     {
       "@type": "Question",
-      "name": "Ho usato tutti i 15 invii gratuiti. Posso averne altri?",
+      "name": "Perché non posso ripristinare un backup di preset?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Il conteggio è un totale a vita e sopravvive a una reinstallazione. Pro toglie il limite. Vedi Free e Pro."
+        "text": "Ogni backup di preset mostra Ripristino non disponibile oggi, perché riscriverlo significherebbe inventare valori che il ricevitore non ha riportato."
       }
     },
     {
       "@type": "Question",
-      "name": "Dove trovo aiuto?",
+      "name": "Cosa significa l'errore della porta Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Impostazioni > Info > Supporto e Community contiene la Community Discord e uno zip di log che puoi condividere."
+        "text": "Il ricevitore non ha risposto sulla sua porta Dirac Live. Accendilo, aspetta che sia completamente avviato e riprova."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Perché gli invii sono in pausa in Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il conteggio degli invii gratuiti non si è potuto leggere. Tocca Controlla di nuovo; l'app non tratta mai un conteggio non letto come zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Come ottengo aiuto per un guasto?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Esporta Tutti i log rilevanti da Informazioni e inviali per email al supporto con il messaggio esatto."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Come risolvere un ricevitore NexusDeck non trovato",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Controlla la rete",
+      "text": "Metti il dispositivo sulla stessa rete Wi-Fi del ricevitore."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Attiva il controllo di rete",
+      "text": "Imposta il controllo di rete o lo standby di rete su on nella configurazione di rete del ricevitore."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Scansiona di nuovo",
+      "text": "Tocca Scansiona di nuovo nel foglio Aggiungi ricevitore."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Aggiungi con l'indirizzo IP",
+      "text": "Scrivi l'indirizzo del ricevitore e tocca Aggiungi con l'indirizzo IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Controlla l'indirizzo",
+      "text": "Se nulla ha risposto, confronta l'indirizzo con la schermata delle informazioni di rete del ricevitore."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/it/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Cerca nella guida..." data-i18n-empty="Nessun risultato per" data-i18n-language="Lingua">
+      <a href="/it/features/">Funzionalità</a>
       <a href="/it/guide/">Guida utente</a>
       <a href="/it/guide/free-and-pro/">Gratis e Pro</a>
       <a href="/it/guide/supported-receivers/">Ricevitori</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/it/">Home</a> &rsaquo; <a href="/it/guide/">Guida utente</a> &rsaquo; Risoluzione dei problemi</div>
     <div class="eyebrow">Impostazioni e aiuto</div>
     <h1>Risoluzione dei <span class="g">problemi</span></h1>
-    <p>Trova il messaggio che vedi, poi leggi cosa significa e cosa fare. Ogni riga qui proviene dalle parole dell'app stessa.</p>
+    <p>Trova il messaggio che vedi, poi leggi la sua causa e la soluzione numerata. Ogni messaggio citato qui è la formulazione dell'app stessa.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Trovare il ricevitore</div><h2>Problemi di ricerca e associazione</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Cosa vedi</th><th>Cosa fare</th></tr></thead>
-      <tbody>
-        <tr><td>Nessun ricevitore ha risposto alla ricerca</td><td>Aggiungilo tramite indirizzo IP. Potrebbe essere su un'altra rete o non annunciarsi.</td></tr>
-        <tr><td>Nulla a quell'indirizzo ha risposto come ricevitore Denon o Marantz</td><td>Controlla l'indirizzo e che questo dispositivo sia sulla stessa rete.</td></tr>
-        <tr><td>Ricerca e inserimento IP falliscono entrambi su iOS</td><td>Consenti Rete locale in Impostazioni iOS > Privacy e sicurezza > Rete locale.</td></tr>
-        <tr><td>Solo una delle due ricerche ha potuto funzionare</td><td>Android potrebbe bloccare le risposte multicast. Aggiungi il ricevitore tramite indirizzo IP.</td></tr>
-        <tr><td>NexusDeck Free associa un ricevitore, più il demo</td><td>Sblocca Pro per associarne altri.</td></tr>
-        <tr><td>Il ricevitore ha smesso di rispondere</td><td>Usa Aggiorna i dettagli del ricevitore, oppure Trova questo ricevitore nel menu del ricevitore. Controlla che lo standby di rete sia attivo.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Invii</div><h2>Perché non è stato inviato nulla</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Cosa vedi</th><th>Cosa fare</th></tr></thead>
-      <tbody>
-        <tr><td>Il ricevitore è in standby. Non è stato inviato nulla.</td><td>Accendilo e riprova. NexusDeck non risveglia un ricevitore.</td></tr>
-        <tr><td>Le scritture sul ricevitore sono disattivate in Impostazioni, quindi non è stato inviato nulla.</td><td>Le scritture sono attive per impostazione predefinita. L'interruttore è nel menu di debug di Info.</td></tr>
-        <tr><td>Il ricevitore non ha riportato la sua versione MultEQ</td><td>Aggiorna il ricevitore in Collega, poi riprova.</td></tr>
-        <tr><td>Il modello non è stato letto, quindi non si sa se corrispondono</td><td>Aggiorna il ricevitore, poi riprova.</td></tr>
-        <tr><td>Un file .oca è bloccato</td><td>Il ricevitore non ha una struttura di filtri nota. Invia invece un file .ady.</td></tr>
-        <tr><td>Inviare al Preset altoparlanti 2 è una funzione Pro</td><td>Invia al Preset altoparlanti 1, oppure sblocca Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Vedi <a href="/it/guide/send-to-receiver/">Invia al tuo ricevitore</a> per il flusso completo.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Limiti</div><h2>Invii gratuiti e conteggio</h2></div>
-    <p class="lead">Free consente 15 invii nell'arco di vita dell'app, solo verso il Preset altoparlanti 1. Contano anche gli invii Dirac Live. Il ricevitore demo non ne usa mai uno. Se il conteggio non può essere letto, l'invio è sospeso e mai considerato zero. Tocca Controlla di nuovo o Ripristina acquisti in Impostazioni se il tuo stato Pro sembra sbagliato.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Ancora bloccato</div><h2>Ottieni assistenza</h2></div>
-    <p class="lead">Apri Impostazioni > Info > Supporto e Community ed esporta <b>Tutti i log rilevanti</b>. Indirizzi di rete, indirizzi MAC, numeri di serie e nomi di rete sono sempre nascosti nello zip. Il menu del ricevitore ha anche una <b>Sonda diagnostica</b>. Esegue i controlli su alimentazione e raggiungibilità, e scegli tu dove va il report.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trovare il ricevitore</div><h2>La scansione non trova alcun ricevitore</h2></div>
+<div><p class="lead"><b>Causa.</b> Vedi "Nessun ricevitore ha risposto alla scansione. Potrebbe essere su un'altra rete o non annunciarsi. Aggiungilo con l'indirizzo IP qui sotto." La scansione ascolta i ricevitori Denon e Marantz che si annunciano. Un ricevitore su un'altra rete, o con il controllo di rete disattivato, non risponde. Su alcuni telefoni Android blocca le risposte multicast, e l'app dice che è stata eseguita solo una delle due ricerche.</p><ol class="steps"><li><b>Controlla la rete.</b> Metti il telefono o il tablet sulla stessa rete Wi-Fi del ricevitore, non su una rete ospiti.</li><li><b>Attiva il controllo di rete.</b> Sul ricevitore, imposta il controllo di rete o lo standby di rete su on nel menu di configurazione di rete, così risponde anche in standby.</li><li><b>Tocca Scansiona di nuovo.</b> Aspetta che la scansione finisca.</li><li><b>Aggiungilo con l'indirizzo IP.</b> Leggi l'indirizzo dalla schermata delle informazioni di rete del ricevitore, scrivilo in <b>Indirizzo IP</b> e tocca <b>Aggiungi con l'indirizzo IP</b>.</li></ol></div>
+<div class="note"><b>Cosa può andare storto.</b> Su iPhone o iPad, se hai risposto Non consentire all'accesso alla rete locale, attiva NexusDeck in Impostazioni di iOS > Privacy e sicurezza > Rete locale. Se la scansione non è potuta partire affatto, passa direttamente al passaggio 4. I passaggi completi sono in <a href="/it/guide/connect-a-receiver/">Collegare un ricevitore</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trovare il ricevitore</div><h2>Nulla ha risposto all'indirizzo che hai scritto</h2></div>
+<div class="feat"><div><p class="lead"><b>Causa.</b> Vedi "Nulla a {address} ha risposto come ricevitore Denon o Marantz. Controlla l'indirizzo e che questo dispositivo sia sulla stessa rete." Prima dell'associazione, l'app chiede all'indirizzo le informazioni del dispositivo. Nulla ha risposto come ricevitore Denon o Marantz: un indirizzo scritto male, un ricevitore passato a un nuovo indirizzo, o un altro dispositivo a quell'indirizzo.</p><ol class="steps"><li><b>Controlla l'indirizzo.</b> Confrontalo cifra per cifra con la schermata delle informazioni di rete del ricevitore.</li><li><b>Controlla la rete.</b> Il dispositivo su cui gira NexusDeck deve essere sulla stessa rete.</li><li><b>Riscrivi e tocca Aggiungi con l'indirizzo IP.</b> Se hai scritto un nome invece di numeri e vedi "Non è un indirizzo IP né un nome host.", scrivi l'indirizzo numerico.</li></ol></div>
+<div class="shots one"><img alt="Foglio Aggiungi ricevitore con un messaggio rosso che dice che nulla all'indirizzo scritto ha risposto come ricevitore Denon o Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Cosa può andare storto.</b> Un ricevitore già associato che ha cambiato indirizzo può essere ritrovato con <b>Trova questo ricevitore</b> nel suo menu in Collega. L'app sposta un indirizzo memorizzato solo se MAC o numero di serie corrispondono esattamente.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Accensione</div><h2>Il ricevitore è in standby, oppure la sua alimentazione non si può leggere</h2></div>
+<div><p class="lead"><b>Causa.</b> Un invio, una lettura di preset o un backup richiede il ricevitore acceso. Potresti vedere "Il ricevitore è in standby", "Il ricevitore è in standby. Non è stato inviato nulla. Accendilo e riprova." oppure "Impossibile leggere se il ricevitore è acceso (telnet, porta 23). Non è stato inviato nulla. Controlla che sia in rete e riprova."</p><ol class="steps"><li><b>Tocca Accendi</b> quando l'app lo offre, oppure accendi il ricevitore con il telecomando.</li><li><b>Aspetta che si avvii.</b> Se vedi "Il ricevitore non ha riportato l'accensione entro {seconds} secondi. Non è stato inviato nient'altro.", aspetta ancora un po'.</li><li><b>Controlla la barra superiore.</b> Lo stato di alimentazione dovrebbe dire <b>On</b>. <b>Offline</b> o <b>Sconosciuto</b> significa che l'app non lo raggiunge, quindi controlla la rete.</li><li><b>Riprova.</b> Ripeti l'invio o la lettura.</li></ol></div>
+<div class="note"><b>Cosa può andare storto.</b> Una pillola del preset che dice "Preset ?" significa "Il ricevitore non ha risposto su quale speaker preset è attivo. Potrebbe essere fuori dalla rete, o occupato." Aspetta, poi usa <b>Aggiorna dettagli del ricevitore</b> nella sua pagina in Collega.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Invio</div><h2>Un file è Bloccato per un altro modello di ricevitore</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Causa.</b> Nell'elenco dei file vedi una riga Bloccato come "Bloccato: questo file è destinato a Marantz SR8012, ma l'AVR associato è CINEMA 30 (DEMO). L'AVR rifiuterà l'invio al controllo del telaio a livello di protocollo." Un file .ady è creato per un solo modello di ricevitore. Il ricevitore lo controlla da solo e rifiuta un file creato per un altro telaio.</p><ol class="steps"><li><b>Scegli il file giusto.</b> Invia un file creato per il ricevitore che hai.</li><li><b>Oppure creane uno nuovo.</b> Come dice il messaggio, esegui l'app di calibrazione su questo ricevitore ed esporta una nuova calibrazione.</li><li><b>Importalo.</b> Aggiungi il nuovo file nella scheda Curve, poi invialo.</li></ol></div>
+<div class="shots one"><img alt="Elenco dei file di Invia al Preset 1 in cui un .ady creato per un Marantz SR8012 mostra una riga Bloccato, sopra i file per il CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Cosa può andare storto.</b> Lo screenshot della demo mostra anche il file campione, "Nessuno, un file campione che non può essere inviato". Non viene mai inviato a nessun ricevitore. Vedi <a href="/it/guide/send-to-receiver/">Inviare a un ricevitore</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Invio</div><h2>Bloccato per versione MultEQ, un .oca, o un valore non letto</h2></div>
+<div><p class="lead"><b>Causa.</b> Il foglio di invio mostra uno tra: "Bloccato: il file è destinato a {tier} (versione interfaccia {n}); l'AVR riporta {tier} (versione interfaccia {n}).", "Bloccato: {receiver} non ha riportato la sua versione MultEQ, quindi non si sa se questo file vada bene." oppure "Bloccato: il modello del file ({model}) o del ricevitore ({model}) non è stato letto, quindi non si sa se corrispondano." L'app non tira mai a indovinare. Quando non può dimostrare che il file va bene, Carica è disattivato. Un .oca va solo a un ricevitore MultEQ XT32, perché l'app non conosce altri layout di filtri.</p><ol class="steps"><li><b>Aggiorna il ricevitore.</b> In Collega, apri il ricevitore e tocca <b>Aggiorna dettagli del ricevitore</b>. Vedi "Dettagli del ricevitore letti di nuovo. Ora dell'ultima sincronizzazione aggiornata."</li><li><b>Riapri il foglio di invio.</b> Se il verdetto ora dice Compatibile, invia.</li><li><b>Se il livello differisce davvero,</b> usa un file creato per la versione MultEQ di questo ricevitore.</li></ol></div>
+<div class="note"><b>Cosa può andare storto.</b> Un verdetto AVVISO, come una versione dell'interfaccia del firmware diversa o non riportata, ti lascia comunque inviare dopo una conferma. Controlla poi il risultato sul ricevitore.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Invio</div><h2>Limiti di Free: Preset 2, invii esauriti, un secondo ricevitore</h2></div>
+<div><p class="lead"><b>Causa.</b> Free invia solo allo Speaker Preset 1, 15 volte nella vita dell'app. Potresti vedere "Inviare allo Speaker Preset 2 è una funzione Pro.", "Hai usato tutti i 15 invii gratuiti." oppure "Il conteggio degli invii gratuiti non si è potuto leggere, quindi l'invio è in pausa." Free associa anche un solo ricevitore, più la demo.</p><ol class="steps"><li><b>Per un conteggio illeggibile,</b> tocca <b>Controlla di nuovo</b> dopo un momento. L'app non tratta mai un conteggio non letto come zero.</li><li><b>Per il Preset 2 o un conteggio esaurito,</b> invia al ricevitore demo per esercitarti, cosa che non usa mai un invio, oppure sblocca Pro.</li><li><b>Per un secondo ricevitore,</b> rimuovi il primo dal suo menu in Collega, poi associa l'altro.</li><li><b>Se hai già acquistato Pro,</b> tocca <b>Ripristina acquisti</b> nelle Impostazioni.</li></ol></div>
+<div class="note"><b>Cosa può andare storto.</b> I guasti dello store indicano il proprio motivo, come "Lo store non ha trovato alcun acquisto di Pro su questo account, quindi Pro non è stato ripristinato." Vedi <a href="/it/guide/free-and-pro/">Free e Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Invio</div><h2>Le scritture sul ricevitore sono disattivate</h2></div>
+<div><p class="lead"><b>Causa.</b> Vedi "Le scritture sul ricevitore sono disattivate nelle Impostazioni, quindi non è stato inviato nulla." oppure "Le scritture sull'AVR sono disattivate su questo dispositivo." Un interruttore nella sezione Debug nascosta di Informazioni blocca ogni scrittura. È attivo per impostazione predefinita, quindi qualcuno l'ha disattivato.</p><ol class="steps"><li><b>Apri Informazioni.</b> Impostazioni > <b>Informazioni su NexusDeck</b>.</li><li><b>Sblocca Debug.</b> Tocca sette volte la riga della versione.</li><li><b>Riattiva le scritture.</b> Trova in Debug l'interruttore delle scritture sul ricevitore e attivalo, poi riprova.</li></ol></div>
+<div class="note"><b>Cosa può andare storto.</b> Finché le scritture sono disattivate, anche il pulsante di invio Dirac Live è nascosto. Altro in <a href="/it/guide/about/">Informazioni, note legali e rapporti di arresto anomalo</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Invio</div><h2>Invio non riuscito, o il ricevitore è bloccato</h2></div>
+<div><p class="lead"><b>Causa.</b> Un invio procede passo per passo e può richiedere minuti. Può fermarsi con <b>Invio non riuscito</b> se la rete cade, il ricevitore va in standby, o dà una risposta che l'app non riesce a leggere. Un ricevitore può anche restare con la scritta "Audyssey App, use mobile".</p><ol class="steps"><li><b>Leggi il messaggio.</b> Dice cosa è stato scritto e cosa no. Il backup del preset fatto prima dell'invio è nella cronologia dei backup.</li><li><b>Se il ricevitore è bloccato,</b> spegnilo e riaccendilo dal ricevitore.</li><li><b>Controlla il file.</b> Un invio che fallisce subito con un errore di analisi può dipendere da un .ady più vecchio a cui mancano dei campi. Aprilo in MultEQ Editor ed esportalo di nuovo.</li><li><b>Invia di nuovo.</b> Se fallisce due volte, invia <a href="/it/guide/logs-and-support/">Tutti i log rilevanti</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backup</div><h2>Ripristino non disponibile su un backup di preset</h2></div>
+<div class="feat"><div><p class="lead"><b>Causa.</b> Ogni backup di preset mostra oggi <b>Ripristino non disponibile</b>. Toccalo e l'app dice "Questo backup non può essere riscritto senza inventare valori. Non viene inviato nulla al ricevitore. Non noti:" seguito da un elenco, come codici canale che il ricevitore riporta in un modo e accetta in un altro, dimensioni degli altoparlanti non memorizzate e impostazioni Audyssey non memorizzate con il backup.</p><ol class="steps"><li><b>Leggi l'elenco.</b> Ogni riga nomina un valore e perché non è noto.</li><li><b>Tocca OK.</b> Non viene inviato nulla.</li><li><b>Imposta i valori sul ricevitore.</b> Usa il backup come registro di ciò che il preset conteneva. Cambia livello, distanza e crossover con AVR Maestro o con il menu del ricevitore.</li></ol></div>
+<div class="shots one"><img alt="Finestra Ripristino non disponibile che elenca i valori che l'app non può riscrivere, come codici canale, dimensioni degli altoparlanti, distanze e Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Cosa può andare storto.</b> Non è un guasto. L'app rifiuta di scrivere valori che dovrebbe inventare. Vedi <a href="/it/guide/preset-backups/">Backup dei preset</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>La porta Dirac Live non ha risposto, oppure la cattura è fallita</h2></div>
+<div><p class="lead"><b>Causa.</b> Un invio Dirac Live usa la porta Dirac Live del ricevitore stesso, che l'app trova a runtime. Potresti vedere "Il ricevitore non ha risposto sulla sua porta Dirac Live. Accendilo e riprova." oppure "La cattura non ha superato i controlli, quindi non è stato inviato nulla."</p><ol class="steps"><li><b>Accendi il ricevitore</b> e aspetta che sia completamente avviato, poi riprova.</li><li><b>Controlla la cattura.</b> Deve essere un tuo invio Dirac Live registrato, un file pcap o pcapng. Registralo di nuovo se non supera i controlli.</li><li><b>Non riprovare un commit interrotto.</b> L'app dice "Non riprovare un invio che si è fermato al passaggio di commit. Aspetta che il ricevitore si stabilizzi, poi leggi lo slot."</li></ol></div>
+<div class="note"><b>Cosa può andare storto.</b> Il risultato dell'invio dice Mantenuto, Non mantenuto o Sconosciuto. Solo Mantenuto significa salvato; dopo Non mantenuto o Sconosciuto, leggi lo slot sulla scheda Dirac Live prima di inviare di nuovo. Il ricevitore può anche ignorare un cambio di preset per un massimo di 2 minuti dopo un invio. Vedi <a href="/it/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importazione</div><h2>Un file viene rifiutato all'importazione</h2></div>
+<div><p class="lead"><b>Causa.</b> L'app legge curve .ady e .oca e misurazioni .frd, REW .txt, .liveproject e .mqx, fino a 100 MB. Qualsiasi altra cosa viene rifiutata senza importare nulla.</p><ol class="steps"><li><b>REW .mdat.</b> "NexusDeck non legge i progetti REW .mdat." In REW, esporta la misurazione come .frd o testo, poi importa quella.</li><li><b>Tipo sbagliato.</b> "Formato file non riconosciuto." Controlla l'estensione in <a href="/it/guide/library-and-import/">Libreria e importazione</a>.</li><li><b>Troppo grande.</b> Il messaggio indica la dimensione e il limite. Esporta un file più piccolo.</li><li><b>Una quarta curva in Free.</b> "NexusDeck Free conserva tre file di curve, più il campione." Rimuovine una o sblocca Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ancora bloccato</div><h2>Ancora bloccato</h2></div>
+<div><p class="lead"><b>Causa.</b> Il messaggio non è in questa pagina, oppure una soluzione non ha funzionato.</p><ol class="steps"><li><b>Raccogli i log.</b> Impostazioni > Informazioni su NexusDeck > Supporto e Community > <b>Tutti i log rilevanti</b>.</li><li><b>Inviali.</b> Tocca <b>Email</b> e descrivi cosa hai fatto e il messaggio esatto.</li><li><b>Oppure chiedi alla community</b> con <b>Discord Community</b>. I passaggi sono in <a href="/it/guide/logs-and-support/">Log e supporto</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Domande frequenti</div>
       <h2>Domande e risposte</h2>
     </div>
-    <details open><summary>Perché un invio ha detto che non è stato inviato nulla?</summary><div class="body">L'app rifiuta di inviare quando non può essere sicura che sia sicuro, ad esempio quando il ricevitore è in standby o non ha riportato il suo modello. Leggi il messaggio, correggi la causa e riprova.</div></details>
-    <details><summary>Perché il Preset altoparlanti 2 è bloccato?</summary><div class="body">In Free gli invii vanno solo al Preset altoparlanti 1, e le curve modificate vanno solo al Preset 1. Pro sblocca qualsiasi Preset altoparlanti per gli invii di file.</div></details>
-    <details><summary>Ho usato tutti i 15 invii gratuiti. Posso averne altri?</summary><div class="body">Il conteggio è un totale a vita e sopravvive a una reinstallazione. Pro toglie il limite. Vedi <a href="/it/guide/free-and-pro/">Free e Pro</a>.</div></details>
-    <details><summary>Dove trovo aiuto?</summary><div class="body">Impostazioni > Info > Supporto e Community contiene la Community Discord e uno zip di log che puoi condividere.</div></details>
+    <details open><summary>Perché la scansione non trova il mio ricevitore?</summary><div class="body">Potrebbe essere su un'altra rete o non annunciarsi. Attiva il controllo di rete sul ricevitore, oppure aggiungilo con l'indirizzo IP.</div></details>
+    <details><summary>Perché il mio file è Bloccato per il ricevitore?</summary><div class="body">È stato creato per un altro modello o un'altra versione MultEQ. Il ricevitore rifiuta un file creato per un altro telaio. Invia un file creato per questo ricevitore.</div></details>
+    <details><summary>Perché non posso ripristinare un backup di preset?</summary><div class="body">Ogni backup di preset mostra Ripristino non disponibile oggi, perché riscriverlo significherebbe inventare valori che il ricevitore non ha riportato.</div></details>
+    <details><summary>Cosa significa l'errore della porta Dirac Live?</summary><div class="body">Il ricevitore non ha risposto sulla sua porta Dirac Live. Accendilo, aspetta che sia completamente avviato e riprova.</div></details>
+    <details><summary>Perché gli invii sono in pausa in Free?</summary><div class="body">Il conteggio degli invii gratuiti non si è potuto leggere. Tocca Controlla di nuovo; l'app non tratta mai un conteggio non letto come zero.</div></details>
+    <details><summary>Come ottengo aiuto per un guasto?</summary><div class="body">Esporta Tutti i log rilevanti da Informazioni e inviali per email al supporto con il messaggio esatto.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continua a leggere</div><h2>Guide correlate</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/it/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Impostazioni</h3><p>Tema, colore d'accento, dimensione del testo, lingua, la scheda Pro, il ricevitore demo, cartelle e tag ed Elimina tutti i dati.</p></a>
+      <a class="gcard" href="/it/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Informazioni, note legali e report di crash</h3><p>La schermata Informazioni: versione, formati supportati, link di assistenza, l'avviso sui marchi e la segnalazione degli arresti anomali.</p></a>
+      <a class="gcard" href="/it/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Log e assistenza</h3><p>Invia Tutti i log rilevanti con Scarica, Condividi o Email, scopri cosa contiene lo zip e contatta l'assistenza.</p></a>
+      <a class="gcard" href="/it/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Privacy e dati</h3><p>Nessun account, nessuna pubblicità. Cosa resta sul tuo dispositivo, cosa può uscirne e come funzionano i report di crash.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Termini di utilizzo</a>
       <a href="/it/legal/">Note legali e marchi</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck è un'app indipendente e non è affiliata, approvata né sponsorizzata da Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft o da qualsiasi altra azienda o sviluppatore citato in questo sito. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz sono marchi registrati di Sound United LLC. Dirac e Dirac Live sono marchi registrati di Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store sono marchi di Apple Inc. Google Play, Android e Firebase sono marchi di Google LLC. Microsoft, Windows e Microsoft Store sono marchi del gruppo di società Microsoft. A1 Evo, AcoustiX e REW sono strumenti di sviluppatori indipendenti. Tutti i nomi sono usati solo per identificare i file che NexusDeck legge e i ricevitori e le piattaforme con cui funziona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck è un'app indipendente e non è affiliata, approvata o sponsorizzata da Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft o da qualsiasi altra azienda o sviluppatore citati in questo sito. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz sono marchi registrati di Sound United LLC. Dirac e Dirac Live sono marchi registrati di Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store sono marchi di Apple Inc. Google Play, Android e Firebase sono marchi di Google LLC. Microsoft, Windows e Microsoft Store sono marchi del gruppo di società Microsoft. A1 Evo, AcoustiX e REW sono strumenti di sviluppatori indipendenti. Tutti i nomi sono usati solo per identificare i file che NexusDeck legge e i ricevitori e le piattaforme con cui funziona.</div>
   </div>
 </footer>
 

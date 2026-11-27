@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chi tiết đường cong: thông tin tệp và biểu đồ từng kênh | NexusDeck</title>
+<meta name="description" content="Đọc trang Chi tiết của một đường cong trong NexusDeck: đầu thu đích, cấp MultEQ và đường cong mục tiêu, rồi khoảng cách, mức, phân tần, bộ lọc và xung của từng kênh." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/vi/guide/curve-details/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-details/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-details/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-details/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-details/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-details/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-details/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-details/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-details/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-details/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-details/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-details/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-details/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-details/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-details/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-details/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-details/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-details/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-details/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-details/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-details/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-details/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-details/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-details/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-details/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-details/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-details/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-details/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-details/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-details/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-details/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-details/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Chi tiết đường cong: thông tin tệp và biểu đồ từng kênh | NexusDeck" />
+<meta property="og:description" content="Đọc trang Chi tiết của một đường cong trong NexusDeck: đầu thu đích, cấp MultEQ và đường cong mục tiêu, rồi khoảng cách, mức, phân tần, bộ lọc và xung của từng kênh." />
+<meta property="og:url" content="https://nexusdeck.app/vi/guide/curve-details/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Chi tiết đường cong: thông tin tệp và biểu đồ từng kênh | NexusDeck" />
+<meta name="twitter:description" content="Đọc trang Chi tiết của một đường cong trong NexusDeck: đầu thu đích, cấp MultEQ và đường cong mục tiêu, rồi khoảng cách, mức, phân tần, bộ lọc và xung của từng kênh." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Thư viện hiệu chỉnh cho các tệp .ady, .oca, Dirac Live và MultEQ-X, dành cho đầu thu AV Denon và Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "vi"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-details/#article",
+      "headline": "Chi tiết đường cong, từng kênh một",
+      "description": "Đọc trang Chi tiết của một đường cong trong NexusDeck: đầu thu đích, cấp MultEQ và đường cong mục tiêu, rồi khoảng cách, mức, phân tần, bộ lọc và xung của từng kênh.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-details/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "vi",
+      "image": "https://nexusdeck.app/screenshots/detail-01-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-details/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Làm sao để mở trang Chi tiết?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mở đường cong từ tab Đường cong và chạm vào hàng Chi tiết, ghi Mục tiêu, ghi chú, kênh."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\"Mức không rõ\" nghĩa là gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tệp không chứa mức mà ứng dụng đọc được cho kênh đó. Đó không phải là mức bằng không."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tôi có thể đổi khoảng cách hoặc phân tần của một loa ở đây không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Trang Chi tiết chỉ đọc chúng từ tệp. Một lần gửi ghi các giá trị có trong tệp, và NexusDeck không thể chỉnh sửa chúng; AVR Maestro là ứng dụng dành cho việc đó."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hai đường trên biểu đồ kênh là gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bộ lọc, nét liền, là phần hiệu chỉnh được lưu trong tệp. Vị trí micrô 1, nét đứt, là đáp tuyến đo được tại vị trí micrô đầu tiên."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Xung và độ trễ nhóm đến từ đâu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chúng được tính từ bộ lọc lưu trong tệp, ở 48 kHz. Chạm Xung hoặc Trễ nhóm dưới mỗi biểu đồ."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-details/#howto",
+  "name": "Cách kiểm tra chi tiết của một đường cong trong NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Mở đường cong",
+      "text": "Chạm vào đường cong trên tab Đường cong."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Chạm Chi tiết",
+      "text": "Chạm vào hàng Chi tiết dưới các nút thao tác."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Kiểm tra thông tin tệp",
+      "text": "Đọc Đầu thu đích, Cấp MultEQ và Đường cong mục tiêu trong bảng."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Cuộn đến một kênh",
+      "text": "Đọc dòng khoảng cách, mức và phân tần, rồi biểu đồ Bộ lọc và Vị trí micrô 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Chuyển chế độ xem thời gian",
+      "text": "Chạm Xung hoặc Trễ nhóm dưới biểu đồ."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Trang chủ",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Hướng dẫn sử dụng",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Chi tiết đường cong",
+      "item": "https://nexusdeck.app/guide/curve-details/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/vi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Tìm trong hướng dẫn..." data-i18n-empty="Không có kết quả cho" data-i18n-language="Ngôn ngữ">
+      <a href="/vi/features/">Tính năng</a>
+      <a href="/vi/guide/">Hướng dẫn sử dụng</a>
+      <a href="/vi/guide/free-and-pro/">Miễn phí và Pro</a>
+      <a href="/vi/guide/supported-receivers/">Receiver</a>
+      <a href="/vi/faq/">FAQ</a>
+      <a href="/vi/download/" class="cta">Tải về</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/vi/">Trang chủ</a> &rsaquo; <a href="/vi/guide/">Hướng dẫn sử dụng</a> &rsaquo; Chi tiết đường cong</div>
+    <div class="eyebrow">Thư viện của bạn</div>
+    <h1>Chi tiết đường cong, <span class="g">từng kênh một</span></h1>
+    <p>Trang Chi tiết đọc ra những gì một tệp hiệu chuẩn chứa: nó được tạo cho ai, tạo bằng cách nào, và mỗi kênh mang những gì.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trang Chi tiết</div><h2>Mở trang Chi tiết</h2></div>
+<div class="feat"><div><p class="lead">Trang Chi tiết hiển thị những gì bên trong một tệp hiệu chuẩn, từng kênh một, cùng xếp hạng, ghi chú, thư mục và thẻ của riêng bạn. Hãy dùng nó để kiểm tra một tệp trước khi gửi: nó được tạo cho đầu thu nào, cấp MultEQ nào, đường cong mục tiêu nào, và mỗi kênh chứa gì.</p>
+<ol class="steps"><li><b>Mở một đường cong.</b> Chạm vào nó trên tab <b>Đường cong</b>. <a href="/vi/guide/curve-page-and-charts/">Trang đường cong</a> mở ra.</li><li><b>Chạm Chi tiết.</b> Hàng này ghi <b>Chi tiết</b>, <b>Mục tiêu, ghi chú, kênh</b>.</li><li><b>Đọc từ trên xuống.</b> Trang có tiêu đề <b>Chi tiết</b>. Thẻ đầu tiên chứa tên đường cong và một bảng thông tin tệp.</li></ol>
+<p>Các ảnh chụp màn hình trên trang này đến từ đầu thu demo tích hợp, hiển thị là Marantz CINEMA 30 (DEMO), trên tệp .ady Living Room - Main Seat.</p></div>
+<div class="shots one"><img alt="Phần đầu trang Chi tiết với bảng thông tin tệp cho Living Room - Main Seat, các ngôi sao xếp hạng, thẻ ghi chú trống và Sắp xếp" srcset="/screenshots/detail-01-top-662.webp 662w, /screenshots/detail-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-01-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Nếu không đọc được tệp, trang sẽ nói như vậy thay cho bảng. Một tệp .oca hiển thị bộ hàng riêng của nó, và giá trị mà tệp không chứa sẽ hiện <b>Không được lưu trong tệp này</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Thông tin tệp</div><h2>Đọc bảng thông tin tệp</h2></div>
+<div class="feat rev"><div><p class="lead">Bảng lặp lại những gì tệp nói về chính nó. NexusDeck đọc nó; không tự tính toán gì trong đó.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Hàng</th><th>Trong ảnh</th><th>Nó cho bạn biết gì</th></tr></thead><tbody>
+<tr><td>Định dạng</td><td>Audyssey .ady</td><td>Loại tệp.</td></tr>
+<tr><td>Đầu thu đích</td><td>Marantz CINEMA 30</td><td>Kiểu máy mà tệp được tạo cho.</td></tr>
+<tr><td>Phiên bản định dạng hiệu chỉnh</td><td>00.08</td><td>Phiên bản được ghi trong tệp.</td></tr>
+<tr><td>Cấp MultEQ</td><td>MultEQ XT32</td><td>Cấp Audyssey, phải khớp với đầu thu.</td></tr>
+<tr><td>Đường cong đích</td><td>Audyssey Reference</td><td>Mục tiêu mà tệp được tạo ra với.</td></tr>
+<tr><td>Kênh</td><td>13</td><td>Số kênh mà tệp chứa.</td></tr>
+<tr><td>Dynamic EQ, Dynamic Volume, LFC, Auro-3D</td><td>Bật, Tắt, Tắt, Bật</td><td>Các cài đặt được lưu trong tệp.</td></tr>
+<tr><td>Công cụ nguồn</td><td>Audyssey MultEQ Editor</td><td>Chương trình đã tạo ra tệp.</td></tr>
+<tr><td>Kích thước tệp, Đã nhập</td><td>3.4 MB, 26 thg 11, 2026 4:26 PM</td><td>Kích thước đã lưu và thời điểm bạn nhập nó.</td></tr>
+</tbody></table></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Một tệp có cấp MultEQ không khớp với đầu thu sẽ bị chặn khi gửi, và kiểu máy đầu thu đích khác sẽ có cảnh báo trước. Hãy kiểm tra hai hàng này trước khi gửi. Xem <a href="/vi/guide/send-to-receiver/">Gửi đến đầu thu</a> và <a href="/vi/guide/supported-receivers/">Đầu thu được hỗ trợ</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Các thẻ của bạn</div><h2>Xếp hạng, ghi chú và sắp xếp</h2></div>
+<div class="feat"><div><p class="lead">Dưới bảng là ba thẻ thuộc về bạn, không thuộc về tệp.</p>
+<ul><li><b>XẾP HẠNG</b>: từ một đến năm sao. <b>Chạm vào một ngôi sao để chấm điểm đường cong này. Chạm vào xếp hạng hiện tại để xóa.</b></li><li><b>GHI CHÚ</b>: văn bản tự do, với <b>Thêm ghi chú</b> hoặc <b>Sửa ghi chú</b>.</li><li><b>SẮP XẾP</b>: <b>Thư mục và thẻ</b>, với ô <b>Thư mục</b>, các chip thẻ của bạn và <b>Thẻ mới</b>.</li></ul>
+<p>Từng bước cho cả ba có ở <a href="/vi/guide/folders-tags-search/">Thư mục, thẻ, xếp hạng và ghi chú</a>.</p></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Không có gì trong số này thay đổi tệp hay đến được đầu thu. Tìm kiếm đọc ghi chú và thẻ của bạn, nên chúng cũng giúp bạn tìm lại đường cong sau này; xem <a href="/vi/guide/browse-and-search/">Duyệt, tìm kiếm và sắp xếp</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Thẻ kênh</div><h2>Các thẻ kênh</h2></div>
+<div class="feat rev"><div><p class="lead">Bên dưới SẮP XẾP, trang hiển thị một thẻ cho mỗi kênh. Mỗi thẻ mở đầu bằng tên kênh và một dòng thông tin loa từ tệp.</p>
+<ol class="steps"><li><b>Cuộn xuống</b> qua SẮP XẾP. Thẻ đầu tiên ở đây là <b>FRONT LEFT</b>.</li><li><b>Đọc dòng thông tin.</b> Nó cho biết khoảng cách, mức và phân tần, ví dụ <b>khoảng cách 2.43 m • mức không rõ • phân tần toàn dải</b>.</li><li><b>Đọc biểu đồ</b> bên dưới nó. Phần tiếp theo giải thích các đường.</li></ol></div>
+<div class="shots one"><img alt="Trang Chi tiết cuộn đến thẻ Front Left với khoảng cách 2.43 m, mức không rõ, phân tần toàn dải và biểu đồ bộ lọc của nó" srcset="/screenshots/detail-04-scroll1-662.webp 662w, /screenshots/detail-04-scroll1.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-04-scroll1.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Điều gì có thể xảy ra.</b> "mức không rõ" nghĩa là tệp không chứa mức mà ứng dụng đọc được cho kênh đó; đó không phải mức bằng không. "phân tần toàn dải" nghĩa là tệp không chứa phân tần cho loa đó. Trang Chi tiết hiển thị chúng từ tệp. Một lần gửi ghi các mức, khoảng cách và phân tần mà tệp chứa; NexusDeck không có cách nào để chỉnh sửa chúng. Hãy dùng AVR Maestro cho việc đó. Xem <a href="/vi/guide/speaker-settings/">Cài đặt loa</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Biểu đồ bộ lọc</div><h2>Bộ lọc và đường vị trí micrô</h2></div>
+<div class="feat"><div><p class="lead">Mỗi biểu đồ kênh có thể chứa hai đường, được nêu tên trong chú giải bên dưới.</p>
+<ul><li><b>Bộ lọc</b>, nét liền: bộ lọc hiệu chỉnh được lưu trong tệp cho kênh đó.</li><li><b>Vị trí micrô 1</b>, nét đứt: đáp tuyến đo được tại vị trí micrô đầu tiên, khi tệp có nó.</li></ul>
+<ol class="steps"><li><b>Tìm chú giải</b> dưới biểu đồ: <b>Bộ lọc</b> và <b>Vị trí micrô 1</b>.</li><li><b>So sánh hai đường.</b> Đường nét đứt là những gì micrô nghe được; đường nét liền là những gì tệp dùng để hiệu chỉnh.</li><li><b>Chuyển tiếp</b> sang thẻ tiếp theo, ở đây là <b>CENTER</b> tại <b>khoảng cách 1.80 m</b>.</li></ol></div>
+<div class="shots one"><img alt="Biểu đồ đáp ứng xung của Front Left và thẻ Center bên dưới với khoảng cách 1.80 m và biểu đồ bộ lọc của nó" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Một kênh không có đường nào hiển thị <b>Không có dữ liệu bộ lọc hoặc phép đo trên kênh này.</b> Thang mức của biểu đồ có thể khác nhau giữa các thẻ, nên hãy đọc trục trước khi so sánh hai kênh bằng mắt. Để chồng các kênh trên một thang, hãy dùng <b>Tất cả</b> trên <a href="/vi/guide/curve-page-and-charts/">trang đường cong</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Xung và độ trễ nhóm</div><h2>Xung và độ trễ nhóm</h2></div>
+<div class="feat rev"><div><p class="lead">Dưới mỗi biểu đồ bộ lọc, một công tắc hiển thị cùng bộ lọc đó theo thời gian. <b>Xung</b> vẽ đáp ứng xung từ 0 đến 8 ms. <b>Trễ nhóm</b> vẽ độ trễ theo tần số. Cả hai đều được tính từ bộ lọc lưu trong tệp, ở 48 kHz.</p>
+<ol class="steps"><li><b>Chạm Xung</b> để xem đáp ứng xung. Nó được hiển thị trước.</li><li><b>Chạm Trễ nhóm</b> để chuyển.</li><li><b>Lặp lại cho từng kênh.</b> Mỗi thẻ có công tắc riêng.</li></ol></div>
+<div class="shots one"><img alt="Biểu đồ đáp ứng xung của kênh Center từ 0 đến 8 ms và thẻ Front Right với khoảng cách 2.19 m bên dưới" srcset="/screenshots/detail-06-scroll3-662.webp 662w, /screenshots/detail-06-scroll3.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-06-scroll3.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Các biểu đồ này hiển thị bộ lọc, không phải căn phòng của bạn. Chúng chỉ để đọc và không có gì trên đó có thể thay đổi hay gửi đi.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Thêm kênh</div><h2>Cuộn qua mọi kênh</h2></div>
+<div class="feat"><div><p class="lead">Các thẻ tiếp tục cho mọi kênh trong tệp: <b>FRONT RIGHT</b> tại <b>khoảng cách 2.19 m</b>, rồi <b>SURROUND LEFT</b> tại <b>khoảng cách 2.43 m</b>, và cứ thế đến kênh cuối cùng trong tệp.</p>
+<ol class="steps"><li><b>Tiếp tục cuộn</b> để đến kênh bạn muốn.</li><li><b>Quay lại đầu trang</b> để xem bảng và các thẻ của bạn.</li></ol></div>
+<div class="shots one"><img alt="Thẻ Front Right với biểu đồ thời gian của nó và thẻ Surround Left bắt đầu bên dưới ở khoảng cách 2.43 m" srcset="/screenshots/detail-07-scroll4-662.webp 662w, /screenshots/detail-07-scroll4.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-07-scroll4.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Một tệp 13 kênh tạo ra một trang dài. Nếu bạn chỉ cần hình dạng của mọi kênh, chồng lớp <b>Tất cả</b> của trang đường cong nhanh hơn.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tệp .oca</div><h2>Chi tiết của một tệp .oca</h2></div>
+<div class="feat rev"><div><p class="lead">Một tệp .oca từ A1 Evo hoặc AcoustiX chứa thông tin khác với .ady, nên trang Chi tiết của nó hiển thị các hàng riêng. Tùy tệp, chúng bao gồm <b>Cấp EQ</b>, <b>Cấu hình đường cong mục tiêu</b>, các cài đặt Dynamic EQ, Dynamic Volume và LFC, <b>Bổ sung trầm</b>, <b>Giảm mềm</b>, <b>LFE LPF</b>, <b>Gán ampli</b> và <b>Loa siêu trầm</b>.</p>
+<p>Mỗi thẻ kênh .oca liệt kê loa, khoảng cách và mức mà tệp chứa. Giá trị mà tệp bỏ qua sẽ hiện <b>Không được lưu trong tệp này</b>, và một kênh không có bộ lọc sẽ hiện <b>Không có dữ liệu bộ lọc trên kênh này.</b></p></div>
+</div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Một tệp .oca bị chặn trước khi gửi trên đầu thu mà ứng dụng không biết cách bố trí bộ lọc. Hãy kiểm tra cấp trước khi gửi; xem <a href="/vi/guide/send-to-receiver/">Gửi đến đầu thu</a> và <a href="/vi/guide/supported-receivers/">Đầu thu được hỗ trợ</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Thanh trên cùng</div><h2>Chia sẻ tệp và menu</h2></div>
+<div class="feat"><div><p class="lead">Trang Chi tiết có cùng các thao tác trên thanh trên cùng như trang đường cong.</p>
+<ul><li><b>Chia sẻ tệp</b> chia sẻ tệp đã lưu, nguyên từng byte.</li><li><b>Hiện menu</b> chứa <b>Đổi tên</b> và <b>Xóa</b>.</li><li><b>Quay lại</b> trở về trang đường cong.</li></ul>
+<p>Các nút gửi, so sánh và sửa nằm trên trang đường cong, không phải ở đây. Xem <a href="/vi/guide/send-to-receiver/">Gửi đến đầu thu</a> và <a href="/vi/guide/edit-gains/">Sửa độ lợi</a>.</p></div>
+</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Câu hỏi thường gặp</div>
+      <h2>Câu hỏi và giải đáp</h2>
+    </div>
+    <details open><summary>Làm sao để mở trang Chi tiết?</summary><div class="body">Mở đường cong từ tab Đường cong và chạm vào hàng Chi tiết, ghi Mục tiêu, ghi chú, kênh.</div></details>
+    <details><summary>"Mức không rõ" nghĩa là gì?</summary><div class="body">Tệp không chứa mức mà ứng dụng đọc được cho kênh đó. Đó không phải là mức bằng không.</div></details>
+    <details><summary>Tôi có thể đổi khoảng cách hoặc phân tần của một loa ở đây không?</summary><div class="body">Không. Trang Chi tiết chỉ đọc chúng từ tệp. Một lần gửi ghi các giá trị có trong tệp, và NexusDeck không thể chỉnh sửa chúng; AVR Maestro là ứng dụng dành cho việc đó.</div></details>
+    <details><summary>Hai đường trên biểu đồ kênh là gì?</summary><div class="body">Bộ lọc, nét liền, là phần hiệu chỉnh được lưu trong tệp. Vị trí micrô 1, nét đứt, là đáp tuyến đo được tại vị trí micrô đầu tiên.</div></details>
+    <details><summary>Xung và độ trễ nhóm đến từ đâu?</summary><div class="body">Chúng được tính từ bộ lọc lưu trong tệp, ở 48 kHz. Chạm Xung hoặc Trễ nhóm dưới mỗi biểu đồ.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Đọc tiếp</div><h2>Hướng dẫn liên quan</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/vi/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Thư viện và nhập tệp</h3><p>Tab Đường cong, nút Nhập vào, những tệp nào nhập được và giới hạn Free là ba tệp đường cong.</p></a>
+      <a class="gcard" href="/vi/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Duyệt, tìm kiếm và sắp xếp</h3><p>Tìm kiếm, chip lọc, thứ tự sắp xếp, lọc xếp hạng, và xem lưới hoặc danh sách trên tab Đường cong.</p></a>
+      <a class="gcard" href="/vi/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Chọn nhiều đường cong</h3><p>Nhấn giữ để chọn nhiều đường cong, rồi so sánh, xóa, chuyển vào thư mục hoặc gắn thẻ cho chúng cùng lúc.</p></a>
+      <a class="gcard" href="/vi/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Thư mục, thẻ, xếp hạng và ghi chú</h3><p>Đặt một đường cong vào thư mục, gắn thẻ, xếp hạng và viết ghi chú trên trang Chi tiết của nó.</p></a>
+      <a class="gcard" href="/vi/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Trang đường cong và biểu đồ</h3><p>Trang đường cong: biểu đồ, chip kênh, gửi, so sánh, sửa độ lợi, xuất, chia sẻ và Curve Studio.</p></a>
+      <a class="gcard" href="/vi/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Phép đo</h3><p>Xem các phép đo .frd, văn bản REW, Dirac .liveproject và MultEQ-X .mqx, đồng thời xem và so sánh đường cong của chúng.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Giữ mọi bản hiệu chỉnh ở một nơi</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck sắp có trên Android, iPhone, iPad, Mac và Windows. Xem từng cửa hàng đang ở bước nào.</p>
+    <div class="badges">
+      <a class="store" href="/vi/download/#google-play" data-store="google-play"><span class="sk">Sắp có trên</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/vi/download/#app-store" data-store="app-store"><span class="sk">Sắp có trên</span><span class="sn">App Store</span></a>
+      <a class="store" href="/vi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Sắp có trên</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/vi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Sắp có trên</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/vi/guide/">Hướng dẫn sử dụng</a>
+      <a href="/vi/faq/">FAQ</a>
+      <a href="/vi/download/">Tải về</a>
+      <a href="/vi/guide/troubleshooting/">Khắc phục sự cố</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Hỗ trợ</a>
+      <a href="/vi/guide/privacy-and-data/">Quyền riêng tư và dữ liệu</a>
+      <a href="https://www.miyarahub.com/privacy.html">Chính sách quyền riêng tư</a>
+      <a href="https://www.miyarahub.com/terms.html">Điều khoản sử dụng</a>
+      <a href="/vi/legal/">Pháp lý và nhãn hiệu</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck là ứng dụng độc lập và không có liên kết với, không được bảo trợ hay tài trợ bởi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft hay bất kỳ công ty hoặc nhà phát triển nào khác được nêu trên trang web này. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon và Marantz là nhãn hiệu đã đăng ký của Sound United LLC. Dirac và Dirac Live là nhãn hiệu đã đăng ký của Dirac Research AB. Apple, iPhone, iPad, Mac, macOS và App Store là nhãn hiệu của Apple Inc. Google Play, Android và Firebase là nhãn hiệu của Google LLC. Microsoft, Windows và Microsoft Store là nhãn hiệu của tập đoàn Microsoft. A1 Evo, AcoustiX và REW là công cụ của các nhà phát triển độc lập. Mọi tên gọi chỉ được dùng để chỉ rõ các tệp NexusDeck đọc được cũng như các đầu thu và nền tảng mà ứng dụng hoạt động cùng.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>เลือกหลายเส้นโค้งและจัดการพร้อมกัน | NexusDeck</title>
+<meta name="description" content="กดเส้นโค้งใน NexusDeck ค้างเพื่อเลือกหลายเส้น แล้วเปรียบเทียบ ลบ ย้ายไปโฟลเดอร์ หรือเพิ่มแท็กให้ทั้งหมดในขั้นตอนเดียว" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/th/guide/select-many/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/select-many/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/select-many/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/select-many/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/select-many/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/select-many/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/select-many/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/select-many/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/select-many/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/select-many/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/select-many/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/select-many/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/select-many/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/select-many/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/select-many/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/select-many/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/select-many/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/select-many/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/select-many/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/select-many/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/select-many/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/select-many/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/select-many/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/select-many/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/select-many/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/select-many/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/select-many/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/select-many/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/select-many/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/select-many/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/select-many/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/select-many/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="th_TH" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="เลือกหลายเส้นโค้งและจัดการพร้อมกัน | NexusDeck" />
+<meta property="og:description" content="กดเส้นโค้งใน NexusDeck ค้างเพื่อเลือกหลายเส้น แล้วเปรียบเทียบ ลบ ย้ายไปโฟลเดอร์ หรือเพิ่มแท็กให้ทั้งหมดในขั้นตอนเดียว" />
+<meta property="og:url" content="https://nexusdeck.app/th/guide/select-many/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="เลือกหลายเส้นโค้งและจัดการพร้อมกัน | NexusDeck" />
+<meta name="twitter:description" content="กดเส้นโค้งใน NexusDeck ค้างเพื่อเลือกหลายเส้น แล้วเปรียบเทียบ ลบ ย้ายไปโฟลเดอร์ หรือเพิ่มแท็กให้ทั้งหมดในขั้นตอนเดียว" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "คลังเก็บการปรับเทียบสำหรับไฟล์ .ady, .oca, Dirac Live และ MultEQ-X สำหรับเครื่องรับ AV ของ Denon และ Marantz",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "th"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/select-many/#article",
+      "headline": "เลือกหลายเส้นโค้งและจัดการพร้อมกัน",
+      "description": "กดเส้นโค้งใน NexusDeck ค้างเพื่อเลือกหลายเส้น แล้วเปรียบเทียบ ลบ ย้ายไปโฟลเดอร์ หรือเพิ่มแท็กให้ทั้งหมดในขั้นตอนเดียว",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/select-many/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "th",
+      "image": "https://nexusdeck.app/screenshots/library-08-longpress.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/select-many/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "เลือกมากกว่าหนึ่งเส้นโค้งได้อย่างไร",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "กดเส้นโค้งแรกค้าง แล้วแตะเส้นอื่นทีละเส้น แถบจะนับให้ เช่น เลือกแล้ว 3 รายการ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ทำไมเปรียบเทียบเป็นสีเทา",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "เปรียบเทียบต้องเลือกอย่างน้อยสองเส้นโค้ง และเป็นฟีเจอร์ของ Pro ด้วย"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ลบเป็นการลบไฟล์ออกจากโทรศัพท์ของฉันไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ กล่องข้อความระบุว่าไฟล์ต้นฉบับบนอุปกรณ์ของคุณไม่ถูกแตะต้อง เฉพาะรายการในคลังและการแก้ไขของรายการนั้นที่หายไป"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "สร้างโฟลเดอร์ใหม่จากชีตย้ายไปโฟลเดอร์ได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ได้ ชีตแสดงเฉพาะโฟลเดอร์ที่มีอยู่ ให้สร้างโฟลเดอร์ใหม่ก่อนในการตั้งค่า คลังเก็บ โฟลเดอร์และแท็ก"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ส่งหลายเส้นโค้งพร้อมกันได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ได้จากแถบการเลือก ให้ส่งทีละไฟล์จากหน้าเส้นโค้ง หรือใช้ Batch Map (Pro) เพื่อเขียนหนึ่งไฟล์ลงแต่ละพรีเซ็ต"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/select-many/#howto",
+  "name": "วิธีจัดเก็บหลายเส้นโค้งลงโฟลเดอร์ใน NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "กดเส้นโค้งค้าง",
+      "text": "ในแท็บเส้นโค้ง กดแถวค้างจนแถบแสดงเลือกแล้ว 1 รายการ"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "แตะรายการอื่น",
+      "text": "แตะแต่ละเส้นโค้งที่ต้องการเพิ่มในการเลือก"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "เปิดการดำเนินการจำนวนมากเพิ่มเติม",
+      "text": "แตะจุดสามจุดทางขวาของแถบการเลือก"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "แตะย้ายไปโฟลเดอร์",
+      "text": "เลือกโฟลเดอร์จากชีต การแจ้งเตือนจะยืนยันว่าย้ายกี่เส้นโค้ง"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "ยกเลิกการเลือก",
+      "text": "แตะกากบาทเพื่อกลับไปยังแท็บเส้นโค้งตามปกติ"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "หน้าแรก",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "คู่มือผู้ใช้",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "เลือกหลายเส้นโค้ง",
+      "item": "https://nexusdeck.app/guide/select-many/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/th/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="เมนู" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ค้นหาในคู่มือ..." data-i18n-empty="ไม่พบผลลัพธ์สำหรับ" data-i18n-language="ภาษา">
+      <a href="/th/features/">ฟีเจอร์</a>
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/guide/free-and-pro/">ฟรีและ Pro</a>
+      <a href="/th/guide/supported-receivers/">เครื่องรับ</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/" class="cta">ดาวน์โหลด</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/th/">หน้าแรก</a> &rsaquo; <a href="/th/guide/">คู่มือผู้ใช้</a> &rsaquo; เลือกหลายเส้นโค้ง</div>
+    <div class="eyebrow">คลังเก็บของคุณ</div>
+    <h1>เลือกหลายเส้นโค้ง<span class="g">และจัดการพร้อมกัน</span></h1>
+    <p>กดเส้นโค้งหนึ่งเส้นค้าง แตะเส้นอื่น แล้วแถบการเลือกจะเปรียบเทียบ ลบ จัดเก็บ หรือแท็กพร้อมกัน</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การเลือก</div><h2>เริ่มการเลือก</h2></div>
+<div class="feat"><div><p class="lead">การเลือกช่วยให้จัดการหลายเส้นโค้งพร้อมกันได้: เปรียบเทียบ ลบ จัดเก็บในโฟลเดอร์ หรือแท็ก ใช้จัดระเบียบคลังหลังการปรับเทียบยาว ๆ</p>
+<ol class="steps"><li><b>เปิดแท็บเส้นโค้ง</b> มุมมองใดก็ได้ ทั้งรายการหรือตาราง</li><li><b>กดเส้นโค้งค้าง</b> กดนิ้วค้างบนแถวจนมีเครื่องหมาย แถบด้านบนจะกลายเป็นแถบการเลือกและแสดง <b>เลือกแล้ว 1 รายการ</b></li><li><b>เพิ่มอีก</b> ขณะที่การเลือกเปิดอยู่ การแตะธรรมดาจะเพิ่มหรือเอาเส้นโค้งออกอีกครั้ง จำนวนในแถบเปลี่ยนตาม</li></ol>
+<p>ภาพหน้าจอในหน้านี้มาจากเครื่องรับสาธิตในตัว ซึ่งแสดงเป็น Marantz CINEMA 30 (DEMO) ดู <a href="/th/guide/browse-and-search/">เรียกดู ค้นหา และเรียงลำดับ</a> สำหรับการกรองรายการก่อนเลือก</p></div>
+<div class="shots one"><img alt="คลังในโหมดเลือกหลังการกดค้าง แถบด้านบนแสดงเลือกแล้ว 1 รายการ พร้อมเปรียบเทียบ ลบ และการดำเนินการจำนวนมากเพิ่มเติม" srcset="/screenshots/library-08-longpress-662.webp 662w, /screenshots/library-08-longpress.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-08-longpress.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ขณะที่การเลือกเปิดอยู่ การแตะจะไม่เปิดหน้าเส้นโค้ง แต่เปลี่ยนการเลือก หากต้องการเปิดเส้นโค้ง ให้ออกจากการเลือกก่อนด้วย <b>ยกเลิกการเลือก</b></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">แถบการเลือก</div><h2>แถบการเลือก</h2></div>
+<div class="feat rev"><div><p class="lead">แถบการเลือกมาแทนที่แถบด้านบนปกติขณะเลือกเส้นโค้ง จากซ้ายไปขวามี:</p>
+<ul><li><b>ยกเลิกการเลือก</b> คือกากบาท ล้างการเลือกและนำแถบด้านบนปกติกลับมา</li><li>จำนวน เช่น <b>เลือกแล้ว 1 รายการ</b> หรือ <b>เลือกแล้ว 3 รายการ</b></li><li><b>เปรียบเทียบ</b> เปิดการเปรียบเทียบเส้นโค้งที่เลือก</li><li><b>ลบ</b> นำเส้นโค้งที่เลือกออกจากคลังหลังยืนยัน</li><li><b>การดำเนินการจำนวนมากเพิ่มเติม</b> คือจุดสามจุด มี <b>ย้ายไปโฟลเดอร์</b> และ <b>เพิ่มแท็ก</b></li></ul></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> แถบแท็บยังอยู่ด้านล่าง แต่ปุ่ม <b>นำเข้า</b> แบบลอยจะซ่อนขณะเลือก ยกเลิกการเลือกเพื่อนำเข้า</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">เปรียบเทียบ</div><h2>เปรียบเทียบเส้นโค้งที่เลือก</h2></div>
+<div class="feat"><div><p class="lead"><b>เปรียบเทียบ</b> วาดเส้นโค้งที่เลือกพร้อมกัน เพื่อให้เห็นว่าการปรับเทียบสองครั้งต่างกันอย่างไร เป็นฟีเจอร์ของ Pro</p>
+<ol class="steps"><li><b>เลือกอย่างน้อยสองเส้นโค้ง</b> <b>เปรียบเทียบ</b> ใช้ไม่ได้เมื่อเลือกเพียงเส้นเดียว</li><li><b>แตะเปรียบเทียบ</b> หน้าจอเปรียบเทียบเปิดขึ้นพร้อมเส้นโค้งของคุณ</li><li><b>อ่านผลลัพธ์</b> เมื่อมีสองเส้นโค้งพอดี คุณจะได้การวิเคราะห์ A และ B ด้วย ดู <a href="/th/guide/compare-curves/">เปรียบเทียบเส้นโค้ง</a></li></ol></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ใน Free หน้าจอเปรียบเทียบแสดง <b>การเปรียบเทียบหลายเส้นโค้งเป็นของ Pro</b> และไม่แสดงภาพซ้อน ดูเส้นโค้งเดียวได้เสมอใน<a href="/th/guide/curve-page-and-charts/">หน้าเส้นโค้ง</a> ของตัวเอง ดูรายละเอียดที่ <a href="/th/guide/free-and-pro/">Free และ Pro</a></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ลบ</div><h2>ลบหลายเส้นโค้ง</h2></div>
+<div class="feat rev"><div><p class="lead"><b>ลบ</b> นำเส้นโค้งที่เลือกออกจากคลังในขั้นตอนเดียว ใช้ล้างรายการที่ลองไว้เก่า ๆ หรือเพื่อให้มีที่ว่างภายใต้ขีดจำกัดไฟล์เส้นโค้ง 3 ไฟล์ของ Free</p>
+<ol class="steps"><li><b>เลือกเส้นโค้ง</b> ที่ต้องการลบ</li><li><b>แตะลบ</b> กล่องข้อความถาม เช่น <b>ลบ 2 เส้นโค้งหรือไม่</b> และระบุว่า <b>เส้นโค้งเหล่านี้จะถูกนำออกจากคลังของคุณ ไฟล์ต้นฉบับบนอุปกรณ์ของคุณไม่ถูกแตะต้อง</b></li><li><b>ยืนยัน</b> แตะ <b>ลบ</b> การแจ้งเตือนระบุ เช่น <b>ลบ 2 เส้นโค้งแล้ว</b> แตะ <b>ยกเลิก</b> เพื่อเก็บไว้</li></ol></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ไม่มีการเลิกทำ การแก้ไขที่เก็บไว้ข้างเส้นโค้งจะถูกลบไปด้วย รวมถึงบันทึก คะแนน และแท็ก ทำข้อมูลสำรองคลังก่อนหากอาจต้องการกลับมา ดู <a href="/th/guide/library-backup/">การสำรองข้อมูลคลัง</a></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การดำเนินการจำนวนมากเพิ่มเติม</div><h2>เมนูการดำเนินการจำนวนมากเพิ่มเติม</h2></div>
+<div class="feat"><div><p class="lead">จุดสามจุดทางขวาของแถบการเลือกมีการจัดเก็บสองอย่าง</p>
+<ol class="steps"><li><b>แตะการดำเนินการจำนวนมากเพิ่มเติม</b> เมนูเปิดขึ้น</li><li><b>เลือกการดำเนินการ</b> <b>ย้ายไปโฟลเดอร์</b> ใส่ทุกเส้นโค้งที่เลือกในโฟลเดอร์เดียว <b>เพิ่มแท็ก</b> เพิ่มแท็กหนึ่งแท็กให้ทุกเส้นโค้งที่เลือก</li><li><b>ปิดโดยไม่เลือก</b> แตะนอกเมนู</li></ol></div>
+<div class="shots one"><img alt="เมนูการดำเนินการจำนวนมากเพิ่มเติมที่เปิดจากแถบการเลือก มีย้ายไปโฟลเดอร์และเพิ่มแท็ก" srcset="/screenshots/library-09-bulk-menu-662.webp 662w, /screenshots/library-09-bulk-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-09-bulk-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> เมนูมีเพียงสองการดำเนินการนี้ ไม่มีการส่งจำนวนมากและไม่มีการเปลี่ยนชื่อจำนวนมาก ให้ส่งทีละไฟล์จากหน้าเส้นโค้ง หรือหนึ่งไฟล์ต่อพรีเซ็ตด้วย <a href="/th/guide/batch-map/">Batch Map</a></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ย้ายไปโฟลเดอร์</div><h2>ย้ายเส้นโค้งไปโฟลเดอร์</h2></div>
+<div class="feat rev"><div><p class="lead"><b>ย้ายไปโฟลเดอร์</b> จัดเก็บเส้นโค้งที่เลือกในโฟลเดอร์เดียว เส้นโค้งอยู่ได้ครั้งละหนึ่งโฟลเดอร์ ดังนั้นจะแทนที่โฟลเดอร์เดิมของแต่ละเส้น</p>
+<ol class="steps"><li><b>เลือกเส้นโค้ง</b></li><li><b>เปิดการดำเนินการจำนวนมากเพิ่มเติม</b> แล้วแตะ <b>ย้ายไปโฟลเดอร์</b> ชีตแสดงโฟลเดอร์ของคุณ เช่น <b>A1 Evo / AcoustiX</b>, <b>Audyssey</b>, <b>นำเข้าอื่น ๆ</b> และ <b>REW</b></li><li><b>แตะโฟลเดอร์</b> การแจ้งเตือนระบุ เช่น <b>ย้าย 2 เส้นโค้งไปยัง "Audyssey" แล้ว</b></li></ol>
+<p>ชิปโฟลเดอร์ในแท็บเส้นโค้งแสดงผลทันที แตะชิปเพื่อดูว่ามีอะไรอยู่ข้างใน</p></div>
+<div class="shots one"><img alt="ชีตย้ายไปโฟลเดอร์ที่แสดงโฟลเดอร์ A1 Evo / AcoustiX, Audyssey, นำเข้าอื่น ๆ และ REW" srcset="/screenshots/library-10-move-folder-662.webp 662w, /screenshots/library-10-move-folder.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-10-move-folder.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> ชีตแสดงเฉพาะโฟลเดอร์ที่มีอยู่แล้ว หากต้องการจัดเก็บเส้นโค้งในโฟลเดอร์ใหม่ ให้สร้างก่อนในการตั้งค่า <b>คลังเก็บ</b> <b>โฟลเดอร์และแท็ก</b> ด้วย <b>โฟลเดอร์ใหม่</b> ดู <a href="/th/guide/folders-tags-search/">โฟลเดอร์ แท็ก คะแนน และบันทึก</a></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">เพิ่มแท็ก</div><h2>แท็กหลายเส้นโค้ง</h2></div>
+<div class="feat"><div><p class="lead"><b>เพิ่มแท็ก</b> เพิ่มแท็กหนึ่งแท็กให้ทุกเส้นโค้งที่เลือก เส้นโค้งมีได้หลายแท็ก ดังนั้นแท็กเดิมที่มีอยู่จะยังคงอยู่</p>
+<ol class="steps"><li><b>เลือกเส้นโค้ง</b></li><li><b>เปิดการดำเนินการจำนวนมากเพิ่มเติม</b> แล้วแตะ <b>เพิ่มแท็ก</b> ชีตแสดงแท็กของคุณ</li><li><b>แตะแท็ก</b> การแจ้งเตือนระบุ เช่น <b>แท็ก 3 เส้นโค้งด้วย "Movie night" แล้ว</b> หากบางเส้นมีแท็กนั้นอยู่แล้ว การแจ้งเตือนจะบอกว่าแท็กไปกี่เส้นและมีอยู่แล้วกี่เส้น</li></ol></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> เมื่อยังไม่มีแท็ก แอปแจ้งว่า <b>ยังไม่มีแท็ก เพิ่มแท็กจากโฟลเดอร์และแท็กก่อน</b> สร้างได้ในการตั้งค่า <b>คลังเก็บ</b> <b>โฟลเดอร์และแท็ก</b> หรือด้วย <b>แท็กใหม่</b> ในหน้ารายละเอียดของเส้นโค้งใดก็ได้ หากต้องการเอาแท็กออก ให้เปิดหน้ารายละเอียดของเส้นโค้งแล้วแตะชิปแท็ก</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">เสร็จสิ้น</div><h2>ออกจากการเลือก</h2></div>
+<div class="feat rev"><div><ol class="steps"><li><b>แตะยกเลิกการเลือก</b> คือกากบาททางซ้ายของแถบ</li><li><b>ตรวจสอบรายการ</b> แถบด้านบนปกติ พร้อม <b>การดำเนินการเพิ่มเติม</b> และการตั้งค่า กลับมา และ <b>นำเข้า</b> ก็กลับมาด้วย</li></ol>
+<p>ไม่มีสิ่งใดที่คุณทำในโหมดเลือกถูกส่งไปยังเครื่องรับ โฟลเดอร์ แท็ก และการลบเปลี่ยนเฉพาะคลังของแอปนี้</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ด้วยตัวกรอง</div><h2>เลือกจากรายการที่กรองแล้ว</h2></div>
+<div class="feat"><div><p class="lead">การเลือกทำงานกับสิ่งที่รายการแสดง กรองรายการให้แคบก่อน เส้นโค้งที่ต้องการจะอยู่รวมกัน ทำให้จัดระเบียบคลังยาว ๆ ได้เร็ว</p>
+<ol class="steps"><li><b>กรองก่อน</b> พิมพ์ในช่องค้นหา หรือแตะชิป เช่น <b>.oca</b> หรือชิปโฟลเดอร์ ดู <a href="/th/guide/browse-and-search/">เรียกดู ค้นหา และเรียงลำดับ</a></li><li><b>กดรายการแรกที่ตรงค้าง</b> แถบการเลือกจะปรากฏ</li><li><b>แตะที่เหลือ</b> แล้วเลือก <b>ย้ายไปโฟลเดอร์</b>, <b>เพิ่มแท็ก</b>, <b>เปรียบเทียบ</b> หรือ <b>ลบ</b></li></ol>
+<p>ใน<b>มุมมองตาราง</b> การ์ดเลือกได้แบบเดียวกับแถว: กดการ์ดหนึ่งใบค้าง แล้วแตะใบอื่น</p></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> จำนวนในแถบคือความจริง ก่อนแตะ <b>ลบ</b> ให้อ่านก่อน เพื่อไม่ให้เส้นโค้งที่เลือกไว้ก่อนหน้าไปกับที่เหลือ</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ขีดจำกัดของ Free</div><h2>สร้างที่ว่างใน Free</h2></div>
+<div class="feat rev"><div><p class="lead">NexusDeck Free เก็บไฟล์เส้นโค้งได้ 3 ไฟล์ พร้อมไฟล์ตัวอย่าง เมื่อการนำเข้าเปิดชีต Pro แทน การเลือกเป็นวิธีเร็วที่สุดในการสร้างที่ว่าง</p>
+<ol class="steps"><li><b>เลือกเส้นโค้ง</b> ที่ไม่ต้องการแล้ว</li><li><b>แตะลบ</b> และยืนยัน</li><li><b>นำเข้าอีกครั้ง</b> ดู <a href="/th/guide/library-and-import/">คลังและการนำเข้า</a></li></ol></div>
+</div>
+<div class="note"><b>สิ่งที่อาจผิดพลาด</b> การลบไฟล์ตัวอย่างไม่สร้างที่ว่าง เพราะไม่เคยใช้ช่อง การวัดไม่นับเสมอ Pro เก็บเส้นโค้งได้ไม่จำกัด ดู <a href="/th/guide/free-and-pro/">Free และ Pro</a></div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">คำถามที่พบบ่อย</div>
+      <h2>คำถามพร้อมคำตอบ</h2>
+    </div>
+    <details open><summary>เลือกมากกว่าหนึ่งเส้นโค้งได้อย่างไร</summary><div class="body">กดเส้นโค้งแรกค้าง แล้วแตะเส้นอื่นทีละเส้น แถบจะนับให้ เช่น เลือกแล้ว 3 รายการ</div></details>
+    <details><summary>ทำไมเปรียบเทียบเป็นสีเทา</summary><div class="body">เปรียบเทียบต้องเลือกอย่างน้อยสองเส้นโค้ง และเป็นฟีเจอร์ของ Pro ด้วย</div></details>
+    <details><summary>ลบเป็นการลบไฟล์ออกจากโทรศัพท์ของฉันไหม</summary><div class="body">ไม่ กล่องข้อความระบุว่าไฟล์ต้นฉบับบนอุปกรณ์ของคุณไม่ถูกแตะต้อง เฉพาะรายการในคลังและการแก้ไขของรายการนั้นที่หายไป</div></details>
+    <details><summary>สร้างโฟลเดอร์ใหม่จากชีตย้ายไปโฟลเดอร์ได้ไหม</summary><div class="body">ไม่ได้ ชีตแสดงเฉพาะโฟลเดอร์ที่มีอยู่ ให้สร้างโฟลเดอร์ใหม่ก่อนในการตั้งค่า คลังเก็บ โฟลเดอร์และแท็ก</div></details>
+    <details><summary>ส่งหลายเส้นโค้งพร้อมกันได้ไหม</summary><div class="body">ไม่ได้จากแถบการเลือก ให้ส่งทีละไฟล์จากหน้าเส้นโค้ง หรือใช้ Batch Map (Pro) เพื่อเขียนหนึ่งไฟล์ลงแต่ละพรีเซ็ต</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">อ่านต่อ</div><h2>คู่มือที่เกี่ยวข้อง</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/th/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>คลังและการนำเข้า</h3><p>แท็บเส้นโค้ง ปุ่มนำเข้า ไฟล์ใดนำเข้าได้ และขีดจำกัดของ Free ที่สามไฟล์เส้นโค้ง</p></a>
+      <a class="gcard" href="/th/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>เรียกดู ค้นหา และเรียงลำดับ</h3><p>ค้นหา ชิปตัวกรอง ลำดับการเรียง ตัวกรองคะแนน และมุมมองตารางหรือรายการในแท็บเส้นโค้ง</p></a>
+      <a class="gcard" href="/th/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>โฟลเดอร์ แท็ก คะแนน และหมายเหตุ</h3><p>ใส่เส้นโค้งในโฟลเดอร์ ติดแท็ก ให้คะแนน และเขียนหมายเหตุในหน้ารายละเอียด</p></a>
+      <a class="gcard" href="/th/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>หน้าเส้นโค้งและกราฟ</h3><p>หน้าเส้นโค้ง: กราฟ ชิปช่องสัญญาณ ส่ง เปรียบเทียบ แก้ไขเกน ส่งออก แชร์ และ Curve Studio</p></a>
+      <a class="gcard" href="/th/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>รายละเอียดเส้นโค้ง</h3><p>หน้ารายละเอียด: ข้อมูลไฟล์ การ์ดของคุณ และกราฟฟิลเตอร์ อิมพัลส์ และกรุ๊ปดีเลย์ต่อช่องสัญญาณ</p></a>
+      <a class="gcard" href="/th/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>การวัด</h3><p>ดูการวัด .frd, ข้อความ REW, Dirac .liveproject และ MultEQ-X .mqx พร้อมดูและเปรียบเทียบเส้นโค้งของการวัดเหล่านั้น</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>เก็บการปรับเทียบทั้งหมดไว้ในที่เดียว</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck กำลังจะมาบน Android, iPhone, iPad, Mac และ Windows ดูว่าแต่ละสโตร์อยู่ที่ขั้นไหน</p>
+    <div class="badges">
+      <a class="store" href="/th/download/#google-play" data-store="google-play"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/th/download/#app-store" data-store="app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">App Store</span></a>
+      <a class="store" href="/th/download/#mac-app-store" data-store="mac-app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/th/download/#microsoft-store" data-store="microsoft-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/">ดาวน์โหลด</a>
+      <a href="/th/guide/troubleshooting/">การแก้ไขปัญหา</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">ฝ่ายสนับสนุน</a>
+      <a href="/th/guide/privacy-and-data/">ความเป็นส่วนตัวและข้อมูล</a>
+      <a href="https://www.miyarahub.com/privacy.html">นโยบายความเป็นส่วนตัว</a>
+      <a href="https://www.miyarahub.com/terms.html">ข้อกำหนดการใช้งาน</a>
+      <a href="/th/legal/">ข้อมูลทางกฎหมายและเครื่องหมายการค้า</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC NexusDeck เป็นแอปอิสระ ไม่มีส่วนเกี่ยวข้อง ไม่ได้รับการรับรอง และไม่ได้รับการสนับสนุนจาก Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft หรือบริษัทและนักพัฒนารายอื่นที่ระบุชื่อในเว็บไซต์นี้ Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon และ Marantz เป็นเครื่องหมายการค้าจดทะเบียนของ Sound United LLC Dirac และ Dirac Live เป็นเครื่องหมายการค้าจดทะเบียนของ Dirac Research AB Apple, iPhone, iPad, Mac, macOS และ App Store เป็นเครื่องหมายการค้าของ Apple Inc. Google Play, Android และ Firebase เป็นเครื่องหมายการค้าของ Google LLC Microsoft, Windows และ Microsoft Store เป็นเครื่องหมายการค้าของกลุ่มบริษัท Microsoft A1 Evo, AcoustiX และ REW เป็นเครื่องมือจากนักพัฒนาอิสระ ชื่อทั้งหมดใช้เพื่อระบุไฟล์ที่ NexusDeck อ่าน และเครื่องรับกับแพลตฟอร์มที่ใช้งานร่วมกันได้เท่านั้น</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

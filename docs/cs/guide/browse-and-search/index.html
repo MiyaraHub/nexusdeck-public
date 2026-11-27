@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vyhledávání, filtrování a řazení knihovny křivek | NexusDeck</title>
+<meta name="description" content="Najděte v NexusDeck libovolnou křivku: prohledávejte názvy, poznámky a štítky, filtrujte podle .ady, .oca, Označené hvězdičkou nebo složky, změňte pořadí řazení a přepněte na zobrazení mřížky." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/cs/guide/browse-and-search/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/browse-and-search/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/browse-and-search/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/browse-and-search/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/browse-and-search/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/browse-and-search/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/browse-and-search/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/browse-and-search/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/browse-and-search/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/browse-and-search/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/browse-and-search/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/browse-and-search/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/browse-and-search/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/browse-and-search/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/browse-and-search/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/browse-and-search/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/browse-and-search/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/browse-and-search/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/browse-and-search/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/browse-and-search/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/browse-and-search/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Vyhledávání, filtrování a řazení knihovny křivek | NexusDeck" />
+<meta property="og:description" content="Najděte v NexusDeck libovolnou křivku: prohledávejte názvy, poznámky a štítky, filtrujte podle .ady, .oca, Označené hvězdičkou nebo složky, změňte pořadí řazení a přepněte na zobrazení mřížky." />
+<meta property="og:url" content="https://nexusdeck.app/cs/guide/browse-and-search/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Vyhledávání, filtrování a řazení knihovny křivek | NexusDeck" />
+<meta name="twitter:description" content="Najděte v NexusDeck libovolnou křivku: prohledávejte názvy, poznámky a štítky, filtrujte podle .ady, .oca, Označené hvězdičkou nebo složky, změňte pořadí řazení a přepněte na zobrazení mřížky." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "cs"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/browse-and-search/#article",
+      "headline": "Procházení, vyhledávání a řazení křivek",
+      "description": "Najděte v NexusDeck libovolnou křivku: prohledávejte názvy, poznámky a štítky, filtrujte podle .ady, .oca, Označené hvězdičkou nebo složky, změňte pořadí řazení a přepněte na zobrazení mřížky.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/browse-and-search/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "cs",
+      "image": "https://nexusdeck.app/screenshots/library-11-search.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/browse-and-search/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Co vyhledávání prohledává?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Názvy křivek, vaše poznámky a vaše štítky. Nečte uvnitř kalibračního souboru."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Co zobrazuje štítek Označené hvězdičkou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Křivky ohodnocené jednou hvězdičkou nebo více. Neohodnocené křivky jsou skryté, dokud je zapnutý."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Proč se změnilo mé řazení?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Výchozí je Od nejnovějších, dokud neohodnotíte žádnou křivku. Pak se změní na Od nejlépe hodnocených. Jiné pořadí vyberte v Další akce, Řazení."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak zruším všechny filtry najednou?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Klepněte na štítek Obnovit filtr na konci řady štítků. Vymaže hledání i všechny štítky."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Odkud se vzaly štítky složek?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck zařadí každý import do složky výrobce, například Audyssey nebo A1 Evo / AcoustiX. Štítky dostanou i vaše vlastní složky."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/browse-and-search/#howto",
+  "name": "Jak najít křivku v knihovně NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Hledání",
+      "text": "Klepněte na vyhledávací pole na kartě Křivky a napište část názvu, poznámky nebo štítku."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Filtrujte štítkem",
+      "text": "Klepnutím na .ady, .oca, Označené hvězdičkou, štítek složky nebo štítek značky zúžíte seznam."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Změňte pořadí",
+      "text": "Otevřete Další akce, klepněte na Řazení a vyberte Od nejnovějších, Od nejlépe hodnocených nebo Název (A -> Z)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Nastavte minimální hodnocení",
+      "text": "Otevřete Další akce, klepněte na Filtrovat podle hodnocení a vyberte minimální počet hvězdiček."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Přepněte rozvržení",
+      "text": "Otevřete Další akce a klepněte na Mřížka nebo Zobrazení seznamu."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Domů",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Uživatelská příručka",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Procházení, vyhledávání a řazení",
+      "item": "https://nexusdeck.app/guide/browse-and-search/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Přejít na obsah</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/">Funkce</a>
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
+      <a href="/cs/guide/supported-receivers/">Přijímače</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/" class="cta">Stáhnout</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Procházení, vyhledávání a řazení</div>
+    <div class="eyebrow">Vaše knihovna</div>
+    <h1>Procházení, vyhledávání a <span class="g">řazení křivek</span></h1>
+    <p>Vyhledávací pole, řada štítků a jedna nabídka promění dlouhou knihovnu ve tři soubory, které opravdu chcete.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hledání</div><h2>Prohledání knihovny</h2></div>
+<div class="feat"><div><p class="lead">Vyhledávací pole je nahoře na kartě <b>Křivky</b>. Jeho nápověda počítá vaše křivky, například <b>Hledat 5 křivek</b>. Použijte je, když znáte část názvu, slovo z poznámek nebo štítek.</p>
+<ol class="steps"><li><b>Klepněte na vyhledávací pole.</b> Otevře se klávesnice.</li><li><b>Napište několik písmen.</b> Seznam se při psaní zužuje. Vyhledávání čte názvy křivek, poznámky a štítky, takže "living" najde každou křivku s tímto slovem v kterémkoli z nich.</li><li><b>Otevřete výsledek.</b> Klepnutím na řádek otevřete jeho <a href="/cs/guide/curve-page-and-charts/">stránku křivky</a>.</li><li><b>Vymažte jej.</b> Klepněte na <b>Vymazat hledání</b>, křížek vpravo v poli, a uvidíte znovu celý seznam.</li></ol>
+<p>Snímky obrazovky na této stránce pocházejí z vestavěného ukázkového přijímače, zobrazeného jako Marantz CINEMA 30 (DEMO), se čtyřmi importovanými křivkami a ukázkou.</p></div>
+<div class="shots one"><img alt="Karta Křivky s hledáním výrazu living, zobrazující tři křivky Living Room a tlačítko Vymazat hledání v poli" srcset="/screenshots/library-11-search-662.webp 662w, /screenshots/library-11-search.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-11-search.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Vyhledávání nečte uvnitř souboru, takže nenajde název kanálu ani frekvenci. Čte jen to, co knihovna ukládá: název, vaše <a href="/cs/guide/folders-tags-search/">poznámky a štítky</a>. Pokud nic nevyhovuje, seznam uvádí <b>Žádné shody</b> a <b>Žádné křivky neodpovídají aktuálnímu hledání nebo filtru.</b></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Štítky formátů</div><h2>Filtrování podle .ady nebo .oca</h2></div>
+<div class="feat rev"><div><p class="lead">Štítky pod vyhledávacím polem filtrují podle typu souboru. <b>Vše</b> zobrazí každou křivku. <b>.ady</b> zobrazí pouze soubory Audyssey. <b>.oca</b> zobrazí pouze soubory A1 Evo a AcoustiX.</p>
+<ol class="steps"><li><b>Klepněte na štítek.</b> Klepněte například na <b>.oca</b>. Štítek se zapne a seznam ponechá pouze křivky .oca.</li><li><b>Klepněte na něj znovu</b> pro vypnutí.</li><li><b>Vraťte se ke všemu.</b> Klepněte na <b>Vše</b>.</li></ol>
+<p>Řada štítků se posouvá do strany, když je štítků více, než se vejde na obrazovku.</p></div>
+<div class="shots one"><img alt="Knihovna filtrovaná štítkem .oca, v seznamu zbyla pouze křivka Living Room - A1 Evo" srcset="/screenshots/library-04-filter-chip-662.webp 662w, /screenshots/library-04-filter-chip.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-04-filter-chip.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Štítek filtruje pouze křivky. Vaše <a href="/cs/guide/measurements/">měření</a> zůstávají pod vlastním nadpisem pod křivkami bez ohledu na zapnutý štítek. Pokud štítek nenechá žádnou křivku, seznam zobrazí <b>Žádné shody</b> s tlačítkem <b>Obnovit filtr</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Označené hvězdičkou</div><h2>Štítek Označené hvězdičkou</h2></div>
+<div class="feat"><div><p class="lead"><b>Označené hvězdičkou</b> ponechá křivky, které jste ohodnotili, jednou hvězdičkou nebo více. Použijte jej ke zkrácení dlouhé knihovny na soubory, které se vám líbily.</p>
+<ol class="steps"><li><b>Nejprve ohodnoťte křivku.</b> Otevřete ji, klepněte na <b>Podrobnosti</b> a klepněte na hvězdičku. Viz <a href="/cs/guide/folders-tags-search/">Složky, štítky, hodnocení a poznámky</a>.</li><li><b>Klepněte na Označené hvězdičkou</b> na kartě Křivky. Neohodnocené křivky ze seznamu zmizí.</li><li><b>Klepněte na Označené hvězdičkou znovu</b> a zobrazí se každá křivka.</li></ol></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Označené hvězdičkou a <b>Filtrovat podle hodnocení</b> nastavují totéž. Pokud se seznam zdá krátký, zkontrolujte filtr hodnocení v nabídce <b>Další akce</b> i štítek.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Štítky složek a značek</div><h2>Štítky složek a štítky značek</h2></div>
+<div class="feat rev"><div><p class="lead">Za štítky formátů následuje jeden štítek pro každou složku s ikonou složky a jeden štítek pro každou značku s barevnou tečkou. NexusDeck zařadí každý import do složky výrobce, například <b>Audyssey</b> nebo <b>A1 Evo / AcoustiX</b>, takže štítky složek máte od prvního importu.</p>
+<ol class="steps"><li><b>Klepněte na štítek složky</b> a uvidíte pouze křivky v této složce.</li><li><b>Klepněte na štítek značky</b> a uvidíte pouze křivky s touto značkou.</li><li><b>Kombinujte je.</b> Štítek a vyhledávání spolupracují.</li><li><b>Začněte znovu.</b> Když je filtr zapnutý, na konci řady se objeví štítek <b>Obnovit filtr</b>. Klepnutím na něj vymažete hledání i všechny štítky.</li></ol>
+<p>Vytvářejte vlastní složky a štítky v Nastavení, <b>Knihovna</b>, <b>Složky a štítky</b>, nebo přímo ze stránky Podrobnosti křivky.</p></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Nový štítek se zobrazí jako štítek až po svém vytvoření. Pokud jste čekali štítek a žádný nevidíte, posuňte řadu štítků doprava.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Další akce</div><h2>Nabídka Další akce</h2></div>
+<div class="feat"><div><p class="lead">Tlačítko <b>Další akce</b> se třemi tečkami v horní liště karty Křivky obsahuje ovládání zobrazení a pořadí.</p>
+<ol class="steps"><li><b>Klepněte na Další akce.</b> Nabídka se otevře.</li><li><b>Vyberte položku.</b> <b>Porovnat a Hromadné mapování</b> otevře Curve Studio; je uvedeno, jakmile knihovna obsahuje křivku. <b>Mřížka</b> nebo <b>Zobrazení seznamu</b> přepne rozvržení. <b>Řazení</b> ukazuje aktuální pořadí v závorce. <b>Filtrovat podle hodnocení</b> nastaví minimální počet hvězdiček.</li><li><b>Zavřete ji bez volby.</b> Klepněte mimo nabídku.</li></ol>
+<p>Porovnat a Hromadné mapování jsou Pro. Viz <a href="/cs/guide/compare-curves/">Porovnání křivek</a> a <a href="/cs/guide/batch-map/">Hromadné mapování</a>.</p></div>
+<div class="shots one"><img alt="Otevřená nabídka Další akce s Porovnat a Hromadné mapování, Mřížka, Řazení (Od nejlépe hodnocených) a Filtrovat podle hodnocení" srcset="/screenshots/library-03-menu-662.webp 662w, /screenshots/library-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Neexistuje vyhledávání v Nastavení ani položka vyhledávání v této nabídce; vyhledávací pole je vždy na kartě. Nastavení je ozubené kolo vpravo od Další akce.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Řazení</div><h2>Změna pořadí řazení</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Řazení</b> určuje, jak se křivky uvádějí. Existují tři pořadí.</p>
+<ol class="steps"><li><b>Otevřete Další akce</b> a klepněte na <b>Řazení</b>.</li><li><b>Vyberte jedno.</b> <b>Od nejnovějších</b> uvádí poslední import nahoře. <b>Od nejlépe hodnocených</b> uvádí nahoře nejvyšší počet hvězdiček. <b>Název (A -&gt; Z)</b> řadí abecedně.</li><li><b>Zkontrolujte nabídku.</b> Položka nyní zní například <b>Řazení (Název (A -&gt; Z))</b>.</li></ol></div>
+<div class="shots one"><img alt="List řazení uvádějící Od nejnovějších, Od nejlépe hodnocených a Název od A do Z, s aktuální volbou Od nejlépe hodnocených" srcset="/screenshots/library-05-sort-662.webp 662w, /screenshots/library-05-sort.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-05-sort.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Výchozí je Od nejnovějších, dokud neohodnotíte žádnou křivku; pak se změní na Od nejlépe hodnocených. Pokud se nové importy zdají být uprostřed seznamu, je to proto. Vyberte <b>Od nejnovějších</b> a vrátíte je nahoru.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Filtr hodnocení</div><h2>Filtrovat podle hodnocení</h2></div>
+<div class="feat"><div><p class="lead"><b>Filtrovat podle hodnocení</b> skryje křivky pod daným počtem hvězdiček. Použijte jej, abyste viděli jen několik nejlepších.</p>
+<ol class="steps"><li><b>Otevřete Další akce</b> a klepněte na <b>Filtrovat podle hodnocení</b>.</li><li><b>Vyberte minimum.</b> Vyberte od <b>>= 1 hvězdička</b> do <b>>= 5 hvězdiček</b>.</li><li><b>Vypněte jej.</b> Otevřete jej znovu a vyberte <b>Bez filtru hodnocení</b>.</li></ol></div>
+<div class="shots one"><img alt="List Filtrovat podle hodnocení uvádějící Bez filtru hodnocení a možnosti od alespoň 1 hvězdičky do alespoň 5 hvězdiček" srcset="/screenshots/library-06-rating-filter-662.webp 662w, /screenshots/library-06-rating-filter.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-06-rating-filter.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Neohodnocená křivka filtrem hodnocení nikdy neprojde. Pokud křivka, kterou potřebujete, zmizela, nastavte <b>Bez filtru hodnocení</b> nebo klepněte na <b>Obnovit filtr</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mřížka</div><h2>Mřížka a Zobrazení seznamu</h2></div>
+<div class="feat rev"><div><p class="lead">Seznam je kompaktní. Mřížka zobrazuje kartu pro každou křivku s více údaji: název, cílový přijímač, formát, hodnocení a počet kanálů.</p>
+<ol class="steps"><li><b>Otevřete Další akce</b> a klepněte na <b>Mřížka</b>.</li><li><b>Přečtěte si karty.</b> Například <b>Living Room - Main Seat</b>, <b>Marantz CINEMA 30</b>, <b>Audyssey .ady</b>, <b>13 kanálů</b>. Karta ukázky nese odznak <b>Ukázka</b>.</li><li><b>Přepněte zpět.</b> Stejná položka nabídky nyní zní <b>Zobrazení seznamu</b>.</li></ol>
+<p>Karta se otevírá, dlouze stiskne a vybírá stejně jako řádek. Viz <a href="/cs/guide/select-many/">Výběr více křivek</a>.</p></div>
+<div class="shots one"><img alt="Knihovna v zobrazení mřížky s kartami ukazujícími název, cílový přijímač, formát, hodnocení a počet kanálů každé křivky" srcset="/screenshots/library-07-grid-662.webp 662w, /screenshots/library-07-grid.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-07-grid.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Cílový přijímač na kartě je model uvedený uvnitř souboru, ne přijímač, který jste spárovali. Soubor vytvořený pro jiný model lze přesto odeslat, ale list odesílání vás předem varuje; viz <a href="/cs/guide/send-to-receiver/">Odeslání do přijímače</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Na tabletu</h2></div>
+<div class="feat"><div><p class="lead">V okně širokém 760 dp nebo více karta Křivky zobrazuje seznam vlevo a otevřenou křivku vpravo. Vyhledávání, štítky a nabídka Další akce fungují stejně. Rozvržení tabletu viz <a href="/cs/guide/curve-page-and-charts/">Stránka křivky a grafy</a>.</p></div>
+</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Časté dotazy</div>
+      <h2>Otázky a odpovědi</h2>
+    </div>
+    <details open><summary>Co vyhledávání prohledává?</summary><div class="body">Názvy křivek, vaše poznámky a vaše štítky. Nečte uvnitř kalibračního souboru.</div></details>
+    <details><summary>Co zobrazuje štítek Označené hvězdičkou?</summary><div class="body">Křivky ohodnocené jednou hvězdičkou nebo více. Neohodnocené křivky jsou skryté, dokud je zapnutý.</div></details>
+    <details><summary>Proč se změnilo mé řazení?</summary><div class="body">Výchozí je Od nejnovějších, dokud neohodnotíte žádnou křivku. Pak se změní na Od nejlépe hodnocených. Jiné pořadí vyberte v Další akce, Řazení.</div></details>
+    <details><summary>Jak zruším všechny filtry najednou?</summary><div class="body">Klepněte na štítek Obnovit filtr na konci řady štítků. Vymaže hledání i všechny štítky.</div></details>
+    <details><summary>Odkud se vzaly štítky složek?</summary><div class="body">NexusDeck zařadí každý import do složky výrobce, například Audyssey nebo A1 Evo / AcoustiX. Štítky dostanou i vaše vlastní složky.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Čtěte dál</div><h2>Související příručky</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/cs/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Knihovna a import</h3><p>Karta Křivky, tlačítko Importovat, které soubory se importují, a limit Free tří souborů křivek.</p></a>
+      <a class="gcard" href="/cs/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Výběr více křivek</h3><p>Dlouhým stisknutím vyberte více křivek a pak je najednou porovnejte, odstraňte, přesuňte do složky nebo označte štítkem.</p></a>
+      <a class="gcard" href="/cs/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Složky, štítky, hodnocení a poznámky</h3><p>Zařaďte křivku do složky, označte ji štítkem, ohodnoťte ji a napište poznámky na její stránce Podrobnosti.</p></a>
+      <a class="gcard" href="/cs/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Stránka křivky a grafy</h3><p>Stránka křivky: graf, štítky kanálů, odeslání, porovnání, úprava zesílení, export, sdílení a Curve Studio.</p></a>
+      <a class="gcard" href="/cs/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Podrobnosti křivky</h3><p>Stránka Podrobnosti: údaje o souboru, vaše karty a graf filtru, impulsu a skupinového zpoždění pro každý kanál.</p></a>
+      <a class="gcard" href="/cs/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Měření</h3><p>Prohlížejte měření .frd, text REW, Dirac .liveproject a MultEQ-X .mqx a prohlížejte a porovnávejte jejich křivky.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Všechny kalibrace na jednom místě</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck přichází na Android, iPhone, iPad, Mac a Windows. Podívejte se, v jaké fázi je každý obchod.</p>
+    <div class="badges">
+      <a class="store" href="/cs/download/#google-play" data-store="google-play"><span class="sk">Již brzy v</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/cs/download/#app-store" data-store="app-store"><span class="sk">Již brzy v</span><span class="sn">App Store</span></a>
+      <a class="store" href="/cs/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Již brzy v</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/cs/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Již brzy v</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/">Stáhnout</a>
+      <a href="/cs/guide/troubleshooting/">Řešení potíží</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Podpora</a>
+      <a href="/cs/guide/privacy-and-data/">Soukromí a data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Zásady ochrany osobních údajů</a>
+      <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
+      <a href="/cs/legal/">Právní informace a ochranné známky</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

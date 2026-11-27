@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Görbeerősítések szerkesztése - NexusDeck</title>
-<meta name="description" content="Csökkentse egy tárolt Audyssey görbe erősítését a NexusDeckben: 0-tól -12 dB-ig, csatornánként legfeljebb 16 pont, a fájl mellett mentve, amely soha nem változik." />
+<title>Görbeerősítések szerkesztése lépésről lépésre a NexusDeckben | NexusDeck</title>
+<meta name="description" content="Szerkessz egy tárolt .ady vagy .oca görbét a NexusDeckben: adj hozzá, mozgass és másolj 0 és -12 dB közötti csökkentéseket, mentsd a szerkesztést a fájl mellett, nyisd meg újra vagy dobd el a módosításokat." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Görbeerősítések szerkesztése - NexusDeck" />
-<meta property="og:description" content="Csökkentse egy tárolt Audyssey görbe erősítését a NexusDeckben: 0-tól -12 dB-ig, csatornánként legfeljebb 16 pont, a fájl mellett mentve, amely soha nem változik." />
+<meta property="og:title" content="Görbeerősítések szerkesztése lépésről lépésre a NexusDeckben | NexusDeck" />
+<meta property="og:description" content="Szerkessz egy tárolt .ady vagy .oca görbét a NexusDeckben: adj hozzá, mozgass és másolj 0 és -12 dB közötti csökkentéseket, mentsd a szerkesztést a fájl mellett, nyisd meg újra vagy dobd el a módosításokat." />
 <meta property="og:url" content="https://nexusdeck.app/hu/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Görbeerősítések szerkesztése - NexusDeck" />
-<meta name="twitter:description" content="Csökkentse egy tárolt Audyssey görbe erősítését a NexusDeckben: 0-tól -12 dB-ig, csatornánként legfeljebb 16 pont, a fájl mellett mentve, amely soha nem változik." />
+<meta name="twitter:title" content="Görbeerősítések szerkesztése lépésről lépésre a NexusDeckben | NexusDeck" />
+<meta name="twitter:description" content="Szerkessz egy tárolt .ady vagy .oca görbét a NexusDeckben: adj hozzá, mozgass és másolj 0 és -12 dB közötti csökkentéseket, mentsd a szerkesztést a fájl mellett, nyisd meg újra vagy dobd el a módosításokat." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz.",
+      "description": "Kalibrációs könyvtár .ady, .oca, Dirac Live és MultEQ-X fájlokhoz, Denon és Marantz AV-vevőkészülékekhez.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Egy tárolt görbe erősítésének csökkentése, a fájl mellett",
-      "description": "Csökkentse egy tárolt Audyssey görbe erősítését a NexusDeckben: 0-tól -12 dB-ig, csatornánként legfeljebb 16 pont, a fájl mellett mentve, amely soha nem változik.",
+      "description": "Szerkessz egy tárolt .ady vagy .oca görbét a NexusDeckben: adj hozzá, mozgass és másolj 0 és -12 dB közötti csökkentéseket, mentsd a szerkesztést a fájl mellett, nyisd meg újra vagy dobd el a módosításokat.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "hu",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Megváltoztatja a szerkesztés az eredeti fájlomat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nem. A szerkesztés a fájl mellett, ebben az alkalmazásban mentődik, a tárolt fájl érintetlen marad."
+        "text": "Nem. A szerkesztés ebben az alkalmazásban, a görbe mellett kerül mentésre, és a tárolt fájl soha nem változik. A görbe törlése törli a szerkesztéseit is."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Megemelhetek egy frekvenciát?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nem. A szerkesztések csak csökkentések, 0 dB-től -12 dB-ig, 20 Hz és 20 kHz között."
+        "text": "Nem. A szerkesztések csak csökkentések, 0 dB-től -12 dB-ig, 20 Hz és 20 kHz között. A 0 dB fölé tolt pont 0 dB-nél megáll."
       }
     },
     {
       "@type": "Question",
-      "name": "Miért mondja a szerkesztő, hogy a szűrő nem építhető fel?",
+      "name": "Mennyire követi pontosan a szerkesztett szűrő a pontjaimat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Az épített szűrőnek 0,5 dB-en belül követnie kell a pontjait. Az üzenet megnevezi az okot. A szerkesztést ettől még elmentheti."
+        "text": "Az állapotsor minden szerkesztésnél megmondja, például \"A pontjaidat 0.01 dB-en belül követi 20 Hz-től 20 kHz-ig.\" Ha a szűrő nem építhető fel, megadja az okot, és a szerkesztés ettől még menthető."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hány pontot tarthat egy csatorna?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Legfeljebb 16 pontot csatornánként, legalább 1/12 oktávnyi távolságra egymástól."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Szerkeszthetek mélysugárzó csatornát?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nem. Az alkalmazás nem küld mélysugárzó szűrőket, ezért ezek a csatornák nem szerkeszthetők."
+        "text": "Nem. Az alkalmazás nem küld mélynyomó-szűrőket, ezért a mélynyomó-csatornák zároltak a szerkesztőben."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Mi történik, ha mentés nélkül lépek ki?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Az alkalmazás megkérdezi: \"Eldobod a módosításokat?\". A Szerkesztés folytatása visszavisz a szerkesztőbe, az Eldobás pedig elveti az utolsó mentés óta történt módosításokat."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Hogyan szerkeszd egy tárolt görbe erősítéseit",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Nyisd meg a szerkesztőt",
+      "text": "Nyiss meg egy görbét, és koppints az Erősítések szerkesztése elemre, vagy nyisd meg a Szerkesztéseket, és koppints az Új szerkesztés elemre."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Adj hozzá egy pontot",
+      "text": "Koppints duplán a diagramra, vagy koppints a Pont hozzáadása elemre. Az új pont -3 dB-ről indul."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Állítsd a pontot",
+      "text": "Válaszd ki, és koppints a 0.5 dB lefelé vagy 0.5 dB felfelé elemre, vagy húzd el. A Pont eltávolítása törli."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Szerkessz más csatornákat",
+      "text": "Koppints egy csatornabadge-re, vagy másold az aktuális csatorna pontjait csatornák egy csoportjára."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Nevezd el a szerkesztést",
+      "text": "Írj be egy nevet a Szerkesztés neve mezőbe, vagy tartsd meg az alapértelmezett nevet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Mentés",
+      "text": "Koppints a Mentés elemre. Az alkalmazás közli, hogy a szerkesztés ebben az alkalmazásban lett mentve, és visszalép a görbéhez."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/features/">Funkciók</a>
       <a href="/hu/guide/">Felhasználói útmutató</a>
       <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
       <a href="/hu/guide/supported-receivers/">Készülékek</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/hu/">Főoldal</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; Görbeerősítések szerkesztése</div>
     <div class="eyebrow">Görbeszerkesztő</div>
     <h1>Egy tárolt görbe erősítésének csökkentése, <span class="g">a fájl mellett</span></h1>
-    <p>A görbeszerkesztő lehetővé teszi, hogy egy csatorna válaszát legfeljebb 12 dB-lel lehúzza. A szerkesztés a fájl mellett mentődik. Maga a fájl soha nem változik.</p>
+    <p>A görbeszerkesztő legfeljebb 12 dB-es csökkentéseket helyez el egy olyan szűrőn, amelyet a tárolt fájl már tartalmaz. A szerkesztés ebben az alkalmazásban kerül mentésre, és maga a fájl soha nem változik.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mit csinál a szerkesztő</div><h2>Csak csökkentés, egy olyan szűrőn, amelyet a fájl már tartalmaz</h2></div>
-<p class="lead">A NexusDeck nem készít görbéket, és nem mér semmit. A szerkesztő erősítéscsökkentéseket alkalmaz egy olyan szűrőn, amelyet a tárolt fájl már tartalmaz. Soha nem épít görbét mérésből, soha nem ad hozzá a fájlból hiányzó szűrőt, és soha nem cseréli le a tárolt fájlt.</p><table class="t"><thead><tr><th>Korlát</th><th>Érték</th></tr></thead><tbody><tr><td>Erősítés</td><td>0 dB-től -12 dB-ig. A jelmagyarázat ezt írja: "Allowed edits: 0 dB to -12 dB"</td></tr><tr><td>Frekvencia</td><td>20 Hz-től 20 kHz-ig</td></tr><tr><td>Pontok csatornánként</td><td>Legfeljebb 16</td></tr><tr><td>Távolság</td><td>A pontok legalább 1/12 oktávnyira vannak egymástól</td></tr><tr><td>Visszavonás</td><td>50 lépés</td></tr></tbody></table><p class="lead">Ha emelni próbál, a szerkesztő ezt mondja: "Boosts are not allowed", és a pontot a tartomány tetején megállítja. Ha egy pontot a tartományon túlra húz, a legközelebbi megengedett értékre kerül.</p><div class="gallery"><figure><img alt="Az Edit curve képernyő telefonon, a tárolt választ és a szerkesztővezérlőket mutató diagrammal" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>A görbeszerkesztő telefonon.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kezdje itt</div><h2>Mit csinál a görbeszerkesztő</h2></div>
+<div class="feat"><div><p class="lead">A görbeszerkesztő erősítéscsökkentéseket helyez el egy olyan szűrőn, amelyet a tárolt .ady vagy .oca fájlod már tartalmaz. Használd, ha egy csatornán van egy csúcs, amelyet le szeretnél húzni új kalibráció futtatása nélkül.</p>
+<p>A NexusDeck nem mér, és nem készít görbéket. A szerkesztő soha nem épít görbét mérésből, soha nem ad hozzá olyan szűrőt, amely a fájlból hiányzik, és soha nem módosítja a tárolt fájlt. A szerkesztésed ebben az alkalmazásban, a fájl mellett kerül mentésre.</p>
+<ul><li>Csak csökkentések, 0 dB-től -12 dB-ig. A jelmagyarázat ezt olvassa: <b>Megengedett szerkesztések: 0 dB-től -12 dB-ig</b>.</li><li>20 Hz-től 20 kHz-ig.</li><li>Legfeljebb 16 pontot csatornánként, legalább 1/12 oktávnyi távolságra egymástól.</li><li>A mélynyomó-csatornák zároltak: "Ez az alkalmazás nem küld mélynyomó-szűrőket, ezért nem szerkeszthetők".</li></ul>
+<ol class="steps"><li><b>Nyiss meg egy görbét.</b> A <a href="/hu/guide/library-and-import/">Görbék fülön</a> nyiss meg egy .ady vagy .oca fájlt.</li><li><b>Indíts egy szerkesztést.</b> Koppints az <b>Erősítések szerkesztése</b> elemre, vagy nyisd meg a <b>Szerkesztések</b> sort, és koppints az <b>Új szerkesztés</b> elemre.</li></ol></div>
+<div class="shots one"><img alt="Új szerkesztés képernyő a Front Left csatornához, még pontok nélkül, a forgatási tippel felül és a Mentéssel kikapcsolva, amíg nincs pont" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Ha egyetlen csatorna sem szerkeszthető, a szerkesztő ezt mondja: "A fájlban egyetlen csatorna sem szerkeszthető", és megadja az okokat. Az alkalmazás által nem ismert szűrőelrendezés ezzel van zárolva: "Ennek a szűrőnek az alkalmazás által nem ismert elrendezése van, ezért nem szerkeszthető". Az ezen az oldalon lévő képek a beépített demó vevőkészülékről származnak, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Szerkesztés végzése</div><h2>Pontok elhelyezése és a csökkentés formálása</h2></div>
-<ol><li>Nyisson meg egy görbét a könyvtárból, és válassza a szerkesztését. A képernyő címe "Edit curve".</li><li>Koppintson duplán a diagramra pont hozzáadásához, vagy nyomja meg az <b>Add point</b> gombot. Az új pont -3 dB-en indul a legszélesebb szabad résben.</li><li>Húzzon egy pontot, vagy használja a <b>0.5 dB down</b> és a <b>0.5 dB up</b> gombot. A finom lépés 0,1 dB.</li><li>A <b>Remove point</b> egy pontot töröl, a <b>Clear</b> pedig egy csatornánál újrakezdi az adott csatornát.</li><li>Írjon be egy nevet az <b>Edit name</b> mezőbe, és mentse. Az alapértelmezett név "{name} edit".</li></ol><p class="lead">A diagram jelmagyarázata megkülönbözteti a következőket: "Stored in the file", "Your gain change" és "Preview: stored response plus your points". Csippentéssel nagyíthat, és nagyítva az üres diagramot húzva mozoghat. Telefonon fordítsa oldalra a teljes képernyős diagramhoz.</p><p class="lead">A <b>Copy</b> gombok egy csatorna pontjait egy csoportba vagy az összes többi csatornára másolják. A <b>Reference curve</b> választó egy második görbét rajzol, csak összehasonlításhoz. Nem mentődik a szerkesztéssel.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Új szerkesztés</div><h2>A szerkesztési képernyő</h2></div>
+<div class="feat rev"><div><p class="lead">Az új szerkesztés az első csatornán nyílik meg, <b>Új szerkesztés</b> címmel. A diagram három vonalat mutat, és a diagram alatti állapotsor megmondja, felépíthető-e a szerkesztett szűrő.</p>
+<ul><li><b>A fájlban tárolt</b>: a szűrő úgy, ahogy a fájl tartalmazza.</li><li><b>A te erősítésváltoztatásod</b>: az általad elhelyezett csökkentések.</li><li><b>Előnézet: tárolt válasz plusz a pontjaid</b>: a kettő együtt.</li></ul>
+<p>Telefonon a képernyő teteje ezt mutatja: "Forgasd el a teljes nézethez: fordítsd oldalra a telefont, és a diagram kitölti a képernyőt." Koppints a <b>Bezárás</b> elemre a tipp elrejtéséhez. Amíg nem adsz hozzá pontot, a <b>Mentés</b> ki van kapcsolva, és a képernyő ezt mondja: "Mentés előtt adj hozzá legalább egy pontot". Az állapotsor ezt olvassa: "Nincsenek pontok a Front Left csatornán, ezért nincs felépítendő szerkesztett szűrő."</p>
+<ol class="steps"><li><b>Olvasd el a súgót.</b> "Koppints duplán a diagramra pont hozzáadásához. Húzz egy pontot a mozgatásához. Csak csökkentések, -12 dB-ig. Csípéssel nagyíthatsz. Nagyítva húzd az üres diagramot a mozgáshoz."</li><li><b>Ellenőrizd a csatornát.</b> A diagram alatti badge-sor megmutatja, melyik csatornán vagy.</li></ol></div></div>
+<div class="note"><b>Mi romolhat el.</b> "A tárolt fájl nem egyezik a médiatár-bejegyzésével, ezért nem szerkeszthető. Importáld újra a fájlt" azt jelenti, hogy az eszközön lévő fájl az importálás után megváltozott. Importáld újra a <a href="/hu/guide/library-and-import/">médiatárból</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hol mentődik</div><h2>A fájl mellett, soha nem a fájlban</h2></div>
-<p class="lead">A szerkesztés ebben az alkalmazásban, a görbe mellett tárolódik, pontosan ahhoz a fájlhoz kötve. Ha a fájl módosított változatát importálja, a régi szerkesztés nem érvényes, és az alkalmazás jelzi, hogy más változaton készült. A görbe törlése törli a szerkesztéseit is. A szerkesztések a könyvtár mentési exportjával együtt utaznak.</p><p class="lead">A mentés semmit nem ír a vevőre. A szokásos küldés gombok a görbét tárolt állapotában, a szerkesztései nélkül használják. Szerkesztés elküldéséhez lásd: <a href="/hu/guide/send-an-edit/">Szerkesztés elküldése</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pontok</div><h2>Adj hozzá egy pontot</h2></div>
+<div class="feat"><div><p class="lead">A pont egy csökkentés egy frekvencián. A szerkesztő felépít egy szűrőt, amely követi a pontjaidat, és menet közben ellenőrzi.</p>
+<ol class="steps"><li><b>Koppints duplán a diagramra</b> ott, ahol a csökkentést szeretnéd, vagy koppints a <b>Pont hozzáadása</b> elemre. Az új pont -3 dB-ről indul.</li><li><b>Olvasd el a pontot.</b> A <b>PONTOK A FRONT LEFT CSATORNÁN (1)</b> alatti lista mutatja, például "632 Hz, -3.0 dB", és "Kijelölve" jelöli.</li><li><b>Olvasd el az állapotsort.</b> Ha a szűrő felépíthető, ezt mondja: "A szerkesztett szűrő felépíthető. A pontjaidat 0.01 dB-en belül követi 20 Hz-től 20 kHz-ig. Nem lett elküldve vevőkészülékre."</li></ol>
+<p>A sorban lévő szám azt mutatja, mennyire követi a felépített szűrő a pontjaidat ennél a szerkesztésnél. Húzás közben a sor ezt olvassa: "A szűrő újra felépül, amikor elengeded a pontot."</p></div>
+<div class="shots one"><img alt="A Front Left egy ponttal 632 Hz-en és -3.0 dB-en, az állapotsor pedig azt mondja, hogy a szűrő 0.01 dB-en belül követi a pontokat" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> "Egy csatorna legfeljebb 16 pontot tarthat", ha a csatorna tele van. "Túl közel van egy másik ponthoz. A pontok legalább 1/12 oktávnyira vannak egymástól", ha az új pont egy meglévő mellé kerül. "A szerkesztett szűrő nem építhető fel" okot ad meg, és a szerkesztés ettől még menthető.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Az építési ellenőrzés</div><h2>A szerkesztő megmondja, hogy a szerkesztés elküldhető-e</h2></div>
-<p class="lead">Szerkesztés közben az alkalmazás megpróbálja felépíteni a szerkesztett szűrőt, és megmutatja az eredményt. Ha sikerül, közli, hogy a szűrő a pontjait egy megadott dB-n belül követi, és hogy nem lett elküldve. Ha nem sikerül, megadja az okot, és a szerkesztést ettől még elmentheti.</p><p class="lead">Az ellenőrzés szigorú. Az épített szűrőt elutasítja, ha bárhol több mint 0,5 dB-lel eltér a pontjaitól, vagy több mint 0,25 dB-lel hangosabb a tárolt szűrőnél.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Finomhangolás</div><h2>Pont mozgatása, léptetése és eltávolítása</h2></div>
+<div class="feat rev"><div><p class="lead">Ha egy pont ki van jelölve, a lista alatti gombok lépésekben módosítják. Használd őket, ha a húzás túl durva egy kis képernyőn.</p>
+<ol class="steps"><li><b>Jelöld ki a pontot.</b> Koppints rá a diagramon vagy a listában. Ha semmi sincs kijelölve, a lista ezt mondja: "Koppints egy pontra a diagramon vagy a listában a kijelöléséhez. A nyilak ezután 0.5 dB-lel mozgatják."</li><li><b>Léptesd.</b> Koppints a <b>0.5 dB lefelé</b> vagy <b>0.5 dB felfelé</b> elemre.</li><li><b>Vagy húzd el</b> a diagramon a frekvencia és a mélység egyidejű módosításához.</li><li><b>Távolítsd el.</b> Koppints a <b>Pont eltávolítása</b> elemre, vagy a <b>Front Left törlése</b> elemre, hogy újrakezdd a csatornát.</li><li><b>Lépj vissza.</b> Használd a <b>Visszavonás</b> és <b>Újra</b> gombot a diagram feletti sávban. Csípéses nagyítás után a <b>Teljes görbe megjelenítése</b> visszahozza a teljes tartományt.</li></ol></div>
+<div class="shots one"><img alt="A Front Left pont -3.0 dB-ről -4.0 dB-re léptetve, még kijelölve, alatta a 0.5 dB lefelé, 0.5 dB felfelé és Pont eltávolítása gombokkal" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Erősítés soha nem kerül elhelyezésre. Ha egy pontot 0 dB fölé tolsz, a szerkesztő ezt mondja: "Az erősítés nem engedélyezett. A szerkesztések csak csökkentenek, 0 dB-től -12 dB-ig, ezért a pont 0 dB-nél megáll." Ha -12 dB-nél tovább húzod, a megjegyzés azt mondja, hogy a pont a legközelebbi értékre került.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ami nem szerkeszthető</div><h2>Zárak, amikkel találkozhat</h2></div>
-<ul><li>Mélysugárzó csatornák. Az alkalmazás nem küld mélysugárzó szűrőket, ezért nem szerkeszthetők.</li><li>Olyan felépítésű szűrő, amelyet az alkalmazás nem ismer.</li><li>Olyan fájl, amely már nem egyezik a könyvtári rekordjával. Importálja újra a fájlt.</li><li>A beépített minta szerkeszthető és menthető, de soha nem kerül elküldésre vevőre.</li></ul><p class="lead">A nem mentett módosításokkal való kilépés előbb rákérdez: "Discard changes?"</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Csatornák</div><h2>Másik csatorna szerkesztése</h2></div>
+<div class="feat"><div><p class="lead">Minden csatornának saját pontjai vannak. A diagram alatti badge-sor vált csatornát, és a badge mutatja a pontok számát, például <b>Front Left (1)</b>.</p>
+<ol class="steps"><li><b>Koppints egy csatornabadge-re</b>, például a <b>Center</b> elemre.</li><li><b>Adj hozzá pontokat</b> ugyanúgy. A cím <b>CENTER SZŰRŐ</b> lesz, a lista pedig <b>PONTOK A CENTER CSATORNÁN</b>.</li><li><b>Menj vissza</b> bármelyik badge-hez, hogy tovább dolgozz azon a csatornán.</li></ol>
+<p>Egy <b>Referenciagörbe</b> választó egy másik médiatár-görbét tud megrajzolni e mögött. "A referenciagörbe csak összehasonlításhoz van megrajzolva. Nem kerül mentésre a szerkesztéssel." Két teljes fájl összehasonlításához használd az <a href="/hu/guide/compare-curves/">Összehasonlítást</a>.</p></div>
+<div class="shots one"><img alt="A Center kijelölve a csatornabadge-ek között, egy ponttal 632 Hz-en, miközben a Front Left badge még a saját pontszámát mutatja" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A zárolt csatorna az okát egy sorban mutatja, például egy mélynyomó esetén. Ha a referenciafájlban nincs ilyen csatorna, a szerkesztő ezt közli, és ott nem rajzol referenciát.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Név és másolás</div><h2>A szerkesztés elnevezése és a pontok másolása</h2></div>
+<div class="feat rev"><div><p class="lead">A pontlista alatt van a <b>Szerkesztés neve</b> mező, a másolás gombok és a küldés gomb. Görgess le az eléréséhez.</p>
+<ol class="steps"><li><b>Nevezd el.</b> Az alapértelmezett név a görbe neve plusz "szerkesztés", itt "Living Room - Main Seat szerkesztés". Írd át, vagy koppints a <b>Név törlése</b> elemre. Egy számláló mutatja a hátralévő karaktereket.</li><li><b>Másold a pontokat.</b> Koppints egy másolás gombra, hogy az aktuális csatorna pontjai más csatornákra kerüljenek: <b>A Front Left másolása a Front L/R csatornákra</b>, <b>A Front Left másolása a Center csatornára</b>, <b>A Front Left másolása a Surround csatornákra</b>, <b>A Front Left másolása a Height csatornákra</b> vagy <b>A Front Left másolása az összes többi csatornára</b>.</li><li><b>Küldd el, ha szeretnéd.</b> A <b>Szerkesztés küldése az 1. előbeállításra</b> a <a href="/hu/guide/send-an-edit/">Szerkesztés küldése</a> oldalon van leírva.</li></ol></div>
+<div class="shots one"><img alt="A szerkesztő alsó része a Szerkesztés neve mezővel, a Front Left másolás gombjaival az egyes csoportokhoz, és a Szerkesztés küldése az 1. előbeállításra gombbal" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> "Mentés előtt nevezd el a szerkesztést", ha a név üres. "Ezen a csatornán nincsenek másolható pontok", ha a csatornán, ahonnan másolsz, nincs pont.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mentés</div><h2>A szerkesztés mentése</h2></div>
+<div class="feat"><div><p class="lead">A Mentés megtartja a szerkesztést ebben az alkalmazásban, a görbe mellett. Semmit sem ír vevőkészülékre, és nem módosítja a fájlt.</p>
+<ol class="steps"><li><b>Koppints a Mentés elemre</b> jobb felül. Névre és legalább egy pontra van szükség.</li><li><b>Olvasd el az értesítést.</b> Az alkalmazás ezt mondja: "A(z) \"Living Room - Main Seat szerkesztés\" mentve ebben az alkalmazásban", és bezárja a szerkesztőt.</li><li><b>Ellenőrizd a görbeoldalt.</b> A <b>Szerkesztések</b> sor most 1 darabot mutat.</li></ol>
+<p>A görbeoldalon lévő szokásos <b>Küldés az 1. előbeállításra</b> gomb továbbra is a fájlt küldi úgy, ahogy tárolva van, a szerkesztéseid nélkül. Lásd: <a href="/hu/guide/send-to-receiver/">Küldés vevőkészülékre</a>.</p></div>
+<div class="shots one"><img alt="Görbeoldal mentés után, a Szerkesztések sorral, amely 1-et mutat, és a Küldés az 1. előbeállításra, Összehasonlítás, Erősítések szerkesztése és Exportálás gombokkal" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A "A szerkesztés nem lett mentve." vagy a "Nincs mentve:" és egy ok azt jelenti, hogy semmi sem lett tárolva. A pontjaid a képernyőn maradnak, ezért próbáld újra. A görbe törlése a médiatárból a szerkesztéseit is törli.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Szerkesztések listája</div><h2>Szerkesztés keresése, megnyitása vagy törlése</h2></div>
+<div class="feat rev"><div><p class="lead">A görbeoldalon a <b>Szerkesztések</b> sor megnyitja az adott görbéhez mentett szerkesztések listáját. Minden sor megadja a nevet, a csatornánkénti pontszámot és a mentés idejét.</p>
+<p>A lista ezzel az értesítéssel kezdődik: "A szerkesztés az erősítéscsökkentések egy halmaza, amelyet ezen a görbén helyezel el. A szerkesztések ebben az alkalmazásban kerülnek mentésre. Egy szerkesztett .ady vagy .oca csak az 1. hangszóró-előbeállításra küldhető, számított szűrőként, nem mértként."</p>
+<ol class="steps"><li><b>Koppints a Szerkesztések elemre</b> a görbeoldalon.</li><li><b>Olvass el egy sort</b>, például "2 pont: FL 1, C 1".</li><li><b>Nyisd meg</b> a sorra koppintva, vagy indíts másikat az <b>Új szerkesztés</b> elemmel.</li><li><b>Töröld</b> a <b>Szerkesztés törlése</b> elemmel. A <b>Törlöd a szerkesztést?</b> párbeszédablak azt mondja, hogy a szerkesztés "el lesz távolítva ebből az alkalmazásból. A görbefájlhoz nem nyúl."</li></ol></div>
+<div class="shots one"><img alt="A Szerkesztések lap egy mentett szerkesztéssel, két ponttal, FL 1 és C 1, a mentés idejével, a Szerkesztés törlése és az Új szerkesztés gombbal" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A "A szerkesztések nem lettek betöltve." azt jelenti, hogy a lista nem volt olvasható; zárd be, és nyisd meg újra. Az üres lista ezt olvassa: "Ennek a görbének még nincsenek szerkesztései."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Újranyitás</div><h2>Mentett szerkesztés újranyitása</h2></div>
+<div class="feat"><div><p class="lead">A mentett szerkesztés <b>Görbe szerkesztése</b> címmel nyílik meg, minden pont ott, ahol hagytad. A képernyő ezt mondja: "A szerkesztés mentése óta semmi sem változott", és a Mentésnek nincs teendője.</p>
+<ol class="steps"><li><b>Nyisd meg a szerkesztést</b> a Szerkesztések listából.</li><li><b>Nézd meg a badge-eket.</b> A pontokat tartalmazó csatornák számot mutatnak, itt <b>Front Left (1)</b> és <b>Center (1)</b>.</li><li><b>Módosítsd</b> és koppints a <b>Mentés</b> elemre, vagy ha semmi sem változott, lépj ki a Vissza gombbal.</li></ol></div>
+<div class="shots one"><img alt="Mentett szerkesztés újranyitva Görbe szerkesztése címmel, a Front Left és a Center egy-egy ponttal, és a megjegyzéssel, hogy semmi sem változott" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A "Ez a szerkesztés a görbefájl egy másik változatához készült, ezért a pontjai itt nem érvényesek" akkor jelenik meg, ha a görbe megváltozott formában lett újra importálva. A szerkesztés ahhoz a pontos fájlhoz kötődik, amelyen készült.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kilépés</div><h2>A módosítások eldobása</h2></div>
+<div class="feat rev"><div><p class="lead">Ha mentetlen módosításokkal lépsz ki a szerkesztőből, az alkalmazás előbb megkérdezi.</p>
+<ol class="steps"><li><b>Koppints a Vissza elemre</b> mentetlen módosításokkal.</li><li><b>Olvasd el a párbeszédablakot.</b> "Eldobod a módosításokat?" és "A szerkesztés módosításai nincsenek mentve."</li><li><b>Válassz.</b> A <b>Szerkesztés folytatása</b> visszavisz a szerkesztőbe. Az <b>Eldobás</b> kilép, és elveti az utolsó mentés óta történt módosításokat.</li></ol></div>
+<div class="shots one"><img alt="Módosítások eldobása párbeszédablak táblagépen, amely azt mondja, hogy a szerkesztés módosításai nincsenek mentve, a Szerkesztés folytatása és az Eldobás gombbal" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Az eldobás nem vonható vissza. A szerkesztés mentett változata, ha van, úgy marad, ahogy volt.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Táblagép</div><h2>Álló és fekvő nézet táblagépen</h2></div>
+<div class="feat"><div><p class="lead">Táblagépen a szerkesztő ugyanazokat a vezérlőket használja, több hellyel. Álló nézetben a diagram a pontlista és a névmező felett van, mint telefonon.</p>
+<ol class="steps"><li><b>Tartsd függőlegesen</b> az egymás alatti elrendezéshez.</li><li><b>Fordítsd oldalra</b> a teljes nézethez. A diagram a bal oldalt tölti ki, az oldalsó panel pedig a pontlistát, a léptető gombokat, a <b>GÖRBE KONFIGURÁCIÓJA</b> részt, a szerkesztés nevét és egy <b>Csatorna</b> választót tartalmaz.</li><li><b>Olvasd el az oldalsó panel megjegyzését:</b> "A szerkesztések csak ebben az alkalmazásban kerülnek mentésre. A küldés a görbét úgy használja, ahogy tárolva van, a szerkesztéseid nélkül."</li></ol></div>
+<div class="gallery"><figure><img alt="Táblagépes álló szerkesztő a diagrammal a Front Left pontlista, a léptető gombok és a szerkesztés neve mező felett" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>1. lépés: álló nézet.</figcaption></figure><figure><img alt="Táblagépes fekvő teljes nézet a diagrammal balra, és egy oldalsó panellel a pontokkal, a görbe konfigurációjával és a csatornaválasztóval" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>2. lépés: fekvő teljes nézet.</figcaption></figure></div></div>
+<div class="note"><b>Mi romolhat el.</b> A teljes nézethez az eszközt oldalra kell fordítani. A következő lépéshez lásd: <a href="/hu/guide/send-an-edit/">Szerkesztés küldése</a> és <a href="/hu/guide/undo-an-edit/">Szerkesztett küldés visszavonása</a>. A Free és Pro korlátok a <a href="/hu/guide/free-and-pro/">Free és Pro</a> oldalon vannak.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Gyakori kérdések</div>
       <h2>Kérdések és válaszok</h2>
     </div>
-    <details open><summary>Megváltoztatja a szerkesztés az eredeti fájlomat?</summary><div class="body">Nem. A szerkesztés a fájl mellett, ebben az alkalmazásban mentődik, a tárolt fájl érintetlen marad.</div></details>
-    <details><summary>Megemelhetek egy frekvenciát?</summary><div class="body">Nem. A szerkesztések csak csökkentések, 0 dB-től -12 dB-ig, 20 Hz és 20 kHz között.</div></details>
-    <details><summary>Miért mondja a szerkesztő, hogy a szűrő nem építhető fel?</summary><div class="body">Az épített szűrőnek 0,5 dB-en belül követnie kell a pontjait. Az üzenet megnevezi az okot. A szerkesztést ettől még elmentheti.</div></details>
-    <details><summary>Szerkeszthetek mélysugárzó csatornát?</summary><div class="body">Nem. Az alkalmazás nem küld mélysugárzó szűrőket, ezért ezek a csatornák nem szerkeszthetők.</div></details>
+    <details open><summary>Megváltoztatja a szerkesztés az eredeti fájlomat?</summary><div class="body">Nem. A szerkesztés ebben az alkalmazásban, a görbe mellett kerül mentésre, és a tárolt fájl soha nem változik. A görbe törlése törli a szerkesztéseit is.</div></details>
+    <details><summary>Megemelhetek egy frekvenciát?</summary><div class="body">Nem. A szerkesztések csak csökkentések, 0 dB-től -12 dB-ig, 20 Hz és 20 kHz között. A 0 dB fölé tolt pont 0 dB-nél megáll.</div></details>
+    <details><summary>Mennyire követi pontosan a szerkesztett szűrő a pontjaimat?</summary><div class="body">Az állapotsor minden szerkesztésnél megmondja, például "A pontjaidat 0.01 dB-en belül követi 20 Hz-től 20 kHz-ig." Ha a szűrő nem építhető fel, megadja az okot, és a szerkesztés ettől még menthető.</div></details>
+    <details><summary>Hány pontot tarthat egy csatorna?</summary><div class="body">Legfeljebb 16 pontot csatornánként, legalább 1/12 oktávnyi távolságra egymástól.</div></details>
+    <details><summary>Szerkeszthetek mélysugárzó csatornát?</summary><div class="body">Nem. Az alkalmazás nem küld mélynyomó-szűrőket, ezért a mélynyomó-csatornák zároltak a szerkesztőben.</div></details>
+    <details><summary>Mi történik, ha mentés nélkül lépek ki?</summary><div class="body">Az alkalmazás megkérdezi: "Eldobod a módosításokat?". A Szerkesztés folytatása visszavisz a szerkesztőbe, az Eldobás pedig elveti az utolsó mentés óta történt módosításokat.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Olvasson tovább</div><h2>Kapcsolódó útmutatók</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/hu/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Szerkesztés elküldése</h3><p>Küldj egy mentett szerkesztést az 1. hangszóró-előbeállításra számított szűrőként, majd hagyd jóvá, és nézd végig a befejezését.</p></a>
+      <a class="gcard" href="/hu/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Szerkesztett küldés visszavonása</h3><p>Vond vissza a szerkesztett küldést a tárolt fájl ismételt, 1. előbeállításra küldésével. Küldésnek számít.</p></a>
+      <a class="gcard" href="/hu/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Küldés vevőre</h3><p>Küldj egy tárolt .ady vagy .oca fájlt egy hangszóró-előbeállításra: válassz, ellenőrizz, hagyd jóvá, és nézd végig a befejezését.</p></a>
+    </div>
   </div>
 </section>
 
@@ -300,9 +434,9 @@
       <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
       <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
       <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
-      <a href="/hu/legal/">Jogi nyilatkozat és védjegyek</a>
+      <a href="/hu/legal/">Jogi információk és védjegyek</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy bármely más, ezen az oldalon megnevezett céggel vagy fejlesztővel, azok nem támogatják, nem hagyták jóvá és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag annak azonosítására szolgál, hogy a NexusDeck mely fájlokat olvassa, és mely vevőkészülékekkel és platformokkal működik.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy az oldalon említett bármely más vállalattal vagy fejlesztővel, azok nem támogatják és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag azon fájlok, vevőkészülékek és platformok azonosítására szolgál, amelyekkel a NexusDeck dolgozik.</div>
   </div>
 </footer>
 

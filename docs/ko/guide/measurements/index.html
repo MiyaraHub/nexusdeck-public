@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>측정값과 Dirac 프로젝트 보기 - NexusDeck</title>
-<meta name="description" content="NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정값을 볼 수 있습니다. 보기 전용이며 전송되지 않고, .mdat는 거부됩니다." />
+<title>측정과 MultEQ-X 프로젝트 보기 | NexusDeck</title>
+<meta name="description" content="NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정(스피커, 마이크 위치, 타깃)을 열어 봅니다. .mdat는 거부됩니다." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="측정값과 Dirac 프로젝트 보기 - NexusDeck" />
-<meta property="og:description" content="NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정값을 볼 수 있습니다. 보기 전용이며 전송되지 않고, .mdat는 거부됩니다." />
+<meta property="og:title" content="측정과 MultEQ-X 프로젝트 보기 | NexusDeck" />
+<meta property="og:description" content="NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정(스피커, 마이크 위치, 타깃)을 열어 봅니다. .mdat는 거부됩니다." />
 <meta property="og:url" content="https://nexusdeck.app/ko/guide/measurements/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="측정값과 Dirac 프로젝트 보기 - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정값을 볼 수 있습니다. 보기 전용이며 전송되지 않고, .mdat는 거부됩니다." />
+<meta name="twitter:title" content="측정과 MultEQ-X 프로젝트 보기 | NexusDeck" />
+<meta name="twitter:description" content="NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정(스피커, 마이크 위치, 타깃)을 열어 봅니다. .mdat는 거부됩니다." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "description": "Denon 및 Marantz AV 리시버를 위한 .ady, .oca, Dirac Live, MultEQ-X 파일 보정 라이브러리입니다.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/measurements/#article",
-      "headline": "전송이 아니라 보기 위한 측정값",
-      "description": "NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정값을 볼 수 있습니다. 보기 전용이며 전송되지 않고, .mdat는 거부됩니다.",
+      "headline": "열어서 비교하는 측정",
+      "description": "NexusDeck에서 .frd, REW 텍스트, Dirac Live .liveproject, MultEQ-X .mqx 측정(스피커, 마이크 위치, 타깃)을 열어 봅니다. .mdat는 거부됩니다.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "ko",
-      "image": "https://nexusdeck.app/screenshots/phone-measurements.webp"
+      "image": "https://nexusdeck.app/screenshots/measure-01-imported.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "측정값을 리시버로 전송할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 측정값은 보기 전용이며 전송되지 않습니다."
+        "text": "아니요. 측정 파일에는 필터가 없으므로 보낼 내용이 없습니다. 전송할 파일은 .ady 또는 .oca입니다."
       }
     },
     {
@@ -171,7 +171,7 @@
       "name": ".mdat가 거부되는 이유는 무엇인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck는 .mdat를 지원하지 않습니다. 가져오기에서 그렇게 알려 주고 아무것도 추가하지 않습니다."
+        "text": "NexusDeck은 REW .mdat 프로젝트를 읽지 않습니다. REW에서 측정을 .frd 또는 텍스트로 내보낸 다음 그 파일을 가져오세요."
       }
     },
     {
@@ -179,7 +179,7 @@
       "name": "Dirac .liveproject의 필터를 읽을 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 프로젝트의 측정값은 읽지만 필터는 읽지 않습니다."
+        "text": "아니요. 프로젝트에서 측정된 응답을 읽습니다. 필터는 앱이 읽을 수 없는 형태로 저장되어 있습니다."
       }
     },
     {
@@ -187,8 +187,64 @@
       "name": "MultEQ-X .mqx 파일이 곡선이 되나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 측정값, 설정, 타깃은 들어 있지만 필터는 없으므로 보기만 하고 변환하지 않습니다."
+        "text": "아니요. 측정, 스피커 설정, 타깃은 들어 있지만 보정 필터가 없으므로 보기만 하고 변환하지 않습니다."
       }
+    },
+    {
+      "@type": "Question",
+      "name": ".mqx의 샘플 레이트에 추정이라고 표시되는 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "파일에 명시되어 있지 않기 때문입니다. 앱은 측정된 스피커 거리로부터 48 kHz를 추정하고 그렇게 밝힙니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "측정도 Free 제한에 포함되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. Free 제한은 샘플 외에 커브 파일 세 개입니다. 측정은 세지 않습니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/measurements/#howto",
+  "name": "NexusDeck에서 MultEQ-X 프로젝트를 보는 방법",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": ".mqx 가져오기",
+      "text": "커브 탭에서 가져오기를 누르고 MultEQ-X 프로젝트 파일을 고르세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "열기",
+      "text": "측정 제목까지 스크롤하여 프로젝트 행을 누르세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "프로젝트 카드 읽기",
+      "text": "채널, 마이크 위치, 마이크 보정, 샘플 레이트를 확인하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "스피커 고르기",
+      "text": "스피커 아래의 칩을 누르면 해당 스피커가 그려집니다."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "위치와 타깃 고르기",
+      "text": "마이크 위치 칩 하나 또는 전체, 그리고 타깃 커브 칩인 참조 또는 평탄을 누르세요."
     }
   ]
 }
@@ -228,7 +284,8 @@
     <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
-      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/features/">기능</a>
+      <a href="/ko/guide/">사용 설명서</a>
       <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
       <a href="/ko/guide/supported-receivers/">리시버</a>
       <a href="/ko/faq/">FAQ</a>
@@ -241,39 +298,66 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 측정값</div>
-    <div class="eyebrow">라이브러리</div>
-    <h1><span class="g">전송이 아니라 보기 위한</span> 측정값</h1>
-    <p>측정값은 곡선이 아닙니다. NexusDeck는 볼 수 있도록 보관할 뿐 리시버로 전송하지 않습니다.</p>
+    <div class="eyebrow">내 라이브러리</div>
+    <h1><span class="g">열어서 비교하는</span> 측정</h1>
+    <p>측정은 커브가 아닙니다. NexusDeck은 측정을 별도 항목에 보관하므로 차트로 표시할 수 있고, Pro에서는 서로 비교할 수 있습니다.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">대상</div>
-      <h2>볼 수 있는 형식</h2>
-    </div>
-<table class="t" style="margin-top:14px"><thead><tr><th>파일</th><th>출처</th><th>제공되는 기능</th></tr></thead><tbody><tr><td>.frd</td><td>측정 도구</td><td>주파수, 크기, 있는 경우 위상</td></tr><tr><td>REW .txt</td><td>REW</td><td>주파수, 크기, 있는 경우 위상</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>프로젝트의 측정값. 필터는 읽지 않습니다</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>측정값, 설정, 타깃. 필터 없음</td></tr><tr><td>.mdat</td><td>-</td><td>가져오기에서 거부됩니다</td></tr></tbody></table><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDeck 측정값 목록" srcset="/screenshots/phone-measurements-414.webp 414w, /screenshots/phone-measurements.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-measurements.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>측정값 목록</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">앱</div>
-      <h2>열기, 이름 변경, 삭제</h2>
-    </div>
-<p class="lead">목록에는 <strong>보기 위해 여기에 보관됩니다. 측정값은 곡선이 아니며 리시버로 전송되지 않습니다.</strong>라고 표시됩니다.</p><p class="lead">각 타일은 해당 형식의 뷰어를 엽니다. .frd와 REW 텍스트용, Dirac Live 프로젝트용, MultEQ-X 프로젝트용이 각각 하나씩 있습니다.</p><p class="lead">이미 가지고 있는 것과 같은 데이터가 든 측정값을 가져오면 NexusDeck가 두 번째 사본을 가져올지 묻습니다.</p><p class="lead">타일을 열면 측정값만 표시됩니다. 보는 동안 리시버에는 아무 변화도 없습니다.</p><p class="lead">타일 메뉴에는 <strong>이름 변경</strong>과 <strong>삭제</strong>가 있습니다. 파일을 읽을 수 없으면 거부 메시지에 문제가 표시되며 아무것도 추가되지 않습니다.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">제한</div>
-      <h2>하지 않는 일</h2>
-    </div>
-<ul><li>측정값은 전송하지 않습니다. <code>.mqx</code> 파일에는 필터가 없어 전송할 것이 없으며, NexusDeck는 변환하지 않습니다.</li><li>Dirac Live .liveproject에서 필터를 읽지 않습니다.</li><li>측정값으로 곡선을 만들지 않습니다.</li><li>가져오기는 파일당 100 MB로 제한됩니다.</li><li>측정값을 바탕으로 리시버에 아무것도 기록하지 않습니다.</li></ul><p class="lead">측정값은 <a href="/ko/guide/library-backup/">라이브러리 백업</a>에 포함됩니다.</p><p class="lead">측정값은 마이크가 방에서 들은 소리를 기록한 것입니다. 곡선은 리시버가 받을 수 있는 보정 파일입니다. NexusDeck는 둘을 구분해 보관하므로 측정값을 전송할 수 있는 것으로 오해하지 않습니다.</p><p class="lead">방이나 날짜 등으로 측정을 구분할 수 있도록 측정값의 이름을 바꾸세요.</p><p class="lead">REW, Dirac Live, MultEQ-X는 다른 회사의 제품입니다. NexusDeck는 이들과 제휴 관계가 아닙니다.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">측정값</div><h2>측정 제목</h2></div>
+<div class="feat"><div><p class="lead">측정은 마이크가 내 방에서 들은 소리를 기록한 것입니다. 커브는 리시버가 받을 수 있는 보정 파일입니다. NexusDeck은 둘을 분리해 둡니다. 커브는 <b>커브</b> 탭 위쪽에, 측정은 목록 끝의 별도 <b>측정</b> 제목 아래에 있습니다.</p>
+<ol class="steps"><li>커브 탭의 <b>끝까지 스크롤합니다.</b></li><li><b>제목을 읽습니다.</b> <b>여기에는 보기용으로만 보관됩니다. 측정은 커브가 아니며 리시버로 전송되지 않습니다.</b>라고 나옵니다.</li><li><b>파일을 찾습니다.</b> 각 행에는 이름, 종류, 짧은 요약이 표시됩니다. 예: <b>Living Room Measurements.mqx</b>, <b>MultEQ-X 프로젝트 · 채널 20개, 마이크 위치 3개</b>, 그리고 가져온 시각.</li><li><b>엽니다.</b> 행을 눌러 뷰어를 여세요.</li></ol>
+<p>이 페이지의 스크린샷은 MultEQ-X 프로젝트를 가져온 내장 데모 리시버에서 가져왔으며 Marantz CINEMA 30 (DEMO)로 표시됩니다.</p></div>
+<div class="shots one"><img alt="측정 제목까지 스크롤한 커브 탭: Living Room Measurements.mqx가 MultEQ-X 프로젝트, 채널 20개, 마이크 위치 3개로 표시됨" srcset="/screenshots/measure-01-imported-662.webp 662w, /screenshots/measure-01-imported.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-01-imported.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 측정 행에는 의도적으로 전송 컨트롤이 없습니다. 또한 커브 파일 세 개라는 Free 제한에도 포함되지 않습니다. <a href="/ko/guide/free-and-pro/">Free와 Pro</a>를 참고하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">가져오기</div><h2>측정 가져오기</h2></div>
+<div class="feat rev"><div><p class="lead">측정은 커브와 같은 <b>가져오기</b> 버튼으로 들어옵니다. NexusDeck이 알아서 측정 아래에 분류합니다.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>파일</th><th>출처</th><th>표시되는 내용</th></tr></thead><tbody><tr><td>.frd</td><td>측정 도구</td><td>주파수 응답 하나, 파일에 있으면 위상도 포함</td></tr><tr><td>.txt</td><td>REW 내보내기</td><td>주파수 응답 하나, 파일에 있으면 위상도 포함</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>스피커와 마이크 위치별 측정 응답. 필터는 읽지 않음</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>응답, 타깃, 스피커 설정. 파일에 필터는 없음</td></tr><tr><td>.mdat</td><td>REW 프로젝트</td><td>거부됨</td></tr></tbody></table>
+<ol class="steps"><li>커브 탭에서 <b>가져오기를 누릅니다.</b></li><li>시스템 파일 선택기에서 <b>파일을 고릅니다.</b> MultEQ-X 프로젝트는 내용으로 인식됩니다.</li><li><b>알림을 기다립니다.</b> 새 행이 측정 아래에 나타납니다.</li></ol></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> REW .mdat 프로젝트는 <b>NexusDeck does not read REW .mdat projects. In REW, export the measurement as .frd or as text, then import that file.</b> 메시지와 함께 거부됩니다. 프로젝트로 읽히지 않는 파일은 그렇다고 알려 줍니다. 예: <b>This file does not read as a MultEQ-X project, so nothing was imported.</b> 자세한 내용은 <a href="/ko/guide/library-and-import/">라이브러리와 가져오기</a>에 있습니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">중복</div><h2>같은 측정을 두 번</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck은 이름이 아니라 데이터를 비교합니다. 이미 가진 측정과 같은 데이터의 측정을 가져오면 먼저 묻습니다.</p>
+<ol class="steps"><li><b>대화상자를 읽습니다.</b> 제목은 <b>이미 가져옴</b>이며 두 파일의 이름이 나옵니다.</li><li><b>선택합니다.</b> <b>건너뛰기</b>는 가진 것을 유지합니다. <b>사본으로 가져오기</b>는 두 번째 항목을 추가합니다.</li></ol></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> <b>건너뛰기</b> 후에는 <b>가져오지 않음: "이름"은(는) 이미 측정에 있습니다.</b>라는 알림이 나옵니다. 그 밖에 바뀌는 것은 없습니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">MultEQ-X</div><h2>MultEQ-X 프로젝트 열기</h2></div>
+<div class="feat rev"><div><p class="lead">MultEQ-X 뷰어는 MultEQ-X가 측정한 내용을 보여 줍니다. 보정 전 상태로, 마이크 위치마다 스피커별 응답이 하나씩 표시됩니다. MultEQ-X 프로젝트의 다음 계획은 <a href="/ko/features/#coming-soon">출시 예정</a> 목록에 있습니다.</p>
+<ol class="steps"><li>측정 아래의 <b>.mqx 행을 누릅니다.</b> 뷰어 제목은 파일 이름이며 상단 바에 <b>파일 공유</b>가 있습니다.</li><li><b>MULTEQ-X 프로젝트 카드를 읽습니다.</b> 프로젝트의 <b>채널</b> (20), <b>마이크 위치</b> (3), <b>마이크 보정</b> (ACM1H), <b>샘플 레이트</b>, <b>메모</b>가 나열됩니다.</li><li><b>스피커를 고릅니다.</b> <b>스피커</b> 아래에서 <b>Front Left</b>부터 <b>Subwoofer</b>까지 칩 하나를 누르세요. 아래 차트에 그려집니다.</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X 프로젝트 뷰어: 채널 20개, 마이크 위치 3개, ACM1H 마이크 보정, 추정된 48 kHz 샘플 레이트, 스피커 칩" srcset="/screenshots/measure-02-mqx-view-662.webp 662w, /screenshots/measure-02-mqx-view.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-02-mqx-view.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 샘플 레이트 행에는 <b>48 kHz, 파일에 기록되어 있지 않음. 측정된 스피커 거리로부터 추정</b>이라고 표시됩니다. 파일에 명시되어 있지 않으므로 앱이 그 값을 어떻게 얻었는지 밝힙니다. 일부 응답을 읽을 수 없으면 뷰어가 표시되지 않은 개수를 알려 줍니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">차트 컨트롤</div><h2>마이크 위치와 타깃 커브</h2></div>
+<div class="feat"><div><p class="lead">차트 아래의 칩 두 줄로 고른 스피커에 대해 무엇을 그릴지 선택합니다.</p>
+<ol class="steps"><li><b>마이크 위치를 고릅니다.</b> <b>마이크 위치</b> 아래에서 <b>MLP M</b>, <b>MLP R</b>, <b>MLP L</b> 중 하나를 누르거나, 모든 위치를 함께 그리려면 <b>전체</b>를 누르세요.</li><li><b>타깃 커브를 고릅니다.</b> <b>타깃 커브</b> 아래에서 <b>참조</b> 또는 <b>평탄</b>을 누르면 해당 모드에서 프로젝트의 타깃이 그려집니다.</li><li>위의 칩으로 <b>스피커를 바꾸면</b> 다른 스피커가 그려집니다.</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X 뷰어 차트: 마이크 위치 칩 MLP M, MLP R, MLP L, 전체와 타깃 커브 칩 참조, 평탄" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 프로젝트에 해당 모드에서 그 스피커의 타깃이 없으면 뷰어에 <b>이 프로젝트에는 이 모드에서 이 스피커의 타깃 커브 포인트가 없습니다.</b>라고 표시됩니다. MultEQ-X에서 설정한 타깃 필터는 그려지지 않으며 뷰어가 그 개수를 알려 줍니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">스피커 설정</div><h2>프로젝트의 스피커 설정</h2></div>
+<div class="feat rev"><div><p class="lead">뷰어에는 <b>프로젝트의 스피커 설정</b>도 나열됩니다. 스피커마다 <b>트림</b>, <b>거리</b>, <b>크로스오버</b>, <b>스피커 크기</b>(<b>Small</b>, <b>Large</b> 또는 <b>None</b>)이 있고, 서브우퍼마다 트림과 거리가 있습니다.</p>
+<p>MultEQ-X 프로젝트에 저장된 값입니다. 리시버가 아니라 파일에서 읽은 값입니다.</p></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 앱이 모르는 크기는 원래 값과 함께 <b>인식되지 않음</b>으로 표시됩니다. 파일에서 서브우퍼와 연결되지 않은 서브우퍼 값은 <b>알 수 없음: 파일에 이 값이 어느 서브우퍼의 것인지 나와 있지 않음</b>으로 표시됩니다. NexusDeck은 이 값을 리시버에 쓰지 않습니다. 스피커 설정을 바꾸는 앱은 AVR Maestro입니다. <a href="/ko/guide/speaker-settings/">스피커 설정</a>을 참고하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">다른 뷰어</div><h2>.frd, REW 텍스트, Dirac Live 프로젝트</h2></div>
+<div class="feat"><div><ul><li><b>.frd와 REW .txt.</b> 뷰어가 파일에 든 응답 하나를 그리고 <b>파일 정보</b>를 나열합니다. <b>파일 이름</b>, <b>포인트</b>, <b>파일의 범위</b>, <b>위상</b>, 그리고 가장 낮은 레벨과 가장 높은 레벨입니다. 20 Hz에서 20 kHz 사이에 포인트가 2개 미만인 파일은 그릴 것이 없으며 뷰어가 그렇게 알려 줍니다.</li><li><b>Dirac Live .liveproject.</b> 뷰어가 스피커와 마이크 위치별로 측정된 응답을 그립니다. Dirac Live 프로젝트의 보정 필터는 이 앱이 읽을 수 없는 형태로 저장되어 있으므로 표시되지 않으며 리시버로 전송할 수 없다고 알려 줍니다. 마이크 보정이 이미 적용되어 있는지는 알 수 없습니다. 녹화된 Dirac Live 캡처를 전송하는 것은 <a href="/ko/guide/presets-and-backups/">프리셋 탭</a>의 별도 기능입니다. <a href="/ko/guide/dirac-live/">Dirac Live</a>를 참고하세요.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">이름 변경과 삭제</div><h2>측정 이름 변경 또는 삭제</h2></div>
+<div class="feat rev"><div><ol class="steps"><li>측정 아래에서 <b>행을 찾습니다.</b></li><li>행의 점 세 개인 <b>메뉴 표시를 누릅니다.</b></li><li><b>이름 변경.</b> <b>이름 변경</b>을 누르고 <b>측정 이름 변경</b>에 새 이름을 입력하세요. 방이나 날짜로 이름을 지으면 캡처를 구분하기 쉽습니다.</li><li><b>삭제.</b> <b>삭제</b>를 누르고 <b>측정을 삭제할까요?</b>를 확인하세요.</li></ol></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 삭제하면 라이브러리에서 측정이 제거됩니다. 측정은 <a href="/ko/guide/library-backup/">라이브러리 백업</a>에 포함되므로, 나중에 되살리고 싶을 수 있다면 먼저 백업하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">제한</div><h2>측정이 절대 하지 않는 일</h2></div>
+<div class="feat"><div><ul><li>측정은 어느 화면에서도 리시버로 전송되지 않습니다.</li><li>.mqx에는 보정 필터가 없습니다. MultEQ-X가 전송할 때 계산하기 때문입니다. 따라서 전송할 것이 없으며 NexusDeck은 이를 커브로 변환하지 않습니다.</li><li>NexusDeck은 측정으로 커브를 만들지 않으며, 커브 편집기는 저장된 .ady 또는 .oca에서만 동작합니다. <a href="/ko/guide/edit-gains/">게인 편집</a>을 참고하세요.</li><li>측정을 열면 보여 줄 뿐입니다. 보는 동안 리시버에서 바뀌는 것은 없습니다.</li><li>보정 파일 두 개를 겹쳐 보려면 <a href="/ko/guide/compare-curves/">커브 비교</a>를 사용하세요. 커브는 <a href="/ko/guide/curve-page-and-charts/">커브 페이지</a>에서 읽습니다.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +365,26 @@
       <div class="eyebrow">자주 묻는 질문</div>
       <h2>궁금한 점과 답변</h2>
     </div>
-    <details open><summary>측정값을 리시버로 전송할 수 있나요?</summary><div class="body">아니요. 측정값은 보기 전용이며 전송되지 않습니다.</div></details>
-    <details><summary>.mdat가 거부되는 이유는 무엇인가요?</summary><div class="body">NexusDeck는 .mdat를 지원하지 않습니다. 가져오기에서 그렇게 알려 주고 아무것도 추가하지 않습니다.</div></details>
-    <details><summary>Dirac .liveproject의 필터를 읽을 수 있나요?</summary><div class="body">아니요. 프로젝트의 측정값은 읽지만 필터는 읽지 않습니다.</div></details>
-    <details><summary>MultEQ-X .mqx 파일이 곡선이 되나요?</summary><div class="body">아니요. 측정값, 설정, 타깃은 들어 있지만 필터는 없으므로 보기만 하고 변환하지 않습니다.</div></details>
+    <details open><summary>측정값을 리시버로 전송할 수 있나요?</summary><div class="body">아니요. 측정 파일에는 필터가 없으므로 보낼 내용이 없습니다. 전송할 파일은 .ady 또는 .oca입니다.</div></details>
+    <details><summary>.mdat가 거부되는 이유는 무엇인가요?</summary><div class="body">NexusDeck은 REW .mdat 프로젝트를 읽지 않습니다. REW에서 측정을 .frd 또는 텍스트로 내보낸 다음 그 파일을 가져오세요.</div></details>
+    <details><summary>Dirac .liveproject의 필터를 읽을 수 있나요?</summary><div class="body">아니요. 프로젝트에서 측정된 응답을 읽습니다. 필터는 앱이 읽을 수 없는 형태로 저장되어 있습니다.</div></details>
+    <details><summary>MultEQ-X .mqx 파일이 곡선이 되나요?</summary><div class="body">아니요. 측정, 스피커 설정, 타깃은 들어 있지만 보정 필터가 없으므로 보기만 하고 변환하지 않습니다.</div></details>
+    <details><summary>.mqx의 샘플 레이트에 추정이라고 표시되는 이유는 무엇인가요?</summary><div class="body">파일에 명시되어 있지 않기 때문입니다. 앱은 측정된 스피커 거리로부터 48 kHz를 추정하고 그렇게 밝힙니다.</div></details>
+    <details><summary>측정도 Free 제한에 포함되나요?</summary><div class="body">아니요. Free 제한은 샘플 외에 커브 파일 세 개입니다. 측정은 세지 않습니다.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">계속 읽기</div><h2>관련 가이드</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ko/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>라이브러리와 가져오기</h3><p>커브 탭, 가져오기 버튼, 가져올 수 있는 파일, 커브 파일 세 개라는 Free 한도.</p></a>
+      <a class="gcard" href="/ko/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>탐색, 검색, 정렬</h3><p>커브 탭의 검색, 필터 칩, 정렬 순서, 평점 필터, 그리드 또는 목록 보기.</p></a>
+      <a class="gcard" href="/ko/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>여러 커브 선택</h3><p>길게 눌러 여러 커브를 선택한 다음 한 번에 비교, 삭제, 폴더 이동 또는 태그를 지정하세요.</p></a>
+      <a class="gcard" href="/ko/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>폴더, 태그, 평점, 메모</h3><p>세부 정보 페이지에서 커브를 폴더에 넣고, 태그를 붙이고, 평가하고, 메모를 작성하세요.</p></a>
+      <a class="gcard" href="/ko/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>곡선 페이지와 차트</h3><p>커브 페이지: 차트, 채널 칩, 전송, 비교, 게인 편집, 내보내기, 공유, Curve Studio.</p></a>
+      <a class="gcard" href="/ko/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>커브 세부 정보</h3><p>세부 정보 페이지: 파일 정보, 내 카드, 채널별 필터, 임펄스, 군지연 차트.</p></a>
+    </div>
   </div>
 </section>
 
@@ -314,7 +414,7 @@
       <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
       <a href="/ko/legal/">법적 고지 및 상표</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck는 독립 앱이며 Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 및 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증, 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon, Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS, App Store는 Apple Inc.의 상표입니다. Google Play, Android, Firebase는 Google LLC의 상표입니다. Microsoft, Windows, Microsoft Store는 Microsoft 그룹 계열사의 상표입니다. A1 Evo, AcoustiX, REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck가 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 식별하는 용도로만 사용됩니다.</div>
   </div>
 </footer>
 

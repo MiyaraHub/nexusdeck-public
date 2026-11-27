@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ukázkový přijímač: Vyzkoušejte NexusDeck bez AVR | NexusDeck</title>
+<meta name="description" content="Přidejte vestavěný ukázkový přijímač, CINEMA 30 uvnitř aplikace. Zjistěte, co na něm funguje, proč jeho odesílání nespotřebovává bezplatná odeslání a jak jej odebrat v Nastavení." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Ukázkový přijímač: Vyzkoušejte NexusDeck bez AVR | NexusDeck" />
+<meta property="og:description" content="Přidejte vestavěný ukázkový přijímač, CINEMA 30 uvnitř aplikace. Zjistěte, co na něm funguje, proč jeho odesílání nespotřebovává bezplatná odeslání a jak jej odebrat v Nastavení." />
+<meta property="og:url" content="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Ukázkový přijímač: Vyzkoušejte NexusDeck bez AVR | NexusDeck" />
+<meta name="twitter:description" content="Přidejte vestavěný ukázkový přijímač, CINEMA 30 uvnitř aplikace. Zjistěte, co na něm funguje, proč jeho odesílání nespotřebovává bezplatná odeslání a jak jej odebrat v Nastavení." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "cs"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Ukázkový přijímač",
+      "description": "Přidejte vestavěný ukázkový přijímač, CINEMA 30 uvnitř aplikace. Zjistěte, co na něm funguje, proč jeho odesílání nespotřebovává bezplatná odeslání a jak jej odebrat v Nastavení.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "cs",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Odesílá ukázkový přijímač něco do mé sítě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Žije uvnitř aplikace. Jeho řádek adresy zní \"uvnitř této aplikace, bez sítě\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Spotřebovávají odeslání do ukázky mých 15 bezplatných odeslání?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Odeslání do ukázky se do počtu bezplatných odeslání nezapočítává a je otevřené na každé předvolbě reproduktorů."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Uchovává ukázka to, co odešlu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uchovává vzdálenosti a úrovně, ale ne filtry, a po zavření aplikace vše zapomene."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Proč Chytrý výběr není v ukázce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ukázka přehrává odpovědi uložené z reálného CINEMA 30 a tyto odpovědi neobsahují vstup, hlasitost ani zvukový režim, takže není co uložit ani vyvolat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Počítá se ukázka do limitu přijímačů ve Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. NexusDeck Free spáruje jeden přijímač plus ukázku."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak ji odeberu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Klepněte na \"Odebrat ukázkový přijímač\" v Nastavení, nebo na Odebrat v nabídce na stránce jejího přijímače."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Jak vyzkoušet NexusDeck s ukázkovým přijímačem",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otevřete Připojit",
+      "text": "Klepněte na kartu Připojit. Pokud není nic spárováno, zobrazí se Zatím žádné přijímače."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Přidejte ukázku",
+      "text": "Klepněte na Vyzkoušet ukázkový přijímač, nebo použijte sekci Ukázkový přijímač v Nastavení."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Použijte jej",
+      "text": "Pokud se používá jiný přijímač, klepněte v potvrzení na Použít."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Vyzkoušejte odeslání",
+      "text": "Otevřete křivku a odešlete ji do předvolby reproduktorů ukázky. Nespotřebuje bezplatné odeslání."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Odeberte jej",
+      "text": "Až skončíte, klepněte v Nastavení na Odebrat ukázkový přijímač."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Domů",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Uživatelská příručka",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ukázkový přijímač",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Přejít na obsah</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/">Funkce</a>
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
+      <a href="/cs/guide/supported-receivers/">Přijímače</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/" class="cta">Stáhnout</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Ukázkový přijímač</div>
+    <div class="eyebrow">Začínáme</div>
+    <h1><span class="g">Ukázkový přijímač</span></h1>
+    <p>Marantz CINEMA 30 vestavěný do aplikace z čtení skutečného přijímače. Nic se neodesílá do vaší sítě a to, co změníte, se po zavření aplikace zapomene.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co to je</div><h2>Přijímač uvnitř aplikace</h2></div>
+<div class="feat"><div><p class="lead">Ukázkový přijímač vám umožňuje vyzkoušet každou obrazovku, než budete mít podporovaný přijímač, nebo aniž byste sahali na ten svůj. Nastavení jej popisuje: "Marantz&reg; CINEMA 30 uvnitř této aplikace, vytvořený z čtení skutečného přijímače. Nic se neodesílá do přijímače ani do vaší sítě a to, co v něm změníte, se po zavření aplikace zapomene." Snímky obrazovky v této příručce pocházejí z něj.</p><ol class="steps"><li><b>Poznejte jej.</b> Je uveden jako <b>Marantz CINEMA 30 (DEMO)</b> s řádkem adresy <b>uvnitř této aplikace, bez sítě</b>.</li><li><b>Zkontrolujte odznak.</b> List přijímače u něj ukazuje odznak <b>DEMO</b>, u skutečného přijímače <b>LIVE</b>.</li><li><b>Použijte kartu Předvolby.</b> Pokud se ukázka používá, karta zobrazuje dvě předvolby reproduktorů, Zálohy, Porovnat předvolby a Nastavení reproduktorů.</li></ol></div><div class="shots one"><img alt="Karta Předvolby na telefonu s používaným ukázkovým přijímačem, aktivní předvolbou 2, předvolbou 1 s Aktivovat a řádky Zálohy, Porovnat a Nastavení reproduktorů" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Ukázka odpovídá z uložených čtení skutečného CINEMA 30. Není to váš přijímač, takže její hodnoty nic neříkají o vaší místnosti. Po zavření aplikace je to, co jste v ní změnili, pryč.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rozlište ji</div><h2>Jak rozeznat ukázku od skutečného přijímače</h2></div>
+<div><p class="lead">Aplikace označuje ukázku všude, kde se objeví, takže vždy víte, kdy odeslání nejde do žádného přijímače.</p><ol class="steps"><li><b>Karta Připojit.</b> Její řádek zní <b>uvnitř této aplikace, bez sítě</b> a za ním následuje aktivní předvolba.</li><li><b>List přijímače.</b> Odznak <b>DEMO</b> má popisek "Ukázkový přijímač vestavěný do této aplikace. Nic se neodesílá po síti." Skutečný přijímač ukazuje <b>LIVE</b>.</li><li><b>Stránka přijímače.</b> Karta začíná <b>Odpověděla vestavěná ukázka</b>. Viz <a href="/cs/guide/receiver-page/">Podrobnosti přijímače</a>.</li><li><b>Cíle odeslání a záloh.</b> Ukázka se jmenuje "Marantz CINEMA 30 (DEMO, uvnitř této aplikace, bez sítě)".</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Pokud list nebo stránka nezobrazuje žádnou z těchto značek, díváte se na skutečný přijímač. Před odesláním zkontrolujte štítek přijímače v <a href="/cs/guide/top-bar/">horní liště</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Přidejte ji</div><h2>Přidání ukázky z karty Připojit</h2></div>
+<div class="feat rev"><div><p class="lead">Nejrychlejší cesta je prázdná karta Připojit nebo karta Začínáme na Předvolbách a Křivkách.</p><ol class="steps"><li><b>Otevřete Připojit.</b> Klepněte na kartu <b>Připojit</b>. Pokud není nic spárováno, zobrazí se <b>Zatím žádné přijímače</b>.</li><li><b>Klepněte na Vyzkoušet ukázkový přijímač.</b> Je pod <b>Najít můj přijímač</b>. Karta Začínáme má stejné tlačítko.</li><li><b>Přečtěte si zprávu.</b> "Ukázkový přijímač přidán. Žije uvnitř této aplikace; nic se neodesílá do skutečného přijímače."</li><li><b>Otevřete Předvolby.</b> Ukázka se nyní používá. Na kartě Začínáme se krok 2 změní na <b>Spárujte svůj přijímač</b>.</li></ol></div><div class="shots one"><img alt="Karta Předvolby na telefonu těsně po přidání ukázky, se zprávou Ukázkový přijímač přidán a krokem 2 Začínáme zněním Spárujte svůj přijímač" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Pokud je ukázka již spárována, uvidíte "Ukázkový přijímač je již ve vašem seznamu." Pokud selže, uvidíte "Ukázkový přijímač se nepodařilo přidat." Zkuste to znovu ze sekce Ukázkový přijímač v Nastavení.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Přidejte ji z Nastavení</div><h2>Přidání nebo odebrání ukázky v Nastavení</h2></div>
+<div class="feat"><div><p class="lead">Nastavení má sekci <b>Ukázkový přijímač</b>. Zobrazuje popis ukázky a jedno tlačítko. Pokud není ukázka spárována, tlačítko zní <b>Vyzkoušet ukázkový přijímač</b>. Pokud je spárována, zní <b>Odebrat ukázkový přijímač</b>.</p><ol class="steps"><li><b>Otevřete Nastavení.</b> Klepněte na ozubené kolečko vpravo v horní liště.</li><li><b>Přejděte na Ukázkový přijímač.</b> Následuje po sekci NexusDeck Pro.</li><li><b>Klepněte na tlačítko.</b> Přidání zobrazí stejnou zprávu jako v Připojit. Odebrání zobrazí "Ukázkový přijímač odebrán."</li></ol></div><div class="shots one"><img alt="Nastavení na telefonu ve Free zobrazující tabulku NexusDeck Pro a pod ní kartu Ukázkový přijímač s Odebrat ukázkový přijímač" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Plán Free spáruje jeden přijímač plus ukázku. Ukázka nikdy v tomto počtu nezabírá místo vašeho vlastního přijímače. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a> a <a href="/cs/guide/settings-and-about/">Nastavení a O aplikaci</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Již spárováno</div><h2>Když se používá váš vlastní přijímač</h2></div>
+<div><p class="lead">Pokud přidáte ukázku, zatímco se používá jiný přijímač, ukázka jej nepřevezme. Zpráva, která to potvrzuje, nese tlačítko <b>Použít</b>.</p><ol class="steps"><li><b>Přidejte ukázku.</b> Použijte Nastavení nebo kartu Připojit.</li><li><b>Klepněte na Použít.</b> Uvidíte "Ukázkový přijímač je nyní používaným přijímačem."</li><li><b>Přepněte zpět.</b> Otevřete štítek přijímače v horní liště a vyberte svůj vlastní přijímač, nebo použijte <b>Použít tento přijímač</b> na jeho řádku v Připojit. Viz <a href="/cs/guide/top-bar/">Horní lišta a list přijímače</a>.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Než cokoli odešlete, zkontrolujte, který přijímač se používá. List odeslání uvádí ukázku první jako "Marantz CINEMA 30 (DEMO, uvnitř této aplikace, bez sítě)" a skutečné přijímače označené LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co funguje</div><h2>Co můžete dělat s ukázkou</h2></div>
+<div><p class="lead">Nahrávání, přepnutí předvolby, Aktualizovat a karta Dirac Live spouštějí na ukázce stejný kód jako na skutečném přijímači. Můžete odeslat křivku, prohlédnout si zálohu, kterou vytvoří, otevřít Porovnat předvolby a přečíst Nastavení reproduktorů.</p><ol class="steps"><li><b>Odešlete křivku.</b> Otevřete soubor a odešlete jej do předvolby reproduktorů. Text potvrzení říká, že odeslání zůstává uvnitř aplikace a nedosáhne žádného přijímače. Viz <a href="/cs/guide/send-to-receiver/">Odeslání křivky do přijímače</a>.</li><li><b>Podívejte se na zálohu.</b> Každé odeslání souboru .ady nebo .oca nejprve uloží zálohu. Otevřete <b>Zálohy</b> v části Předvolby. Viz <a href="/cs/guide/presets-and-backups/">Předvolby reproduktorů a zálohy</a>.</li><li><b>Přečtěte reproduktory.</b> <b>Nastavení reproduktorů</b> zobrazuje hodnoty ukázky, označené "Z vestavěné ukázky". Viz <a href="/cs/guide/speaker-settings/">Nastavení reproduktorů</a>.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Ukázka uchovává vzdálenosti a úrovně, ale ne filtry. Odeslaná křivka se neukládá jako filtr a po zavření aplikace se vše zapomene.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bezplatná odeslání</div><h2>Odeslání do ukázky nespotřebovávají vaše bezplatná odeslání</h2></div>
+<div><p class="lead">NexusDeck Free povoluje 15 odeslání za celou dobu, pouze do předvolby reproduktorů 1. Odeslání do ukázkového přijímače se do tohoto počtu nezapočítává. Přeskakuje také limit předvolby 1, takže ukázka je otevřená na každé předvolbě reproduktorů.</p><ol class="steps"><li><b>Cvičte volně.</b> Odesílejte do předvolby 1 nebo předvolby 2 ukázky, kolikrát chcete.</li><li><b>Zkontrolujte počítadlo.</b> Nastavení ukazuje, kolik z 15 bezplatných odeslání je využito. Odeslání do ukázky jej nemění.</li><li><b>Odešlete do svého přijímače.</b> Každé dokončené odeslání do skutečného přijímače se ve Free započítá jednou.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Krok 3 na kartě Začínáme se odesláním do ukázky neoznačí jako hotový. Váš skutečný přijímač si ponechává limity Free. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Není v ukázce</div><h2>Co ukázka nenabízí</h2></div>
+<div class="feat rev"><div><p class="lead">Některé funkce potřebují skutečný přijímač a pro ukázku se nenabízejí: Diagnostická sonda, <b>Najít tento přijímač</b> a Rychlý / Chytrý výběr. Otevření Chytrého výběru v ukázce zobrazí "Chytrý výběr není v ukázkovém přijímači".</p><ol class="steps"><li><b>Přečtěte si důvod.</b> "Ukázkový přijímač přehrává odpovědi uložené ze skutečného CINEMA 30. Tyto odpovědi neobsahují vstup, hlasitost ani zvukový režim, takže zde není co uložit ani vyvolat."</li><li><b>Spárujte svůj.</b> Klepněte na <b>Spárujte svůj přijímač</b> a přejdete do Připojit. Viz <a href="/cs/guide/connect-a-receiver/">Připojení přijímače</a>.</li></ol></div><div class="shots one"><img alt="Obrazovka Chytrého výběru na telefonu pro ukázku vysvětlující, že není v ukázkovém přijímači, s tlačítkem Spárujte svůj přijímač" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Přepnutí předvolby reproduktorů z horní lišty je i s používanou ukázkou stále funkcí Pro. Ve Free otevře odznak předvolby list Pro. Nic na ukázce neodemyká funkce Pro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odeberte jej</div><h2>Odebrání ukázkového přijímače</h2></div>
+<div><p class="lead">Ukázku můžete odebrat kdykoli. Její odebrání nic nemění na žádném skutečném přijímači.</p><ol class="steps"><li><b>Z Nastavení.</b> Otevřete ozubené kolečko a v sekci Ukázkový přijímač klepněte na <b>Odebrat ukázkový přijímač</b>.</li><li><b>Nebo z její stránky přijímače.</b> V Připojit otevřete řádek ukázky pod Spárované přijímače, otevřete nabídku a klepněte na <b>Odebrat</b>. Viz <a href="/cs/guide/receiver-page/">Podrobnosti přijímače</a>.</li><li><b>Zkontrolujte zprávu.</b> Uvidíte "Ukázkový přijímač odebrán." Přidejte ji zpět stejným způsobem, jakým jste ji přidali.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Zálohy vytvořené na ukázce nelze po jejím odebrání otevřít, ani když ji přidáte znovu. Nikdy nebyly na skutečném přijímači.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Časté dotazy</div>
+      <h2>Otázky a odpovědi</h2>
+    </div>
+    <details open><summary>Odesílá ukázkový přijímač něco do mé sítě?</summary><div class="body">Ne. Žije uvnitř aplikace. Jeho řádek adresy zní "uvnitř této aplikace, bez sítě".</div></details>
+    <details><summary>Spotřebovávají odeslání do ukázky mých 15 bezplatných odeslání?</summary><div class="body">Ne. Odeslání do ukázky se do počtu bezplatných odeslání nezapočítává a je otevřené na každé předvolbě reproduktorů.</div></details>
+    <details><summary>Uchovává ukázka to, co odešlu?</summary><div class="body">Uchovává vzdálenosti a úrovně, ale ne filtry, a po zavření aplikace vše zapomene.</div></details>
+    <details><summary>Proč Chytrý výběr není v ukázce?</summary><div class="body">Ukázka přehrává odpovědi uložené z reálného CINEMA 30 a tyto odpovědi neobsahují vstup, hlasitost ani zvukový režim, takže není co uložit ani vyvolat.</div></details>
+    <details><summary>Počítá se ukázka do limitu přijímačů ve Free?</summary><div class="body">Ne. NexusDeck Free spáruje jeden přijímač plus ukázku.</div></details>
+    <details><summary>Jak ji odeberu?</summary><div class="body">Klepněte na "Odebrat ukázkový přijímač" v Nastavení, nebo na Odebrat v nabídce na stránce jejího přijímače.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Čtěte dál</div><h2>Související příručky</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/cs/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Instalace a první spuštění</h3><p>Nainstalujte aplikaci, odpovězte na otázku o zprávách o pádech a použijte kartu Začínáme a Nápovědu.</p></a>
+      <a class="gcard" href="/cs/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Čtyři karty</h3><p>Předvolby, Křivky, Zálohy a Připojit, ozubené kolečko, horní lišta a jak se rozvržení mění na tabletu.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Všechny kalibrace na jednom místě</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck přichází na Android, iPhone, iPad, Mac a Windows. Podívejte se, v jaké fázi je každý obchod.</p>
+    <div class="badges">
+      <a class="store" href="/cs/download/#google-play" data-store="google-play"><span class="sk">Již brzy v</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/cs/download/#app-store" data-store="app-store"><span class="sk">Již brzy v</span><span class="sn">App Store</span></a>
+      <a class="store" href="/cs/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Již brzy v</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/cs/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Již brzy v</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/">Stáhnout</a>
+      <a href="/cs/guide/troubleshooting/">Řešení potíží</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Podpora</a>
+      <a href="/cs/guide/privacy-and-data/">Soukromí a data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Zásady ochrany osobních údajů</a>
+      <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
+      <a href="/cs/legal/">Právní informace a ochranné známky</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

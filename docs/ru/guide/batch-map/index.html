@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Пакетное назначение - NexusDeck</title>
-<meta name="description" content="Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние." />
+<title>Batch Map: запись двух пресетов колонок за раз | NexusDeck</title>
+<meta name="description" content="Batch Map в NexusDeck записывает один файл в Speaker Preset 1 и один в Preset 2 одним подтверждением, сначала копирует каждый и возвращает ресивер на прежний пресет. Только Pro." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Пакетное назначение - NexusDeck" />
-<meta property="og:description" content="Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние." />
+<meta property="og:title" content="Batch Map: запись двух пресетов колонок за раз | NexusDeck" />
+<meta property="og:description" content="Batch Map в NexusDeck записывает один файл в Speaker Preset 1 и один в Preset 2 одним подтверждением, сначала копирует каждый и возвращает ресивер на прежний пресет. Только Pro." />
 <meta property="og:url" content="https://nexusdeck.app/ru/guide/batch-map/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Пакетное назначение - NexusDeck" />
-<meta name="twitter:description" content="Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние." />
+<meta name="twitter:title" content="Batch Map: запись двух пресетов колонок за раз | NexusDeck" />
+<meta name="twitter:description" content="Batch Map в NexusDeck записывает один файл в Speaker Preset 1 и один в Preset 2 одним подтверждением, сначала копирует каждый и возвращает ресивер на прежний пресет. Только Pro." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Библиотека файлов калибровки для AV-ресиверов Denon и Marantz.",
+      "description": "Библиотека калибровочных файлов .ady, .oca, Dirac Live и MultEQ-X для AV-ресиверов Denon и Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/batch-map/#article",
       "headline": "Batch Map: один файл на пресет, одно подтверждение",
-      "description": "Batch Map в NexusDeck записывает по одному файлу в каждый пресет акустики одним подтверждением. Функция Pro. Сначала создаются резервные копии, а после записи ресивер возвращается в прежнее состояние.",
+      "description": "Batch Map в NexusDeck записывает один файл в Speaker Preset 1 и один в Preset 2 одним подтверждением, сначала копирует каждый и возвращает ресивер на прежний пресет. Только Pro.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "ru"
+      "inLanguage": "ru",
+      "image": "https://nexusdeck.app/screenshots/batch-01-top.webp"
     }
   ]
 }
@@ -162,7 +163,7 @@
       "name": "Batch Map бесплатен?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Это функция Pro."
+        "text": "Нет. Batch Map - функция Pro. Free может отправлять по одному файлу за раз на Speaker Preset 1."
       }
     },
     {
@@ -170,7 +171,15 @@
       "name": "Создаёт ли он сначала резервные копии пресетов?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. Сначала сохраняется копия настроек каждого пресета. Записать копию обратно на ресивер приложение пока не может."
+        "text": "Да. Сначала сохраняется копия каждого пресета в разделе «Резервные копии» на вкладке «Пресеты». Приложение пока не может записать копию обратно на ресивер."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Какой пресет записывается первым?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Сначала Speaker Preset 1, потом Speaker Preset 2. После этого ресивер возвращается на пресет, на котором был."
       }
     },
     {
@@ -178,7 +187,15 @@
       "name": "Что, если одна из записей не удалась?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Пакет останавливается. Пресеты, до которых дело не дошло, отмечаются как не затронутые, а приложение сообщает, вернулся ли ресивер на исходный пресет."
+        "text": "Пакет останавливается. Последующие пресеты помечаются как не предпринятые, а приложение сообщает, что ресивер мог не вернуться на пресет, с которого начал."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли задать свою целевую кривую для каждого пресета?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. У каждого пресета .ady свой выбор Flat, Reference или Off (bypass), он показан в подтверждении."
       }
     },
     {
@@ -186,8 +203,54 @@
       "name": "Почему Batch Map отключён для моего ресивера?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нужен подключённый ресивер, который сообщает больше одного пресета акустики, с включённой записью и пригодным для отправки файлом в библиотеке."
+        "text": "Нужен используемый ресивер, который сообщает больше одного пресета колонок, включённая запись на ресивер и пригодный для отправки .ady или .oca в библиотеке."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/batch-map/#howto",
+  "name": "Как записать два Speaker Preset через Batch Map",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Откройте Batch Map",
+      "text": "Откройте Curve Studio и нажмите Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Выберите два файла",
+      "text": "Нажмите на две кривые из вашей библиотеки."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Заполните пресеты",
+      "text": "Нажмите «Заполнить пресеты по порядку», затем задайте целевую кривую для каждого."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Запись",
+      "text": "Нажмите «Записать Speaker Presets 1 и 2»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Подтверждение",
+      "text": "Прочитайте диалог и нажмите «Отправить без восстанавливаемой копии»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Прочитайте результаты",
+      "text": "Не закрывайте приложение, затем прочитайте строку результата для каждого пресета."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/ru/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Меню" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Поиск по руководству..." data-i18n-empty="Нет совпадений для" data-i18n-language="Язык">
+      <a href="/ru/features/">Возможности</a>
       <a href="/ru/guide/">Руководство пользователя</a>
       <a href="/ru/guide/free-and-pro/">Бесплатно и Pro</a>
       <a href="/ru/guide/supported-receivers/">Ресиверы</a>
@@ -242,21 +306,58 @@
     <div class="crumb"><a href="/ru/">Главная</a> &rsaquo; <a href="/ru/guide/">Руководство пользователя</a> &rsaquo; Batch Map</div>
     <div class="eyebrow">Pro</div>
     <h1>Batch Map: один файл на пресет, <span class="g">одно подтверждение</span></h1>
-    <p>Batch Map записывает по одному файлу в каждый пресет акустики после единственного подтверждения. Это функция Pro.</p>
+    <p>Batch Map записывает по одному файлу библиотеки в каждый Speaker Preset после единого подтверждения, начиная с Preset 1. Каждый пресет сначала копируется, а потом ресивер возвращается на прежний.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Что делает</div><h2>Заполните несколько пресетов сразу</h2></div>
-<p class="lead">Batch Map записывает по одному файлу в каждый пресет акустики, начиная со Speaker Preset 1. Каждая запись заменяет калибровку в этом пресете. Копия пресета сначала сохраняется в разделе «Резервные копии» на вкладке «Пресеты». После записи ресивер возвращается на тот пресет, на котором он находится сейчас.</p><p class="lead">Без Pro окно называется «Batch Map - только в Pro».</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Что делает</div><h2>По одному файлу в каждый Speaker Preset</h2></div>
+<div class="feat"><div><p class="lead">Batch Map записывает один файл библиотеки в Speaker Preset 1 и другой в Speaker Preset 2 после единого подтверждения. Используйте его, если у вас две калибровки, например для фильмов и для музыки, и нужно загрузить обе за один заход.</p>
+<p>Экран прямо говорит, что делает: «Записывает по одному файлу в каждый пресет колонок, начиная с Speaker Preset 1. Каждая запись заменяет калибровку в этом пресете; копия пресета сначала сохраняется в разделе «Резервные копии» на вкладке «Пресеты». Затем ресивер возвращается на пресет, на котором он находится сейчас».</p>
+<ol class="steps"><li><b>Откройте Curve Studio</b> из строки <b>Сравнить и Batch Map</b> кривой или откройте Batch Map с вкладки «Пресеты».</li><li><b>Нажмите Batch Map</b> в переключателе <b>Кривая</b>, <b>Сравнение</b>, <b>Batch Map</b>.</li><li><b>Проверьте ресивер</b>, названный вверху, здесь «Marantz CINEMA 30 (DEMO)».</li></ol></div>
+<div class="shots one"><img alt="Batch Map с демо-ресивером вверху, текстом о том, что делает экран, пустыми слотами Speaker Preset 1 и 2 и кривыми библиотеки для выбора" srcset="/screenshots/batch-01-top-662.webp 662w, /screenshots/batch-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Что может пойти не так.</b> «Пакетное назначение» отправляет только сохранённые файлы. Правки оно не отправляет (правка уходит только в пресет 1, см. <a href="/ru/guide/send-an-edit/">Отправка правки</a>) и не записывает уровни, расстояния и кроссоверы колонок сверх значений, которые есть в каждом файле. Снимки на этой странице сделаны на встроенном демо-ресивере.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Как пользоваться</div><h2>Выберите файлы, затем запишите</h2></div>
-<ol><li>Откройте Batch Map из библиотеки.</li><li>Для каждого пресета выберите <b>Не трогать этот пресет</b> или укажите кривую. Выбрать можно не больше пресетов, чем есть на ресивере.</li><li>Для быстрых раскладок используйте <b>Заполнить пресеты по порядку</b> или <b>Поменять файлы между пресетами</b>. <b>Просмотр запрограммированных пресетов</b> показывает, что в них записано.</li><li>Нажмите кнопку запуска: <b>Записать Speaker Preset {preset}</b> или <b>Записать Speaker Presets {first} и {last}</b>.</li><li>Прочитайте подтверждение и согласитесь. Не закрывайте приложение, пока запись не завершится.</li></ol><p class="lead">Выберите файл хотя бы для одного пресета, иначе ничего не запустится. Файл, который нельзя прочитать, нельзя и записать.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Выбор</div><h2>Выберите файлы</h2></div>
+<div class="feat rev"><div><p class="lead">Под надписью «Или выберите до 2 кривых из вашей библиотеки» приложение перечисляет ваши файлы .ady и .oca. Выберите столько, сколько у ресивера пресетов.</p>
+<ol class="steps"><li><b>Нажмите на файл</b>, например «Living Room - Main Seat».</li><li><b>Нажмите на второй файл</b>, например «Living Room - Front Row».</li><li><b>Проверьте число.</b> Теперь кнопка гласит <b>Заполнить пресеты по порядку (2)</b>.</li></ol>
+<p>Каждый слот пресета озаглавлен своим номером и, если вы дали ему имя в приложении, этим именем, как в «SPEAKER PRESET 1 · Movies». Пока файл не помещён, слот предлагает <b>Не трогать этот пресет</b>, а кнопка запуска гласит «Выберите файл хотя бы для одного пресета».</p></div>
+<div class="shots one"><img alt="Batch Map с двумя кривыми, выбранными из библиотеки, и кнопкой «Заполнить пресеты по порядку» со счётчиком 2" srcset="/screenshots/batch-02-two-picked-662.webp 662w, /screenshots/batch-02-two-picked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-02-two-picked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Что может пойти не так.</b> <b>Импорт</b> рядом со списком добавляет файл, если нужного нет в библиотеке. Образец отправить нельзя, поэтому он не предлагается. См. <a href="/ru/guide/library-and-import/">Библиотека и импорт</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Подтверждение</div><h2>Прочитайте его, прежде чем согласиться</h2></div>
-<p class="lead">Подтверждение называется «Записать Speaker Preset {preset}?» и указывает ресивер. В нём сказано, что калибровка в каждом пресете заменяется и что сначала сохраняется копия каждого. Также сказано, что это приложение пока не может записать копию обратно на ресивер. См. раздел <a href="/ru/guide/presets-and-backups/">«Пресеты и резервные копии»</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Заполнение</div><h2>Заполните пресеты и задайте целевую кривую для каждого</h2></div>
+<div class="feat"><div><p class="lead">Заполнение помещает выбранные файлы в пресеты, начиная с Speaker Preset 1. Затем каждый пресет показывает свой файл, выбор целевой кривой и строку совместимости.</p>
+<ol class="steps"><li><b>Нажмите «Заполнить пресеты по порядку (2).»</b> Preset 1 получает «Living Room - Main Seat (.ady)», а Preset 2 получает «Living Room - Front Row (.ady)».</li><li><b>Задайте целевую кривую</b> для каждого пресета .ady: <b>Flat</b>, <b>Reference</b> или <b>Off (bypass)</b>.</li><li><b>Прочитайте каждую строку совместимости</b>, здесь для обоих «Совместимо с Marantz CINEMA 30 (DEMO)».</li><li><b>При необходимости поменяйте.</b> <b>Поменять файлы между пресетами</b> меняет два файла местами.</li><li><b>Нажмите «Записать Speaker Presets 1 и 2».</b> Если помещён один файл, кнопка гласит <b>Записать Speaker Preset 1</b> или тот пресет, который вы заполнили.</li></ol></div>
+<div class="shots one"><img alt="Оба пресета заполнены: Main Seat на Preset 1 и Front Row на Preset 2, оба совместимы, с выбором целевых кривых и кнопкой записи" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Что может пойти не так.</b> Сообщение «Этот файл не удалось прочитать, поэтому его нельзя записать.» на пресете означает, что файл не отправляется. Строка совместимости «Заблокировано» работает так же, как в <a href="/ru/guide/send-to-receiver/">Отправке на ресивер</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Результаты и ограничения</div><h2>Что вы увидите после записи</h2></div>
-<p class="lead">Каждый пресет отмечается как записанный, записанный частично, не записанный или не затронутый. Неудачная запись останавливает пакет, поэтому последующие пресеты не затрагиваются. К этому моменту часть пресетов уже может быть записана, и приложение сообщит, что ресивер мог не вернуться на исходный пресет. Отдельная строка сообщает, вернулся ли ресивер на прежний пресет.</p><p class="lead">Batch Map отключён, если ресивер не используется, если ресивер сообщает об одном пресете или не сообщил их число, если запись выключена на этом устройстве или если в библиотеке нет пригодного для отправки файла .ady или .oca. Образец для отправки не годится. Для одиночной записи используйте <a href="/ru/guide/send-to-receiver/">«Отправить на ресивер»</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Подтверждение</div><h2>Прочитайте подтверждение</h2></div>
+<div class="feat rev"><div><p class="lead">Один диалог подтверждает обе записи. Он называет ресивер, затем каждый пресет с его файлом и целевой кривой.</p>
+<ol class="steps"><li><b>Прочитайте заголовок</b>, <b>Записать Speaker Presets 1 и 2?</b></li><li><b>Проверьте строки.</b> «Ресивер: Marantz CINEMA 30 (DEMO)», «Speaker Preset 1 · Movies: Living Room - Main Seat (Reference)», «Speaker Preset 2: Living Room - Front Row (Reference)».</li><li><b>Прочитайте предупреждение.</b> «Калибровка в каждом названном выше пресете будет заменена. Копия каждого сначала сохраняется в разделе «Резервные копии» на вкладке «Пресеты», но это приложение пока не может записать копию обратно на ресивер. Затем ресивер возвращается на пресет, на котором он находится сейчас».</li><li><b>Нажмите «Отправить без восстанавливаемой копии»</b> или <b>Отмена</b>, чтобы ничего не записывать.</li></ol></div>
+<div class="shots one"><img alt="Диалог подтверждения записи Speaker Presets 1 и 2 с названием ресивера, каждым файлом с целевой кривой Reference и предупреждением о копии" srcset="/screenshots/batch-04-confirm-662.webp 662w, /screenshots/batch-04-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-04-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Что может пойти не так.</b> Копии - это запись настроек пресетов. Копии пресетов показывают «Восстановление недоступно» с указанием причины. См. <a href="/ru/guide/presets-and-backups/">Пресеты и резервные копии</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Запись</div><h2>Пока идёт запись</h2></div>
+<p class="lead">Наложение «Запись на ресивер» закрывает экран: «Не закрывайте приложение, пока это не завершится. Ресивер возвращается на пресет, на котором был».</p>
+<ol class="steps"><li><b>Сначала Preset 1.</b> Статус гласит «Speaker Preset 1: сохранение копии», затем идёт каждый шаг записи.</li><li><b>Затем Preset 2</b> тем же образом.</li><li><b>Затем возврат.</b> «Проверка активного пресета колонок», пока ресивер возвращается на свой пресет.</li></ol>
+<p>Одна отправка может занять несколько минут, а Batch Map выполняет две.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Результаты</div><h2>Прочитайте результаты</h2></div>
+<div class="feat"><div><p class="lead">Когда всё заканчивается, каждый пресет получает строку результата, а ещё одна строка сообщает, где сейчас находится ресивер.</p>
+<ol class="steps"><li><b>Прочитайте Preset 1.</b> «Speaker Preset 1: записан. Отправка завершена. Проверка после отправки показала Speaker Preset 1 как активный; эта модель не сообщает, была ли калибровка завершена. Пресет в прежнем виде находится в истории ваших копий».</li><li><b>Прочитайте Preset 2</b>, то же самое для Speaker Preset 2.</li><li><b>Прочитайте последнюю строку</b>, здесь «Ресивер снова на Speaker Preset 1».</li><li><b>Начните заново</b> через <b>Составить другой пакет</b>, если хотите записать другую пару.</li></ol></div>
+<div class="shots one"><img alt="Результаты Batch Map: оба Speaker Preset записаны, каждая отправка завершена, ресивер снова на Speaker Preset 1" srcset="/screenshots/batch-05-done-662.webp 662w, /screenshots/batch-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Что может пойти не так.</b> Сбой записи останавливает пакет. Пресет может показать «запись прервалась на середине, поэтому этот пресет мог измениться частично», «не записан» с причиной или «не выполнялся, потому что предыдущая запись не удалась». Затем: «Пакетное назначение не завершено. Некоторые пресеты акустики могли уже быть записаны, а ресивер мог не вернуться на пресет акустики, с которого начал». Проверка считывает активный пресет.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Выкл.</div><h2>Когда Batch Map отключён</h2></div>
+<p class="lead">Batch Map сообщает, почему не может работать. Частые случаи:</p>
+<ul><li>«Ресивер не используется. Сначала подключите его на вкладке «Подключение»». См. <a href="/ru/guide/connect-a-receiver/">Подключение ресивера</a>.</li><li>«Этот ресивер сообщает об одном пресете колонок, поэтому пакетной записи нет смысла. Используйте «Отправить на пресет»».</li><li>«Этот ресивер не сообщил, сколько у него пресетов колонок, поэтому для него Batch Map отключён. Для одиночной записи используйте «Отправить на пресет»».</li><li>«Запись на ресивер выключена на этом устройстве, поэтому ничего записать нельзя».</li><li>«В вашей библиотеке пока нет кривых. Импортируйте файл .ady или .oca, чтобы сопоставить его с пресетом колонок».</li><li>«В вашей библиотеке только образцы кривых и кривые, которые это приложение не может отправить».</li></ul>
+<p>Для одного пресета за раз используйте <a href="/ru/guide/send-to-receiver/">Отправку на ресивер</a>. Решения для ресивера, который не отвечает, есть в разделе <a href="/ru/guide/troubleshooting/">Устранение неполадок</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Batch Map - функция Pro</h2></div>
+<div class="feat rev"><div><p class="lead">В Free режим Batch Map показывает <b>Batch Map - это Pro</b>: «Batch Map записывает по одному файлу в каждый пресет колонок одним подтверждением. Это функция Pro».</p>
+<ol class="steps"><li><b>Нажмите «Разблокировать Pro»</b>, чтобы купить Pro, разовая покупка.</li><li><b>Или отправляйте по одному файлу</b> на Speaker Preset 1, что Free разрешает 15 раз.</li></ol>
+<p>См. <a href="/ru/guide/free-and-pro/">Free и Pro</a>. Чтобы посмотреть на два файла перед сопоставлением, используйте <a href="/ru/guide/compare-curves/">Сравнение</a>.</p></div>
+<div class="shots one"><img alt="Batch Map, заблокированный в Free: сообщение о Pro, кнопка «Разблокировать Pro» и список библиотеки ниже" srcset="/screenshots/free-09-batch-locked-662.webp 662w, /screenshots/free-09-batch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-09-batch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Что может пойти не так.</b> Если вы купили Pro, а замок всё ещё виден, используйте «Восстановить покупки» в разделе NexusDeck Pro в настройках. См. <a href="/ru/guide/settings-and-about/">Настройки и «О приложении»</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -265,10 +366,22 @@
       <div class="eyebrow">Частые вопросы</div>
       <h2>Вопросы и ответы</h2>
     </div>
-    <details open><summary>Batch Map бесплатен?</summary><div class="body">Нет. Это функция Pro.</div></details>
-    <details><summary>Создаёт ли он сначала резервные копии пресетов?</summary><div class="body">Да. Сначала сохраняется копия настроек каждого пресета. Записать копию обратно на ресивер приложение пока не может.</div></details>
-    <details><summary>Что, если одна из записей не удалась?</summary><div class="body">Пакет останавливается. Пресеты, до которых дело не дошло, отмечаются как не затронутые, а приложение сообщает, вернулся ли ресивер на исходный пресет.</div></details>
-    <details><summary>Почему Batch Map отключён для моего ресивера?</summary><div class="body">Нужен подключённый ресивер, который сообщает больше одного пресета акустики, с включённой записью и пригодным для отправки файлом в библиотеке.</div></details>
+    <details open><summary>Batch Map бесплатен?</summary><div class="body">Нет. Batch Map - функция Pro. Free может отправлять по одному файлу за раз на Speaker Preset 1.</div></details>
+    <details><summary>Создаёт ли он сначала резервные копии пресетов?</summary><div class="body">Да. Сначала сохраняется копия каждого пресета в разделе «Резервные копии» на вкладке «Пресеты». Приложение пока не может записать копию обратно на ресивер.</div></details>
+    <details><summary>Какой пресет записывается первым?</summary><div class="body">Сначала Speaker Preset 1, потом Speaker Preset 2. После этого ресивер возвращается на пресет, на котором был.</div></details>
+    <details><summary>Что, если одна из записей не удалась?</summary><div class="body">Пакет останавливается. Последующие пресеты помечаются как не предпринятые, а приложение сообщает, что ресивер мог не вернуться на пресет, с которого начал.</div></details>
+    <details><summary>Можно ли задать свою целевую кривую для каждого пресета?</summary><div class="body">Да. У каждого пресета .ady свой выбор Flat, Reference или Off (bypass), он показан в подтверждении.</div></details>
+    <details><summary>Почему Batch Map отключён для моего ресивера?</summary><div class="body">Нужен используемый ресивер, который сообщает больше одного пресета колонок, включённая запись на ресивер и пригодный для отправки .ady или .oca в библиотеке.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Читайте дальше</div><h2>Связанные руководства</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ru/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Сравнение кривых</h3><p>Pro: наложение двух кривых, полоса разности и анализ A / B, а также запись каждой в пресет.</p></a>
+      <a class="gcard" href="/ru/guide/library-backup/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Вкладка «Резервная копия»</h3><p>Экспортируйте библиотеку в один файл .ndbackup и восстанавливайте его через «Объединить» или «Заменить». Функция Pro.</p></a>
+    </div>
   </div>
 </section>
 
@@ -298,7 +411,7 @@
       <a href="https://www.miyarahub.com/terms.html">Условия использования</a>
       <a href="/ru/legal/">Правовая информация и товарные знаки</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - независимое приложение, не связанное с Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft и любой другой компанией или разработчиком, упомянутыми на этом сайте, не одобренное и не спонсируемое ими. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon и Marantz являются зарегистрированными товарными знаками Sound United LLC. Dirac и Dirac Live являются зарегистрированными товарными знаками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS и App Store являются товарными знаками Apple Inc. Google Play, Android и Firebase являются товарными знаками Google LLC. Microsoft, Windows и Microsoft Store являются товарными знаками группы компаний Microsoft. A1 Evo, AcoustiX и REW - инструменты независимых разработчиков. Все названия используются только для обозначения файлов, которые читает NexusDeck, а также ресиверов и платформ, с которыми он работает.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - независимое приложение, не связанное с Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft и любыми другими компаниями и разработчиками, упомянутыми на этом сайте, и не одобренное и не спонсируемое ими. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon и Marantz являются зарегистрированными товарными знаками Sound United LLC. Dirac и Dirac Live являются зарегистрированными товарными знаками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS и App Store являются товарными знаками Apple Inc. Google Play, Android и Firebase являются товарными знаками Google LLC. Microsoft, Windows и Microsoft Store являются товарными знаками группы компаний Microsoft. A1 Evo, AcoustiX и REW - инструменты независимых разработчиков. Все названия используются только для указания файлов, которые читает NexusDeck, а также ресиверов и платформ, с которыми он работает.</div>
   </div>
 </footer>
 

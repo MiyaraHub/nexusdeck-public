@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Řešení potíží - NexusDeck</title>
-<meta name="description" content="Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače." />
+<title>Řešení potíží s odesláním, párováním a Dirac Live | NexusDeck</title>
+<meta name="description" content="Opravte potíže s NexusDeck podle zprávy, kterou vidíte: přijímač nenalezen, Zablokovaný soubor, pohotovost, zamčená bezplatná odeslání, Obnovení není k dispozici a chyby portu Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Řešení potíží - NexusDeck" />
-<meta property="og:description" content="Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače." />
+<meta property="og:title" content="Řešení potíží s odesláním, párováním a Dirac Live | NexusDeck" />
+<meta property="og:description" content="Opravte potíže s NexusDeck podle zprávy, kterou vidíte: přijímač nenalezen, Zablokovaný soubor, pohotovost, zamčená bezplatná odeslání, Obnovení není k dispozici a chyby portu Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/cs/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Řešení potíží - NexusDeck" />
-<meta name="twitter:description" content="Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače." />
+<meta name="twitter:title" content="Řešení potíží s odesláním, párováním a Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Opravte potíže s NexusDeck podle zprávy, kterou vidíte: přijímač nenalezen, Zablokovaný soubor, pohotovost, zamčená bezplatná odeslání, Obnovení není k dispozici a chyby portu Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Knihovna kalibračních souborů pro AV přijímače Denon a Marantz.",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Řešení potíží",
-      "description": "Opravte běžné potíže s NexusDeck: přijímač, který se nenajde, zablokované odeslání, přijímač v pohotovostním režimu, vyčerpaná bezplatná odeslání a nečitelné údaje přijímače.",
+      "description": "Opravte potíže s NexusDeck podle zprávy, kterou vidíte: přijímač nenalezen, Zablokovaný soubor, pohotovost, zamčená bezplatná odeslání, Obnovení není k dispozici a chyby portu Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "cs"
+      "inLanguage": "cs",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Proč odeslání uvedlo, že nic nebylo odesláno?",
+      "name": "Proč skenování můj přijímač nenajde?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aplikace odmítne odeslat, když si nemůže být jistá, že je to bezpečné, například když je přijímač v pohotovostním režimu nebo nenahlásil svůj model. Přečtěte si zprávu, odstraňte příčinu a zkuste to znovu."
+        "text": "Může být v jiné síti nebo se neohlašuje. Zapněte síťové ovládání v přijímači, nebo jej přidejte podle adresy IP."
       }
     },
     {
       "@type": "Question",
-      "name": "Proč je předvolba reproduktorů 2 zamčená?",
+      "name": "Proč je můj soubor pro přijímač Zablokován?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ve verzi Free jdou odeslání pouze do předvolby reproduktorů 1 a upravené křivky také jen do předvolby 1. Pro odemkne pro odesílání souborů libovolnou předvolbu reproduktorů."
+        "text": "Byl vytvořen pro jiný model nebo verzi MultEQ. Přijímač soubor vytvořený pro jiné šasi odmítne. Odešlete soubor vytvořený pro tento přijímač."
       }
     },
     {
       "@type": "Question",
-      "name": "Využil jsem všech 15 bezplatných odeslání. Mohu dostat další?",
+      "name": "Proč nemohu obnovit zálohu předvolby?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Počet je celoživotní součet a přežije přeinstalování. Pro limit odstraní. Viz Free a Pro."
+        "text": "Každá záloha předvolby dnes zobrazuje Obnovení není k dispozici, protože její zápis zpět by znamenal vymýšlet hodnoty, které přijímač nenahlásil."
       }
     },
     {
       "@type": "Question",
-      "name": "Kde získám pomoc?",
+      "name": "Co znamená chyba portu Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nastavení > O aplikaci > Podpora a komunita obsahuje komunitu na Discord a zip s protokoly, který můžete sdílet."
+        "text": "Přijímač neodpověděl na svém portu Dirac Live. Zapněte jej, počkejte, až plně nastartuje, a zkuste to znovu."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Proč jsou odeslání ve verzi Free pozastavena?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Počet bezplatných odeslání nebylo možné přečíst. Klepněte na Zkontrolovat znovu; aplikace nikdy nepovažuje nepřečtený počet za nulu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak získám pomoc při závadě?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exportujte Všechny relevantní protokoly z O aplikaci a pošlete je e-mailem podpoře s přesným zněním zprávy."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Jak opravit přijímač NexusDeck, který nebyl nalezen",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Zkontrolujte síť",
+      "text": "Připojte zařízení ke stejné síti Wi-Fi jako přijímač."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Zapněte síťové ovládání",
+      "text": "V nastavení sítě přijímače nastavte síťové ovládání nebo síťovou pohotovost na zapnuto."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Skenujte znovu",
+      "text": "Klepněte na Skenovat znovu na listu Přidat přijímač."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Přidejte podle adresy IP",
+      "text": "Napište adresu přijímače a klepněte na Přidat podle adresy IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Zkontrolujte adresu",
+      "text": "Pokud nic neodpovědělo, porovnejte adresu s obrazovkou s informacemi o síti přijímače."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/">Funkce</a>
       <a href="/cs/guide/">Uživatelská příručka</a>
       <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
       <a href="/cs/guide/supported-receivers/">Přijímače</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Řešení potíží</div>
     <div class="eyebrow">Nastavení a nápověda</div>
     <h1>Řešení <span class="g">potíží</span></h1>
-    <p>Najděte zprávu, kterou vidíte, a pak si přečtěte, co znamená a co dělat. Každý řádek zde pochází z vlastního znění aplikace.</p>
+    <p>Najděte zprávu, kterou vidíte, a přečtěte si její příčinu a očíslovanou opravu. Každá zde citovaná zpráva je vlastní znění aplikace.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Hledání přijímače</div><h2>Potíže s vyhledáváním a párováním</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Co vidíte</th><th>Co dělat</th></tr></thead>
-      <tbody>
-        <tr><td>Na vyhledávání neodpověděl žádný přijímač</td><td>Přidejte ho podle IP adresy. Může být v jiné síti nebo se sám neoznamuje.</td></tr>
-        <tr><td>Nic na dané adrese neodpovědělo jako přijímač Denon nebo Marantz</td><td>Zkontrolujte adresu a to, zda je toto zařízení ve stejné síti.</td></tr>
-        <tr><td>Vyhledávání i zadání IP selhávají v iOS</td><td>Povolte Místní síť v nastavení iOS v části Settings > Privacy & Security > Local Network.</td></tr>
-        <tr><td>Mohlo běžet jen jedno ze dvou hledání</td><td>Android může blokovat odpovědi multicastu. Přidejte přijímač podle IP adresy.</td></tr>
-        <tr><td>NexusDeck Free spáruje jeden přijímač plus demo</td><td>Odemkněte Pro, abyste spárovali další.</td></tr>
-        <tr><td>Přijímač přestal odpovídat</td><td>Použijte Obnovit údaje přijímače nebo Najít tento přijímač v nabídce přijímače. Zkontrolujte, že je zapnutý síťový pohotovostní režim.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Odeslání</div><h2>Proč nic nebylo odesláno</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Co vidíte</th><th>Co dělat</th></tr></thead>
-      <tbody>
-        <tr><td>Přijímač je v pohotovostním režimu. Nic nebylo odesláno.</td><td>Zapněte ho a zkuste to znovu. NexusDeck přijímač neprobouzí.</td></tr>
-        <tr><td>Zápisy do přijímače jsou v Nastavení vypnuté, takže nic nebylo odesláno.</td><td>Zápisy jsou ve výchozím stavu zapnuté. Přepínač je v ladicí nabídce O aplikaci.</td></tr>
-        <tr><td>Přijímač nenahlásil svou verzi MultEQ</td><td>Obnovte přijímač na kartě Připojit a zkuste to znovu.</td></tr>
-        <tr><td>Model nebyl přečten, takže není známo, zda si odpovídají</td><td>Obnovte přijímač a zkuste to znovu.</td></tr>
-        <tr><td>Soubor .oca je zablokován</td><td>Přijímač nemá známé rozložení filtru. Odešlete místo toho soubor .ady.</td></tr>
-        <tr><td>Odesílání do předvolby reproduktorů 2 je funkce verze Pro</td><td>Odešlete do předvolby reproduktorů 1, nebo odemkněte Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Celý postup najdete v části <a href="/cs/guide/send-to-receiver/">Odeslání do přijímače</a>.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Omezení</div><h2>Bezplatná odeslání a počet</h2></div>
-    <p class="lead">Free povoluje 15 odeslání za celou dobu života aplikace, pouze do předvolby reproduktorů 1. Počítají se i odeslání Dirac Live. Demo přijímač žádné nespotřebuje. Pokud nelze počet přečíst, odesílání se pozastaví a nikdy se nepovažuje za nulu. Pokud váš stav Pro vypadá špatně, klepněte v Nastavení na Zkontrolovat znovu nebo Obnovit nákupy.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Pořád to nejde</div><h2>Získání podpory</h2></div>
-    <p class="lead">Otevřete Nastavení > O aplikaci > Podpora a komunita a exportujte <b>Všechny relevantní protokoly</b>. Síťové adresy, adresy MAC, sériová čísla a názvy sítí jsou v zipu vždy skryté. Nabídka přijímače obsahuje také <b>Diagnostickou sondu</b>. Spustí kontroly napájení a dosažitelnosti a vy zvolíte, kam zpráva půjde.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hledání přijímače</div><h2>Skenování nenajde žádný přijímač</h2></div>
+<div><p class="lead"><b>Příčina.</b> Uvidíte „Žádný přijímač na skenování neodpověděl. Může být v jiné síti nebo se neohlašuje. Přidejte jej níže podle adresy IP.“ Skenování naslouchá přijímačům Denon a Marantz, které se ohlašují. Přijímač v jiné síti nebo s vypnutým síťovým ovládáním neodpoví. V některých telefonech Android blokuje odpovědi multicastu a aplikace uvádí, že mohlo proběhnout jen jedno ze dvou hledání.</p><ol class="steps"><li><b>Zkontrolujte síť.</b> Připojte telefon nebo tablet ke stejné síti Wi-Fi jako přijímač, ne k síti pro hosty.</li><li><b>Zapněte síťové ovládání.</b> V přijímači nastavte síťové ovládání nebo síťovou pohotovost v nabídce nastavení sítě na zapnuto, aby odpovídal i v pohotovosti.</li><li><b>Klepněte na Skenovat znovu.</b> Počkejte, až skenování skončí.</li><li><b>Přidejte jej podle adresy IP.</b> Přečtěte adresu na obrazovce s informacemi o síti přijímače, napište ji do <b>Adresa IP</b> a klepněte na <b>Přidat podle adresy IP</b>.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Na iPhonu nebo iPadu, pokud jste u přístupu k místní síti odpověděli Nepovolit, zapněte NexusDeck v Nastavení iOS > Soukromí a zabezpečení > Místní síť. Pokud se skenování vůbec nemohlo spustit, přejděte rovnou ke kroku 4. Úplné kroky jsou na stránce <a href="/cs/guide/connect-a-receiver/">Připojení přijímače</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hledání přijímače</div><h2>Na vámi zadané adrese nic neodpovědělo</h2></div>
+<div class="feat"><div><p class="lead"><b>Příčina.</b> Uvidíte „Nic na {address} neodpovědělo jako přijímač Denon nebo Marantz. Zkontrolujte adresu a že je toto zařízení ve stejné síti.“ Před párováním se aplikace adresy ptá na informace o zařízení. Nic tam neodpovědělo jako přijímač Denon nebo Marantz: překlepnutá adresa, přijímač, který se přesunul na novou adresu, nebo jiné zařízení na této adrese.</p><ol class="steps"><li><b>Zkontrolujte adresu.</b> Porovnejte ji číslici po číslici s obrazovkou s informacemi o síti samotného přijímače.</li><li><b>Zkontrolujte síť.</b> Zařízení se spuštěným NexusDeck musí být ve stejné síti.</li><li><b>Zadejte znovu a klepněte na Přidat podle adresy IP.</b> Pokud jste napsali název místo čísel a vidíte „To není adresa IP ani název hostitele.“, zadejte číselnou adresu.</li></ol></div>
+<div class="shots one"><img alt="List Přidat přijímač s červenou zprávou, že nic na zadané adrese neodpovědělo jako přijímač Denon nebo Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Již spárovaný přijímač, který změnil adresu, lze znovu najít pomocí <b>Najít tento přijímač</b> v jeho nabídce v části Připojit. Aplikace uloženou adresu změní jen při přesné shodě MAC nebo sériového čísla.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Napájení</div><h2>Přijímač je v pohotovosti, nebo nelze přečíst jeho napájení</h2></div>
+<div><p class="lead"><b>Příčina.</b> Odeslání, čtení předvolby nebo záloha vyžaduje zapnutý přijímač. Můžete vidět „Přijímač je v pohotovosti“, „Přijímač je v pohotovosti. Nic nebylo odesláno. Zapněte jej a zkuste to znovu.“ nebo „Nepodařilo se zjistit, zda je přijímač zapnutý (Telnet, port 23). Nic nebylo odesláno. Zkontrolujte, zda je v síti, a zkuste to znovu.“</p><ol class="steps"><li><b>Klepněte na Zapnout</b>, když to aplikace nabídne, nebo přijímač zapněte dálkovým ovladačem.</li><li><b>Počkejte, až naběhne.</b> Pokud vidíte „Přijímač nehlásil zapnutí do {seconds} sekund. Nic dalšího nebylo odesláno.“, počkejte o něco déle.</li><li><b>Zkontrolujte horní lištu.</b> Stav napájení by měl uvádět <b>Zapnuto</b>. <b>Offline</b> nebo <b>Neznámé</b> znamená, že se aplikace k přijímači nedostane, proto zkontrolujte síť.</li><li><b>Zkuste to znovu.</b> Zopakujte odeslání nebo čtení.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Odznak předvolby „Předvolba ?“ znamená „Přijímač neodpověděl, která předvolba reproduktorů je aktivní. Může být mimo síť nebo zaneprázdněný.“ Počkejte, pak použijte <b>Obnovit údaje o receiveru</b> na jeho stránce v části Připojit.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odesílání</div><h2>Soubor je Zablokován pro jiný model přijímače</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Příčina.</b> V seznamu souborů vidíte řádek Zablokováno, například „Zablokováno: tento soubor cílí na Marantz SR8012, ale spárovaný AVR je CINEMA 30 (DEMO). AVR odeslání odmítne při kontrole šasi na úrovni přenosu.“ Soubor .ady je vytvořen pro jeden model přijímače. Přijímač to sám kontroluje a odmítne soubor vytvořený pro jiné šasi.</p><ol class="steps"><li><b>Vyberte správný soubor.</b> Odešlete soubor vytvořený pro váš přijímač.</li><li><b>Nebo vytvořte nový.</b> Jak zpráva říká, spusťte kalibrační aplikaci proti tomuto přijímači a exportujte novou kalibraci.</li><li><b>Importujte jej.</b> Přidejte nový soubor na kartě Křivky a pak jej odešlete.</li></ol></div>
+<div class="shots one"><img alt="Seznam souborů Odeslat do Předvolby 1, kde .ady vytvořený pro Marantz SR8012 zobrazuje řádek Zablokováno, nad soubory pro CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Snímek ukázky zobrazuje také ukázkový soubor, „Žádný, ukázkový soubor, který nelze odeslat“. Nikdy se neodešle do žádného přijímače. Viz <a href="/cs/guide/send-to-receiver/">Odeslání do přijímače</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odesílání</div><h2>Zablokováno kvůli verzi MultEQ, souboru .oca nebo nepřečtené hodnotě</h2></div>
+<div><p class="lead"><b>Příčina.</b> List odeslání uvádí jedno z: „Zablokováno: soubor cílí na {tier} (verze rozhraní {n}); AVR hlásí {tier} (verze rozhraní {n}).“, „Zablokováno: {receiver} nenahlásil svou verzi MultEQ, takže není známo, zda tento soubor vyhovuje.“ nebo „Zablokováno: model souboru ({model}) nebo přijímače ({model}) nebyl přečten, takže není známo, zda si odpovídají.“ Aplikace nikdy nehádá. Když nemůže prokázat, že soubor vyhovuje, je Nahrání vypnuto. Soubor .oca jde jen do přijímače MultEQ XT32, protože aplikace nezná žádné jiné rozložení filtrů.</p><ol class="steps"><li><b>Obnovte přijímač.</b> V části Připojit otevřete přijímač a klepněte na <b>Obnovit údaje o receiveru</b>. Uvidíte „Údaje přijímače byly přečteny znovu. Čas poslední synchronizace aktualizován.“</li><li><b>Znovu otevřete list odeslání.</b> Pokud verdikt nyní uvádí Kompatibilní, odešlete.</li><li><b>Pokud se úroveň skutečně liší,</b> použijte soubor vytvořený pro verzi MultEQ tohoto přijímače.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Verdikt VAROVÁNÍ, například rozdílná nebo nenahlášená verze rozhraní firmwaru, vám po potvrzení stále umožní odeslat. Výsledek poté zkontrolujte v přijímači.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odesílání</div><h2>Limity verze Free: Předvolba 2, vyčerpaná odeslání, druhý přijímač</h2></div>
+<div><p class="lead"><b>Příčina.</b> Free odesílá jen do Předvolby reproduktorů 1, 15krát za dobu života aplikace. Můžete vidět „Odeslání do Předvolby reproduktorů 2 je funkce Pro.“, „Využili jste všech 15 bezplatných odeslání.“ nebo „Počet vašich bezplatných odeslání nebylo možné přečíst, takže odesílání je pozastaveno.“ Free také páruje jeden přijímač plus ukázku.</p><ol class="steps"><li><b>U nepřečteného počtu</b> po chvíli klepněte na <b>Zkontrolovat znovu</b>. Aplikace nikdy nepovažuje nepřečtený počet za nulu.</li><li><b>U Předvolby 2 nebo vyčerpaného počtu</b> odešlete do ukázkového přijímače pro nácvik, což nikdy nespotřebuje odeslání, nebo odemkněte Pro.</li><li><b>U druhého přijímače</b> odeberte první z jeho nabídky v části Připojit, pak spárujte druhý.</li><li><b>Pokud jste Pro již koupili,</b> klepněte v Nastavení na <b>Obnovit nákupy</b>.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Závady obchodu uvádějí vlastní důvod, například „Obchod na tomto účtu nenašel žádný nákup Pro, takže Pro nebylo obnoveno.“ Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odesílání</div><h2>Zápisy do přijímače jsou vypnuty</h2></div>
+<div><p class="lead"><b>Příčina.</b> Vidíte „Zápisy do přijímače jsou v Nastavení vypnuty, takže nic nebylo odesláno.“ nebo „Zápisy do AVR jsou v tomto zařízení vypnuty.“ Přepínač ve skryté sekci Ladění v části O aplikaci zastavuje každý zápis. Ve výchozím stavu je zapnutý, takže jej někdo vypnul.</p><ol class="steps"><li><b>Otevřete O aplikaci.</b> Nastavení > <b>O aplikaci NexusDeck</b>.</li><li><b>Odemkněte Ladění.</b> Klepněte sedmkrát na řádek verze.</li><li><b>Zapněte zápisy zpět.</b> Najděte v Ladění přepínač zápisů do přijímače, zapněte jej a zkuste to znovu.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Dokud jsou zápisy vypnuty, je skryto i tlačítko odeslání Dirac Live. Více na <a href="/cs/guide/about/">O aplikaci, právní informace a zprávy o pádech</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odesílání</div><h2>Odeslání se nezdařilo, nebo se přijímač zasekl</h2></div>
+<div><p class="lead"><b>Příčina.</b> Odeslání běží krok za krokem a může trvat minuty. Může se zastavit s <b>Odeslání se nezdařilo</b>, pokud vypadne síť, přijímač přejde do pohotovosti nebo vrátí odpověď, kterou aplikace nedokáže přečíst. Přijímač také může zůstat zobrazovat „Audyssey App, use mobile“.</p><ol class="steps"><li><b>Přečtěte si zprávu.</b> Uvádí, co bylo a co nebylo zapsáno. Záloha předvolby pořízená před odesláním je ve vaší historii záloh.</li><li><b>Pokud se přijímač zasekl,</b> vypněte jej a zapněte přímo na přijímači.</li><li><b>Zkontrolujte soubor.</b> Odeslání, které okamžitě selže s chybou analýzy, může pocházet ze staršího .ady s chybějícími poli. Otevřete jej v MultEQ Editor a exportujte znovu.</li><li><b>Odešlete znovu.</b> Pokud selže dvakrát, pošlete <a href="/cs/guide/logs-and-support/">Všechny relevantní protokoly</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zálohy</div><h2>Obnovení není k dispozici u zálohy předvolby</h2></div>
+<div class="feat"><div><p class="lead"><b>Příčina.</b> Každá záloha předvolby dnes zobrazuje <b>Obnovení není k dispozici</b>. Klepněte na ni a aplikace uvádí „Tuto zálohu nelze zapsat zpět bez vymýšlení hodnot. Do přijímače se nic neodešle. Není známo:“, následuje seznam, například kódy kanálů, které přijímač hlásí jedním způsobem a přijímá jiným, velikosti reproduktorů, které nejsou uloženy, a nastavení Audyssey neuložená se zálohou.</p><ol class="steps"><li><b>Přečtěte si seznam.</b> Každý řádek uvádí hodnotu a důvod, proč není známa.</li><li><b>Klepněte na OK.</b> Nic se neodešle.</li><li><b>Nastavte hodnoty v přijímači.</b> Použijte zálohu jako záznam toho, co předvolba obsahovala. Úroveň, vzdálenost a výhybku změňte pomocí AVR Maestro nebo vlastní nabídky přijímače.</li></ol></div>
+<div class="shots one"><img alt="Dialog Obnovení není k dispozici uvádějící hodnoty, které aplikace nemůže zapsat zpět, například kódy kanálů, velikosti reproduktorů, vzdálenosti a Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Není to závada. Aplikace odmítá zapisovat hodnoty, které by musela vymýšlet. Viz <a href="/cs/guide/preset-backups/">Zálohy předvoleb</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Port Dirac Live neodpověděl, nebo záznam selhal</h2></div>
+<div><p class="lead"><b>Příčina.</b> Odeslání Dirac Live používá vlastní port Dirac Live přijímače, který aplikace za běhu najde. Můžete vidět „Přijímač neodpověděl na svém portu Dirac Live. Zapněte jej a zkuste to znovu.“ nebo „Záznam neprošel kontrolami, takže nic nebylo odesláno.“</p><ol class="steps"><li><b>Zapněte přijímač</b> a počkejte, až plně nastartuje, pak to zkuste znovu.</li><li><b>Zkontrolujte záznam.</b> Musí to být vaše vlastní zaznamenané odeslání Dirac Live, soubor pcap nebo pcapng. Pokud kontrolami neprojde, zaznamenejte jej znovu.</li><li><b>Nezkoušejte znovu zastavené potvrzení.</b> Aplikace uvádí „Neopakujte odeslání, které se zastavilo v kroku potvrzení. Počkejte, až se přijímač ustálí, pak přečtěte slot.“</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Výsledek odeslání říká Zachováno, Nezachováno nebo Neznámé. Jen Zachováno znamená uloženo; po Nezachováno nebo Neznámé si před dalším odesláním přečtěte slot na kartě Dirac Live. Přijímač také může po odeslání až 2 minuty ignorovat změnu předvolby. Viz <a href="/cs/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Soubor je při importu odmítnut</h2></div>
+<div><p class="lead"><b>Příčina.</b> Aplikace čte křivky .ady a .oca a měření .frd, REW .txt, .liveproject a .mqx do 100 MB. Cokoli jiného je odmítnuto a nic se neimportuje.</p><ol class="steps"><li><b>REW .mdat.</b> „NexusDeck nečte projekty REW .mdat.“ V REW exportujte měření jako .frd nebo text a pak jej importujte.</li><li><b>Špatný typ.</b> „Formát souboru nebyl rozpoznán.“ Zkontrolujte příponu podle <a href="/cs/guide/library-and-import/">Knihovna a import</a>.</li><li><b>Příliš velký.</b> Zpráva uvádí velikost a limit. Exportujte menší soubor.</li><li><b>Čtvrtá křivka ve verzi Free.</b> „NexusDeck Free uchovává tři soubory křivek plus ukázku.“ Odeberte jednu nebo odemkněte Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pořád to nejde</div><h2>Pořád to nejde</h2></div>
+<div><p class="lead"><b>Příčina.</b> Zpráva na této stránce není, nebo oprava nepomohla.</p><ol class="steps"><li><b>Shromážděte protokoly.</b> Nastavení > O aplikaci NexusDeck > Podpora a komunita > <b>Všechny relevantní protokoly</b>.</li><li><b>Pošlete je.</b> Klepněte na <b>E-mail</b> a popište, co jste udělali, a přesné znění zprávy.</li><li><b>Nebo se zeptejte komunity</b> přes <b>Komunitu Discord</b>. Postup je na stránce <a href="/cs/guide/logs-and-support/">Protokoly a podpora</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Časté dotazy</div>
       <h2>Otázky a odpovědi</h2>
     </div>
-    <details open><summary>Proč odeslání uvedlo, že nic nebylo odesláno?</summary><div class="body">Aplikace odmítne odeslat, když si nemůže být jistá, že je to bezpečné, například když je přijímač v pohotovostním režimu nebo nenahlásil svůj model. Přečtěte si zprávu, odstraňte příčinu a zkuste to znovu.</div></details>
-    <details><summary>Proč je předvolba reproduktorů 2 zamčená?</summary><div class="body">Ve verzi Free jdou odeslání pouze do předvolby reproduktorů 1 a upravené křivky také jen do předvolby 1. Pro odemkne pro odesílání souborů libovolnou předvolbu reproduktorů.</div></details>
-    <details><summary>Využil jsem všech 15 bezplatných odeslání. Mohu dostat další?</summary><div class="body">Počet je celoživotní součet a přežije přeinstalování. Pro limit odstraní. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</div></details>
-    <details><summary>Kde získám pomoc?</summary><div class="body">Nastavení > O aplikaci > Podpora a komunita obsahuje komunitu na Discord a zip s protokoly, který můžete sdílet.</div></details>
+    <details open><summary>Proč skenování můj přijímač nenajde?</summary><div class="body">Může být v jiné síti nebo se neohlašuje. Zapněte síťové ovládání v přijímači, nebo jej přidejte podle adresy IP.</div></details>
+    <details><summary>Proč je můj soubor pro přijímač Zablokován?</summary><div class="body">Byl vytvořen pro jiný model nebo verzi MultEQ. Přijímač soubor vytvořený pro jiné šasi odmítne. Odešlete soubor vytvořený pro tento přijímač.</div></details>
+    <details><summary>Proč nemohu obnovit zálohu předvolby?</summary><div class="body">Každá záloha předvolby dnes zobrazuje Obnovení není k dispozici, protože její zápis zpět by znamenal vymýšlet hodnoty, které přijímač nenahlásil.</div></details>
+    <details><summary>Co znamená chyba portu Dirac Live?</summary><div class="body">Přijímač neodpověděl na svém portu Dirac Live. Zapněte jej, počkejte, až plně nastartuje, a zkuste to znovu.</div></details>
+    <details><summary>Proč jsou odeslání ve verzi Free pozastavena?</summary><div class="body">Počet bezplatných odeslání nebylo možné přečíst. Klepněte na Zkontrolovat znovu; aplikace nikdy nepovažuje nepřečtený počet za nulu.</div></details>
+    <details><summary>Jak získám pomoc při závadě?</summary><div class="body">Exportujte Všechny relevantní protokoly z O aplikaci a pošlete je e-mailem podpoře s přesným zněním zprávy.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Čtěte dál</div><h2>Související příručky</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/cs/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Nastavení</h3><p>Motiv, barva zvýraznění, velikost textu, jazyk, karta Pro, ukázkový přijímač, složky a štítky a Odstranit všechna data.</p></a>
+      <a class="gcard" href="/cs/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>O aplikaci, právní informace a zprávy o pádech</h3><p>Obrazovka O aplikaci: verze, podporované formáty, odkazy na podporu, oznámení o ochranných známkách a hlášení pádů.</p></a>
+      <a class="gcard" href="/cs/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Protokoly a podpora</h3><p>Odešlete Všechny relevantní protokoly přes Stáhnout, Sdílet nebo E-mail, zjistěte, co zip obsahuje, a oslovte podporu.</p></a>
+      <a class="gcard" href="/cs/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Soukromí a data</h3><p>Bez účtu, bez reklam. Co zůstává ve vašem zařízení, co jej může opustit a jak fungují zprávy o pádech.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
       <a href="/cs/legal/">Právní informace a ochranné známky</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není spojena se společnostmi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na tomto webu, ani jimi není schválena či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy slouží pouze k označení souborů, které NexusDeck čte, a receiverů a platforem, se kterými funguje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
   </div>
 </footer>
 

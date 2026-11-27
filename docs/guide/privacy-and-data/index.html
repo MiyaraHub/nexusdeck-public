@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Privacy and Data - NexusDeck</title>
-<meta name="description" content="NexusDeck has no account and no ads. See what stays on your device, what optional crash reports contain, and how the free send count is kept." />
+<title>Privacy and Data: What Stays on Your Device | NexusDeck</title>
+<meta name="description" content="NexusDeck has no account and no ads. What stays on your device, every route off it, opt-in crash reports, where the free send count lives and Delete all data." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Privacy and Data - NexusDeck" />
-<meta property="og:description" content="NexusDeck has no account and no ads. See what stays on your device, what optional crash reports contain, and how the free send count is kept." />
+<meta property="og:title" content="Privacy and Data: What Stays on Your Device | NexusDeck" />
+<meta property="og:description" content="NexusDeck has no account and no ads. What stays on your device, every route off it, opt-in crash reports, where the free send count lives and Delete all data." />
 <meta property="og:url" content="https://nexusdeck.app/guide/privacy-and-data/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Privacy and Data - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck has no account and no ads. See what stays on your device, what optional crash reports contain, and how the free send count is kept." />
+<meta name="twitter:title" content="Privacy and Data: What Stays on Your Device | NexusDeck" />
+<meta name="twitter:description" content="NexusDeck has no account and no ads. What stays on your device, every route off it, opt-in crash reports, where the free send count lives and Delete all data." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/privacy-and-data/#article",
       "headline": "Privacy and data",
-      "description": "NexusDeck has no account and no ads. See what stays on your device, what optional crash reports contain, and how the free send count is kept.",
+      "description": "NexusDeck has no account and no ads. What stays on your device, every route off it, opt-in crash reports, where the free send count lives and Delete all data.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "image": "https://nexusdeck.app/screenshots/about-05-crash-reporting.webp"
     }
   ]
 }
@@ -159,35 +160,77 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does MiyaraHub get my files or receiver details?",
+      "name": "Does NexusDeck need an account?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. MiyaraHub runs no server that the app talks to. Receiver traffic stays on your local network."
+        "text": "No. There is no account and no sign-in. MiyaraHub runs no server the app talks to."
       }
     },
     {
       "@type": "Question",
-      "name": "Are crash reports always on?",
+      "name": "Are crash reports on by default?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. They exist on Android and iOS only, are off by default, and start only if you accept the first-run prompt. You can turn them off in About."
+        "text": "No. They are off until you tap Share crash reports, and only Android and iOS builds have them. Turn them off any time in About."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Delete all data reset my free sends?",
+      "name": "What is in a crash report?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It deletes your library, backups and settings but keeps the free send count."
+        "text": "A stack trace, app state, device details and the Firebase installation id. Never your receiver, your network or your files."
       }
     },
     {
       "@type": "Question",
-      "name": "Where is the privacy policy?",
+      "name": "What is sent to Google Block Store?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Settings > About > Links, and at miyarahub.com/privacy.html."
+        "text": "On Android only, one number: the free send count. Google may copy it into your own Google account backup."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Delete all data remove everything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It removes the library, app files, settings and unsent crash reports. It keeps the free send count."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/privacy-and-data/#howto",
+  "name": "How to turn NexusDeck crash reports on or off",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open Settings",
+      "text": "Tap the gear at the right of the top bar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Open About",
+      "text": "Tap About NexusDeck under ABOUT."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Scroll to Privacy",
+      "text": "Find the PRIVACY card near the bottom."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Use the switch",
+      "text": "Turn Crash Reporting on or off. Off also deletes unsent reports."
     }
   ]
 }
@@ -227,6 +270,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -242,49 +286,48 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Privacy and data</div>
     <div class="eyebrow">Settings and help</div>
     <h1>Privacy and <span class="g">data</span></h1>
-    <p>NexusDeck has no account and no ads, and contains no usage-measuring package. Your files stay on your device. Crash reports on Android and iOS are optional and start off.</p>
+    <p>No account, no ads, no server of ours. Your library stays on your device, crash reports are opt-in on Android and iOS, and you send logs only when you choose to.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">On your device</div><h2>What stays here</h2></div>
-    <p class="lead">Your calibration files, curves, folders, tags, backups and settings are stored on the device. There is no account, no email, no location and no serial number collected. The app contains no usage-measuring package and no advertising ID.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">What can leave</div><h2>Every route off the device</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Route</th><th>What it is</th></tr></thead>
-      <tbody>
-        <tr><td>Your receiver</td><td>Traffic to the receiver you paired, on your local network</td></tr>
-        <tr><td>Network scan</td><td>Bonjour and SSDP searches on your local network</td></tr>
-        <tr><td>Crash reports</td><td>Google Firebase, after you accept, Android and iOS only</td></tr>
-        <tr><td>Google Block Store</td><td>Android only. It holds the free send count, one number with no identifier, and Google may copy it to your Google account backup</td></tr>
-        <tr><td>The app store</td><td>Purchases and restores go through the platform store</td></tr>
-        <tr><td>Your own mail or share sheet</td><td>Only when you choose to send logs or a report</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Crash reports</div><h2>Optional, and off until you say yes</h2></div>
-    <p class="lead">On first run on Android and iOS, the app asks "Help improve NexusDeck?". Reports go to Google Firebase and never include your receiver, your network or your files. Choose <b>No thanks</b> or <b>Share crash reports</b>. Turn it off any time with the <b>Crash Reporting</b> switch in About. Turning it off deletes unsent reports. Windows and macOS builds have no crash reporting. If you share a report yourself, the report holds your app version, package, build mode, OS version and device model, with network addresses withheld.</p>
-    <p class="lead">What a crash report holds: a stack trace, app state, device metadata and the Crashlytics installation id. The app redacts IP addresses and host names in the reports it builds itself.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Counter and deletion</div><h2>The free send count, and Delete all data</h2></div>
-    <p class="lead">The 15 free sends are counted outside the app sandbox, so reinstalling does not reset them. The exceptions are Android Clear storage, an Android uninstall with Google Backup off, and a new Windows PC. If the count cannot be read, sending is locked and never treated as zero.</p>
-    <p class="lead"><b>Delete all data</b> in Settings removes your library, backups and settings and any unsent crash reports. It keeps the free send count. More on limits is in <a href="/guide/free-and-pro/">Free and Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">On your device</div><h2>What stays on your device</h2></div>
+<div><p class="lead">NexusDeck has no account and no sign-in. MiyaraHub runs no server the app talks to. Your library is stored on the device you use the app on, and it is not copied anywhere unless you send it yourself.</p><table class="t" style="margin-top:14px"><thead><tr><th>Where</th><th>What it holds</th></tr></thead><tbody><tr><td>Library database</td><td>Library rows, folders, tags, notes, curve edits, paired receivers, preset backups, the send count and the record that Pro was confirmed</td></tr><tr><td>App files</td><td>Your curve files, measurements, Dirac Live captures and any .ndbackup files you make</td></tr><tr><td>App settings</td><td>Theme, language and your answer to the crash reports question</td></tr><tr><td>Secure storage</td><td>A copy of the free send count, see below</td></tr></tbody></table><p style="margin-top:14px">The app does not ask for an email address or your location. It contains no ad or analytics package and does not read an advertising id.</p></div>
+<div class="note"><b>What can go wrong.</b> Android's own app backup is off for NexusDeck, so the library is not in your Google backup. To keep a copy, export a .ndbackup on <a href="/guide/library-backup/">The Backup tab</a> (Pro).</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">What can leave</div><h2>Every route off the device</h2></div>
+<div><p class="lead">These are all the places data from NexusDeck can go, and when.</p><table class="t" style="margin-top:14px"><thead><tr><th>Destination</th><th>When</th></tr></thead><tbody><tr><td>Your paired receiver, on your local network</td><td>When the app reads or writes presets, sends a file, or reads Dirac Live</td></tr><tr><td>Your local network</td><td>When you scan for a receiver (Bonjour and SSDP searches)</td></tr><tr><td>Google Firebase</td><td>Crash reports, only after you allow them, Android and iOS only</td></tr><tr><td>Google Block Store</td><td>Android only, when the free send count changes: one number, with no identifier</td></tr><tr><td>Apple, Google Play or Microsoft Store</td><td>When you buy Pro or restore a purchase</td></tr><tr><td>Your own mail app or share sheet</td><td>Only when you send logs, a report or a file yourself</td></tr></tbody></table></div>
+<div class="note"><b>What can go wrong.</b> Pairing a receiver means the app talks to it on your network. That traffic stays between your device and the receiver. Connect details are on <a href="/guide/connect-a-receiver/">Connect a receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Receivers</div><h2>What the app keeps about your receiver</h2></div>
+<div><p class="lead">When you pair a receiver, the app stores what it needs to reach it again and to keep your sends safe. All of it stays in the library database on this device.</p><ul><li><b>How to reach it.</b> Its address on your network, its brand, model and the name you gave it.</li><li><b>How to recognise it.</b> Its MAC address and serial number. A stored address is changed only on an exact match of one of them, so the app never follows a different receiver by mistake.</li><li><b>What it reported.</b> The speaker settings and preset backups read before each send, shown on <a href="/guide/preset-backups/">Preset backups</a> and <a href="/guide/speaker-settings/">Speaker settings</a>.</li></ul></div>
+<div class="note"><b>What can go wrong.</b> These details are hidden in every log zip you export. Removing a receiver from Connect removes it from the app only; nothing is sent to the receiver.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Crash reports</div><h2>Crash reports: off until you say yes</h2></div>
+<div class="feat"><div><p class="lead">On Android and iOS the app can send crash reports to Google Firebase, so bugs can be fixed. It is off by default and stays off unless you allow it.</p><ol class="steps"><li><b>Answer the first-run question.</b> "Help improve NexusDeck?" Tap <b>Share crash reports</b> or <b>No thanks</b>.</li><li><b>Change it later.</b> Open Settings > <b>About NexusDeck</b> and scroll to <b>PRIVACY</b>.</li><li><b>Use the switch.</b> Turn <b>Crash Reporting</b> on or off. Off also deletes reports not yet sent.</li></ol></div>
+<div class="shots one"><img alt="Privacy card on the About screen with the Crash Reporting switch and its note about anonymous reports to Google Firebase" srcset="/screenshots/about-05-crash-reporting-662.webp 662w, /screenshots/about-05-crash-reporting.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/about-05-crash-reporting.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A crash report holds a stack trace, app state and device details at the moment of the crash, plus the installation id Firebase uses. It never includes your receiver, your network or your files. Reports the app builds replace network addresses and host names before they are sent. Windows and macOS builds never start crash reporting. More on <a href="/guide/about/">About, legal and crash reports</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Logs</div><h2>Logs and reports you send yourself</h2></div>
+<div><p class="lead">Support logs and the diagnostic report leave the device only when you send them, from your own mail app or share sheet, and you can read them first.</p><ol class="steps"><li><b>Collect.</b> Use <b>All Relevant Logs</b> in About, or the <b>Diagnostic probe</b> on a receiver.</li><li><b>Read the notice.</b> It says the zip holds your receiver's model, its replies to status queries, your library's file details and a debug log.</li><li><b>Send it yourself.</b> Network addresses, MAC addresses, serial numbers and network names are always hidden.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> Nothing is sent in the background. If you close the share sheet or the mail app, nothing goes out. The full steps are on <a href="/guide/logs-and-support/">Logs and support</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Send count</div><h2>Where the free send count is kept</h2></div>
+<div><p class="lead">The 15 free sends are counted outside the app sandbox, and each platform keeps the copy in its own secure store.</p><table class="t" style="margin-top:14px"><thead><tr><th>Platform</th><th>Where</th></tr></thead><tbody><tr><td>Android</td><td>A Keystore-protected file and Google Block Store. Block Store holds one number and may be copied into your own Google account backup</td></tr><tr><td>iPhone, iPad and Mac</td><td>Keychain</td></tr><tr><td>Windows</td><td>Credential Manager</td></tr></tbody></table></div>
+<div class="note"><b>What can go wrong.</b> Android Clear storage resets the count, and a new Windows PC starts without it. If the count cannot be read, sending is paused and the count is never treated as zero. See <a href="/guide/free-and-pro/">Free and Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Purchases</div><h2>Purchases</h2></div>
+<div><p class="lead">Buying and restoring Pro go through the store on your device: Apple, Google Play or the Microsoft Store. The app is told whether Pro was bought. It never sees your payment details.</p><ol class="steps"><li><b>Buy.</b> Tap <b>Unlock Pro - $19.99</b> in Settings.</li><li><b>Restore.</b> Tap <b>Restore Purchases</b> on a new device or after a reinstall.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> There is no NexusDeck account to restore Pro to. Pro follows your store account.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Delete</div><h2>Delete all data</h2></div>
+<div class="feat rev"><div><p class="lead">Settings > <b>Delete all data</b> removes the library database, the app files, every setting and your crash reports answer, and deletes unsent crash reports.</p><ol class="steps"><li><b>Open Settings.</b> Tap the gear in the top bar.</li><li><b>Tap Delete all data.</b> It is in the <b>LIBRARY</b> card.</li><li><b>Confirm.</b> Read the dialog and tap <b>Delete everything</b>.</li></ol></div>
+<div class="shots one"><img alt="Delete all data confirm stating every curve, folder, tag, measurement, backup file and setting is removed and nothing on the receiver changes" srcset="/screenshots/settings-06-delete-all-confirm-662.webp 662w, /screenshots/settings-06-delete-all-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/settings-06-delete-all-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> The free send count survives, because it is kept in secure storage. Nothing on the receiver changes. The step by step is on <a href="/guide/settings-and-about/">Settings</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Uninstall</div><h2>If you uninstall</h2></div>
+<div><p class="lead">What survives an uninstall depends on the platform.</p><ul><li><b>iPhone, iPad, Mac and Windows</b> keep the free send count across an uninstall and a reinstall.</li><li><b>Android</b> removes the app's own copy. Block Store keeps the count across an uninstall when Google Backup is on.</li><li>Your Pro purchase stays with your store account. Tap <b>Restore Purchases</b> after a reinstall.</li></ul></div>
+<div class="note"><b>What can go wrong.</b> Export a .ndbackup before you uninstall if you want your library back. Which receivers the app works with is on <a href="/guide/supported-receivers/">Supported receivers</a>.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -292,10 +335,23 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Does MiyaraHub get my files or receiver details?</summary><div class="body">No. MiyaraHub runs no server that the app talks to. Receiver traffic stays on your local network.</div></details>
-    <details><summary>Are crash reports always on?</summary><div class="body">No. They exist on Android and iOS only, are off by default, and start only if you accept the first-run prompt. You can turn them off in About.</div></details>
-    <details><summary>Does Delete all data reset my free sends?</summary><div class="body">No. It deletes your library, backups and settings but keeps the free send count.</div></details>
-    <details><summary>Where is the privacy policy?</summary><div class="body">In Settings > About > Links, and at miyarahub.com/privacy.html.</div></details>
+    <details open><summary>Does NexusDeck need an account?</summary><div class="body">No. There is no account and no sign-in. MiyaraHub runs no server the app talks to.</div></details>
+    <details><summary>Are crash reports on by default?</summary><div class="body">No. They are off until you tap Share crash reports, and only Android and iOS builds have them. Turn them off any time in About.</div></details>
+    <details><summary>What is in a crash report?</summary><div class="body">A stack trace, app state, device details and the Firebase installation id. Never your receiver, your network or your files.</div></details>
+    <details><summary>What is sent to Google Block Store?</summary><div class="body">On Android only, one number: the free send count. Google may copy it into your own Google account backup.</div></details>
+    <details><summary>Does Delete all data remove everything?</summary><div class="body">It removes the library, app files, settings and unsent crash reports. It keeps the free send count.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Settings</h3><p>Theme, accent, text size, language, the Pro card, the demo receiver, folders and tags and Delete all data.</p></a>
+      <a class="gcard" href="/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>About, legal and crash reports</h3><p>The About screen: version, supported formats, support links, the trademark notice and crash reporting.</p></a>
+      <a class="gcard" href="/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Logs and support</h3><p>Send All Relevant Logs with Download, Share or Email, see what the zip holds, and reach support.</p></a>
+      <a class="gcard" href="/guide/troubleshooting/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Troubleshooting</h3><p>Fixes for a receiver not found, Blocked sends, standby, locked sends, Restore unavailable and Dirac errors.</p></a>
+    </div>
   </div>
 </section>
 

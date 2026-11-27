@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>곡선 게인 편집 - NexusDeck</title>
-<meta name="description" content="NexusDeck에서 저장된 Audyssey 곡선의 게인을 줄이세요: 0에서 -12 dB, 채널당 최대 16개 점, 원본 파일 옆에 저장되며 원본은 바뀌지 않습니다." />
+<title>NexusDeck에서 커브 게인을 단계별로 편집 | NexusDeck</title>
+<meta name="description" content="NexusDeck에서 저장된 .ady 또는 .oca 커브를 편집하세요. 0에서 -12 dB까지의 컷을 추가, 미세 조정, 복사하고, 편집본을 파일 옆에 저장하거나 다시 열거나 변경을 취소하세요." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="곡선 게인 편집 - NexusDeck" />
-<meta property="og:description" content="NexusDeck에서 저장된 Audyssey 곡선의 게인을 줄이세요: 0에서 -12 dB, 채널당 최대 16개 점, 원본 파일 옆에 저장되며 원본은 바뀌지 않습니다." />
+<meta property="og:title" content="NexusDeck에서 커브 게인을 단계별로 편집 | NexusDeck" />
+<meta property="og:description" content="NexusDeck에서 저장된 .ady 또는 .oca 커브를 편집하세요. 0에서 -12 dB까지의 컷을 추가, 미세 조정, 복사하고, 편집본을 파일 옆에 저장하거나 다시 열거나 변경을 취소하세요." />
 <meta property="og:url" content="https://nexusdeck.app/ko/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="곡선 게인 편집 - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck에서 저장된 Audyssey 곡선의 게인을 줄이세요: 0에서 -12 dB, 채널당 최대 16개 점, 원본 파일 옆에 저장되며 원본은 바뀌지 않습니다." />
+<meta name="twitter:title" content="NexusDeck에서 커브 게인을 단계별로 편집 | NexusDeck" />
+<meta name="twitter:description" content="NexusDeck에서 저장된 .ady 또는 .oca 커브를 편집하세요. 0에서 -12 dB까지의 컷을 추가, 미세 조정, 복사하고, 편집본을 파일 옆에 저장하거나 다시 열거나 변경을 취소하세요." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "description": "Denon 및 Marantz AV 리시버를 위한 .ady, .oca, Dirac Live, MultEQ-X 파일 보정 라이브러리입니다.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "저장된 곡선의 게인을 파일 옆에서 줄이기",
-      "description": "NexusDeck에서 저장된 Audyssey 곡선의 게인을 줄이세요: 0에서 -12 dB, 채널당 최대 16개 점, 원본 파일 옆에 저장되며 원본은 바뀌지 않습니다.",
+      "description": "NexusDeck에서 저장된 .ady 또는 .oca 커브를 편집하세요. 0에서 -12 dB까지의 컷을 추가, 미세 조정, 복사하고, 편집본을 파일 옆에 저장하거나 다시 열거나 변경을 취소하세요.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "ko",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "편집하면 원본 파일이 바뀌나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 편집 내용은 이 앱 안의 파일 옆에 저장되며 저장된 파일은 건드리지 않습니다."
+        "text": "아니요. 편집본은 이 앱에서 커브 옆에 저장되며 저장된 파일은 절대 바뀌지 않습니다. 커브를 삭제하면 그 편집본도 삭제됩니다."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "특정 주파수를 높일 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 편집은 감쇠만 가능하며, 20 Hz에서 20 kHz 사이에서 0 dB부터 -12 dB까지입니다."
+        "text": "아니요. 편집은 컷만 가능하며 20 Hz에서 20 kHz 사이에서 0 dB부터 -12 dB까지입니다. 0 dB보다 위로 밀린 포인트는 0 dB에서 멈춥니다."
       }
     },
     {
       "@type": "Question",
-      "name": "편집기가 필터를 만들 수 없다고 표시하는 이유는 무엇인가요?",
+      "name": "편집된 필터는 내 포인트를 얼마나 가깝게 따르나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "만들어진 필터는 지정한 점을 0.5 dB 이내로 따라야 합니다. 메시지에 이유가 표시됩니다. 그래도 편집 내용은 저장할 수 있습니다."
+        "text": "상태 줄이 편집마다 알려 줍니다. 예: \"20 Hz에서 20 kHz까지 내 포인트를 0.01 dB 이내로 따릅니다.\" 필터를 만들 수 없으면 이유가 표시되며 편집은 그래도 저장할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "채널 하나에 포인트를 몇 개까지 둘 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "채널당 최대 16개이며 서로 최소 1/12 옥타브 떨어져 있어야 합니다."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "서브우퍼 채널을 편집할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 앱은 서브우퍼 필터를 전송하지 않으므로 해당 채널은 편집할 수 없습니다."
+        "text": "아니요. 앱은 서브우퍼 필터를 전송하지 않으므로 편집기에서 서브우퍼 채널은 잠겨 있습니다."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "저장하지 않고 나가면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "앱이 \"변경을 취소할까요?\"라고 묻습니다. 계속 편집은 편집기로 돌아가고, 취소는 마지막 저장 이후의 변경을 버립니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "저장된 커브의 게인을 편집하는 방법",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "편집기 열기",
+      "text": "커브를 열고 게인 편집을 탭하거나, 편집본을 열고 새 편집을 탭하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "포인트 추가",
+      "text": "차트를 두 번 탭하거나 포인트 추가를 탭하세요. 새 포인트는 -3 dB에서 시작합니다."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "포인트 조정",
+      "text": "포인트를 선택하고 0.5 dB 아래로 또는 0.5 dB 위로를 탭하거나 드래그하세요. 포인트 제거로 삭제합니다."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "다른 채널 편집",
+      "text": "채널 칩을 탭하거나 현재 채널의 포인트를 채널 그룹에 복사하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "편집 이름 짓기",
+      "text": "편집 이름에 이름을 입력하거나 기본 이름을 그대로 사용하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "저장",
+      "text": "저장을 탭하세요. 앱이 편집이 이 앱에 저장되었다고 알려 주고 커브로 돌아갑니다."
     }
   ]
 }
@@ -228,7 +290,8 @@
     <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
-      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/features/">기능</a>
+      <a href="/ko/guide/">사용 설명서</a>
       <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
       <a href="/ko/guide/supported-receivers/">리시버</a>
       <a href="/ko/faq/">FAQ</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 곡선 게인 편집</div>
     <div class="eyebrow">곡선 편집기</div>
     <h1>저장된 곡선의 게인을 <span class="g">파일 옆에서</span> 줄이기</h1>
-    <p>곡선 편집기로 채널의 응답을 최대 12 dB까지 낮출 수 있습니다. 편집 내용은 파일 옆에 저장됩니다. 파일 자체는 바뀌지 않습니다.</p>
+    <p>커브 편집기는 저장된 파일이 이미 가진 필터에 최대 12 dB의 컷을 배치합니다. 편집본은 이 앱에 저장되며 파일 자체는 절대 바뀌지 않습니다.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">편집기가 하는 일</div><h2>파일에 이미 있는 필터에 감쇠만 적용</h2></div>
-<p class="lead">NexusDeck는 곡선을 만들지 않고 아무것도 측정하지 않습니다. 편집기는 저장된 파일에 이미 들어 있는 필터에 게인 감쇠를 적용합니다. 측정값으로 곡선을 만들지 않고, 파일에 없는 필터를 추가하지 않으며, 저장된 파일을 교체하지 않습니다.</p><table class="t"><thead><tr><th>제한</th><th>값</th></tr></thead><tbody><tr><td>게인</td><td>0 dB부터 -12 dB까지. 범례에는 "허용되는 편집: 0 dB에서 -12 dB"라고 표시됩니다</td></tr><tr><td>주파수</td><td>20 Hz에서 20 kHz</td></tr><tr><td>채널당 점 수</td><td>최대 16개</td></tr><tr><td>간격</td><td>점은 서로 1/12 옥타브 이상 떨어져 있어야 합니다</td></tr><tr><td>실행 취소</td><td>50단계</td></tr></tbody></table><p class="lead">높이려고 하면 편집기가 "게인을 높일 수 없습니다"라고 표시하고 점을 범위의 맨 위에서 멈춥니다. 점을 범위 밖으로 끌면 가장 가까운 허용 값에 놓입니다.</p><div class="gallery"><figure><img alt="저장된 응답과 편집 컨트롤이 있는 차트를 보여 주는 휴대폰의 곡선 편집 화면" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>휴대폰의 곡선 편집기.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">시작하기</div><h2>커브 편집기가 하는 일</h2></div>
+<div class="feat"><div><p class="lead">커브 편집기는 저장된 .ady 또는 .oca 파일이 이미 가진 필터에 게인 컷을 배치합니다. 새로 보정하지 않고 한 채널의 피크를 낮추고 싶을 때 사용하세요.</p>
+<p>NexusDeck는 측정하지 않으며 커브를 만들지도 않습니다. 편집기는 측정 데이터로 커브를 만들지 않고, 파일에 없는 필터를 추가하지 않고, 저장된 파일을 바꾸지 않습니다. 편집본은 이 앱에 파일 옆에 저장됩니다.</p>
+<ul><li>컷만 가능하며 0 dB부터 -12 dB까지입니다. 범례에 <b>허용되는 편집: 0 dB에서 -12 dB</b>라고 표시됩니다.</li><li>20 Hz에서 20 kHz까지.</li><li>채널당 최대 16개이며 서로 최소 1/12 옥타브 떨어져 있어야 합니다.</li><li>서브우퍼 채널은 잠겨 있습니다. "이 앱은 서브우퍼 필터를 전송하지 않으므로 편집할 수 없습니다".</li></ul>
+<ol class="steps"><li><b>커브를 엽니다.</b> <a href="/ko/guide/library-and-import/">커브 탭</a>에서 .ady 또는 .oca 파일을 여세요.</li><li><b>편집을 시작합니다.</b> <b>게인 편집</b>을 탭하거나 <b>편집본</b> 행을 열어 <b>새 편집</b>을 탭하세요.</li></ol></div>
+<div class="shots one"><img alt="아직 포인트가 없는 Front Left의 새 편집 화면, 맨 위의 회전 안내, 포인트가 생기기 전까지 꺼져 있는 저장" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 편집할 수 있는 채널이 없으면 편집기에 "이 파일에서 편집할 수 있는 채널이 없습니다"라고 표시되고 각각의 이유가 나옵니다. 앱이 모르는 필터 레이아웃은 "이 필터는 앱이 모르는 레이아웃이라 편집할 수 없습니다"로 잠깁니다. 이 페이지의 스크린샷은 내장 데모 리시버 "Marantz CINEMA 30 (DEMO)"에서 가져온 것입니다.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">편집하기</div><h2>점을 놓고 감쇠 모양 만들기</h2></div>
-<ol><li>라이브러리에서 곡선을 열고 편집을 선택하세요. 화면 제목은 "곡선 편집"입니다.</li><li>차트를 두 번 누르거나 <b>점 추가</b>를 눌러 점을 추가합니다. 새 점은 가장 넓은 빈 구간에서 -3 dB로 시작합니다.</li><li>점을 끌거나 <b>0.5 dB 낮추기</b>와 <b>0.5 dB 높이기</b>를 사용하세요. 미세 단계는 0.1 dB입니다.</li><li><b>점 제거</b>로 점 하나를 삭제하거나, 채널의 <b>지우기</b>로 해당 채널을 처음부터 다시 시작하세요.</li><li><b>편집 이름</b>에 이름을 입력하고 저장하세요. 기본 이름은 "{name} 편집"입니다.</li></ol><p class="lead">차트 범례는 "파일에 저장됨", "내 게인 변경", "미리보기: 저장된 응답과 내 점"을 구분합니다. 핀치로 확대하고, 확대한 상태에서는 빈 차트를 끌어 이동하세요. 휴대폰에서는 기기를 가로로 돌리면 전체 화면 차트가 됩니다.</p><p class="lead"><b>복사</b> 버튼은 한 채널의 점을 그룹 또는 다른 모든 채널로 복사합니다. <b>기준 곡선</b> 선택기는 비교용으로만 두 번째 곡선을 그립니다. 편집과 함께 저장되지 않습니다.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">새 편집</div><h2>편집 화면</h2></div>
+<div class="feat rev"><div><p class="lead">새 편집은 첫 번째 채널에서 <b>새 편집</b>이라는 제목으로 열립니다. 차트에는 선이 세 개 표시되고, 차트 아래의 상태 줄이 편집된 필터를 만들 수 있는지 알려 줍니다.</p>
+<ul><li><b>파일에 저장됨</b>: 파일이 가진 그대로의 필터입니다.</li><li><b>내 게인 변경</b>: 내가 배치한 컷입니다.</li><li><b>미리보기: 저장된 응답과 내 포인트</b>: 둘을 합친 것입니다.</li></ul>
+<p>휴대폰에서는 화면 상단에 "전체 보기를 위해 회전하세요: 휴대폰을 옆으로 돌리면 차트가 화면을 채웁니다."라고 표시됩니다. <b>닫기</b>를 탭하면 안내가 숨겨집니다. 포인트를 추가하기 전까지 <b>저장</b>은 꺼져 있고 화면에 "저장하기 전에 포인트를 하나 이상 추가하세요"라고 표시됩니다. 상태 줄에는 "Front Left에 포인트가 없으므로 만들 편집된 필터가 없습니다."라고 표시됩니다.</p>
+<ol class="steps"><li><b>힌트를 읽습니다.</b> "차트를 두 번 탭하면 포인트가 추가됩니다. 포인트를 드래그하면 이동합니다. 컷만 가능하며 -12 dB까지입니다. 핀치하면 확대됩니다. 확대한 상태에서는 빈 차트를 드래그해 이동하세요."</li><li><b>채널을 확인합니다.</b> 차트 아래의 칩 행에 현재 어느 채널인지 표시됩니다.</li></ol></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> "저장된 파일이 라이브러리 기록과 일치하지 않아 편집할 수 없습니다. 파일을 다시 가져오세요"는 가져온 후 기기의 파일이 바뀌었다는 뜻입니다. <a href="/ko/guide/library-and-import/">라이브러리</a>에서 다시 가져오세요.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">저장되는 위치</div><h2>파일 옆에 저장되며, 파일 안에는 저장되지 않습니다</h2></div>
-<p class="lead">편집 내용은 이 앱 안에서 곡선 옆에, 정확히 그 파일에 연결되어 저장됩니다. 파일의 변경된 버전을 가져오면 이전 편집은 적용되지 않으며 다른 버전을 기준으로 만든 것이라고 앱이 알려 줍니다. 곡선을 삭제하면 해당 편집도 삭제됩니다. 편집 내용은 라이브러리 백업 내보내기에 함께 들어갑니다.</p><p class="lead">저장해도 리시버에는 아무것도 기록되지 않습니다. 일반 전송 버튼은 편집 내용 없이 저장된 그대로의 곡선을 사용합니다. 편집을 전송하려면 <a href="/ko/guide/send-an-edit/">편집 전송</a>을 참고하세요.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">포인트</div><h2>포인트 추가</h2></div>
+<div class="feat"><div><p class="lead">포인트는 한 주파수에서의 컷 하나입니다. 편집기는 내 포인트를 따르는 필터를 만들고 진행하는 동안 이를 확인합니다.</p>
+<ol class="steps"><li>컷을 원하는 곳에서 <b>차트를 두 번 탭하거나</b> <b>포인트 추가</b>를 탭하세요. 새 포인트는 -3 dB에서 시작합니다.</li><li><b>포인트를 읽습니다.</b> <b>POINTS ON FRONT LEFT (1)</b> 아래 목록에 예를 들어 "632 Hz, -3.0 dB"로 표시되며 "선택됨"이라는 표시가 붙습니다.</li><li><b>상태 줄을 읽습니다.</b> 필터를 만들 수 있으면 "편집된 필터를 만들 수 있습니다. 20 Hz에서 20 kHz까지 내 포인트를 0.01 dB 이내로 따릅니다. 리시버로는 전송되지 않았습니다."라고 표시됩니다.</li></ol>
+<p>그 줄의 수치는 이 편집에서 만든 필터가 내 포인트를 얼마나 가깝게 따르는지를 나타냅니다. 드래그하는 동안에는 "포인트에서 손을 떼면 필터가 다시 만들어집니다."라고 표시됩니다.</p></div>
+<div class="shots one"><img alt="632 Hz, -3.0 dB에 포인트가 하나 있는 Front Left와 필터가 포인트를 0.01 dB 이내로 따른다는 상태 줄" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 채널이 가득 차면 "채널에는 최대 16개의 포인트가 들어갑니다"가 표시됩니다. 새 포인트가 기존 포인트 옆에 놓이면 "다른 포인트와 너무 가깝습니다. 포인트는 최소 1/12 옥타브 떨어져야 합니다"가 표시됩니다. "편집된 필터를 만들 수 없습니다"는 이유를 알려 주며, 편집은 그래도 저장할 수 있습니다.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">빌드 검사</div><h2>편집을 전송할 수 있는지 편집기가 알려 줍니다</h2></div>
-<p class="lead">편집하는 동안 앱은 편집된 필터를 만들어 보고 결과를 표시합니다. 만들 수 있으면 필터가 지정한 점을 정해진 dB 이내로 따르며 아직 전송되지 않았다고 표시합니다. 만들 수 없으면 이유를 알려 주며, 그래도 편집은 저장할 수 있습니다.</p><p class="lead">검사는 엄격합니다. 만들어진 필터가 어느 지점에서든 지정한 점과 0.5 dB를 넘게 다르거나, 저장된 필터보다 0.25 dB를 넘게 크면 거부됩니다.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">미세 조정</div><h2>포인트 이동, 미세 조정, 제거</h2></div>
+<div class="feat rev"><div><p class="lead">포인트를 선택하면 목록 아래의 버튼이 단계별로 값을 바꿉니다. 작은 화면에서 드래그가 너무 거칠 때 사용하세요.</p>
+<ol class="steps"><li><b>포인트를 선택합니다.</b> 차트나 목록에서 탭하세요. 선택된 것이 없으면 목록에 "차트나 목록에서 포인트를 탭해 선택하세요. 화살표로 0.5 dB씩 이동합니다."라고 표시됩니다.</li><li><b>미세 조정합니다.</b> <b>0.5 dB 아래로</b> 또는 <b>0.5 dB 위로</b>를 탭하세요.</li><li><b>또는 드래그합니다.</b> 차트를 따라 드래그하면 주파수와 깊이가 모두 바뀝니다.</li><li><b>제거합니다.</b> <b>포인트 제거</b>를 탭하거나 <b>Front Left 지우기</b>를 탭해 그 채널을 처음부터 다시 시작하세요.</li><li><b>되돌립니다.</b> 차트 위 막대의 <b>실행 취소</b>와 <b>다시 실행</b>을 사용하세요. 핀치 확대 후 <b>전체 커브 보기</b>를 탭하면 전체 범위로 돌아갑니다.</li></ol></div>
+<div class="shots one"><img alt="-3.0 dB에서 -4.0 dB로 미세 조정된 Front Left 포인트가 선택된 채로 있고 그 아래에 0.5 dB 아래로, 0.5 dB 위로, 포인트 제거가 있는 화면" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 부스트는 절대 배치되지 않습니다. 포인트를 0 dB보다 위로 올리면 편집기에 "부스트는 허용되지 않습니다. 편집은 0 dB에서 -12 dB까지 컷만 가능하므로 포인트는 0 dB에서 멈춥니다."라고 표시됩니다. -12 dB를 넘어 드래그하면 가장 가까운 값에 포인트가 배치되었다고 안내합니다.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">편집할 수 없는 것</div><h2>마주칠 수 있는 제한</h2></div>
-<ul><li>서브우퍼 채널. 앱은 서브우퍼 필터를 전송하지 않으므로 편집할 수 없습니다.</li><li>앱이 알지 못하는 구조의 필터.</li><li>라이브러리 기록과 더 이상 일치하지 않는 파일. 파일을 다시 가져오세요.</li><li>기본 제공 샘플은 편집하고 저장할 수 있지만 리시버로는 전송되지 않습니다.</li></ul><p class="lead">저장하지 않은 변경 사항이 있는 채로 나가려면 먼저 "변경 사항을 취소하시겠습니까?"라고 묻습니다.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">채널</div><h2>다른 채널 편집</h2></div>
+<div class="feat"><div><p class="lead">채널마다 자체 포인트가 있습니다. 차트 아래의 칩 행으로 채널을 전환하며, 칩에는 <b>Front Left (1)</b>처럼 포인트 개수가 표시됩니다.</p>
+<ol class="steps"><li>예를 들어 <b>Center</b>처럼 <b>채널 칩을 탭하세요.</b></li><li>같은 방법으로 <b>포인트를 추가하세요.</b> 제목이 <b>CENTER FILTER</b>로, 목록이 <b>POINTS ON CENTER</b>로 바뀝니다.</li><li>해당 채널에서 계속 작업하려면 아무 칩으로나 <b>돌아가세요.</b></li></ol>
+<p><b>참조 커브</b> 선택기는 다른 라이브러리 커브를 이 커브 뒤에 그릴 수 있습니다. "참조 커브는 비교용으로만 그려집니다. 편집본과 함께 저장되지 않습니다." 파일 두 개 전체를 비교하려면 <a href="/ko/guide/compare-curves/">비교</a>를 사용하세요.</p></div>
+<div class="shots one"><img alt="채널 칩에서 Center가 선택되어 632 Hz에 포인트가 하나 있고, Front Left 칩에는 자체 포인트 개수가 그대로 표시된 화면" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 잠긴 채널은 이유를 한 줄로 표시합니다. 예를 들어 서브우퍼입니다. 참조 파일에 해당 채널이 없으면 편집기가 그렇게 알리고 그곳에는 참조를 그리지 않습니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">이름과 복사</div><h2>편집 이름 짓기와 포인트 복사</h2></div>
+<div class="feat rev"><div><p class="lead">포인트 목록 아래에 <b>편집 이름</b> 입력란, 복사 버튼, 전송 버튼이 있습니다. 아래로 스크롤하면 닿습니다.</p>
+<ol class="steps"><li><b>이름을 붙입니다.</b> 기본 이름은 커브 이름에 "edit"을 붙인 것으로, 여기서는 "Living Room - Main Seat edit"입니다. 덮어쓰거나 <b>이름 지우기</b>를 탭하세요. 카운터에 남은 글자 수가 표시됩니다.</li><li><b>포인트를 복사합니다.</b> 복사 버튼을 탭하면 현재 채널의 포인트가 다른 채널에 놓입니다. <b>Front Left를 Front L/R로 복사</b>, <b>Front Left를 Center로 복사</b>, <b>Front Left를 Surrounds로 복사</b>, <b>Front Left를 Heights로 복사</b> 또는 <b>Front Left를 다른 모든 채널로 복사</b>입니다.</li><li><b>원하면 전송합니다.</b> <b>이 편집을 Preset 1로 전송</b>은 <a href="/ko/guide/send-an-edit/">편집본 전송</a>에서 다룹니다.</li></ol></div>
+<div class="shots one"><img alt="편집 이름 입력란, 그룹별 Front Left 복사 버튼, 이 편집을 Preset 1로 전송이 있는 편집기 아랫부분" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 이름이 비어 있으면 "저장하기 전에 편집에 이름을 붙이세요"가 표시됩니다. 복사하려는 채널에 포인트가 없으면 "이 채널에는 복사할 포인트가 없습니다"가 표시됩니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">저장</div><h2>편집본 저장</h2></div>
+<div class="feat"><div><p class="lead">저장하면 편집본이 이 앱에 커브 옆에 보관됩니다. 리시버에는 아무것도 쓰지 않으며 파일도 바꾸지 않습니다.</p>
+<ol class="steps"><li><b>오른쪽 위의 저장을 탭합니다.</b> 이름과 포인트가 하나 이상 필요합니다.</li><li><b>알림을 읽습니다.</b> 앱이 "이 앱에 \"Living Room - Main Seat edit\"을(를) 저장했습니다"라고 알리고 편집기를 닫습니다.</li><li><b>커브 페이지를 확인합니다.</b> <b>편집본</b> 행에 개수 1이 표시됩니다.</li></ol>
+<p>커브 페이지의 일반 <b>Preset 1로 전송</b> 버튼은 여전히 내 편집이 없는 저장된 그대로의 파일을 전송합니다. <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>을 참조하세요.</p></div>
+<div class="shots one"><img alt="저장 후의 커브 페이지, 편집본 행에 1이 표시되고 Preset 1로 전송, 비교, 게인 편집, 내보내기 버튼이 있음" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> "편집본이 저장되지 않았습니다." 또는 이유와 함께 "저장되지 않음:"이 표시되면 아무것도 저장되지 않은 것입니다. 포인트는 화면에 남아 있으니 다시 시도하세요. 라이브러리에서 커브를 삭제하면 그 편집본도 삭제됩니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">편집본 목록</div><h2>편집본 찾기, 열기, 삭제</h2></div>
+<div class="feat rev"><div><p class="lead">커브 페이지의 <b>편집본</b> 행은 해당 커브에 저장된 편집본 목록을 엽니다. 각 행에는 이름, 채널별 포인트 수, 저장된 시각이 표시됩니다.</p>
+<p>목록은 이 안내로 시작합니다. "편집본은 이 커브에 배치한 게인 컷의 집합입니다. 편집본은 이 앱에 저장됩니다. 편집된 .ady 또는 .oca는 측정이 아닌 계산된 필터로서 Speaker Preset 1로만 전송할 수 있습니다."</p>
+<ol class="steps"><li>커브 페이지에서 <b>편집본을 탭하세요.</b></li><li><b>행을 읽습니다.</b> 예를 들어 "포인트 2개: FL 1, C 1"입니다.</li><li>행을 탭해 <b>열거나</b> <b>새 편집</b>으로 다른 편집을 시작하세요.</li><li><b>편집 삭제</b>로 <b>삭제합니다.</b> <b>편집을 삭제할까요?</b> 대화 상자에 편집이 "이 앱에서 제거됩니다. 커브 파일은 건드리지 않습니다."라고 표시됩니다.</li></ol></div>
+<div class="shots one"><img alt="FL 1과 C 1, 두 포인트가 있는 저장된 편집 하나, 저장 시각, 편집 삭제, 새 편집이 나열된 편집본 시트" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> "편집본을 불러오지 못했습니다."는 목록을 읽을 수 없었다는 뜻입니다. 닫았다가 다시 여세요. 비어 있는 목록에는 "이 커브의 편집본이 아직 없습니다."라고 표시됩니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">다시 열기</div><h2>저장된 편집 다시 열기</h2></div>
+<div class="feat"><div><p class="lead">저장된 편집은 <b>커브 편집</b>이라는 제목으로 열리며, 모든 포인트가 두었던 그대로입니다. 화면에 "이 편집이 저장된 이후 바뀐 것이 없습니다"라고 표시되고 저장은 할 일이 없습니다.</p>
+<ol class="steps"><li>편집본 목록에서 <b>편집을 엽니다.</b></li><li><b>칩을 확인합니다.</b> 포인트가 있는 채널에는 개수가 표시되며, 여기서는 <b>Front Left (1)</b>과 <b>Center (1)</b>입니다.</li><li><b>수정한</b> 다음 <b>저장</b>을 탭하거나, 바뀐 것이 없으면 뒤로로 나가세요.</li></ol></div>
+<div class="shots one"><img alt="Front Left와 Center에 각각 포인트가 하나씩 있고 바뀐 것이 없다는 안내가 표시된, 커브 편집으로 다시 열린 저장된 편집" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 커브를 변경된 형태로 다시 가져오면 "이 편집은 커브 파일의 다른 버전을 대상으로 만들어졌으므로 포인트가 여기에 적용되지 않습니다"가 표시됩니다. 편집본은 만들어진 바로 그 파일에 묶여 있습니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">나가기</div><h2>변경 취소</h2></div>
+<div class="feat rev"><div><p class="lead">저장하지 않은 변경이 있는 채로 편집기를 나가면 앱이 먼저 묻습니다.</p>
+<ol class="steps"><li>저장하지 않은 변경이 있을 때 <b>뒤로를 탭하세요.</b></li><li><b>대화 상자를 읽습니다.</b> "변경을 취소할까요?"와 "이 편집의 변경이 저장되지 않았습니다."가 표시됩니다.</li><li><b>선택합니다.</b> <b>계속 편집</b>은 편집기로 돌아갑니다. <b>취소</b>는 나가면서 마지막 저장 이후의 변경을 버립니다.</li></ol></div>
+<div class="shots one"><img alt="이 편집의 변경이 저장되지 않았다고 알려 주며 계속 편집과 취소 버튼이 있는 태블릿의 변경 취소 대화 상자" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 취소는 되돌릴 수 없습니다. 저장된 편집 버전이 있다면 그대로 유지됩니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">태블릿</div><h2>태블릿의 세로 및 가로 모드</h2></div>
+<div class="feat"><div><p class="lead">태블릿에서는 편집기가 같은 컨트롤을 더 넓은 공간에서 사용합니다. 세로 모드에서는 휴대폰처럼 차트가 포인트 목록과 이름 입력란 위에 있습니다.</p>
+<ol class="steps"><li>쌓인 레이아웃을 보려면 <b>세로로 듭니다.</b></li><li>전체 보기를 보려면 <b>옆으로 돌립니다.</b> 차트가 왼쪽을 채우고 사이드 패널에 포인트 목록, 미세 조정 버튼, <b>CURVE CONFIGURATION</b>, 편집 이름, <b>채널</b> 선택기가 있습니다.</li><li><b>사이드 패널 안내를 읽습니다.</b> "편집본은 이 앱에만 저장됩니다. 전송은 내 편집이 없는 저장된 그대로의 커브를 사용합니다."</li></ol></div>
+<div class="gallery"><figure><img alt="Front Left 포인트 목록, 미세 조정 버튼, 편집 이름 입력란 위에 차트가 있는 태블릿 세로 모드 편집기" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>1단계: 세로 모드.</figcaption></figure><figure><img alt="왼쪽에 차트가 있고 포인트, 커브 구성, 채널 선택기가 있는 사이드 패널이 있는 태블릿 가로 모드 전체 보기" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>2단계: 가로 전체 보기.</figcaption></figure></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 전체 보기는 기기를 옆으로 돌려야 합니다. 다음 단계는 <a href="/ko/guide/send-an-edit/">편집본 전송</a>과 <a href="/ko/guide/undo-an-edit/">편집본 전송 취소</a>를 참조하세요. Free와 Pro 제한은 <a href="/ko/guide/free-and-pro/">Free와 Pro</a>에 있습니다.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">자주 묻는 질문</div>
       <h2>궁금한 점과 답변</h2>
     </div>
-    <details open><summary>편집하면 원본 파일이 바뀌나요?</summary><div class="body">아니요. 편집 내용은 이 앱 안의 파일 옆에 저장되며 저장된 파일은 건드리지 않습니다.</div></details>
-    <details><summary>특정 주파수를 높일 수 있나요?</summary><div class="body">아니요. 편집은 감쇠만 가능하며, 20 Hz에서 20 kHz 사이에서 0 dB부터 -12 dB까지입니다.</div></details>
-    <details><summary>편집기가 필터를 만들 수 없다고 표시하는 이유는 무엇인가요?</summary><div class="body">만들어진 필터는 지정한 점을 0.5 dB 이내로 따라야 합니다. 메시지에 이유가 표시됩니다. 그래도 편집 내용은 저장할 수 있습니다.</div></details>
-    <details><summary>서브우퍼 채널을 편집할 수 있나요?</summary><div class="body">아니요. 앱은 서브우퍼 필터를 전송하지 않으므로 해당 채널은 편집할 수 없습니다.</div></details>
+    <details open><summary>편집하면 원본 파일이 바뀌나요?</summary><div class="body">아니요. 편집본은 이 앱에서 커브 옆에 저장되며 저장된 파일은 절대 바뀌지 않습니다. 커브를 삭제하면 그 편집본도 삭제됩니다.</div></details>
+    <details><summary>특정 주파수를 높일 수 있나요?</summary><div class="body">아니요. 편집은 컷만 가능하며 20 Hz에서 20 kHz 사이에서 0 dB부터 -12 dB까지입니다. 0 dB보다 위로 밀린 포인트는 0 dB에서 멈춥니다.</div></details>
+    <details><summary>편집된 필터는 내 포인트를 얼마나 가깝게 따르나요?</summary><div class="body">상태 줄이 편집마다 알려 줍니다. 예: "20 Hz에서 20 kHz까지 내 포인트를 0.01 dB 이내로 따릅니다." 필터를 만들 수 없으면 이유가 표시되며 편집은 그래도 저장할 수 있습니다.</div></details>
+    <details><summary>채널 하나에 포인트를 몇 개까지 둘 수 있나요?</summary><div class="body">채널당 최대 16개이며 서로 최소 1/12 옥타브 떨어져 있어야 합니다.</div></details>
+    <details><summary>서브우퍼 채널을 편집할 수 있나요?</summary><div class="body">아니요. 앱은 서브우퍼 필터를 전송하지 않으므로 편집기에서 서브우퍼 채널은 잠겨 있습니다.</div></details>
+    <details><summary>저장하지 않고 나가면 어떻게 되나요?</summary><div class="body">앱이 "변경을 취소할까요?"라고 묻습니다. 계속 편집은 편집기로 돌아가고, 취소는 마지막 저장 이후의 변경을 버립니다.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">계속 읽기</div><h2>관련 가이드</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ko/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>편집 전송</h3><p>저장된 편집을 계산된 필터로 Speaker Preset 1에 전송하고, 확인하고, 완료되는 것을 지켜보세요.</p></a>
+      <a class="gcard" href="/ko/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>편집본 전송 취소</h3><p>저장된 파일을 Preset 1에 다시 전송해 편집본 전송을 취소하세요. 한 번의 전송으로 계산됩니다.</p></a>
+      <a class="gcard" href="/ko/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>리시버로 전송</h3><p>저장된 .ady 또는 .oca를 Speaker Preset으로 전송하세요. 선택하고, 확인하고, 승인하고, 완료되는 것을 지켜보세요.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
       <a href="/ko/legal/">법적 고지 및 상표</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck는 독립 앱이며 Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 및 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증, 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon, Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS, App Store는 Apple Inc.의 상표입니다. Google Play, Android, Firebase는 Google LLC의 상표입니다. Microsoft, Windows, Microsoft Store는 Microsoft 그룹 계열사의 상표입니다. A1 Evo, AcoustiX, REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck가 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 식별하는 용도로만 사용됩니다.</div>
   </div>
 </footer>
 

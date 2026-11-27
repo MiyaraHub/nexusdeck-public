@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mapa zbiorcza - NexusDeck</title>
-<meta name="description" content="Batch Map w NexusDeck zapisuje po jednym pliku w każdym presecie głośników po jednym potwierdzeniu. Funkcja Pro. Najpierw kopie zapasowe, a potem amplituner wraca do poprzedniego stanu." />
+<title>Batch Map: zapisz dwa Speaker Presety naraz | NexusDeck</title>
+<meta name="description" content="Batch Map w NexusDeck zapisuje jeden plik w Speaker Preset 1 i jeden w Preset 2 jednym potwierdzeniem, najpierw tworzy kopię każdego i przywraca odbiornik. Tylko Pro." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Mapa zbiorcza - NexusDeck" />
-<meta property="og:description" content="Batch Map w NexusDeck zapisuje po jednym pliku w każdym presecie głośników po jednym potwierdzeniu. Funkcja Pro. Najpierw kopie zapasowe, a potem amplituner wraca do poprzedniego stanu." />
+<meta property="og:title" content="Batch Map: zapisz dwa Speaker Presety naraz | NexusDeck" />
+<meta property="og:description" content="Batch Map w NexusDeck zapisuje jeden plik w Speaker Preset 1 i jeden w Preset 2 jednym potwierdzeniem, najpierw tworzy kopię każdego i przywraca odbiornik. Tylko Pro." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/batch-map/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Mapa zbiorcza - NexusDeck" />
-<meta name="twitter:description" content="Batch Map w NexusDeck zapisuje po jednym pliku w każdym presecie głośników po jednym potwierdzeniu. Funkcja Pro. Najpierw kopie zapasowe, a potem amplituner wraca do poprzedniego stanu." />
+<meta name="twitter:title" content="Batch Map: zapisz dwa Speaker Presety naraz | NexusDeck" />
+<meta name="twitter:description" content="Batch Map w NexusDeck zapisuje jeden plik w Speaker Preset 1 i jeden w Preset 2 jednym potwierdzeniem, najpierw tworzy kopię każdego i przywraca odbiornik. Tylko Pro." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/batch-map/#article",
       "headline": "Batch Map: jeden plik na preset, jedno potwierdzenie",
-      "description": "Batch Map w NexusDeck zapisuje po jednym pliku w każdym presecie głośników po jednym potwierdzeniu. Funkcja Pro. Najpierw kopie zapasowe, a potem amplituner wraca do poprzedniego stanu.",
+      "description": "Batch Map w NexusDeck zapisuje jeden plik w Speaker Preset 1 i jeden w Preset 2 jednym potwierdzeniem, najpierw tworzy kopię każdego i przywraca odbiornik. Tylko Pro.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pl"
+      "inLanguage": "pl",
+      "image": "https://nexusdeck.app/screenshots/batch-01-top.webp"
     }
   ]
 }
@@ -162,7 +163,7 @@
       "name": "Czy Batch Map jest darmowy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. To funkcja Pro."
+        "text": "Nie. Batch Map jest funkcją Pro. Free może wysyłać jeden plik naraz do Speaker Preset 1."
       }
     },
     {
@@ -170,7 +171,15 @@
       "name": "Czy najpierw robi kopię zapasową moich presetów?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak. Najpierw zapisywana jest kopia ustawień każdego presetu. Aplikacja nie potrafi jeszcze zapisać kopii z powrotem w amplitunerze."
+        "text": "Tak. Kopia każdego presetu jest najpierw zapisywana, w Kopiach zapasowych na zakładce Presety. Aplikacja nie potrafi jeszcze zapisać kopii z powrotem do odbiornika."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Który preset jest zapisywany pierwszy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Speaker Preset 1, potem Speaker Preset 2. Potem odbiornik wraca na preset, na którym był."
       }
     },
     {
@@ -178,7 +187,15 @@
       "name": "Co jeśli jeden zapis się nie powiedzie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seria zostaje zatrzymana. Presety, do których nie dotarto, są zgłaszane jako nieprzetworzone, a aplikacja informuje, czy amplituner wrócił na pierwotny preset."
+        "text": "Partia zatrzymuje się. Kolejne presety pokazują nie podjęto próby, a aplikacja mówi, że odbiornik może nie wrócić na preset, od którego zaczął."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę ustawić inną krzywą docelową dla każdego presetu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Każdy preset .ady ma własny wybór Flat, Reference lub Off (bypass), widoczny w potwierdzeniu."
       }
     },
     {
@@ -186,8 +203,54 @@
       "name": "Dlaczego Batch Map jest wyłączony dla mojego amplitunera?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wymaga sparowanego amplitunera zgłaszającego więcej niż jeden preset głośników, z włączonymi zapisami i plikiem możliwym do wysłania w bibliotece."
+        "text": "Potrzebuje używanego odbiornika, który zgłasza więcej niż jeden Speaker Preset, włączonych zapisów do odbiornika i nadającego się do wysłania pliku .ady lub .oca w bibliotece."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/batch-map/#howto",
+  "name": "Jak zapisać dwa Speaker Presety w Batch Map",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otwórz Batch Map",
+      "text": "Otwórz Curve Studio i dotknij Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Wybierz dwa pliki",
+      "text": "Dotknij dwóch krzywych z biblioteki."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Wypełnij presety",
+      "text": "Dotknij Wypełnij presety po kolei, a potem ustaw każdą krzywą docelową."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Zapisz",
+      "text": "Dotknij Zapisz Speaker Presety 1 i 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Potwierdź",
+      "text": "Przeczytaj okno i dotknij Wyślij bez możliwej do przywrócenia kopii zapasowej."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Odczytaj wyniki",
+      "text": "Zostaw aplikację otwartą, a potem odczytaj wiersz wyniku dla każdego presetu."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -242,21 +306,58 @@
     <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Batch Map</div>
     <div class="eyebrow">Pro</div>
     <h1>Batch Map: jeden plik na preset, <span class="g">jedno potwierdzenie</span></h1>
-    <p>Batch Map zapisuje po jednym pliku w każdym presecie głośników po jednym potwierdzeniu. To funkcja Pro.</p>
+    <p>Batch Map zapisuje jeden plik z biblioteki w każdym Speaker Preset po jednym potwierdzeniu, zaczynając od Preset 1. Każdy preset ma najpierw kopię zapasową, a odbiornik jest potem przywracany.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co robi</div><h2>Wypełnij kilka presetów naraz</h2></div>
-<p class="lead">Batch Map zapisuje po jednym pliku w każdym presecie głośników, zaczynając od Speaker Preset 1. Każdy zapis zastępuje kalibrację w danym presecie. Kopia presetu jest najpierw zapisywana w sekcji Kopie zapasowe na karcie Presety. Na koniec amplituner wraca na preset, na którym jest teraz.</p><p class="lead">Bez Pro arkusz nosi tytuł "Batch Map is Pro".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co robi</div><h2>Jeden plik w każdym Speaker Preset</h2></div>
+<div class="feat"><div><p class="lead">Batch Map zapisuje jeden plik z biblioteki w Speaker Preset 1 i drugi w Speaker Preset 2, po jednym potwierdzeniu. Użyj go, gdy trzymasz dwie kalibracje, na przykład jedną do filmów i jedną do muzyki, i chcesz załadować obie za jednym razem.</p>
+<p>Ekran mówi, co robi: "Zapisuje jeden plik w każdym speaker preset, zaczynając od Speaker Preset 1. Każdy zapis zastępuje kalibrację w tym presecie; kopia presetu jest najpierw zapisywana, w Kopiach zapasowych na zakładce Presety. Potem odbiornik wraca na preset, na którym jest teraz."</p>
+<ol class="steps"><li><b>Otwórz Curve Studio</b> z wiersza <b>Porównaj i Batch Map</b> krzywej albo otwórz Batch Map z zakładki Presety.</li><li><b>Dotknij Batch Map</b> w przełączniku o treści <b>Krzywa</b>, <b>Porównaj</b>, <b>Batch Map</b>.</li><li><b>Sprawdź odbiornik</b> podany u góry, tu "Marantz CINEMA 30 (DEMO)".</li></ol></div>
+<div class="shots one"><img alt="Batch Map z odbiornikiem demo podanym u góry, tekstem zakresu, pustymi miejscami Speaker Preset 1 i 2 oraz krzywymi z biblioteki do wyboru" srcset="/screenshots/batch-01-top-662.webp 662w, /screenshots/batch-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Mapa zbiorcza wysyła tylko zapisane pliki. Nie wysyła edycji (edycja trafia tylko do Preset 1, zobacz <a href="/pl/guide/send-an-edit/">Wysyłanie edycji</a>) i nie zapisuje poziomu, odległości ani filtra podziału głośników poza wartościami zawartymi w każdym pliku. Zrzuty ekranu na tej stronie pochodzą z wbudowanego amplitunera demo.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Użycie</div><h2>Wybierz pliki, a potem zapisz</h2></div>
-<ol><li>Otwórz Batch Map z biblioteki.</li><li>Dla każdego presetu wybierz <b>Leave this preset alone</b> albo wskaż krzywą. Możesz wybrać tyle plików, ile presetów ma amplituner.</li><li>Użyj <b>Fill the presets in order</b> lub <b>Swap the files between presets</b> dla szybkich układów. <b>Inspect the programmed presets</b> pokazuje, co w nich jest.</li><li>Naciśnij przycisk uruchomienia, <b>Write Speaker Preset {preset}</b> lub <b>Write Speaker Presets {first} and {last}</b>.</li><li>Przeczytaj potwierdzenie i zaakceptuj. Nie zamykaj aplikacji do zakończenia.</li></ol><p class="lead">Wybierz plik dla co najmniej jednego presetu, inaczej nic się nie uruchomi. Pliku, którego nie można odczytać, nie można zapisać.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wybierz</div><h2>Wybierz pliki</h2></div>
+<div class="feat rev"><div><p class="lead">Pod "Lub wybierz do 2 krzywych z biblioteki" aplikacja wymienia Twoje pliki .ady i .oca. Wybierz tyle, ile odbiornik ma presetów.</p>
+<ol class="steps"><li><b>Dotknij pliku</b>, na przykład "Living Room - Main Seat".</li><li><b>Dotknij drugiego pliku</b>, na przykład "Living Room - Front Row".</li><li><b>Sprawdź liczbę.</b> Przycisk brzmi teraz <b>Wypełnij presety po kolei (2)</b>.</li></ol>
+<p>Każde miejsce presetu ma nagłówek z numerem i, jeśli nadałeś mu nazwę w aplikacji, z nazwą, jak w "SPEAKER PRESET 1 · Movies". Dopóki plik nie zostanie umieszczony, miejsce oferuje <b>Zostaw ten preset w spokoju</b>, a przycisk uruchomienia mówi "Wybierz plik dla co najmniej jednego presetu".</p></div>
+<div class="shots one"><img alt="Batch Map z dwiema krzywymi wybranymi z biblioteki i przyciskiem Wypełnij presety po kolei pokazującym liczbę 2" srcset="/screenshots/batch-02-two-picked-662.webp 662w, /screenshots/batch-02-two-picked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-02-two-picked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> <b>Importuj</b> obok listy dodaje plik, jeśli tego, którego chcesz, nie ma w bibliotece. Próbki nie można wysłać, więc nie jest oferowana. Zobacz <a href="/pl/guide/library-and-import/">Biblioteka i import</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Potwierdzenie</div><h2>Przeczytaj, zanim zaakceptujesz</h2></div>
-<p class="lead">Potwierdzenie ma tytuł "Write Speaker Preset {preset}?" i podaje nazwę amplitunera. Informuje, że kalibracja w każdym presecie zostanie zastąpiona i że najpierw zapisywana jest jej kopia. Mówi też, że ta aplikacja nie potrafi jeszcze zapisać kopii z powrotem w amplitunerze. Zobacz <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wypełnij</div><h2>Wypełnij presety i ustaw każdą krzywą docelową</h2></div>
+<div class="feat"><div><p class="lead">Wypełnij umieszcza wybrane pliki w presetach, zaczynając od Speaker Preset 1. Każdy preset pokazuje potem swój plik, wybór krzywej docelowej i wiersz zgodności.</p>
+<ol class="steps"><li><b>Dotknij Wypełnij presety po kolei (2).</b> Preset 1 dostaje "Living Room - Main Seat (.ady)", a Preset 2 dostaje "Living Room - Front Row (.ady)".</li><li><b>Ustaw krzywą docelową</b> dla każdego presetu .ady: <b>Flat</b>, <b>Reference</b> lub <b>Off (bypass)</b>.</li><li><b>Przeczytaj każdy wiersz zgodności</b>, tu "Zgodny z Marantz CINEMA 30 (DEMO)" dla obu.</li><li><b>Zamień, jeśli trzeba.</b> <b>Zamień pliki między presetami</b> wymienia oba pliki.</li><li><b>Dotknij Zapisz Speaker Presety 1 i 2.</b> Przy jednym umieszczonym pliku przycisk brzmi <b>Zapisz Speaker Preset 1</b> albo preset, który wypełniłeś.</li></ol></div>
+<div class="shots one"><img alt="Oba presety wypełnione, Main Seat w Preset 1 i Front Row w Preset 2, każdy zgodny, z wyborem krzywej docelowej i przyciskiem zapisu" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Tego pliku nie można odczytać, więc nie można go zapisać." przy presecie oznacza, że ten plik nie zostanie wysłany. Zablokowany wiersz zgodności działa tak jak w <a href="/pl/guide/send-to-receiver/">Wyślij do odbiornika</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wyniki i ograniczenia</div><h2>Co zobaczysz potem</h2></div>
-<p class="lead">Każdy preset jest zgłaszany jako zapisany, zapisany częściowo, niezapisany lub nieprzetworzony. Nieudany zapis zatrzymuje serię, więc kolejne presety nie są przetwarzane. Część presetów mogła wtedy już zostać zapisana, a aplikacja informuje, że amplituner mógł nie wrócić na preset, od którego zaczął. Osobny wiersz mówi, czy amplituner wrócił.</p><p class="lead">Batch Map jest wyłączony, gdy żaden amplituner nie jest używany, gdy amplituner zgłasza jeden preset lub nie podał ich liczby, gdy zapisy są wyłączone na tym urządzeniu albo gdy w bibliotece nie ma pliku .ady lub .oca możliwego do wysłania. Próbka nie nadaje się do wysłania. Do pojedynczego zapisu użyj <a href="/pl/guide/send-to-receiver/">Send to receiver</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Potwierdź</div><h2>Przeczytaj potwierdzenie</h2></div>
+<div class="feat rev"><div><p class="lead">Jedno okno potwierdza oba zapisy. Podaje odbiornik, a potem każdy preset z jego plikiem i krzywą docelową.</p>
+<ol class="steps"><li><b>Przeczytaj tytuł</b>, <b>Zapisać Speaker Presety 1 i 2?</b></li><li><b>Sprawdź wiersze.</b> "Odbiornik: Marantz CINEMA 30 (DEMO)", "Speaker Preset 1 · Movies: Living Room - Main Seat (Reference)", "Speaker Preset 2: Living Room - Front Row (Reference)".</li><li><b>Przeczytaj ostrzeżenie.</b> "Kalibracja w każdym wymienionym wyżej presecie zostanie zastąpiona. Kopia każdego jest najpierw zapisywana, w Kopiach zapasowych na zakładce Presety, ale ta aplikacja nie potrafi jeszcze zapisać kopii z powrotem do odbiornika. Potem odbiornik wraca na preset, na którym jest teraz."</li><li><b>Dotknij Wyślij bez możliwej do przywrócenia kopii zapasowej</b> albo <b>Anuluj</b>, aby nic nie zapisywać.</li></ol></div>
+<div class="shots one"><img alt="Okno potwierdzenia zapisu Speaker Presetów 1 i 2 z odbiornikiem, każdym plikiem z jego celem Reference i ostrzeżeniem o kopii zapasowej" srcset="/screenshots/batch-04-confirm-662.webp 662w, /screenshots/batch-04-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-04-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Kopie zapasowe są zapisem ustawień presetów. Kopie zapasowe presetów pokazują "Przywracanie niedostępne" z powodem. Zobacz <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zapisywanie</div><h2>Podczas zapisu</h2></div>
+<p class="lead">Nakładka "Zapisywanie do odbiornika" zakrywa ekran: "Zostaw aplikację otwartą, dopóki to się nie skończy. Odbiornik wraca na preset, na którym był."</p>
+<ol class="steps"><li><b>Najpierw Preset 1.</b> Status brzmi "Speaker Preset 1: zapisywanie kopii zapasowej", a potem każdy krok zapisu.</li><li><b>Potem Preset 2</b>, w ten sam sposób.</li><li><b>Potem powrót.</b> "Sprawdzanie, który speaker preset jest aktywny", gdy odbiornik wraca na swój preset.</li></ol>
+<p>Pojedyncze wysłanie może trwać kilka minut, a Batch Map wykonuje dwa.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wyniki</div><h2>Odczytaj wyniki</h2></div>
+<div class="feat"><div><p class="lead">Na końcu każdy preset dostaje wiersz wyniku, a jeszcze jeden wiersz mówi, gdzie jest teraz odbiornik.</p>
+<ol class="steps"><li><b>Odczytaj Preset 1.</b> "Speaker Preset 1: zapisano. Wysyłanie zakończone. Sprawdzenie po wysłaniu odczytało Speaker Preset 1 jako aktywny; ten model nie zgłasza, czy kalibracja została sfinalizowana. Preset w poprzednim stanie jest w historii Twoich kopii zapasowych."</li><li><b>Odczytaj Preset 2</b>, tak samo dla Speaker Preset 2.</li><li><b>Odczytaj ostatni wiersz</b>, tu "Odbiornik wrócił na Speaker Preset 1."</li><li><b>Zacznij od nowa</b> przez <b>Zmapuj kolejną partię</b>, jeśli chcesz zapisać inną parę.</li></ol></div>
+<div class="shots one"><img alt="Wyniki Batch Map z zapisanymi obydwoma Speaker Presetami, każde wysłanie zakończone i odbiornikiem z powrotem na Speaker Preset 1" srcset="/screenshots/batch-05-done-662.webp 662w, /screenshots/batch-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Nieudany zapis zatrzymuje partię. Preset może pokazać "zapis nie powiódł się w połowie, więc ten preset może być częściowo zmieniony", "nie zapisano" z powodem albo "nie podjęto próby, bo poprzedni zapis się nie powiódł." Potem pojawia się "Mapa zbiorcza nie została ukończona. Niektóre presety głośników mogły już zostać zapisane, a amplituner może nie wrócić do presetu głośników, na którym zaczął." Kontrola odczytuje aktywny preset.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wyłączona</div><h2>Gdy Batch Map jest wyłączony</h2></div>
+<p class="lead">Batch Map mówi, dlaczego nie może działać. Typowe przypadki:</p>
+<ul><li>"Nie używasz żadnego odbiornika. Najpierw sparuj jeden na zakładce Połącz." Zobacz <a href="/pl/guide/connect-a-receiver/">Połącz odbiornik</a>.</li><li>"Ten odbiornik zgłasza jeden speaker preset, więc nie ma czego grupować. Użyj Wyślij do presetu."</li><li>"Ten odbiornik nie zgłosił, ile ma speaker presetów, więc Batch Map jest dla niego wyłączony. Użyj Wyślij do presetu dla pojedynczego zapisu."</li><li>"Zapisy do odbiornika są wyłączone na tym urządzeniu, więc nic nie może zostać zapisane."</li><li>"Twoja biblioteka nie ma jeszcze żadnych krzywych. Zaimportuj plik .ady lub .oca, aby przypisać go do speaker presetu."</li><li>"Twoja biblioteka zawiera tylko krzywe próbek i krzywe, których ta aplikacja nie może wysłać."</li></ul>
+<p>Dla jednego presetu naraz użyj <a href="/pl/guide/send-to-receiver/">Wyślij do odbiornika</a>. Rozwiązania dla odbiornika, który nie odpowiada, są w <a href="/pl/guide/troubleshooting/">Rozwiązywaniu problemów</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Batch Map jest funkcją Pro</h2></div>
+<div class="feat rev"><div><p class="lead">We Free tryb Batch Map pokazuje <b>Batch Map jest w Pro</b>: "Batch Map zapisuje jeden plik w każdym speaker preset jednym potwierdzeniem. To funkcja Pro."</p>
+<ol class="steps"><li><b>Dotknij Odblokuj Pro</b>, aby kupić Pro, jednorazowy zakup.</li><li><b>Albo wysyłaj jeden plik naraz</b> do Speaker Preset 1, na co Free pozwala 15 razy.</li></ol>
+<p>Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>. Aby obejrzeć dwa pliki przed zmapowaniem, użyj <a href="/pl/guide/compare-curves/">Porównaj</a>.</p></div>
+<div class="shots one"><img alt="Batch Map zablokowany we Free z komunikatem Pro, przyciskiem Odblokuj Pro i listą biblioteki poniżej" srcset="/screenshots/free-09-batch-locked-662.webp 662w, /screenshots/free-09-batch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-09-batch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli kupiłeś Pro, a nadal widzisz blokadę, użyj Przywróć zakupy w NexusDeck Pro w Ustawieniach. Zobacz <a href="/pl/guide/settings-and-about/">Ustawienia i O aplikacji</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -265,10 +366,22 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Czy Batch Map jest darmowy?</summary><div class="body">Nie. To funkcja Pro.</div></details>
-    <details><summary>Czy najpierw robi kopię zapasową moich presetów?</summary><div class="body">Tak. Najpierw zapisywana jest kopia ustawień każdego presetu. Aplikacja nie potrafi jeszcze zapisać kopii z powrotem w amplitunerze.</div></details>
-    <details><summary>Co jeśli jeden zapis się nie powiedzie?</summary><div class="body">Seria zostaje zatrzymana. Presety, do których nie dotarto, są zgłaszane jako nieprzetworzone, a aplikacja informuje, czy amplituner wrócił na pierwotny preset.</div></details>
-    <details><summary>Dlaczego Batch Map jest wyłączony dla mojego amplitunera?</summary><div class="body">Wymaga sparowanego amplitunera zgłaszającego więcej niż jeden preset głośników, z włączonymi zapisami i plikiem możliwym do wysłania w bibliotece.</div></details>
+    <details open><summary>Czy Batch Map jest darmowy?</summary><div class="body">Nie. Batch Map jest funkcją Pro. Free może wysyłać jeden plik naraz do Speaker Preset 1.</div></details>
+    <details><summary>Czy najpierw robi kopię zapasową moich presetów?</summary><div class="body">Tak. Kopia każdego presetu jest najpierw zapisywana, w Kopiach zapasowych na zakładce Presety. Aplikacja nie potrafi jeszcze zapisać kopii z powrotem do odbiornika.</div></details>
+    <details><summary>Który preset jest zapisywany pierwszy?</summary><div class="body">Speaker Preset 1, potem Speaker Preset 2. Potem odbiornik wraca na preset, na którym był.</div></details>
+    <details><summary>Co jeśli jeden zapis się nie powiedzie?</summary><div class="body">Partia zatrzymuje się. Kolejne presety pokazują nie podjęto próby, a aplikacja mówi, że odbiornik może nie wrócić na preset, od którego zaczął.</div></details>
+    <details><summary>Czy mogę ustawić inną krzywą docelową dla każdego presetu?</summary><div class="body">Tak. Każdy preset .ady ma własny wybór Flat, Reference lub Off (bypass), widoczny w potwierdzeniu.</div></details>
+    <details><summary>Dlaczego Batch Map jest wyłączony dla mojego amplitunera?</summary><div class="body">Potrzebuje używanego odbiornika, który zgłasza więcej niż jeden Speaker Preset, włączonych zapisów do odbiornika i nadającego się do wysłania pliku .ady lub .oca w bibliotece.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Porównaj krzywe</h3><p>Pro: nałóż dwie krzywe, odczytaj pasek różnicy i analizę A / B albo zapisz każdą w presecie.</p></a>
+      <a class="gcard" href="/pl/guide/library-backup/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Zakładka Kopia zapasowa</h3><p>Wyeksportuj bibliotekę do jednego pliku .ndbackup i przywróć ją przez Scal lub Zastąp. Funkcja Pro.</p></a>
+    </div>
   </div>
 </section>
 
@@ -298,7 +411,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

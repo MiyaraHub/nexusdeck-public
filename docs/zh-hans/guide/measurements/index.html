@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>查看测量数据与 Dirac 项目 - NexusDeck</title>
-<meta name="description" content="NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。" />
+<title>查看测量和 MultEQ-X 项目 | NexusDeck</title>
+<meta name="description" content="在 NexusDeck 中查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量：扬声器、麦克风位置和目标；.mdat 会被拒绝。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="查看测量数据与 Dirac 项目 - NexusDeck" />
-<meta property="og:description" content="NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。" />
+<meta property="og:title" content="查看测量和 MultEQ-X 项目 | NexusDeck" />
+<meta property="og:description" content="在 NexusDeck 中查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量：扬声器、麦克风位置和目标；.mdat 会被拒绝。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/measurements/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="查看测量数据与 Dirac 项目 - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。" />
+<meta name="twitter:title" content="查看测量和 MultEQ-X 项目 | NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck 中查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量：扬声器、麦克风位置和目标；.mdat 会被拒绝。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/measurements/#article",
-      "headline": "测量数据用于查看，而非发送",
-      "description": "NexusDeck 可让你查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量数据。它们仅供查看，绝不会发送，.mdat 会被拒绝。",
+      "headline": "可打开并比较的测量",
+      "description": "在 NexusDeck 中查看 .frd、REW 文本、Dirac Live .liveproject 和 MultEQ-X .mqx 测量：扬声器、麦克风位置和目标；.mdat 会被拒绝。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hans",
-      "image": "https://nexusdeck.app/screenshots/phone-measurements.webp"
+      "image": "https://nexusdeck.app/screenshots/measure-01-imported.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "我可以把测量数据发送到接收机吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不可以。测量数据仅供查看，绝不会发送。"
+        "text": "不能。测量不含滤波器，其中没有可发送的内容。用于发送的文件是 .ady 或 .oca。"
       }
     },
     {
@@ -171,7 +171,7 @@
       "name": "为什么 .mdat 被拒绝？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck 不支持 .mdat。导入时会说明这一点，且不会添加任何内容。"
+        "text": "NexusDeck 不读取 REW .mdat 项目。请从 REW 将测量导出为 .frd 或文本，然后导入该文件。"
       }
     },
     {
@@ -179,7 +179,7 @@
       "name": "它能读取 Dirac .liveproject 中的滤波器吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不能。它读取项目的测量数据，而不读取滤波器。"
+        "text": "不能。它读取项目中的实测响应。滤波器以应用无法读取的形式存储。"
       }
     },
     {
@@ -187,8 +187,64 @@
       "name": "MultEQ-X .mqx 文件会变成曲线吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不会。它包含测量数据、设置和目标，但没有滤波器，因此只能查看，绝不会转换。"
+        "text": "不能。它包含测量、扬声器设置和目标，但没有校正滤波器，所以只能查看，从不转换。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么 .mqx 的采样率显示“推算得出”？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "文件中没有写明。应用根据测得的扬声器距离推算出 48 kHz，并如实说明。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "测量计入 Free 的上限吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不计入。Free 的上限是三个曲线文件，外加示例。测量不计数。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/measurements/#howto",
+  "name": "如何在 NexusDeck 中查看 MultEQ-X 项目",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "导入 .mqx",
+      "text": "在曲线标签页点按“导入”，选择 MultEQ-X 项目文件。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "打开它",
+      "text": "滚动到“测量”标题，点按项目行。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "阅读项目卡片",
+      "text": "查看通道、麦克风位置、麦克风校正和采样率。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "选择扬声器",
+      "text": "点按“扬声器”下的标签来绘制该扬声器。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "选择位置和目标",
+      "text": "点按一个“麦克风位置”标签或“全部”，再点按一个“目标曲线”标签：Reference 或 Flat。"
     }
   ]
 }
@@ -228,6 +284,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -241,39 +298,66 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 测量数据</div>
-    <div class="eyebrow">资料库</div>
-    <h1>测量数据<span class="g">用于查看，而非发送</span></h1>
-    <p>测量数据不是曲线。NexusDeck 保存它供你查看，绝不会把它发送到接收机。</p>
+    <div class="eyebrow">你的资料库</div>
+    <h1><span class="g">可打开并比较</span>的测量</h1>
+    <p>测量不是曲线。NexusDeck 把它放在单独的标题下，方便你绘制图表，并用 Pro 进行比较。</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">支持什么</div>
-      <h2>可查看的格式</h2>
-    </div>
-<table class="t" style="margin-top:14px"><thead><tr><th>文件</th><th>来源</th><th>您能获得什么</th></tr></thead><tbody><tr><td>.frd</td><td>测量工具</td><td>频率、幅度，以及（如有）相位</td></tr><tr><td>REW .txt</td><td>REW</td><td>频率、幅度，以及（如有）相位</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>项目的测量数据。不读取滤波器</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>测量数据、设置和目标。没有滤波器</td></tr><tr><td>.mdat</td><td>-</td><td>导入时被拒绝</td></tr></tbody></table><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDeck 测量数据列表" srcset="/screenshots/phone-measurements-414.webp 414w, /screenshots/phone-measurements.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-measurements.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>测量数据列表</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">本应用</div>
-      <h2>打开、重命名、删除</h2>
-    </div>
-<p class="lead">列表上写着：<strong>保存在此处供查看。测量数据不是曲线，绝不会发送到接收机。</strong></p><p class="lead">每个磁贴会打开对应格式的查看器：一个用于 .frd 和 REW 文本，一个用于 Dirac Live 项目，一个用于 MultEQ-X 项目。</p><p class="lead">导入与你已有的测量数据内容相同的测量数据时，NexusDeck 会询问是否导入第二份副本。</p><p class="lead">打开磁贴只会显示测量数据。查看时接收机上的内容不会改变。</p><p class="lead">磁贴菜单有<strong>重命名</strong>和<strong>删除</strong>。如果文件无法读取，拒绝提示会指出故障，且不会添加任何内容。</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">限制</div>
-      <h2>它不做什么</h2>
-    </div>
-<ul><li>它绝不会发送测量数据。<code>.mqx</code>文件不包含滤波器，因此没有可发送的内容，NexusDeck 也绝不会转换它。</li><li>它不会读取 Dirac Live .liveproject 中的滤波器。</li><li>它不会根据测量数据构建曲线。</li><li>每个文件的导入上限为 100 MB。</li><li>它绝不会根据测量数据向你的接收机写入任何内容。</li></ul><p class="lead">测量数据包含在<a href="/zh-hans/guide/library-backup/">资料库备份</a>中。</p><p class="lead">测量数据记录的是麦克风在你的房间里听到的内容。曲线则是接收机可以接收的校准文件。NexusDeck 把两者分开，因此测量数据绝不会被误认为可发送的内容。</p><p class="lead">给测量数据重命名以区分不同的采集，例如按房间或日期。</p><p class="lead">REW、Dirac Live 和 MultEQ-X 是其他公司的产品。NexusDeck 与它们没有隶属关系。</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">测量数据</div><h2>“测量”标题</h2></div>
+<div class="feat"><div><p class="lead">测量记录了麦克风在你的房间里听到的内容。曲线是接收机可以接收的校准文件。NexusDeck 把两者分开保存：曲线在<b>曲线</b>标签页的顶部，测量在列表末尾自己的<b>测量</b>标题下。</p>
+<ol class="steps"><li><b>滚动到</b>曲线标签页的末尾。</li><li><b>阅读标题。</b>它写着<b>保存在这里供查看。测量不是曲线，永远不会发送到接收机。</b></li><li><b>找到你的文件。</b>每一行给出名称、类型和简短摘要，例如<b>Living Room Measurements.mqx</b>、<b>MultEQ-X 项目 · 20 个通道，3 个麦克风位置</b>，以及导入时间。</li><li><b>打开它。</b>点按该行打开它的查看器。</li></ol>
+<p>本页的截图来自内置的演示接收机，显示为 Marantz CINEMA 30 (DEMO)，并已导入一个 MultEQ-X 项目。</p></div>
+<div class="shots one"><img alt="曲线标签页滚动到“测量”标题，Living Room Measurements.mqx 列为 MultEQ-X 项目，20 个通道，3 个麦克风位置" srcset="/screenshots/measure-01-imported-662.webp 662w, /screenshots/measure-01-imported.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-01-imported.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>按设计，测量行没有发送控件。它们也不计入 Free 的三个曲线文件上限；参见 <a href="/zh-hans/guide/free-and-pro/">Free 与 Pro</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">导入</div><h2>导入测量</h2></div>
+<div class="feat rev"><div><p class="lead">测量与曲线通过同一个<b>导入</b>按钮导入。NexusDeck 会自动把它们归入“测量”。</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>文件</th><th>来源</th><th>你看到的内容</th></tr></thead><tbody><tr><td>.frd</td><td>测量工具</td><td>一条频率响应，如果文件包含相位则一并显示</td></tr><tr><td>.txt</td><td>REW 导出文件</td><td>一条频率响应，如果文件包含相位则一并显示</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>每个扬声器和麦克风位置的实测响应。不读取滤波器</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>响应、目标和扬声器设置。文件不含滤波器</td></tr><tr><td>.mdat</td><td>REW 项目</td><td>已拒绝</td></tr></tbody></table>
+<ol class="steps"><li>在曲线标签页<b>点按导入</b>。</li><li>在系统文件选择器中<b>选择文件</b>。MultEQ-X 项目是通过内容识别的。</li><li><b>等待提示。</b>新的一行会出现在“测量”下。</li></ol></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>REW .mdat 项目会被拒绝，并提示<b>NexusDeck 不读取 REW .mdat 项目。请在 REW 中将测量导出为 .frd 或文本，再导入该文件。</b>读取后不是项目的文件也会如实说明，例如<b>此文件无法读取为 MultEQ-X 项目，因此没有导入任何内容。</b>更多内容见<a href="/zh-hans/guide/library-and-import/">资料库与导入</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">重复项</div><h2>同一个测量导入两次</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck 比较的是数据而不是名称。导入一个与现有测量数据相同的测量时，它会先询问。</p>
+<ol class="steps"><li><b>阅读对话框。</b>标题为<b>已导入</b>，并列出两个文件的名称。</li><li><b>做出选择。</b><b>跳过</b>保留你已有的那个。<b>导入副本</b>会再添加一个。</li></ol></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>选择<b>跳过</b>之后，提示显示<b>未导入：“名称”已在你的测量中。</b>其他内容不会有任何变化。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">MultEQ-X</div><h2>打开 MultEQ-X 项目</h2></div>
+<div class="feat rev"><div><p class="lead">MultEQ-X 查看器显示 MultEQ-X 测得的内容:每只扬声器在每个麦克风位置各有一条响应,均为任何校正之前的结果。MultEQ-X 项目接下来的计划见<a href="/zh-hans/features/#coming-soon">即将推出</a>列表。</p>
+<ol class="steps"><li>在“测量”下<b>点按 .mqx 行</b>。查看器以文件名为标题，顶部栏中有<b>分享文件</b>。</li><li><b>阅读 MULTEQ-X 项目卡片。</b>它列出项目中的<b>通道</b>（20）、<b>麦克风位置</b>（3）、<b>麦克风校正</b>（ACM1H）、<b>采样率</b>和<b>备注</b>。</li><li><b>选择扬声器。</b>点按<b>扬声器</b>下的标签，从<b>前左</b>到<b>低音炮</b>。下方的图表会绘制它。</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X 项目查看器，显示 20 个通道、3 个麦克风位置、ACM1H 麦克风校正、推算得出的 48 kHz 采样率和扬声器标签" srcset="/screenshots/measure-02-mqx-view-662.webp 662w, /screenshots/measure-02-mqx-view.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-02-mqx-view.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>采样率一行显示<b>48 kHz，文件中未写明；根据测得的扬声器距离推算得出</b>。文件没有写明，所以应用会说明这个数字是怎么得来的。如果某些响应无法读取，查看器会说明有多少条未显示。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">图表控件</div><h2>麦克风位置和目标曲线</h2></div>
+<div class="feat"><div><p class="lead">图表下方有两行标签，用来选择为你选定的扬声器绘制什么。</p>
+<ol class="steps"><li><b>选择麦克风位置。</b>在<b>麦克风位置</b>下点按一个，例如<b>MLP M</b>、<b>MLP R</b>或<b>MLP L</b>，或点按<b>全部</b>把所有位置一起绘制。</li><li><b>选择目标曲线。</b>在<b>目标曲线</b>下点按<b>Reference</b>或<b>Flat</b>，绘制项目在该模式下的目标。</li><li>用上面的标签<b>切换扬声器</b>，绘制另一个扬声器。</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X 查看器图表，含麦克风位置标签 MLP M、MLP R、MLP L 和“全部”，以及目标曲线标签 Reference 和 Flat" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果项目在该模式下没有该扬声器的目标，查看器会提示<b>此项目在该模式下没有此扬声器的目标曲线点。</b>在 MultEQ-X 中设置的目标滤波器不会绘制，查看器会说明有多少个。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">扬声器设置</div><h2>项目中的扬声器设置</h2></div>
+<div class="feat rev"><div><p class="lead">查看器还会列出<b>项目中的扬声器设置</b>：每个扬声器的<b>微调</b>、<b>距离</b>、<b>分频</b>和<b>扬声器尺寸</b>（<b>小</b>、<b>大</b>或<b>无</b>），以及每个低音炮的微调和距离。</p>
+<p>它们是保存在 MultEQ-X 项目中的值。它们读取自文件，而不是你的接收机。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>应用不认识的尺寸会显示<b>无法识别</b>以及原始值。文件没有把某个低音炮的值对应到具体低音炮时，会显示<b>未知：文件没有说明它属于哪个低音炮</b>。NexusDeck 从不把这些写入接收机；更改扬声器设置请使用 AVR Maestro。参见<a href="/zh-hans/guide/speaker-settings/">扬声器设置</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">其他查看器</div><h2>.frd、REW 文本和 Dirac Live 项目</h2></div>
+<div class="feat"><div><ul><li><b>.frd 和 REW .txt。</b>查看器绘制文件中的那一条响应，并列出<b>来自文件</b>的内容：<b>文件名</b>、<b>点数</b>、<b>文件中的范围</b>和<b>相位</b>，以及最低和最高电平。在 20 Hz 到 20 kHz 之间少于 2 个点的文件没有可绘制的内容，查看器会如实说明。</li><li><b>Dirac Live .liveproject。</b>查看器绘制每个扬声器在每个麦克风位置的实测响应。它会说明 Dirac Live 项目中的校正滤波器以本应用无法读取的形式存储，因此不显示，也无法发送到接收机。麦克风校准是否已应用并不清楚。发送录制的 Dirac Live 抓包是<a href="/zh-hans/guide/presets-and-backups/">预设标签页</a>上的另一项功能；参见 <a href="/zh-hans/guide/dirac-live/">Dirac Live</a>。</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">重命名和删除</div><h2>重命名或删除测量</h2></div>
+<div class="feat rev"><div><ol class="steps"><li>在“测量”下<b>找到该行</b>。</li><li><b>点按“显示菜单”</b>，即该行上的三个点。</li><li><b>重命名。</b>点按<b>重命名</b>，在<b>重命名测量</b>中输入新名称。按房间或日期命名，便于区分不同的采集。</li><li><b>删除。</b>点按<b>删除</b>并确认<b>删除测量？</b></li></ol></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>删除会把测量从资料库中移除。测量会随<a href="/zh-hans/guide/library-backup/">资料库备份</a>一起保存，所以如果以后可能还要用，请先做一个备份。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">限制</div><h2>测量从不做的事</h2></div>
+<div class="feat"><div><ul><li>测量绝不会从任何界面发送到接收机。</li><li>一个 .mqx 不含校正滤波器，因为 MultEQ-X 是在发送时计算这些的。所以里面没有可发送的内容，NexusDeck 也绝不会把它转换成曲线。</li><li>NexusDeck 不会根据测量生成曲线，曲线编辑器只处理已存储的 .ady 或 .oca；参见<a href="/zh-hans/guide/edit-gains/">编辑增益</a>。</li><li>打开测量只是查看它。你查看期间，接收机上的任何内容都不会改变。</li><li>要叠加比较两个校准文件，请使用<a href="/zh-hans/guide/compare-curves/">比较曲线</a>；曲线在<a href="/zh-hans/guide/curve-page-and-charts/">曲线页面</a>上读取。</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +365,26 @@
       <div class="eyebrow">常见问题</div>
       <h2>常见问题解答</h2>
     </div>
-    <details open><summary>我可以把测量数据发送到接收机吗？</summary><div class="body">不可以。测量数据仅供查看，绝不会发送。</div></details>
-    <details><summary>为什么 .mdat 被拒绝？</summary><div class="body">NexusDeck 不支持 .mdat。导入时会说明这一点，且不会添加任何内容。</div></details>
-    <details><summary>它能读取 Dirac .liveproject 中的滤波器吗？</summary><div class="body">不能。它读取项目的测量数据，而不读取滤波器。</div></details>
-    <details><summary>MultEQ-X .mqx 文件会变成曲线吗？</summary><div class="body">不会。它包含测量数据、设置和目标，但没有滤波器，因此只能查看，绝不会转换。</div></details>
+    <details open><summary>我可以把测量数据发送到接收机吗？</summary><div class="body">不能。测量不含滤波器，其中没有可发送的内容。用于发送的文件是 .ady 或 .oca。</div></details>
+    <details><summary>为什么 .mdat 被拒绝？</summary><div class="body">NexusDeck 不读取 REW .mdat 项目。请从 REW 将测量导出为 .frd 或文本，然后导入该文件。</div></details>
+    <details><summary>它能读取 Dirac .liveproject 中的滤波器吗？</summary><div class="body">不能。它读取项目中的实测响应。滤波器以应用无法读取的形式存储。</div></details>
+    <details><summary>MultEQ-X .mqx 文件会变成曲线吗？</summary><div class="body">不能。它包含测量、扬声器设置和目标，但没有校正滤波器，所以只能查看，从不转换。</div></details>
+    <details><summary>为什么 .mqx 的采样率显示“推算得出”？</summary><div class="body">文件中没有写明。应用根据测得的扬声器距离推算出 48 kHz，并如实说明。</div></details>
+    <details><summary>测量计入 Free 的上限吗？</summary><div class="body">不计入。Free 的上限是三个曲线文件，外加示例。测量不计数。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>资料库与导入</h3><p>“曲线”标签页、“导入”按钮、哪些文件可以导入，以及 Free 对三个曲线文件的限制。</p></a>
+      <a class="gcard" href="/zh-hans/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>浏览、搜索和排序</h3><p>“曲线”标签页上的搜索、筛选标签、排序、评分筛选，以及网格或列表视图。</p></a>
+      <a class="gcard" href="/zh-hans/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>选择多条曲线</h3><p>长按可选择多条曲线，然后一次性比较、删除、移到文件夹或添加标签。</p></a>
+      <a class="gcard" href="/zh-hans/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>文件夹、标签、评分和备注</h3><p>在曲线的详情页把它放进文件夹、添加标签、评分并写备注。</p></a>
+      <a class="gcard" href="/zh-hans/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>曲线页面与图表</h3><p>曲线页面：图表、通道标签、发送、比较、编辑增益、导出、分享和 Curve Studio。</p></a>
+      <a class="gcard" href="/zh-hans/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>曲线详情</h3><p>详情页：文件信息、你的卡片，以及每个通道的滤波器、脉冲响应和群延迟图表。</p></a>
+    </div>
   </div>
 </section>
 
@@ -312,9 +412,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

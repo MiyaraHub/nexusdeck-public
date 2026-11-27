@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Hibaelhárítás - NexusDeck</title>
-<meta name="description" content="Javítsa a gyakori NexusDeck problémákat: nem található vevő, blokkolt küldés, készenlétben lévő vevő, elhasznált ingyenes küldések és olvashatatlan vevőadatok." />
+<title>Küldések, párosítás és Dirac Live hibaelhárítása | NexusDeck</title>
+<meta name="description" content="Javítsd a NexusDeck problémáit a látott üzenet alapján: vevőkészülék nem található, Letiltott fájl, készenlét, zárolt ingyenes küldések, Visszaállítás nem érhető el és Dirac Live port hibák." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Hibaelhárítás - NexusDeck" />
-<meta property="og:description" content="Javítsa a gyakori NexusDeck problémákat: nem található vevő, blokkolt küldés, készenlétben lévő vevő, elhasznált ingyenes küldések és olvashatatlan vevőadatok." />
+<meta property="og:title" content="Küldések, párosítás és Dirac Live hibaelhárítása | NexusDeck" />
+<meta property="og:description" content="Javítsd a NexusDeck problémáit a látott üzenet alapján: vevőkészülék nem található, Letiltott fájl, készenlét, zárolt ingyenes küldések, Visszaállítás nem érhető el és Dirac Live port hibák." />
 <meta property="og:url" content="https://nexusdeck.app/hu/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Hibaelhárítás - NexusDeck" />
-<meta name="twitter:description" content="Javítsa a gyakori NexusDeck problémákat: nem található vevő, blokkolt küldés, készenlétben lévő vevő, elhasznált ingyenes küldések és olvashatatlan vevőadatok." />
+<meta name="twitter:title" content="Küldések, párosítás és Dirac Live hibaelhárítása | NexusDeck" />
+<meta name="twitter:description" content="Javítsd a NexusDeck problémáit a látott üzenet alapján: vevőkészülék nem található, Letiltott fájl, készenlét, zárolt ingyenes küldések, Visszaállítás nem érhető el és Dirac Live port hibák." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Kalibrációs fájlkönyvtár Denon és Marantz AV-vevőkhöz.",
+      "description": "Kalibrációs könyvtár .ady, .oca, Dirac Live és MultEQ-X fájlokhoz, Denon és Marantz AV-vevőkészülékekhez.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Hibaelhárítás",
-      "description": "Javítsa a gyakori NexusDeck problémákat: nem található vevő, blokkolt küldés, készenlétben lévő vevő, elhasznált ingyenes küldések és olvashatatlan vevőadatok.",
+      "description": "Javítsd a NexusDeck problémáit a látott üzenet alapján: vevőkészülék nem található, Letiltott fájl, készenlét, zárolt ingyenes küldések, Visszaállítás nem érhető el és Dirac Live port hibák.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "hu"
+      "inLanguage": "hu",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Miért mondta egy küldés, hogy nem ment el semmi?",
+      "name": "Miért nem találja a keresés a vevőkészülékemet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Az alkalmazás megtagadja a küldést, ha nem lehet biztos benne, hogy biztonságos, például ha a vevő készenlétben van, vagy nem jelentette a típusát. Olvassa el az üzenetet, szüntesse meg az okot, és próbálja újra."
+        "text": "Lehet, hogy másik hálózaton van, vagy nem hirdeti magát. Kapcsold be a hálózati vezérlést a vevőkészüléken, vagy add hozzá IP-címmel."
       }
     },
     {
       "@type": "Question",
-      "name": "Miért zárolt a 2. hangszóró-előbeállítás?",
+      "name": "Miért Letiltott a fájlom a vevőkészülékhez?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A Free változatban a küldések csak az 1. hangszóró-előbeállításra mennek, és a szerkesztett görbék is csak az 1. előbeállításra. A Pro bármely hangszóró-előbeállítást megnyitja a fájlküldésekhez."
+        "text": "Másik modellhez vagy MultEQ verzióhoz készült. A vevőkészülék elutasítja a másik készülékhez készült fájlt. Küldj olyan fájlt, amely ehhez a vevőkészülékhez készült."
       }
     },
     {
       "@type": "Question",
-      "name": "Elhasználtam mind a 15 ingyenes küldést. Kaphatok többet?",
+      "name": "Miért nem tudok visszaállítani egy előbeállítás-mentést?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A számláló élettartamra szóló összesítés, és túléli az újratelepítést. A Pro megszünteti a korlátot. Lásd: Free és Pro."
+        "text": "Minden előbeállítás-mentés ma azt mutatja, hogy a Visszaállítás nem érhető el, mert a visszaírása azt jelentené, hogy olyan értékeket találunk ki, amelyeket a vevőkészülék nem jelentett."
       }
     },
     {
       "@type": "Question",
-      "name": "Hol kaphatok segítséget?",
+      "name": "Mit jelent a Dirac Live port hiba?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A Settings > About > Support and Community tartalmazza a Discord Community és egy megosztható naplók zip fájlt."
+        "text": "A vevőkészülék nem válaszolt a Dirac Live portján. Kapcsold be, várd meg, amíg teljesen elindul, és próbáld újra."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Miért vannak szüneteltetve a küldések Free szinten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Az ingyenes küldések számát nem sikerült beolvasni. Koppints az Újra ellenőrzésre; az alkalmazás sosem kezeli nullának a be nem olvasott számot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hogyan kérjek segítséget egy hibához?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exportáld a Minden releváns naplót a Névjegyből, és küldd el e-mailben a támogatásnak a pontos üzenettel."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Hogyan javítsd a nem talált NexusDeck vevőkészüléket",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ellenőrizd a hálózatot",
+      "text": "Tedd az eszközt ugyanarra a Wi-Fi hálózatra, mint a vevőkészülék."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Kapcsold be a hálózati vezérlést",
+      "text": "A vevőkészülék hálózati beállításában állítsd be a hálózati vezérlést vagy a hálózati készenlétet bekapcsoltra."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Keress újra",
+      "text": "Koppints a Keresés újra gombra a Vevőkészülék hozzáadása lapon."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Add hozzá IP-címmel",
+      "text": "Írd be a vevőkészülék címét, és koppints a Hozzáadás IP-címmel gombra."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Ellenőrizd a címet",
+      "text": "Ha semmi sem válaszolt, vesd össze a címet a vevőkészülék hálózati információs képernyőjével."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/features/">Funkciók</a>
       <a href="/hu/guide/">Felhasználói útmutató</a>
       <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
       <a href="/hu/guide/supported-receivers/">Készülékek</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/hu/">Főoldal</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; Hibaelhárítás</div>
     <div class="eyebrow">Beállítások és súgó</div>
     <h1>Hiba<span class="g">elhárítás</span></h1>
-    <p>Keresse meg a látott üzenetet, majd olvassa el, mit jelent és mit tegyen. Itt minden sor az alkalmazás saját szövegezéséből származik.</p>
+    <p>Keresd meg a látott üzenetet, majd olvasd el az okát és a számozott javítást. Minden itt idézett üzenet az alkalmazás saját szövege.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">A vevő megkeresése</div><h2>Pásztázási és párosítási problémák</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Amit lát</th><th>Mit tegyen</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan</td><td>Adja hozzá IP-cím alapján. Lehet, hogy másik hálózaton van, vagy nem hirdeti magát.</td></tr>
-        <tr><td>Nothing at the address answered as a Denon or Marantz receiver</td><td>Ellenőrizze a címet, és hogy ez az eszköz ugyanazon a hálózaton van-e.</td></tr>
-        <tr><td>A pásztázás és az IP megadása is sikertelen iOS-en</td><td>Engedélyezze a Local Network hozzáférést az iOS Settings > Privacy & Security > Local Network menüben.</td></tr>
-        <tr><td>Only one of the two searches could run</td><td>Az Android blokkolhatja a multicast válaszokat. Adja hozzá a vevőt IP-cím alapján.</td></tr>
-        <tr><td>A NexusDeck Free egy vevőt párosít, plusz a demót</td><td>Oldja fel a Prót többhöz.</td></tr>
-        <tr><td>A vevő nem válaszol többé</td><td>Használja a Refresh receiver details vagy a Find this receiver funkciót a vevő menüjében. Ellenőrizze, hogy a hálózati készenlét be van-e kapcsolva.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Küldések</div><h2>Miért nem ment el semmi</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Amit lát</th><th>Mit tegyen</th></tr></thead>
-      <tbody>
-        <tr><td>The receiver is in standby. Nothing was sent.</td><td>Kapcsolja be, és próbálja újra. A NexusDeck nem ébreszt fel vevőt.</td></tr>
-        <tr><td>Receiver writes are turned off in Settings, so nothing was sent.</td><td>Az írás alapból be van kapcsolva. A kapcsoló az About hibakeresési menüjében van.</td></tr>
-        <tr><td>The receiver did not report its MultEQ version</td><td>Frissítse a vevőt a Connect fülön, majd próbálja újra.</td></tr>
-        <tr><td>The model was not read, so it is not known whether they match</td><td>Frissítse a vevőt, majd próbálja újra.</td></tr>
-        <tr><td>Egy .oca fájl blokkolva van</td><td>A vevőnek nincs ismert szűrőfelépítése. Küldjön helyette .ady fájlt.</td></tr>
-        <tr><td>Sending to Speaker Preset 2 is a Pro feature</td><td>Küldjön az 1. hangszóró-előbeállításra, vagy oldja fel a Prót.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">A teljes folyamatért lásd: <a href="/hu/guide/send-to-receiver/">Küldés a vevőre</a>.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Korlátok</div><h2>Ingyenes küldések és a számláló</h2></div>
-    <p class="lead">A Free az alkalmazás élettartama alatt 15 küldést engedélyez, csak az 1. hangszóró-előbeállításra. A Dirac Live küldések is számítanak. A demó vevő soha nem használ el egyet sem. Ha a számláló nem olvasható, a küldés szünetel, és soha nem feltételeznek nullát. Ha a Pro állapota helytelennek tűnik, koppintson a Settings menüben a Check again vagy a Restore Purchases gombra.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Még mindig elakadt</div><h2>Támogatás kérése</h2></div>
-    <p class="lead">Nyissa meg a Settings > About > Support and Community részt, és exportálja az <b>All Relevant Logs</b> elemet. A hálózati címek, MAC-címek, sorozatszámok és hálózatnevek a zip fájlban mindig el vannak rejtve. A vevő menüjében van egy <b>Diagnostic probe</b> is. Lefuttatja a bekapcsolási és elérhetőségi ellenőrzéseket, és Ön választja meg, hová kerül a jelentés.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A vevő megkeresése</div><h2>A keresés nem talál vevőkészüléket</h2></div>
+<div><p class="lead"><b>Ok.</b> Ezt látod: "Egy vevőkészülék sem válaszolt a keresésre. Lehet, hogy másik hálózaton van, vagy nem hirdeti magát. Add hozzá IP-címmel lent." A keresés a magukat hirdető Denon és Marantz vevőkészülékeket hallgatja. A másik hálózaton lévő vevőkészülék, vagy az, amelyiken ki van kapcsolva a hálózati vezérlés, nem válaszol. Néhány telefonon az Android blokkolja a multicast válaszokat, és az alkalmazás azt mondja, hogy a két keresésből csak az egyik futhatott.</p><ol class="steps"><li><b>Ellenőrizd a hálózatot.</b> Tedd a telefont vagy táblagépet ugyanarra a Wi-Fi hálózatra, mint a vevőkészülék, ne vendéghálózatra.</li><li><b>Kapcsold be a hálózati vezérlést.</b> A vevőkészüléken állítsd be a hálózati vezérlést vagy a hálózati készenlétet bekapcsoltra a hálózati beállítás menüjében, hogy készenléti állapotban is válaszoljon.</li><li><b>Koppints a Keresés újra gombra.</b> Várd meg, amíg a keresés befejeződik.</li><li><b>Add hozzá IP-címmel.</b> Olvasd le a címet a vevőkészülék hálózati információs képernyőjéről, írd be az <b>IP-cím</b> mezőbe, és koppints a <b>Hozzáadás IP-címmel</b> gombra.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> iPhone-on vagy iPaden, ha a Helyi hálózat hozzáférésnél a Ne engedélyezd lehetőséget választottad, kapcsold be a NexusDecket az iOS Beállítások > Adatvédelem és biztonság > Helyi hálózat részben. Ha a keresés el sem tudott indulni, ugorj egyenesen a 4. lépésre. A teljes lépések a <a href="/hu/guide/connect-a-receiver/">Vevőkészülék csatlakoztatása</a> oldalon vannak.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A vevő megkeresése</div><h2>Semmi sem válaszolt a beírt címen</h2></div>
+<div class="feat"><div><p class="lead"><b>Ok.</b> Ezt látod: "Semmi sem válaszolt Denon vagy Marantz vevőkészülékként a(z) {address} címen. Ellenőrizd a címet, és hogy ez az eszköz ugyanazon a hálózaton van." Párosítás előtt az alkalmazás lekéri a címtől az eszközadatokat. Semmi sem válaszolt ott Denon vagy Marantz vevőkészülékként: elírt cím, új címre költözött vevőkészülék, vagy másik eszköz azon a címen.</p><ol class="steps"><li><b>Ellenőrizd a címet.</b> Vesd össze számjegyről számjegyre a vevőkészülék saját hálózati információs képernyőjével.</li><li><b>Ellenőrizd a hálózatot.</b> A NexusDecket futtató eszköznek ugyanazon a hálózaton kell lennie.</li><li><b>Írd be újra, és koppints a Hozzáadás IP-címmel gombra.</b> Ha számok helyett nevet írtál be, és ezt látod: "Ez nem IP-cím vagy gépnév.", írd be a numerikus címet.</li></ol></div>
+<div class="shots one"><img alt="A Vevőkészülék hozzáadása lap piros üzenettel, hogy a beírt címen semmi sem válaszolt Denon vagy Marantz vevőkészülékként" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Egy már párosított vevőkészülék, amelynek megváltozott a címe, újra megtalálható a Csatlakozás menüjében lévő <b>Készülékem keresése</b> funkcióval. Az alkalmazás a tárolt címet csak pontos MAC- vagy sorozatszám-egyezésnél módosítja.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tápellátás</div><h2>A vevőkészülék készenléti állapotban van, vagy nem olvasható az áramállapota</h2></div>
+<div><p class="lead"><b>Ok.</b> A küldéshez, előbeállítás-olvasáshoz vagy mentéshez be kell kapcsolni a vevőkészüléket. Ezt láthatod: "A vevőkészülék készenléti állapotban van", "A vevőkészülék készenléti állapotban van. Semmi sem lett elküldve. Kapcsold be, és próbáld újra." vagy "Nem sikerült beolvasni, hogy be van-e kapcsolva a vevőkészülék (Telnet, 23-as port). Semmi sem lett elküldve. Ellenőrizd, hogy a hálózaton van, és próbáld újra."</p><ol class="steps"><li><b>Koppints a Bekapcsolásra</b>, amikor az alkalmazás felkínálja, vagy kapcsold be a vevőkészüléket a távirányítóval.</li><li><b>Várd meg, amíg elindul.</b> Ha ezt látod: "A vevőkészülék nem jelentette a bekapcsolást {seconds} másodpercen belül. Semmi más nem lett elküldve.", várj még egy kicsit.</li><li><b>Nézd meg a felső sávot.</b> Az áramállapotnak <b>Be</b> kell lennie. Az <b>Offline</b> vagy <b>Ismeretlen</b> azt jelenti, hogy az alkalmazás nem éri el, ezért ellenőrizd a hálózatot.</li><li><b>Próbáld újra.</b> Ismételd meg a küldést vagy az olvasást.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Az "Előbeállítás ?" feliratú jelvény ezt jelenti: "A vevőkészülék nem válaszolt, melyik hangszóró-előbeállítás aktív. Lehet, hogy nincs a hálózaton, vagy foglalt." Várj, majd használd a <b>Vevőkészülék adatainak frissítése</b> elemet az oldalán a Csatlakozáson.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Küldés</div><h2>A fájl Letiltva másik vevőkészülék-modellhez</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Ok.</b> A fájllistán egy ilyen Letiltva sort látsz: "Letiltva: ez a fájl a Marantz SR8012-t célozza, de a párosított AVR a CINEMA 30 (DEMO). Az AVR a vezetékszintű készülékellenőrzésnél el fogja utasítani a küldést." Az .ady fájl egy vevőkészülék-modellhez készül. A vevőkészülék ezt maga ellenőrzi, és elutasítja a másik készülékhez készült fájlt.</p><ol class="steps"><li><b>Válaszd ki a megfelelő fájlt.</b> Küldj a meglévő vevőkészülékedhez készült fájlt.</li><li><b>Vagy készíts újat.</b> Ahogy az üzenet mondja, futtasd a kalibrációs alkalmazást ezen a vevőkészüléken, és exportálj új kalibrációt.</li><li><b>Importáld.</b> Add hozzá az új fájlt a Görbék fülön, majd küldd el.</li></ol></div>
+<div class="shots one"><img alt="Az 1. előbeállításra küldés fájllistája, ahol egy Marantz SR8012-höz készült .ady Letiltva sort mutat, a CINEMA 30-hoz készült fájlok felett" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A demó képernyőkép a mintafájlt is mutatja, "Nincs, mintafájl, amely nem küldhető". Sosem megy semmilyen vevőkészülékre. Lásd: <a href="/hu/guide/send-to-receiver/">Küldés vevőkészülékre</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Küldés</div><h2>Letiltva MultEQ verzió, .oca vagy be nem olvasott érték miatt</h2></div>
+<div><p class="lead"><b>Ok.</b> A küldési lap ezek egyikét mutatja: "Letiltva: a fájl célja {tier} (interfész verzió {n}); az AVR jelentése {tier} (interfész verzió {n}).", "Letiltva: a(z) {receiver} nem jelentette a MultEQ verzióját, ezért nem ismert, hogy ez a fájl illik-e hozzá." vagy "Letiltva: a fájl modellje ({model}) vagy a vevőkészülék modellje ({model}) nem lett beolvasva, ezért nem ismert, hogy egyeznek-e." Az alkalmazás sosem találgat. Ha nem tudja bizonyítani, hogy a fájl megfelel, a Feltöltés ki van kapcsolva. Az .oca csak MultEQ XT32 vevőkészülékre megy, mert az alkalmazás más szűrőelrendezést nem ismer.</p><ol class="steps"><li><b>Frissítsd a vevőkészüléket.</b> A Csatlakozáson nyisd meg a vevőkészüléket, és koppints a <b>Vevőkészülék adatainak frissítése</b> gombra. Ezt látod: "A vevőkészülék adatai újra beolvasva. Az utolsó szinkronizálás ideje frissítve."</li><li><b>Nyisd meg újra a küldési lapot.</b> Ha az ítélet most Kompatibilis, küldj.</li><li><b>Ha a szint tényleg eltér,</b> használj olyan fájlt, amely ennek a vevőkészüléknek a MultEQ verziójához készült.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> A FIGYELMEZTETÉS ítélet, például eltérő vagy nem jelentett firmware interfész verzió, megerősítés után még engedi a küldést. Utána nézd meg az eredményt a vevőkészüléken.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Küldés</div><h2>Free korlátok: 2. előbeállítás, elfogyott küldések, második vevőkészülék</h2></div>
+<div><p class="lead"><b>Ok.</b> A Free csak az 1. hangszóró-előbeállításra küld, az alkalmazás élettartama alatt 15 alkalommal. Ezt láthatod: "A küldés a 2. hangszóró-előbeállításra Pro funkció.", "Felhasználtad mind a 15 ingyenes küldést." vagy "Az ingyenes küldések száma nem olvasható, ezért a küldés szünetel." A Free egy vevőkészüléket párosít, plusz a demót.</p><ol class="steps"><li><b>Nem olvasható szám esetén</b> egy kis idő után koppints az <b>Újra ellenőrzés</b> gombra. Az alkalmazás sosem kezeli nullának a be nem olvasott számot.</li><li><b>A 2. előbeállításnál vagy elfogyott számnál</b> gyakorolj a demó vevőkészülékre küldéssel, amely sosem használ el küldést, vagy oldd fel a Prót.</li><li><b>Második vevőkészüléknél</b> távolítsd el az elsőt a Csatlakozás menüjéből, majd párosítsd a másikat.</li><li><b>Ha már megvetted a Prót,</b> koppints a <b>Vásárlások visszaállítása</b> gombra a Beállításokban.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Az áruházi hibák megnevezik a saját okukat, például "Az áruház nem talált Pro vásárlást ezen a fiókon, ezért a Pro nem lett visszaállítva." Lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Küldés</div><h2>A vevőkészülékre írás ki van kapcsolva</h2></div>
+<div><p class="lead"><b>Ok.</b> Ezt látod: "A vevőkészülékre írás ki van kapcsolva a Beállításokban, ezért semmi sem lett elküldve." vagy "Az AVR-re írás ki van kapcsolva ezen az eszközön." A Névjegy rejtett Debug részében lévő kapcsoló minden írást leállít. Alapértelmezetten be van kapcsolva, tehát valaki kikapcsolta.</p><ol class="steps"><li><b>Nyisd meg a Névjegyet.</b> Beállítások > <b>A NexusDeck névjegye</b>.</li><li><b>Oldd fel a Debugot.</b> Koppints a verziósorra hétszer.</li><li><b>Kapcsold vissza az írást.</b> Keresd meg a vevőkészülékre írás kapcsolót a Debugban, kapcsold be, majd próbáld újra.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Amíg az írás ki van kapcsolva, a Dirac Live küldés gomb is el van rejtve. Több információ: <a href="/hu/guide/about/">Névjegy, jogi tudnivalók és összeomlási jelentések</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Küldés</div><h2>A küldés meghiúsult, vagy a vevőkészülék beragadt</h2></div>
+<div><p class="lead"><b>Ok.</b> A küldés lépésről lépésre fut, és percekig tarthat. Megállhat ezzel: <b>A küldés nem sikerült</b>, ha a hálózat megszakad, a vevőkészülék készenlétbe megy, vagy olyan választ ad, amelyet az alkalmazás nem tud olvasni. A vevőkészülék ezt is mutatva maradhat: "Audyssey App, use mobile".</p><ol class="steps"><li><b>Olvasd el az üzenetet.</b> Megmondja, mi íródott és mi nem. A küldés előtt készült előbeállítás-mentés a mentéselőzményeidben van.</li><li><b>Ha a vevőkészülék beragadt,</b> kapcsold ki és be a vevőkészüléken.</li><li><b>Ellenőrizd a fájlt.</b> Az azonnal elbukó, értelmezési hibás küldés egy régebbi, mezőket hiányoló .ady fájltól jöhet. Nyisd meg a MultEQ Editor-ban, és exportáld újra.</li><li><b>Küldj újra.</b> Ha kétszer is elbukik, küldd el a <a href="/hu/guide/logs-and-support/">Minden releváns naplót</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mentések</div><h2>A Visszaállítás nem érhető el egy előbeállítás-mentésnél</h2></div>
+<div class="feat"><div><p class="lead"><b>Ok.</b> Minden előbeállítás-mentés ma a <b>Visszaállítás nem érhető el</b> üzenetet mutatja. Koppints rá, és az alkalmazás ezt mondja: "Ez a mentés nem írható vissza értékek kitalálása nélkül. Semmi sem megy a vevőkészülékre. Nem ismert:", majd egy lista következik, például csatornakódok, amelyeket a vevőkészülék egyféleképp jelent és másképp fogad, nem tárolt hangszórók méretei, és a mentéssel nem tárolt Audyssey beállítások.</p><ol class="steps"><li><b>Olvasd el a listát.</b> Minden sor megnevez egy értéket, és hogy miért nem ismert.</li><li><b>Koppints az OK gombra.</b> Semmi sem megy el.</li><li><b>Állítsd be az értékeket a vevőkészüléken.</b> Használd a mentést az előbeállítás tartalmának feljegyzéseként. A szintet, távolságot és crossovert az AVR Maestro-val vagy a vevőkészülék saját menüjében módosítsd.</li></ol></div>
+<div class="shots one"><img alt="A Visszaállítás nem érhető el párbeszédablak, amely az alkalmazás által vissza nem írható értékeket listázza, például csatornakódokat, hangszóróméreteket, távolságokat és Dynamic EQ-t" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Ez nem hiba. Az alkalmazás nem ír olyan értékeket, amelyeket ki kellene találnia. Lásd: <a href="/hu/guide/preset-backups/">Előbeállítás-mentések</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>A Dirac Live port nem válaszolt, vagy a felvétel meghiúsult</h2></div>
+<div><p class="lead"><b>Ok.</b> A Dirac Live küldés a vevőkészülék saját Dirac Live portját használja, amelyet az alkalmazás futásidőben talál meg. Ezt láthatod: "A vevőkészülék nem válaszolt a Dirac Live portján. Kapcsold be, és próbáld újra." vagy "A felvétel megbukott az ellenőrzésein, ezért semmi sem lett elküldve."</p><ol class="steps"><li><b>Kapcsold be a vevőkészüléket</b>, várd meg, amíg teljesen elindul, majd próbáld újra.</li><li><b>Ellenőrizd a felvételt.</b> A saját rögzített Dirac Live küldésednek kell lennie, pcap vagy pcapng fájlnak. Rögzítsd újra, ha megbukik az ellenőrzéseken.</li><li><b>Ne próbáld újra a megállt rögzítést.</b> Az alkalmazás ezt mondja: "Ne próbáld újra a rögzítési lépésnél megállt küldést. Várd meg, amíg a vevőkészülék megnyugszik, majd olvasd be a helyet."</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> A küldés eredménye Megtartva, Nem megtartva vagy Nem ismert. Csak a Megtartva jelent mentést; Nem megtartva vagy Nem ismert után olvasd be a helyet a Dirac Live kártyán, mielőtt újra küldesz. A vevőkészülék a küldés után legfeljebb 2 percig figyelmen kívül hagyhat egy előbeállítás-változtatást is. Lásd: <a href="/hu/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importálás</div><h2>Egy fájlt elutasít az importáláskor</h2></div>
+<div><p class="lead"><b>Ok.</b> Az alkalmazás olvassa az .ady és .oca görbéket, valamint az .frd, REW .txt, .liveproject és .mqx méréseket, legfeljebb 100 MB-ig. Minden mást elutasít, és semmi sem importálódik.</p><ol class="steps"><li><b>REW .mdat.</b> "A NexusDeck nem olvassa a REW .mdat projekteket." A REW-ben exportáld a mérést .frd vagy szöveges formában, majd azt importáld.</li><li><b>Rossz típus.</b> "A fájlformátum nem ismerhető fel." Ellenőrizd a kiterjesztést a <a href="/hu/guide/library-and-import/">Médiatár és importálás</a> oldalon.</li><li><b>Túl nagy.</b> Az üzenet megnevezi a méretet és a korlátot. Exportálj kisebb fájlt.</li><li><b>Negyedik görbe Free szinten.</b> "A NexusDeck Free három görbefájlt őriz meg, a mintán kívül." Távolíts el egyet, vagy oldd fel a Prót.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Még mindig elakadt</div><h2>Még mindig elakadt</h2></div>
+<div><p class="lead"><b>Ok.</b> Az üzenet nincs ezen az oldalon, vagy egy javítás nem működött.</p><ol class="steps"><li><b>Gyűjts naplókat.</b> Beállítások > A NexusDeck névjegye > Támogatás és közösség > <b>Minden releváns napló</b>.</li><li><b>Küldd el őket.</b> Koppints az <b>E-mail</b> gombra, és írd le, mit tettél, és a pontos üzenetet.</li><li><b>Vagy kérdezd a közösséget</b> a <b>Discord Community</b> segítségével. A lépések a <a href="/hu/guide/logs-and-support/">Naplók és támogatás</a> oldalon vannak.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Gyakori kérdések</div>
       <h2>Kérdések és válaszok</h2>
     </div>
-    <details open><summary>Miért mondta egy küldés, hogy nem ment el semmi?</summary><div class="body">Az alkalmazás megtagadja a küldést, ha nem lehet biztos benne, hogy biztonságos, például ha a vevő készenlétben van, vagy nem jelentette a típusát. Olvassa el az üzenetet, szüntesse meg az okot, és próbálja újra.</div></details>
-    <details><summary>Miért zárolt a 2. hangszóró-előbeállítás?</summary><div class="body">A Free változatban a küldések csak az 1. hangszóró-előbeállításra mennek, és a szerkesztett görbék is csak az 1. előbeállításra. A Pro bármely hangszóró-előbeállítást megnyitja a fájlküldésekhez.</div></details>
-    <details><summary>Elhasználtam mind a 15 ingyenes küldést. Kaphatok többet?</summary><div class="body">A számláló élettartamra szóló összesítés, és túléli az újratelepítést. A Pro megszünteti a korlátot. Lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a>.</div></details>
-    <details><summary>Hol kaphatok segítséget?</summary><div class="body">A Settings > About > Support and Community tartalmazza a Discord Community és egy megosztható naplók zip fájlt.</div></details>
+    <details open><summary>Miért nem találja a keresés a vevőkészülékemet?</summary><div class="body">Lehet, hogy másik hálózaton van, vagy nem hirdeti magát. Kapcsold be a hálózati vezérlést a vevőkészüléken, vagy add hozzá IP-címmel.</div></details>
+    <details><summary>Miért Letiltott a fájlom a vevőkészülékhez?</summary><div class="body">Másik modellhez vagy MultEQ verzióhoz készült. A vevőkészülék elutasítja a másik készülékhez készült fájlt. Küldj olyan fájlt, amely ehhez a vevőkészülékhez készült.</div></details>
+    <details><summary>Miért nem tudok visszaállítani egy előbeállítás-mentést?</summary><div class="body">Minden előbeállítás-mentés ma azt mutatja, hogy a Visszaállítás nem érhető el, mert a visszaírása azt jelentené, hogy olyan értékeket találunk ki, amelyeket a vevőkészülék nem jelentett.</div></details>
+    <details><summary>Mit jelent a Dirac Live port hiba?</summary><div class="body">A vevőkészülék nem válaszolt a Dirac Live portján. Kapcsold be, várd meg, amíg teljesen elindul, és próbáld újra.</div></details>
+    <details><summary>Miért vannak szüneteltetve a küldések Free szinten?</summary><div class="body">Az ingyenes küldések számát nem sikerült beolvasni. Koppints az Újra ellenőrzésre; az alkalmazás sosem kezeli nullának a be nem olvasott számot.</div></details>
+    <details><summary>Hogyan kérjek segítséget egy hibához?</summary><div class="body">Exportáld a Minden releváns naplót a Névjegyből, és küldd el e-mailben a támogatásnak a pontos üzenettel.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Olvasson tovább</div><h2>Kapcsolódó útmutatók</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/hu/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Beállítások</h3><p>Téma, kiemelőszín, szövegméret, nyelv, a Pro kártya, a demó vevőkészülék, mappák és címkék, valamint az Összes adat törlése.</p></a>
+      <a class="gcard" href="/hu/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Névjegy, jogi információk és összeomlási jelentések</h3><p>A Névjegy képernyő: verzió, támogatott formátumok, támogatási hivatkozások, a védjegyközlemény és az összeomlásjelentés.</p></a>
+      <a class="gcard" href="/hu/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Naplók és támogatás</h3><p>Küldd el az Összes releváns naplót a Letöltés, Megosztás vagy E-mail gombbal, nézd meg, mit tartalmaz a zip, és vedd fel a kapcsolatot a támogatással.</p></a>
+      <a class="gcard" href="/hu/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Adatvédelem és adatok</h3><p>Nincs fiók, nincs reklám. Mi marad az eszközödön, mi hagyhatja el, és hogyan működnek az összeomlási jelentések.</p></a>
+    </div>
   </div>
 </section>
 
@@ -332,9 +404,9 @@
       <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
       <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
       <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
-      <a href="/hu/legal/">Jogi nyilatkozat és védjegyek</a>
+      <a href="/hu/legal/">Jogi információk és védjegyek</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy bármely más, ezen az oldalon megnevezett céggel vagy fejlesztővel, azok nem támogatják, nem hagyták jóvá és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag annak azonosítására szolgál, hogy a NexusDeck mely fájlokat olvassa, és mely vevőkészülékekkel és platformokkal működik.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy az oldalon említett bármely más vállalattal vagy fejlesztővel, azok nem támogatják és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag azon fájlok, vevőkészülékek és platformok azonosítására szolgál, amelyekkel a NexusDeck dolgozik.</div>
   </div>
 </footer>
 

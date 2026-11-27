@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Récepteur de démonstration : essayer NexusDeck sans AVR | NexusDeck</title>
+<meta name="description" content="Ajoutez le récepteur de démonstration intégré, un CINEMA 30 dans l'app. Voyez ce qui fonctionne, pourquoi ses envois n'utilisent pas d'envois gratuits et comment le retirer dans Réglages." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Récepteur de démonstration : essayer NexusDeck sans AVR | NexusDeck" />
+<meta property="og:description" content="Ajoutez le récepteur de démonstration intégré, un CINEMA 30 dans l'app. Voyez ce qui fonctionne, pourquoi ses envois n'utilisent pas d'envois gratuits et comment le retirer dans Réglages." />
+<meta property="og:url" content="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Récepteur de démonstration : essayer NexusDeck sans AVR | NexusDeck" />
+<meta name="twitter:description" content="Ajoutez le récepteur de démonstration intégré, un CINEMA 30 dans l'app. Voyez ce qui fonctionne, pourquoi ses envois n'utilisent pas d'envois gratuits et comment le retirer dans Réglages." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Le récepteur de démonstration",
+      "description": "Ajoutez le récepteur de démonstration intégré, un CINEMA 30 dans l'app. Voyez ce qui fonctionne, pourquoi ses envois n'utilisent pas d'envois gratuits et comment le retirer dans Réglages.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "fr",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Le récepteur de démonstration envoie-t-il quelque chose sur mon réseau ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Il vit dans l'app. Sa ligne d'adresse indique « dans cette app, sans réseau »."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les envois vers la démo utilisent-ils mes 15 envois gratuits ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Un envoi vers la démo ne compte pas dans les envois gratuits, et elle est ouverte sur chaque Speaker Preset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La démo garde-t-elle ce que j'envoie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elle garde les distances et les ajustements mais pas les filtres, et elle oublie tout quand l'app se ferme."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi Smart Select n'est-il pas sur la démo ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La démo rejoue des réponses enregistrées depuis un vrai CINEMA 30, et ces réponses n'incluent ni entrée, ni volume, ni mode sonore, donc il n'y a rien à enregistrer ou à rappeler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La démo compte-t-elle dans la limite de récepteurs Free ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. NexusDeck Free associe un récepteur, plus la démo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment la retirer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Touchez « Retirer le récepteur de démonstration » dans Réglages, ou Retirer dans le menu de sa page de récepteur."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Comment essayer NexusDeck avec le récepteur de démonstration",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ouvrir Connect",
+      "text": "Touchez l'onglet Connect. Sans rien d'associé, il affiche Aucun récepteur pour l'instant."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Ajouter la démo",
+      "text": "Touchez Essayer un récepteur de démonstration, ou utilisez la section Récepteur de démonstration dans Réglages."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "L'utiliser",
+      "text": "Si un autre récepteur est utilisé, touchez Utiliser sur la confirmation."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Essayer un envoi",
+      "text": "Ouvrez une courbe et envoyez-la vers un Speaker Preset de la démo. Cela n'utilise pas d'envoi gratuit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "La retirer",
+      "text": "Touchez Retirer le récepteur de démonstration dans Réglages quand vous avez terminé."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guide de l'utilisateur",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Le récepteur de démonstration",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
+      <a href="/fr/features/">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
+      <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
+      <a href="/fr/guide/supported-receivers/">Récepteurs</a>
+      <a href="/fr/faq/">FAQ</a>
+      <a href="/fr/download/" class="cta">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; Le récepteur de démonstration</div>
+    <div class="eyebrow">Prise en main</div>
+    <h1>Le <span class="g">récepteur de démonstration</span></h1>
+    <p>Un Marantz CINEMA 30 intégré à l'app à partir de lectures d'un vrai. Rien n'est envoyé sur votre réseau, et ce que vous changez est oublié quand l'app se ferme.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce que c'est</div><h2>Un récepteur dans l'app</h2></div>
+<div class="feat"><div><p class="lead">Le récepteur de démonstration vous laisse essayer chaque écran avant de posséder un récepteur pris en charge, ou sans toucher au vôtre. Réglages le décrit : « Un Marantz&reg; CINEMA 30 dans cette app, construit à partir de lectures d'un vrai. Rien n'est envoyé à un récepteur ni à votre réseau, et ce que vous y changez est oublié quand l'app se ferme. » Les captures d'écran de ce guide en viennent.</p><ol class="steps"><li><b>Repérez-le.</b> Il est listé comme <b>Marantz CINEMA 30 (DEMO)</b>, avec la ligne d'adresse <b>dans cette app, sans réseau</b>.</li><li><b>Vérifiez le badge.</b> La feuille du récepteur affiche un badge <b>DEMO</b> pour lui, et <b>LIVE</b> pour un vrai récepteur.</li><li><b>Utilisez l'onglet Presets.</b> Avec la démo utilisée, l'onglet montre deux Speaker Presets, Sauvegardes, Comparer les presets et Réglages des enceintes.</li></ol></div><div class="shots one"><img alt="Onglet Presets sur téléphone avec le récepteur de démonstration utilisé, le Preset 2 actif, le Preset 1 avec Activer, et les lignes Sauvegardes, Comparer et Réglages des enceintes" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> La démo répond à partir de lectures enregistrées d'un vrai CINEMA 30. Ce n'est pas votre récepteur, ses valeurs ne disent donc rien de votre pièce. Quand l'app se ferme, ce que vous y avez changé disparaît.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">La distinguer</div><h2>Comment distinguer la démo d'un vrai récepteur</h2></div>
+<div><p class="lead">L'app marque la démo partout où elle apparaît, pour que vous sachiez toujours quand un envoi ne va vers aucun récepteur.</p><ol class="steps"><li><b>Onglet Connect.</b> Sa ligne indique <b>dans cette app, sans réseau</b>, suivie du preset actif.</li><li><b>Feuille du récepteur.</b> Le badge <b>DEMO</b> a l'infobulle « Récepteur de démonstration intégré à cette app. Rien n'est envoyé sur le réseau. » Un vrai récepteur affiche <b>LIVE</b>.</li><li><b>Page du récepteur.</b> La carte commence par <b>Réponse de la démo intégrée</b>. Voir <a href="/fr/guide/receiver-page/">Détails du récepteur</a>.</li><li><b>Cibles d'envoi et de sauvegarde.</b> La démo est nommée « Marantz CINEMA 30 (DEMO, dans cette app, sans réseau) ».</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si une feuille ou une page n'affiche aucune de ces marques, vous regardez un vrai récepteur. Vérifiez la puce du récepteur dans la <a href="/fr/guide/top-bar/">barre supérieure</a> avant d'envoyer.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">L'ajouter</div><h2>Ajouter la démo depuis l'onglet Connect</h2></div>
+<div class="feat rev"><div><p class="lead">Le plus rapide est l'onglet Connect vide, ou la carte Premiers pas sur Presets et Curves.</p><ol class="steps"><li><b>Ouvrez Connect.</b> Touchez l'onglet <b>Connect</b>. Sans rien d'associé, il affiche <b>Aucun récepteur pour l'instant</b>.</li><li><b>Touchez Essayer un récepteur de démonstration.</b> Il se trouve sous <b>Trouver mon récepteur</b>. La carte Premiers pas a le même bouton.</li><li><b>Lisez le message.</b> « Récepteur de démonstration ajouté. Il vit dans cette app ; rien n'est envoyé à un vrai récepteur. »</li><li><b>Ouvrez Presets.</b> La démo est maintenant utilisée. Sur la carte Premiers pas, l'étape 2 devient <b>Associez votre propre récepteur</b>.</li></ol></div><div class="shots one"><img alt="Onglet Presets sur téléphone juste après l'ajout de la démo, avec le message Récepteur de démonstration ajouté et l'étape 2 de Premiers pas indiquant Associez votre propre récepteur" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si la démo est déjà associée, vous voyez « Le récepteur de démonstration est déjà dans votre liste. » En cas d'échec, vous voyez « Le récepteur de démonstration n'a pas pu être ajouté. » Réessayez depuis la section Récepteur de démonstration dans Réglages.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">L'ajouter depuis Réglages</div><h2>Ajouter ou retirer la démo dans Réglages</h2></div>
+<div class="feat"><div><p class="lead">Réglages a une section <b>Récepteur de démonstration</b>. Elle montre la description de la démo et un bouton. Sans démo associée, le bouton est <b>Essayer un récepteur de démonstration</b>. Avec la démo associée, c'est <b>Retirer le récepteur de démonstration</b>.</p><ol class="steps"><li><b>Ouvrez Réglages.</b> Touchez l'engrenage à droite de la barre supérieure.</li><li><b>Faites défiler jusqu'à Récepteur de démonstration.</b> Il vient après la section NexusDeck Pro.</li><li><b>Touchez le bouton.</b> L'ajout affiche le même message que sur Connect. Le retrait affiche « Récepteur de démonstration retiré. »</li></ol></div><div class="shots one"><img alt="Réglages sur téléphone en Free montrant le tableau NexusDeck Pro et, en dessous, la carte Récepteur de démonstration avec Retirer le récepteur de démonstration" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> La formule Free associe un récepteur, plus la démo. La démo ne prend jamais la place de votre propre récepteur dans ce compte. Voir <a href="/fr/guide/free-and-pro/">Free et Pro</a> et <a href="/fr/guide/settings-and-about/">Réglages et À propos</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Déjà associé</div><h2>Quand votre propre récepteur est utilisé</h2></div>
+<div><p class="lead">Si vous ajoutez la démo pendant qu'un autre récepteur est utilisé, la démo ne prend pas le relais. Le message de confirmation porte un bouton <b>Utiliser</b>.</p><ol class="steps"><li><b>Ajoutez la démo.</b> Utilisez Réglages ou l'onglet Connect.</li><li><b>Touchez Utiliser.</b> Vous voyez « Le récepteur de démonstration est maintenant le récepteur utilisé. »</li><li><b>Revenez en arrière.</b> Ouvrez la puce du récepteur dans la barre supérieure et choisissez votre propre récepteur, ou utilisez <b>Utiliser ce récepteur</b> sur sa ligne dans Connect. Voir <a href="/fr/guide/top-bar/">Barre supérieure et feuille du récepteur</a>.</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Avant d'envoyer quoi que ce soit, vérifiez quel récepteur est utilisé. La feuille d'envoi liste la démo en premier comme « Marantz CINEMA 30 (DEMO, dans cette app, sans réseau) », et les vrais récepteurs marqués LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce qui fonctionne</div><h2>Ce que vous pouvez faire sur la démo</h2></div>
+<div><p class="lead">Les envois, le changement de preset, Actualiser et la carte Dirac Live exécutent le même code sur la démo que sur un vrai récepteur. Vous pouvez envoyer une courbe, regarder la sauvegarde qu'elle crée, ouvrir Comparer les presets et lire Réglages des enceintes.</p><ol class="steps"><li><b>Envoyez une courbe.</b> Ouvrez un fichier et envoyez-le vers un Speaker Preset. Le texte de confirmation dit que l'envoi reste dans l'app et n'atteint aucun récepteur. Voir <a href="/fr/guide/send-to-receiver/">Envoyer une courbe vers un récepteur</a>.</li><li><b>Consulter la sauvegarde.</b> Chaque envoi d'un fichier .ady ou .oca enregistre d'abord une sauvegarde. Ouvrez <b>Sauvegardes</b> dans Préréglages. Voir <a href="/fr/guide/presets-and-backups/">Présélections des HP et sauvegardes</a>.</li><li><b>Lisez les enceintes.</b> <b>Réglages des enceintes</b> montre les valeurs de la démo, marquées « Depuis la démo intégrée ». Voir <a href="/fr/guide/speaker-settings/">Réglages des enceintes</a>.</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> La démo garde les distances et les ajustements, mais pas les filtres. Une courbe que vous envoyez n'est pas stockée comme filtre, et tout est oublié quand l'app se ferme.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envois gratuits</div><h2>Les envois vers la démo n'utilisent pas vos envois gratuits</h2></div>
+<div><p class="lead">NexusDeck Free autorise 15 envois dans sa vie, vers le Speaker Preset 1 uniquement. Un envoi vers le récepteur de démonstration ne compte pas dans ce total. Il ignore aussi la limite du Preset 1, donc la démo est ouverte sur chaque Speaker Preset.</p><ol class="steps"><li><b>Exercez-vous librement.</b> Envoyez vers le Preset 1 ou le Preset 2 de la démo aussi souvent que vous voulez.</li><li><b>Vérifiez le compteur.</b> Réglages indique combien des 15 envois gratuits sont utilisés. Un envoi vers la démo ne le change pas.</li><li><b>Envoyez vers votre propre récepteur.</b> Chaque envoi terminé vers un vrai récepteur compte une fois en Free.</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> L'étape 3 de Premiers pas n'est pas cochée par un envoi vers la démo. Votre vrai récepteur garde les limites Free. Voir <a href="/fr/guide/free-and-pro/">Free et Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pas sur la démo</div><h2>Ce que la démo ne propose pas</h2></div>
+<div class="feat rev"><div><p class="lead">Certaines fonctions demandent un vrai récepteur et ne sont pas proposées pour la démo : la sonde de diagnostic, <b>Trouver ce récepteur</b> et Quick / Smart Select. Ouvrir Smart Select sur la démo affiche « Smart Select n'est pas sur le récepteur de démonstration ».</p><ol class="steps"><li><b>Lisez la raison.</b> « Le récepteur de démonstration rejoue des réponses enregistrées depuis un vrai CINEMA 30. Ces réponses n'incluent ni entrée, ni volume, ni mode sonore, il n'y a donc rien à enregistrer ou à rappeler ici. »</li><li><b>Associez le vôtre.</b> Touchez <b>Associez votre propre récepteur</b> pour aller à Connect. Voir <a href="/fr/guide/connect-a-receiver/">Connecter un récepteur</a>.</li></ol></div><div class="shots one"><img alt="Écran Smart Select sur téléphone pour la démo expliquant qu'il n'est pas sur le récepteur de démonstration, avec un bouton Associez votre propre récepteur" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Changer le Speaker Preset depuis la barre supérieure reste une fonction Pro avec la démo utilisée. En Free, la pastille de preset ouvre la feuille Pro. Rien dans la démo ne débloque les fonctions Pro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">La retirer</div><h2>Retirer le récepteur de démonstration</h2></div>
+<div><p class="lead">Vous pouvez retirer la démo à tout moment. La retirer ne change rien sur aucun vrai récepteur.</p><ol class="steps"><li><b>Depuis Réglages.</b> Ouvrez l'engrenage et touchez <b>Retirer le récepteur de démonstration</b> dans la section Récepteur de démonstration.</li><li><b>Ou depuis sa page de récepteur.</b> Dans Connect, ouvrez la ligne de la démo sous Récepteurs associés, ouvrez le menu et touchez <b>Retirer</b>. Voir <a href="/fr/guide/receiver-page/">Détails du récepteur</a>.</li><li><b>Vérifiez le message.</b> Vous voyez « Récepteur de démonstration retiré. » Ajoutez-la de nouveau de la même façon.</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Les sauvegardes faites sur la démo ne peuvent plus être ouvertes une fois retirée, même si vous l'ajoutez de nouveau. Elles n'ont jamais été sur un vrai récepteur.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Questions fréquentes</div>
+      <h2>Vos questions, nos réponses</h2>
+    </div>
+    <details open><summary>Le récepteur de démonstration envoie-t-il quelque chose sur mon réseau ?</summary><div class="body">Non. Il vit dans l'app. Sa ligne d'adresse indique « dans cette app, sans réseau ».</div></details>
+    <details><summary>Les envois vers la démo utilisent-ils mes 15 envois gratuits ?</summary><div class="body">Non. Un envoi vers la démo ne compte pas dans les envois gratuits, et elle est ouverte sur chaque Speaker Preset.</div></details>
+    <details><summary>La démo garde-t-elle ce que j'envoie ?</summary><div class="body">Elle garde les distances et les ajustements mais pas les filtres, et elle oublie tout quand l'app se ferme.</div></details>
+    <details><summary>Pourquoi Smart Select n'est-il pas sur la démo ?</summary><div class="body">La démo rejoue des réponses enregistrées depuis un vrai CINEMA 30, et ces réponses n'incluent ni entrée, ni volume, ni mode sonore, donc il n'y a rien à enregistrer ou à rappeler.</div></details>
+    <details><summary>La démo compte-t-elle dans la limite de récepteurs Free ?</summary><div class="body">Non. NexusDeck Free associe un récepteur, plus la démo.</div></details>
+    <details><summary>Comment la retirer ?</summary><div class="body">Touchez « Retirer le récepteur de démonstration » dans Réglages, ou Retirer dans le menu de sa page de récepteur.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Poursuivre la lecture</div><h2>Guides associés</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fr/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Installation et premier lancement</h3><p>Installez l'app, répondez à la question sur les rapports de plantage et utilisez la carte Premiers pas et l'Aide.</p></a>
+      <a class="gcard" href="/fr/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Les quatre onglets</h3><p>Presets, Curves, Sauvegarde et Connect, l'engrenage, la barre supérieure, et comment la disposition change sur une tablette.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Gardez chaque calibrage au même endroit</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck arrive sur Android, iPhone, iPad, Mac et Windows. Voyez où en est chaque boutique.</p>
+    <div class="badges">
+      <a class="store" href="/fr/download/#google-play" data-store="google-play"><span class="sk">Bientôt sur</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/fr/download/#app-store" data-store="app-store"><span class="sk">Bientôt sur</span><span class="sn">App Store</span></a>
+      <a class="store" href="/fr/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Bientôt sur</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/fr/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Bientôt sur</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/faq/">FAQ</a>
+      <a href="/fr/download/">Télécharger</a>
+      <a href="/fr/guide/troubleshooting/">Dépannage</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Assistance</a>
+      <a href="/fr/guide/privacy-and-data/">Confidentialité et données</a>
+      <a href="https://www.miyarahub.com/privacy.html">Politique de confidentialité</a>
+      <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
+      <a href="/fr/legal/">Mentions légales et marques</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

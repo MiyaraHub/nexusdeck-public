@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Slot dan Pengiriman Dirac Live - NexusDeck</title>
-<meta name="description" content="Yang dilakukan NexusDeck dengan Dirac Live: membaca slot, mengganti dengan pembacaan ulang, dan memutar ulang pengiriman rekaman Anda sendiri. Set yang dikirim bersifat staged, tidak tersimpan." />
+<title>Slot Dirac Live, Pergantian, dan Pengiriman Capture | NexusDeck</title>
+<meta name="description" content="Baca slot Dirac Live di receiver Anda, ganti dengan Ubah Dirac Live, dan putar ulang pengiriman rekaman Anda sendiri. Hasilnya berbunyi tersimpan, tidak tersimpan, atau tidak diketahui." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Slot dan Pengiriman Dirac Live - NexusDeck" />
-<meta property="og:description" content="Yang dilakukan NexusDeck dengan Dirac Live: membaca slot, mengganti dengan pembacaan ulang, dan memutar ulang pengiriman rekaman Anda sendiri. Set yang dikirim bersifat staged, tidak tersimpan." />
+<meta property="og:title" content="Slot Dirac Live, Pergantian, dan Pengiriman Capture | NexusDeck" />
+<meta property="og:description" content="Baca slot Dirac Live di receiver Anda, ganti dengan Ubah Dirac Live, dan putar ulang pengiriman rekaman Anda sendiri. Hasilnya berbunyi tersimpan, tidak tersimpan, atau tidak diketahui." />
 <meta property="og:url" content="https://nexusdeck.app/id/guide/dirac-live/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Slot dan Pengiriman Dirac Live - NexusDeck" />
-<meta name="twitter:description" content="Yang dilakukan NexusDeck dengan Dirac Live: membaca slot, mengganti dengan pembacaan ulang, dan memutar ulang pengiriman rekaman Anda sendiri. Set yang dikirim bersifat staged, tidak tersimpan." />
+<meta name="twitter:title" content="Slot Dirac Live, Pergantian, dan Pengiriman Capture | NexusDeck" />
+<meta name="twitter:description" content="Baca slot Dirac Live di receiver Anda, ganti dengan Ubah Dirac Live, dan putar ulang pengiriman rekaman Anda sendiri. Hasilnya berbunyi tersimpan, tidak tersimpan, atau tidak diketahui." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Pustaka file kalibrasi untuk receiver AV Denon dan Marantz.",
+      "description": "Pustaka kalibrasi untuk file .ady, .oca, Dirac Live, dan MultEQ-X, untuk receiver AV Denon dan Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/dirac-live/#article",
       "headline": "Dirac Live: baca, ganti, putar ulang pengiriman Anda sendiri",
-      "description": "Yang dilakukan NexusDeck dengan Dirac Live: membaca slot, mengganti dengan pembacaan ulang, dan memutar ulang pengiriman rekaman Anda sendiri. Set yang dikirim bersifat staged, tidak tersimpan.",
+      "description": "Baca slot Dirac Live di receiver Anda, ganti dengan Ubah Dirac Live, dan putar ulang pengiriman rekaman Anda sendiri. Hasilnya berbunyi tersimpan, tidak tersimpan, atau tidak diketahui.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "id"
+      "inLanguage": "id",
+      "image": "https://nexusdeck.app/screenshots/slots-01-card.webp"
     }
   ]
 }
@@ -162,12 +163,12 @@
       "name": "Bisakah NexusDeck membuat filter Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tidak. Filter Dirac Live berasal dari program Dirac Live. Aplikasi hanya membaca slot, berpindah antar slot, dan memutar ulang pengiriman rekaman Anda sendiri."
+        "text": "Tidak. Filter Dirac Live dibuat oleh program Dirac Live di komputer. Aplikasi membaca slot, beralih di antaranya, dan memutar ulang pengiriman rekaman Anda sendiri."
       }
     },
     {
       "@type": "Question",
-      "name": "Apa yang saya perlukan untuk pengiriman Dirac?",
+      "name": "Apa yang saya perlukan untuk pengiriman capture Dirac?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Rekaman pcap atau pcapng dari pengiriman Dirac Live Anda sendiri ke receiver. Aplikasi memeriksanya sebelum mengirim apa pun."
@@ -175,19 +176,81 @@
     },
     {
       "@type": "Question",
-      "name": "Mengapa filter yang dikirim menghilang?",
+      "name": "Apakah set filter yang dikirim tersimpan?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Set yang dikirim bersifat staged, tidak tersimpan. Receiver membuangnya saat Speaker Preset berubah."
+        "text": "Hanya jika hasilnya berbunyi tersimpan. Pengiriman menulis set filter ke slot yang dipilih, memilih slot itu, dan membacanya kembali. Hasilnya berbunyi tersimpan, tidak tersimpan, atau tidak diketahui. Pada Cinema 30, Preset Speaker 1, slot yang tersimpan bertahan melewati dua kali bolak-balik preset dan 70 detik dalam siaga."
       }
     },
     {
       "@type": "Question",
-      "name": "Apakah filter Dirac saya akan ditimpa saat saya mengirim kurva?",
+      "name": "Haruskah saya mengulang pengiriman yang berhenti pada langkah commit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hanya jika Anda setuju. Aplikasi bertanya lebih dulu, dan Batal membiarkan filter tidak tersentuh."
+        "text": "Tidak. Tunggu receiver stabil, lalu baca slot pada kartu Dirac Live."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah mengirim kurva Audyssey akan menghapus filter Dirac saya?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hanya jika Anda setuju. Aplikasi lebih dulu bertanya Hapus Dirac Live pada Preset Speaker, dan Batal membiarkan filter tetap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah pengiriman Dirac memakai satu jatah kirim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ya. Di NexusDeck Free, pengiriman capture Dirac dihitung dalam 15 jatah kirim gratis."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#howto",
+  "name": "Cara mengirim capture Dirac Live yang direkam ke sebuah slot",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Buka lembar",
+      "text": "Di Pengaturan speaker, ketuk Kirim capture Dirac pada kartu DIRAC LIVE."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pilih capture",
+      "text": "Ketuk Pilih file capture dan pilih rekaman pcap atau pcapng Anda."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Pilih slot",
+      "text": "Di bawah Kirim ke slot, ketuk salah satu slot yang tercantum di receiver, misalnya Slot 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Baca catatannya",
+      "text": "Lembar menyebut Preset Speaker dan menyatakan slot akan diganti."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Ketuk Kirim",
+      "text": "Kemajuan berbunyi Mengirim N dari total. Jangan ulangi pengiriman yang berhenti pada langkah commit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Baca hasilnya",
+      "text": "Aplikasi menyatakan apakah set tersimpan, tidak tersimpan, atau tidak diketahui."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/id/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Cari di panduan..." data-i18n-empty="Tidak ada hasil untuk" data-i18n-language="Bahasa">
+      <a href="/id/features/">Fitur</a>
       <a href="/id/guide/">Panduan Pengguna</a>
       <a href="/id/guide/free-and-pro/">Gratis dan Pro</a>
       <a href="/id/guide/supported-receivers/">Receiver</a>
@@ -240,26 +304,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/id/">Beranda</a> &rsaquo; <a href="/id/guide/">Panduan Pengguna</a> &rsaquo; Dirac Live</div>
-    <div class="eyebrow">Dirac Live</div>
+    <div class="eyebrow">Dirac Live dan Audyssey</div>
     <h1>Dirac Live: baca, ganti, <span class="g">putar ulang pengiriman Anda sendiri</span></h1>
-    <p>NexusDeck membaca slot Dirac Live, berpindah antar slot, dan memutar ulang pengiriman yang Anda rekam sendiri. Aplikasi ini tidak membuat filter Dirac dan tidak mengeditnya.</p>
+    <p>Kartu DIRAC LIVE di bawah Pengaturan speaker membaca slot, beralih di antaranya, dan memutar ulang pengiriman Dirac Live yang Anda rekam. NexusDeck tidak membuat filter Dirac dan tidak mengeditnya.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Yang dilakukan aplikasi</div><h2>Tiga hal, tanpa membuat filter</h2></div>
-<p class="lead">Filter Dirac Live dibuat oleh program Dirac Live di komputer. Aplikasi tidak membuat atau mengubahnya.</p><table class="t"><thead><tr><th>Aksi</th><th>Yang terjadi</th></tr></thead><tbody><tr><td>Baca</td><td>Menampilkan slot yang dicantumkan receiver dan apakah sebuah slot berisi filter</td></tr><tr><td>Ganti</td><td><b>Ubah Dirac Live</b> membuka "Pilih apa yang dipakai Dirac Live". Jawaban receiver dibaca ulang</td></tr><tr><td>Putar ulang</td><td><b>Kirim rekaman Dirac</b> memutar ulang pengiriman yang Anda rekam</td></tr></tbody></table><p class="lead">File Dirac .liveproject hanya untuk dilihat. Pengukurannya dibaca, filternya tidak.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ikhtisar</div><h2>Apa yang dilakukan NexusDeck dengan Dirac Live</h2></div>
+<div><div><p class="lead">Filter Dirac Live dibuat oleh program Dirac Live di komputer. NexusDeck melakukan tiga hal dengannya: membaca slot yang dicantumkan receiver, beralih di antaranya dengan pembacaan ulang, dan memutar ulang pengiriman Dirac Live yang Anda rekam sendiri.</p>
+<p>Kata-kata kartu itu sendiri: "Filter Dirac Live dibuat oleh program Dirac Live di komputer. Aplikasi ini bisa beralih di antara slot yang dicantumkan receiver dan memutar ulang pengiriman Dirac Live yang Anda rekam; aplikasi tidak pernah mengubah filter."</p>
+<ol class="steps"><li><b>Buka Preset.</b> Ketuk tab <b>Preset</b>. Lihat <a href="/id/guide/presets-and-backups/">Tab Preset</a>.</li><li><b>Buka Pengaturan speaker.</b> Ketuk baris <b>Pengaturan speaker</b>. Lihat <a href="/id/guide/speaker-settings/">Pengaturan speaker</a>.</li><li><b>Gulir ke bawah.</b> Kartu <b>DIRAC LIVE</b> berada di bawah tabel speaker, di atas kartu <a href="/id/guide/audyssey-settings/">AUDYSSEY</a>.</li></ol>
+<p>Tangkapan layar di halaman ini berasal dari receiver demo bawaan.</p></div>
+</div>
+<div class="note"><b>Apa yang bisa salah.</b> Kartu hanya tampil saat receiver mencantumkan Dirac Live. Jika Anda tidak melihatnya, receiver Anda tidak melaporkan Dirac Live. NexusDeck tidak membuat filter Dirac dan tidak mengeditnya.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Berganti</div><h2>Pilih dari yang dicantumkan receiver</h2></div>
-<p class="lead">Lembar ini menyatakan "Ini memilih salah satu pilihan yang dicantumkan receiver. Tidak ada filter Dirac yang dikirim atau diubah." Tekan <b>Gunakan ini</b>. Aplikasi lalu melaporkan "Dirac Live sekarang {state}. Receiver mengonfirmasinya." Jika receiver melaporkan hal lain, aplikasi menyampaikannya. Slot yang isinya tidak dapat dibaca tidak ditawarkan.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kartunya</div><h2>Kartu DIRAC LIVE</h2></div>
+<div class="feat rev"><div><p class="lead">Kartu menampilkan apa yang sedang dipakai Dirac Live, lalu satu baris per slot.</p>
+<ol class="steps"><li><b>Baca statusnya.</b> Misalnya "Mati", atau slot yang dipakai.</li><li><b>Baca slotnya.</b> Masing-masing berbunyi "Slot {slot}, {name}". Jika receiver tidak memberi nama, berbunyi "tidak ada nama dilaporkan". Jika namanya tidak bisa dibaca, "nama tidak terbaca".</li><li><b>Segarkan.</b> Ikon segarkan, "Baca Dirac Live dari receiver lagi", membaca kartu sekali lagi.</li></ol>
+<p>Slot milik Preset Speaker yang dipakai. Untuk melihat slot preset lain, beralih dulu. Lihat <a href="/id/guide/switch-speaker-preset/">Ganti preset speaker</a>.</p></div>
+<div class="shots one"><img alt="Tampilan dekat daftar slot Dirac Live dengan tiga slot tanpa nama dan baris cakupan bahwa aplikasi tidak pernah mengubah filter" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> "nama tidak terbaca" berarti receiver tidak menjawab permintaan nama. Ketuk segarkan. Jika tetap, pastikan receiver menyala dan terjangkau, lihat <a href="/id/guide/troubleshooting/">Pemecahan masalah</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Putar ulang pengiriman Anda sendiri</div><h2>Yang perlu Anda sediakan</h2></div>
-<p class="lead">Rekam pengiriman Dirac Live dari perangkat lunak Dirac Live ke receiver Anda dan simpan sebagai tangkapan paket pcap atau pcapng. Pilih dengan <b>Pilih file rekaman</b>. Aplikasi menyimpan rekaman di perangkat Anda dan memeriksanya lebih dulu. Rekaman harus berisi satu pengiriman filter yang lengkap, atau tidak ada yang dikirim.</p><p class="lead">Lembar ini berjudul "Kirim rekaman Dirac Live". Pilih slot di bawah <b>Kirim ke slot</b>. Pengiriman dilakukan ke preset speaker yang sedang aktif di receiver, dan menggantikan isi slot itu. Aplikasi memutar ulang rekaman apa adanya dan hanya menulis ulang bidang slot. Aplikasi menemukan port Dirac Live receiver saat runtime.</p><p class="lead">Langkah commit terakhir tidak pernah diulang. Jika pengiriman berhenti di situ, tunggu receiver stabil lalu baca slotnya.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ganti</div><h2>Ubah Dirac Live</h2></div>
+<div class="feat"><div><p class="lead"><b>Ubah Dirac Live</b> memilih salah satu pilihan yang dicantumkan receiver, seperti sebuah slot atau mati. Lembar menyatakan: "Ini memilih salah satu pilihan yang dicantumkan receiver. Tidak ada filter Dirac yang dikirim atau diubah."</p>
+<ol class="steps"><li><b>Ketuk Ubah Dirac Live.</b> Lembar "Pilih apa yang dipakai Dirac Live" terbuka.</li><li><b>Pilih satu.</b> Hanya pilihan yang dilaporkan receiver yang dicantumkan.</li><li><b>Ketuk Pakai ini.</b> Aplikasi mengirim perintah ganti, lalu bertanya lagi pada receiver apa yang dipakai Dirac Live.</li><li><b>Baca hasilnya.</b> Sebuah pesan menyatakan apa yang dikonfirmasi receiver.</li></ol></div>
+<div class="shots one"><img alt="Lembar Pilih apa yang dipakai Dirac Live pada demo yang menyatakan tidak ada slot yang memuat filter Dirac Live, dengan tombol Tutup" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> Jika tidak ada slot yang memuat filter, tidak ada yang bisa dipilih: "Receiver melaporkan tidak ada filter Dirac Live di slot mana pun pada preset speaker yang dipakai, jadi tidak ada slot untuk dipilih di sini." Ketuk <b>Tutup</b>. Demo menampilkan ini, karena demo tidak menyimpan filter.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Staged, tidak tersimpan</div><h2>Arti hasilnya</h2></div>
-<p class="lead">Receiver menyimpan set filter yang dikirim untuk sementara tetapi tidak menyimpannya secara permanen. Receiver membuang set itu saat Speaker Preset berubah. Setelah pengiriman, aplikasi memilih slot dan membacanya kembali, lalu memberi tahu mana dari ini yang terjadi.</p><ul><li>"Terkirim dan tersimpan": receiver membaca Dirac Live di slot itu dan slot masih berisi set Anda.</li><li>"Tidak tersimpan": slot tidak terpilih, atau tidak lagi berisi set tersebut.</li><li>"Tidak diketahui apakah tersimpan": receiver tidak menjawab.</li></ul><p class="lead">Receiver mungkin mengabaikan perubahan Speaker Preset hingga 2 menit setelahnya.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hasil</div><h2>Apa yang dilaporkan sebuah pergantian</h2></div>
+<div><div><p class="lead">Setelah pergantian, aplikasi membaca Dirac Live lagi dan mengutip receiver.</p>
+<ol class="steps"><li><b>Terkonfirmasi.</b> "Dirac Live kini {state}. Receiver mengonfirmasinya."</li><li><b>Tidak perlu perubahan.</b> "Dirac Live sudah {state}, jadi tidak ada yang dikirim."</li><li><b>Jawaban berbeda.</b> "Meminta Dirac Live {requested}, tetapi receiver melaporkan {reported}."</li><li><b>Tidak ada jawaban.</b> "Meminta Dirac Live {requested}, tetapi receiver tidak menjawab saat ditanya lagi, jadi apa yang dipakainya sekarang tidak diketahui."</li></ol></div>
+</div>
+<div class="note"><b>Apa yang bisa salah.</b> Jika hasilnya "tidak diketahui", ketuk segarkan pada kartu sebelum mengubah hal lain.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pengaman hapus dan Gratis</div><h2>Perlindungan dan batasan</h2></div>
-<p class="lead">Sebelum pengiriman kurva apa pun, aplikasi membaca slot Dirac pada preset tujuan. Jika ada yang berisi filter, aplikasi bertanya "Hapus Dirac Live di Speaker Preset {preset}?" dan Anda memilih <b>Batal</b> atau <b>Hapus dan kirim</b>. Batal tidak menulis apa pun dan tidak menghitung apa pun. Lihat <a href="/id/guide/send-to-receiver/">Kirim ke receiver</a>.</p><p class="lead">Pengiriman Dirac mengikuti aturan Gratis: hanya Preset 1, dihitung dalam 15 kali.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sebelum Anda mengirim</div><h2>Yang Anda perlukan untuk pengiriman capture Dirac</h2></div>
+<div><div><p class="lead"><b>Kirim capture Dirac</b> memutar ulang pengiriman yang Anda rekam sendiri. Lembar menyatakan: "Ini memutar ulang pengiriman Dirac Live yang Anda rekam sendiri, persis seperti yang direkam. Filter tidak diubah atau dibuat di sini."</p>
+<ol class="steps"><li><b>Buat filter di Dirac Live.</b> Gunakan program Dirac Live di komputer, seperti biasa.</li><li><b>Rekam pengirimannya.</b> Tangkap lalu lintas jaringan dari pengiriman itu ke receiver Anda sebagai file pcap atau pcapng.</li><li><b>Taruh file di perangkat ini.</b> Aplikasi menyimpan capture yang dipilih di perangkat untuk pengiriman berikutnya.</li></ol>
+<p>Aplikasi menemukan port Dirac Live receiver dengan sendirinya. Hanya kolom slot pada rekaman yang diubah, sehingga mendarat di slot yang Anda pilih.</p></div>
+</div>
+<div class="note"><b>Apa yang bisa salah.</b> Capture yang gagal pemeriksaan aplikasi tidak dikirim: "Capture gagal dalam pemeriksaannya, jadi tidak ada yang dikirim." Jika file tidak bisa disimpan, aplikasi menyatakan "Capture tidak bisa disimpan di perangkat ini."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kirim</div><h2>Kirim capture Dirac, langkah demi langkah</h2></div>
+<div class="feat rev"><div><p class="lead">Setiap pengiriman menggantikan satu slot pada Preset Speaker yang sedang dipakai receiver.</p>
+<ol class="steps"><li><b>Ketuk Kirim capture Dirac.</b> Lembar "Kirim capture Dirac Live" terbuka.</li><li><b>Ketuk Pilih file capture.</b> Pilih file pcap atau pcapng. Lembar menampilkan "{name}: {calls} panggilan tulis". <b>Pilih file lain</b> menggantinya.</li><li><b>Pilih slot.</b> Di bawah <b>Kirim ke slot</b>, ketuk salah satu slot yang tercantum di receiver, misalnya <b>Slot 1</b>.</li><li><b>Baca catatannya.</b> "Receiver berada di Preset Speaker 1. Filter masuk ke slot 1 preset itu." dan "Ini menggantikan apa pun yang kini ada di slot 1."</li><li><b>Ketuk Kirim.</b> Kemajuan berbunyi "Mengirim {sent} dari {total}". Sebuah capture memuat ratusan panggilan.</li></ol></div>
+<div class="shots one"><img alt="Lembar capture Dirac menyatakan slot 1 pada Preset Speaker 1 diganti dan preset lalu memakai Dirac Live, dengan tombol Kirim" srcset="/screenshots/slots-03-send-sheet-662.webp 662w, /screenshots/slots-03-send-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-03-send-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> "Receiver tidak menjawab pada port Dirac Live-nya. Nyalakan lalu coba lagi." Lembar juga memperingatkan: "Setelah pengiriman, aplikasi memilih Slot 1 untuk Dirac Live pada Preset Speaker 1 agar receiver mempertahankannya. Preset itu lalu memakai Dirac Live, bukan Audyssey."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Setelah pengiriman</div><h2>Tersimpan, tidak tersimpan, atau tidak diketahui</h2></div>
+<div><div><p class="lead">Pengiriman menulis set filter ke slot yang Anda pilih lalu memilih slot itu, dengan perintah Dirac Live milik receiver sendiri, dan membaca pilihannya kembali. Layar hasil menyatakan salah satu dari tiga kemungkinan. Hanya Tersimpan yang berarti disimpan.</p>
+<ol class="steps"><li><b>Tersimpan.</b> "Terkirim dan tersimpan. Receiver membaca Dirac Live pada Slot {slot}, dan Slot {slot} masih memuat set filter yang Anda kirim."</li><li><b>Tidak tersimpan.</b> Misalnya "Tidak tersimpan. Slot {slot} tidak lagi memuat set filter yang Anda kirim." atau "Tidak tersimpan. Receiver berada di Preset Speaker {now}, dan set filter masuk ke Preset Speaker {sentTo}, jadi slot tidak dipilih."</li><li><b>Tidak diketahui.</b> "Tidak diketahui apakah tersimpan. Receiver tidak menjawab apakah Slot {slot} terpilih dan masih memuat set filter yang Anda kirim."</li></ol></div>
+</div>
+<div class="note"><b>Apa yang bisa salah.</b> "Setelah itu receiver mungkin mengabaikan perubahan Preset Speaker hingga 2 menit." Preset Speaker itu kini memakai Dirac Live, bukan Audyssey. Diukur pada Cinema 30, Preset Speaker 1: slot yang tersimpan bertahan melewati dua kali bolak-balik Preset Speaker dan 70 detik dalam siaga. Tidak diukur: mencabut kabel receiver, audio, atau koreksi mana yang Anda dengar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Langkah commit</div><h2>Jangan ulangi setelah langkah commit</h2></div>
+<div><div><p class="lead">Langkah terakhir pengiriman Dirac meng-commit set filter. Aplikasi tidak pernah mengulanginya sendiri, dan Anda pun tidak boleh.</p>
+<ol class="steps"><li><b>Jika pengiriman berhenti pada langkah commit,</b> jangan ketuk Kirim lagi.</li><li><b>Tunggu.</b> Lembar menyatakan: "Jangan ulangi pengiriman yang berhenti pada langkah commit. Tunggu receiver stabil, lalu baca slotnya."</li><li><b>Baca slotnya.</b> Ketuk segarkan pada kartu DIRAC LIVE dan periksa apa yang dimuat slot.</li></ol></div>
+</div>
+<div class="note"><b>Apa yang bisa salah.</b> Aplikasi sendiri tidak pernah mengulang langkah commit. Apakah set tersimpan ada di layar hasil, lihat bagian di atas.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pengiriman kurva</div><h2>Dirac Live dan pengiriman kurva Audyssey</h2></div>
+<div><div><p class="lead">Mengirim file .ady atau .oca ke preset yang memakai Dirac Live menghapus Dirac Live pada preset itu. Aplikasi bertanya dulu: "Hapus Dirac Live pada Preset Speaker {preset}?" dengan <b>Hapus dan kirim</b>.</p>
+<ol class="steps"><li><b>Baca peringatannya.</b> "NexusDeck tidak menyimpan salinan filter Dirac Live. Untuk mengembalikannya, kirim ulang dari program Dirac Live."</li><li><b>Pilih.</b> <b>Hapus dan kirim</b> melanjutkan, setelah <a href="/id/guide/preset-backups/">cadangan preset</a> yang biasa. Batal membiarkan filter tetap.</li></ol>
+<p>Pengiriman lengkapnya ada di <a href="/id/guide/send-to-receiver/">Kirim kurva</a>.</p></div>
+</div>
+<div class="note"><b>Apa yang bisa salah.</b> Jika aplikasi tidak bisa memeriksa, aplikasi menyatakan "Dirac Live pada Preset Speaker {preset} tidak diperiksa". Anggap itu alasan untuk memeriksa dulu sebelum mengirim.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free dan batasnya</div><h2>Free, Pro, dan apa yang tidak ditawarkan</h2></div>
+<div class="feat rev"><div><p class="lead">Pengiriman capture Dirac dihitung dalam 15 jatah kirim gratis. Berganti slot tidak mengirim filter.</p>
+<ol class="steps"><li><b>Tanpa membuat atau mengedit filter.</b> Gunakan program Dirac Live.</li><li><b>Tanpa pergantian preset otomatis.</b> Aplikasi tidak pernah mengganti preset sendiri setelah pengiriman Dirac.</li><li><b>Tanpa pengiriman saat penulisan dimatikan.</b> Tombol kirim disembunyikan.</li><li><b>File proyek.</b> File .liveproject hanya menampilkan pengukuran, lihat <a href="/id/guide/measurements/">Pengukuran</a>.</li></ol>
+<p>Lihat <a href="/id/guide/free-and-pro/">Free dan Pro</a>.</p></div>
+<div class="shots one"><img alt="Pengaturan speaker untuk demo dengan kartu DIRAC LIVE di atas kartu AUDYSSEY di bagian bawah layar" srcset="/screenshots/eqcard-01-card-662.webp 662w, /screenshots/eqcard-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/eqcard-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> Jika tombol yang Anda harapkan tidak ada, periksa bahwa penulisan receiver aktif dan receiver mencantumkan Dirac Live.</div>
 </div></section>
 
 <section id="faq">
@@ -268,10 +383,21 @@
       <div class="eyebrow">Pertanyaan umum</div>
       <h2>Pertanyaan dan jawabannya</h2>
     </div>
-    <details open><summary>Bisakah NexusDeck membuat filter Dirac Live?</summary><div class="body">Tidak. Filter Dirac Live berasal dari program Dirac Live. Aplikasi hanya membaca slot, berpindah antar slot, dan memutar ulang pengiriman rekaman Anda sendiri.</div></details>
-    <details><summary>Apa yang saya perlukan untuk pengiriman Dirac?</summary><div class="body">Rekaman pcap atau pcapng dari pengiriman Dirac Live Anda sendiri ke receiver. Aplikasi memeriksanya sebelum mengirim apa pun.</div></details>
-    <details><summary>Mengapa filter yang dikirim menghilang?</summary><div class="body">Set yang dikirim bersifat staged, tidak tersimpan. Receiver membuangnya saat Speaker Preset berubah.</div></details>
-    <details><summary>Apakah filter Dirac saya akan ditimpa saat saya mengirim kurva?</summary><div class="body">Hanya jika Anda setuju. Aplikasi bertanya lebih dulu, dan Batal membiarkan filter tidak tersentuh.</div></details>
+    <details open><summary>Bisakah NexusDeck membuat filter Dirac Live?</summary><div class="body">Tidak. Filter Dirac Live dibuat oleh program Dirac Live di komputer. Aplikasi membaca slot, beralih di antaranya, dan memutar ulang pengiriman rekaman Anda sendiri.</div></details>
+    <details><summary>Apa yang saya perlukan untuk pengiriman capture Dirac?</summary><div class="body">Rekaman pcap atau pcapng dari pengiriman Dirac Live Anda sendiri ke receiver. Aplikasi memeriksanya sebelum mengirim apa pun.</div></details>
+    <details><summary>Apakah set filter yang dikirim tersimpan?</summary><div class="body">Hanya jika hasilnya berbunyi tersimpan. Pengiriman menulis set filter ke slot yang dipilih, memilih slot itu, dan membacanya kembali. Hasilnya berbunyi tersimpan, tidak tersimpan, atau tidak diketahui. Pada Cinema 30, Preset Speaker 1, slot yang tersimpan bertahan melewati dua kali bolak-balik preset dan 70 detik dalam siaga.</div></details>
+    <details><summary>Haruskah saya mengulang pengiriman yang berhenti pada langkah commit?</summary><div class="body">Tidak. Tunggu receiver stabil, lalu baca slot pada kartu Dirac Live.</div></details>
+    <details><summary>Apakah mengirim kurva Audyssey akan menghapus filter Dirac saya?</summary><div class="body">Hanya jika Anda setuju. Aplikasi lebih dulu bertanya Hapus Dirac Live pada Preset Speaker, dan Batal membiarkan filter tetap.</div></details>
+    <details><summary>Apakah pengiriman Dirac memakai satu jatah kirim?</summary><div class="body">Ya. Di NexusDeck Free, pengiriman capture Dirac dihitung dalam 15 jatah kirim gratis.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Lanjutkan membaca</div><h2>Panduan terkait</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/id/guide/audyssey-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Pengaturan Audyssey</h3><p>Ubah kurva MultEQ, Dynamic EQ, dan level referensi Dynamic EQ, masing-masing dibaca kembali dari receiver.</p></a>
+    </div>
   </div>
 </section>
 
@@ -301,7 +427,7 @@
       <a href="https://www.miyarahub.com/terms.html">Ketentuan penggunaan</a>
       <a href="/id/legal/">Hukum dan merek dagang</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck adalah aplikasi independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft, atau perusahaan atau pengembang lain mana pun yang disebut di situs ini. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon dan Marantz adalah merek dagang terdaftar milik Sound United LLC. Dirac dan Dirac Live adalah merek dagang terdaftar milik Dirac Research AB. Apple, iPhone, iPad, Mac, macOS dan App Store adalah merek dagang milik Apple Inc. Google Play, Android dan Firebase adalah merek dagang milik Google LLC. Microsoft, Windows dan Microsoft Store adalah merek dagang milik grup perusahaan Microsoft. A1 Evo, AcoustiX dan REW adalah alat buatan pengembang independen. Semua nama hanya digunakan untuk mengidentifikasi file yang dibaca NexusDeck serta receiver dan platform yang didukungnya.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck adalah aplikasi independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft, maupun perusahaan atau pengembang lain yang disebutkan di situs ini. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon, dan Marantz adalah merek dagang terdaftar milik Sound United LLC. Dirac dan Dirac Live adalah merek dagang terdaftar milik Dirac Research AB. Apple, iPhone, iPad, Mac, macOS, dan App Store adalah merek dagang milik Apple Inc. Google Play, Android, dan Firebase adalah merek dagang milik Google LLC. Microsoft, Windows, dan Microsoft Store adalah merek dagang milik grup perusahaan Microsoft. A1 Evo, AcoustiX, dan REW adalah alat buatan pengembang independen. Semua nama hanya dipakai untuk menyebutkan file yang dibaca NexusDeck serta receiver dan platform yang kompatibel dengannya.</div>
   </div>
 </footer>
 

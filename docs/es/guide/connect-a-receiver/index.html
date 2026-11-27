@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Conectar un receptor - NexusDeck</title>
-<meta name="description" content="Vincula un receptor Denon o Marantz con NexusDeck: busca en la red o añádelo por dirección, activa el modo de espera de red, o prueba antes el receptor de demostración." />
+<title>Conecta un receptor Denon o Marantz a NexusDeck | NexusDeck</title>
+<meta name="description" content="Vincula un receptor Denon o Marantz con NexusDeck: busca en la red, añádelo por dirección IP, interpreta los mensajes de la búsqueda y arregla un receptor que no responde." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Conectar un receptor - NexusDeck" />
-<meta property="og:description" content="Vincula un receptor Denon o Marantz con NexusDeck: busca en la red o añádelo por dirección, activa el modo de espera de red, o prueba antes el receptor de demostración." />
+<meta property="og:title" content="Conecta un receptor Denon o Marantz a NexusDeck | NexusDeck" />
+<meta property="og:description" content="Vincula un receptor Denon o Marantz con NexusDeck: busca en la red, añádelo por dirección IP, interpreta los mensajes de la búsqueda y arregla un receptor que no responde." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/connect-a-receiver/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Conectar un receptor - NexusDeck" />
-<meta name="twitter:description" content="Vincula un receptor Denon o Marantz con NexusDeck: busca en la red o añádelo por dirección, activa el modo de espera de red, o prueba antes el receptor de demostración." />
+<meta name="twitter:title" content="Conecta un receptor Denon o Marantz a NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Vincula un receptor Denon o Marantz con NexusDeck: busca en la red, añádelo por dirección IP, interpreta los mensajes de la búsqueda y arregla un receptor que no responde." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/connect-a-receiver/#article",
       "headline": "Conectar un receptor",
-      "description": "Vincula un receptor Denon o Marantz con NexusDeck: busca en la red o añádelo por dirección, activa el modo de espera de red, o prueba antes el receptor de demostración.",
+      "description": "Vincula un receptor Denon o Marantz con NexusDeck: busca en la red, añádelo por dirección IP, interpreta los mensajes de la búsqueda y arregla un receptor que no responde.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "es"
+      "inLanguage": "es",
+      "image": "https://nexusdeck.app/screenshots/connect-01-empty.webp"
     }
   ]
 }
@@ -163,6 +164,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Añade el receptor por su dirección. En la hoja Añadir receptor, escríbela en el campo \"Dirección IP\" y toca \"Añadir por dirección IP\". Una búsqueda puede pasar por alto un receptor que está en otra red o que no se anuncia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo escribir un nombre de host en lugar de una dirección IP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El campo de dirección IP acepta una dirección IP o un nombre de host. Cualquier otra cosa muestra «Eso no es una dirección IP ni un nombre de host»."
       }
     },
     {
@@ -188,6 +197,52 @@
         "@type": "Answer",
         "text": "No. Quitar un receptor solo lo elimina de la app y no se le envía nada. Sus copias de seguridad de preajustes ya no se podrán abrir en la app, ni siquiera si lo vuelves a vincular."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/connect-a-receiver/#howto",
+  "name": "Cómo conectar un receptor a NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Prepara el receptor",
+      "text": "Activa Network Control en el receptor y pon tu dispositivo en la misma red."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Abre Conectar",
+      "text": "Toca la pestaña Conectar y luego Buscar mi receptor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Busca",
+      "text": "Espera mientras la hoja Añadir receptor busca receptores Denon y Marantz."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Elige tu receptor",
+      "text": "Toca tu receptor en la lista. Verás que se añadió."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "O añádelo por dirección",
+      "text": "Escribe su dirección IP o nombre de host en el campo de dirección IP y toca Añadir por dirección IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Compruébalo",
+      "text": "Abre Presets para ver sus Speaker Presets."
     }
   ]
 }
@@ -227,7 +282,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -246,68 +302,50 @@
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Antes de empezar</div><h2>Lo que necesitan el receptor y tu teléfono</h2></div>
-    <p class="lead">Tu receptor y tu teléfono u ordenador deben estar en la misma red local. El modo de espera de red debe estar activado en el receptor.</p>
-    <ul>
-      <li>En el receptor, abre Setup > General > Network > Network Control y elige On.</li>
-      <li>En iOS, la primera búsqueda pide acceso a la red local. Si respondes que no, fallan tanto la búsqueda como añadir por dirección. Actívalo de nuevo en Ajustes de iOS > Privacidad y seguridad > Red local.</li>
-      <li>NexusDeck Gratis vincula un receptor más el de demostración. El límite se comprueba antes de sondear o guardar nada.</li>
-    </ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Antes de empezar</div><h2>Lo que necesitan el receptor y tu dispositivo</h2></div>
+<div><p class="lead">Tu receptor y tu teléfono, tableta u ordenador deben estar en la misma red local. El receptor debe ser un Denon o Marantz con conexión de red y Audyssey MultEQ XT32 o MultEQ XT.</p><ol class="steps"><li><b>Activa el control de red.</b> En el receptor, abre Setup &gt; General &gt; Network &gt; Network Control y elige On.</li><li><b>Permite el acceso a la red local en iOS.</b> La primera búsqueda lo pide. Responde <b>Permitir</b>. Si lo rechazaste, vuelve a activarlo en Ajustes de iOS &gt; Privacidad y seguridad &gt; Red local.</li><li><b>Revisa tu plan.</b> NexusDeck Free vincula un receptor, además de la demostración. Consulta <a href="/es/guide/free-and-pro/">Free y Pro</a>.</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> Si el acceso a la red local de iOS está desactivado, fallan tanto la búsqueda como añadir por dirección. Comprueba antes el modelo en la página de <a href="/es/guide/supported-receivers/">receptores compatibles</a>.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Vincular</div><h2>Encuentra y añade tu receptor</h2></div>
-    <ol>
-      <li>Abre la pestaña <b>Conectar</b>.</li>
-      <li>Toca <b>Buscar mi receptor</b>. Cuando ya tengas un receptor, usa <b>Buscar en la red</b> en la tarjeta "Encontrados en tu red".</li>
-      <li>Espera a la lista. Toca tu receptor para añadirlo.</li>
-      <li>Si no aparece, escribe su dirección IPv4 o su nombre de host en el campo <b>Dirección IP</b> y toca <b>Añadir por dirección IP</b>.</li>
-      <li>NexusDeck lee la página de información del dispositivo del receptor para confirmar su marca y modelo, y luego lo vincula. Verás "{name} añadido."</li>
-    </ol>
-    <p class="lead" style="margin-top:18px">La búsqueda ejecuta Bonjour (mDNS) y SSDP a la vez. Algunos teléfonos Android bloquean las respuestas multicast, y la app te avisa cuando solo pudo ejecutarse una de las dos búsquedas, así que la búsqueda puede haber pasado por alto un receptor.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pestaña Conectar vacía</div><h2>Empieza en la pestaña Conectar</h2></div>
+<div class="feat"><div><p class="lead">Sin nada vinculado, la pestaña Conectar muestra <b>Aún no hay receptores</b>: «Busca en tu red un AVR Denon&reg; o Marantz&reg;, o añade uno por su dirección IP». Debajo hay dos botones.</p><ol class="steps"><li><b>Abre Conectar.</b> Toca la pestaña <b>Conectar</b>, o <b>Abrir Conectar</b> en la tarjeta Primeros pasos.</li><li><b>Toca Buscar mi receptor.</b> Se abre la hoja <b>Añadir receptor</b> y empieza una búsqueda.</li><li><b>O toca Probar un receptor de demostración.</b> Consulta <a href="/es/guide/demo-receiver/">El receptor de demostración</a>.</li></ol></div><div class="shots one"><img alt="Pestaña Conectar en teléfono sin receptores todavía, que ofrece Buscar mi receptor y Probar un receptor de demostración" srcset="/screenshots/connect-01-empty-662.webp 662w, /screenshots/connect-01-empty.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-01-empty.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Desde esta pantalla no se envía nada a un receptor. Buscar y vincular solo leen de él.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Cuando falla</div><h2>Qué significan los mensajes</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Mensaje</th><th>Qué hacer</th></tr></thead>
-      <tbody>
-        <tr><td>Ningún receptor respondió a la búsqueda...</td><td>Puede que el receptor esté en otra red o que no se anuncie. Añádelo por dirección IP.</td></tr>
-        <tr><td>Nada en esa dirección respondió como un receptor Denon o Marantz.</td><td>Comprueba la dirección y que este dispositivo esté en la misma red.</td></tr>
-        <tr><td>Eso no es una dirección IP ni un nombre de host.</td><td>Corrige la entrada e inténtalo de nuevo.</td></tr>
-        <tr><td>El receptor ya está en tu lista.</td><td>Se volvieron a leer sus datos. No cambió nada más.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Hay más soluciones en la página de <a href="/es/guide/troubleshooting/">solución de problemas</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Busca</div><h2>Buscar en la red</h2></div>
+<div class="feat rev"><div><p class="lead">La hoja <b>Añadir receptor</b> busca receptores en cuanto se abre. Mientras busca dice «Buscando receptores Denon y Marantz en esta red...». Ejecuta dos búsquedas a la vez, Bonjour (mDNS) y SSDP.</p><ol class="steps"><li><b>Espera la lista.</b> Cada receptor que responde aparece con su marca y modelo, y su dirección.</li><li><b>Mantén la hoja abierta.</b> Los receptores aparecen según responden.</li><li><b>Descártala para cancelar.</b> Toca fuera de la hoja para cerrarla. No se vincula nada.</li></ol></div><div class="shots one"><img alt="Hoja Añadir receptor en teléfono durante la búsqueda, con el texto Buscando receptores Denon y Marantz en esta red y un Marantz CINEMA 30 en la lista" srcset="/screenshots/connect-02-scanning-662.webp 662w, /screenshots/connect-02-scanning.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-02-scanning.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Algunos teléfonos Android bloquean las respuestas multicast, y algunos dispositivos solo pueden ejecutar una de las dos búsquedas. La app lo indica cuando ocurre, porque la búsqueda puede haber pasado por alto un receptor.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Después de vincular</div><h2>La pestaña Conectar y la página del receptor</h2></div>
-    <p class="lead">Cada receptor vinculado aparece en la tarjeta <b>Receptores vinculados</b> con un botón <b>Conectar</b>, o <b>En uso</b> para el que estás usando. El icono de flecha abre su página de receptor. El menú de ahí contiene:</p>
-    <ul>
-      <li><b>Renombrar</b>: pon un nombre descriptivo. Si lo guardas vacío, vuelve a la marca y el modelo.</li>
-      <li><b>Actualizar datos del receptor</b>: vuelve a leer el receptor. Si no responde, la app busca en la red una dirección nueva.</li>
-      <li><b>Encontrar este receptor</b>: busca en la red y ofrece <b>Usar esta dirección</b>. No cambia nada cuando no puede confirmar que sea el mismo receptor.</li>
-      <li><b>Sonda de diagnóstico</b>, <b>Copias de seguridad de preajustes</b> y <b>Apagar</b>, que apaga solo la zona principal.</li>
-      <li><b>Quitar</b>: quita el receptor solo de esta app.</li>
-    </ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultados</div><h2>Elige tu receptor entre los resultados</h2></div>
+<div class="feat"><div><p class="lead">Cuando termina la búsqueda, la hoja dice «Toca un receptor para añadirlo». Un receptor que ya está vinculado aparece marcado como <b>Ya añadido</b>. <b>Buscar de nuevo</b> ejecuta una búsqueda nueva.</p><ol class="steps"><li><b>Toca tu receptor.</b> NexusDeck lee su página de información del dispositivo para confirmar la marca y el modelo.</li><li><b>Lee el mensaje.</b> Verás «{name} añadido.» con el nombre del receptor.</li><li><b>Revisa Presets.</b> Con el receptor nuevo en uso, sus Speaker Presets aparecen en la <a href="/es/guide/presets-and-backups/">pestaña Presets</a>.</li></ol></div><div class="shots one"><img alt="Hoja Añadir receptor en teléfono tras la búsqueda, con Toca un receptor para añadirlo, Buscar de nuevo y un Marantz CINEMA 30 encontrado" srcset="/screenshots/connect-03-scan-result-662.webp 662w, /screenshots/connect-03-scan-result.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-03-scan-result.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Tocar un receptor que ya está vinculado muestra «{name} ya está en tu lista. Se volvieron a leer sus detalles». En Free, un segundo receptor real se rechaza con «NexusDeck Free vincula un receptor, además de la demostración. Desbloquea Pro para vincular más receptores». No se sondea ni se guarda nada.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Aún sin receptor</div><h2>Prueba el receptor de demostración</h2></div>
-    <p class="lead">Toca <b>Probar un receptor de demostración</b>, o búscalo en Ajustes. Es un Marantz CINEMA 30 simulado dentro de la app. Nada sale a tu red, los cambios se olvidan al cerrar la app y nunca gasta uno de tus envíos gratuitos. La barra superior muestra una insignia DEMO.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Añadir por dirección</div><h2>Añade un receptor por dirección IP</h2></div>
+<div class="feat rev"><div><p class="lead">Úsalo cuando la búsqueda no muestre tu receptor. El campo <b>Dirección IP</b> acepta una dirección IP o un nombre de host.</p><ol class="steps"><li><b>Encuentra la dirección.</b> El receptor la muestra en su menú de configuración de red, y la mayoría de los routers también la indican.</li><li><b>Escríbela.</b> Introdúcela en el campo <b>Dirección IP</b> de la hoja Añadir receptor.</li><li><b>Toca Añadir por dirección IP.</b> NexusDeck comprueba que el receptor responda como Denon o Marantz antes de vincularlo.</li></ol></div><div class="shots one"><img alt="Hoja Añadir receptor en teléfono con un nombre de host escrito en el campo de dirección IP sobre el botón Añadir por dirección IP" srcset="/screenshots/connect-04-ip-typed-662.webp 662w, /screenshots/connect-04-ip-typed.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-04-ip-typed.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Una entrada que no es una dirección muestra «Eso no es una dirección IP ni un nombre de host». Corrígela y toca el botón de nuevo. Si el receptor recibe más tarde una dirección nueva, consulta <a href="/es/guide/receiver-page/">Detalles del receptor</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nada respondió</div><h2>Cuando nada responde en esa dirección</h2></div>
+<div class="feat"><div><p class="lead">Si la dirección no lleva a un receptor Denon o Marantz, la hoja dice: «Nada en {host} respondió como receptor Denon o Marantz. Comprueba la dirección y que este dispositivo esté en la misma red».</p><ol class="steps"><li><b>Comprueba la dirección.</b> Compárala con el menú de red del receptor.</li><li><b>Comprueba la red.</b> Tu dispositivo debe estar en la misma red que el receptor, no en una red de invitados.</li><li><b>Comprueba el receptor.</b> Debe estar encendido, o en espera con Network Control activado.</li><li><b>Inténtalo de nuevo.</b> Toca <b>Añadir por dirección IP</b> otra vez.</li></ol></div><div class="shots one"><img alt="Hoja Añadir receptor en teléfono que muestra el error de que nada en la dirección escrita respondió como receptor Denon o Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Hay más soluciones en la página de <a href="/es/guide/troubleshooting/">solución de problemas</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ya vinculado</div><h2>Vincula de nuevo el mismo receptor, o un segundo</h2></div>
+<div><p class="lead">Vincular es seguro de repetir. Un receptor que ya está en tu lista no se añade dos veces.</p><ol class="steps"><li><b>Mismo receptor.</b> Tócalo otra vez en la lista de la búsqueda, o añade su dirección de nuevo. Verás «{name} ya está en tu lista. Se volvieron a leer sus detalles».</li><li><b>Segundo receptor en Free.</b> NexusDeck Free vincula un receptor, además de la demostración. Un segundo receptor real se rechaza antes de sondear o guardar nada.</li><li><b>Segundo receptor en Pro.</b> Se añade igual que el primero. Cambia entre ellos en la hoja de la <a href="/es/guide/top-bar/">barra superior</a>.</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> El receptor de demostración nunca cuenta para el límite de Free. Si quieres tu propio receptor en lugar de otro, quita primero el antiguo desde su <a href="/es/guide/receiver-page/">página del receptor</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mensajes de la búsqueda</div><h2>Qué significan los mensajes de la búsqueda</h2></div>
+<div><p class="lead">La búsqueda informa de lo que pudo hacer. Cada mensaje termina remitiéndote a Añadir por dirección IP cuando no encontró nada.</p><table class="t" style="margin-top:14px"><thead><tr><th>Mensaje</th><th>Qué hacer</th></tr></thead><tbody><tr><td>Ningún receptor respondió a la búsqueda. Puede estar en otra red o no anunciarse.</td><td>Añádelo por dirección IP.</td></tr><tr><td>Ningún receptor respondió, pero Android no dejó que la app escuchara respuestas multicast...</td><td>Puede que la búsqueda no lo haya detectado. Añádelo por dirección IP.</td></tr><tr><td>Ningún receptor respondió, pero solo se pudo ejecutar una de las dos búsquedas de red en este dispositivo...</td><td>Puede que la búsqueda no lo haya detectado. Añádelo por dirección IP.</td></tr><tr><td>La búsqueda en la red no pudo iniciarse en este dispositivo.</td><td>Añade el receptor por dirección IP.</td></tr></tbody></table></div>
+<div class="note"><b>Qué puede salir mal.</b> Una búsqueda que no encuentra nada no significa que el receptor no sea compatible. Solo significa que ninguna respuesta llegó a tu dispositivo.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Después de vincular</div><h2>La pestaña Conectar con un receptor vinculado</h2></div>
+<div class="feat rev"><div><p class="lead">Una vez vinculado un receptor, Conectar cambia. El receptor en uso aparece arriba, marcado como <b>ACTIVO</b>. <b>Encontrados en tu red</b> busca en la misma pantalla, con un botón <b>Conectar</b> por receptor y <b>Buscar en la red</b>. Después vienen la fila <b>Añadir por dirección IP</b> y <b>Receptores vinculados</b>.</p><ol class="steps"><li><b>Abre un receptor.</b> Toca su fila en Receptores vinculados para abrir su página. Consulta <a href="/es/guide/receiver-page/">Detalles del receptor</a>.</li><li><b>Cambia de receptor.</b> Usa <b>Usar este receptor</b>. El que está en uso aparece marcado como <b>En uso</b>.</li><li><b>Cambia desde cualquier pestaña.</b> Toca el chip del receptor en la barra superior. Consulta <a href="/es/guide/top-bar/">Barra superior y hoja del receptor</a>.</li></ol></div><div class="shots one"><img alt="Pestaña Conectar en teléfono tras vincular, con el receptor de demostración activo y en uso y un CINEMA 30 encontrado en la red" srcset="/screenshots/connect-06-paired-662.webp 662w, /screenshots/connect-06-paired.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-06-paired.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Quitar un receptor lo elimina solo de esta app, y no se le envía nada. Sus copias de seguridad de presets ya no se pueden abrir en la app después, aunque lo vincules de nuevo.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -316,9 +354,21 @@
       <h2>Preguntas y respuestas</h2>
     </div>
     <details open><summary>La búsqueda no encontró nada. ¿Y ahora?</summary><div class="body">Añade el receptor por su dirección. En la hoja Añadir receptor, escríbela en el campo "Dirección IP" y toca "Añadir por dirección IP". Una búsqueda puede pasar por alto un receptor que está en otra red o que no se anuncia.</div></details>
+    <details><summary>¿Puedo escribir un nombre de host en lugar de una dirección IP?</summary><div class="body">Sí. El campo de dirección IP acepta una dirección IP o un nombre de host. Cualquier otra cosa muestra «Eso no es una dirección IP ni un nombre de host».</div></details>
     <details><summary>¿NexusDeck despierta un receptor que está en espera?</summary><div class="body">No. Un cambio o un envío no despierta un receptor en espera. Verás "El receptor está en espera. No se envió nada. Enciéndelo e inténtalo de nuevo."</div></details>
     <details><summary>¿Cuántos receptores puedo vincular?</summary><div class="body">NexusDeck Gratis vincula un receptor, además del de demostración. Pro vincula más. Consulta <a href="/es/guide/free-and-pro/">Gratis y Pro</a>.</div></details>
     <details><summary>¿Quitar un receptor cambia algo en él?</summary><div class="body">No. Quitar un receptor solo lo elimina de la app y no se le envía nada. Sus copias de seguridad de preajustes ya no se podrán abrir en la app, ni siquiera si lo vuelves a vincular.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/receiver-page/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Detalles del receptor</h3><p>La página del receptor y su menú: renombrar, actualizar, copias de seguridad de presets, apagar y quitar.</p></a>
+      <a class="gcard" href="/es/guide/top-bar/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Barra superior y hoja del receptor</h3><p>El chip del receptor, la hoja con el encendido y el preset activo, y por qué cambiar de preset es Pro.</p></a>
+      <a class="gcard" href="/es/guide/supported-receivers/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg></div><h3>Receptores compatibles</h3><p>Qué receptores Denon y Marantz, plataformas e idiomas cubre NexusDeck.</p></a>
+    </div>
   </div>
 </section>
 
@@ -348,7 +398,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

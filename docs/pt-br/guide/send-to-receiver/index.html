@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Enviar uma curva a um receiver - NexusDeck</title>
-<meta name="description" content="Como funciona um envio no NexusDeck: a janela Enviar para o Preset, verificações de compatibilidade, a confirmação de Substituir, o progresso, falhas e os 15 envios do Free." />
+<title>Envie uma curva para uma Speaker Preset do receptor | NexusDeck</title>
+<meta name="description" content="Envie um .ady ou .oca armazenado para uma Speaker Preset com o NexusDeck: escolha o arquivo, leia a folha e as verificações, confirme, acompanhe as etapas e veja os limites do Free." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Enviar uma curva a um receiver - NexusDeck" />
-<meta property="og:description" content="Como funciona um envio no NexusDeck: a janela Enviar para o Preset, verificações de compatibilidade, a confirmação de Substituir, o progresso, falhas e os 15 envios do Free." />
+<meta property="og:title" content="Envie uma curva para uma Speaker Preset do receptor | NexusDeck" />
+<meta property="og:description" content="Envie um .ady ou .oca armazenado para uma Speaker Preset com o NexusDeck: escolha o arquivo, leia a folha e as verificações, confirme, acompanhe as etapas e veja os limites do Free." />
 <meta property="og:url" content="https://nexusdeck.app/pt-br/guide/send-to-receiver/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Enviar uma curva a um receiver - NexusDeck" />
-<meta name="twitter:description" content="Como funciona um envio no NexusDeck: a janela Enviar para o Preset, verificações de compatibilidade, a confirmação de Substituir, o progresso, falhas e os 15 envios do Free." />
+<meta name="twitter:title" content="Envie uma curva para uma Speaker Preset do receptor | NexusDeck" />
+<meta name="twitter:description" content="Envie um .ady ou .oca armazenado para uma Speaker Preset com o NexusDeck: escolha o arquivo, leia a folha e as verificações, confirme, acompanhe as etapas e veja os limites do Free." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Uma biblioteca de arquivos de calibração para receivers AV Denon e Marantz.",
+      "description": "Uma biblioteca de calibração para arquivos .ady, .oca, Dirac Live e MultEQ-X, para receptores AV Denon e Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-to-receiver/#article",
       "headline": "Envie uma curva ao seu receiver, verificada antes",
-      "description": "Como funciona um envio no NexusDeck: a janela Enviar para o Preset, verificações de compatibilidade, a confirmação de Substituir, o progresso, falhas e os 15 envios do Free.",
+      "description": "Envie um .ady ou .oca armazenado para uma Speaker Preset com o NexusDeck: escolha o arquivo, leia a folha e as verificações, confirme, acompanhe as etapas e veja os limites do Free.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "pt-BR",
-      "image": "https://nexusdeck.app/screenshots/desktop-send.webp"
+      "image": "https://nexusdeck.app/screenshots/send-01-pick-file.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Quantos envios o Free dá?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quinze no total, somente para o Preset de alto-falantes 1. Os envios do Dirac contam entre eles e o receiver de demonstração não conta."
+        "text": "Quinze durante toda a vida útil do app, apenas para a Speaker Preset 1. Os envios do Dirac Live contam para esse total. Os envios ao receptor demo não contam."
       }
     },
     {
@@ -171,7 +171,15 @@
       "name": "Por que meu arquivo está bloqueado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O nível ou o modelo do arquivo não corresponde ao receiver, ou é um .oca para um receiver diferente de MultEQ XT32. Crie uma nova calibração para esse receiver."
+        "text": "Ele foi feito para outro modelo ou nível de MultEQ, ou é um .oca para um receptor que não é MultEQ XT32. Crie uma nova calibração para este receptor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que o botão diz sem backup restaurável?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O app salva primeiro uma cópia da predefinição, mas ainda não consegue gravá-la de volta em um receptor."
       }
     },
     {
@@ -179,7 +187,7 @@
       "name": "O app confirma que os filtros chegaram?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ele relê apenas o preset ativo. O receiver não consegue informar seus filtros de volta, então a verificação nunca os comprova."
+        "text": "Ele lê qual predefinição está ativa após o envio. O receptor não consegue informar os filtros de volta, então a verificação nunca os comprova."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Quanto tempo leva um envio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pode levar vários minutos. Mantenha a tela de progresso aberta até terminar."
+        "text": "Pode levar vários minutos. Não há porcentagem; mantenha a tela de progresso aberta até terminar."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "A curva-alvo faz parte do arquivo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Plana, Referência ou Desligada (bypass) é um ajuste do envio. Compartilhar este arquivo compartilha o arquivo como está na sua biblioteca."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-to-receiver/#howto",
+  "name": "Como enviar uma curva para uma Speaker Preset",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Inicie o envio",
+      "text": "Em uma curva, toque em Enviar para a Preset 1, ou use Enviar para a Preset N na aba Predefinições e escolha um arquivo."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Escolha o receptor e a predefinição",
+      "text": "Escolha o receptor e a Speaker Preset na folha."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Escolha a curva-alvo",
+      "text": "Para um .ady, escolha Plana, Referência ou Desligada (bypass)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Confira a compatibilidade",
+      "text": "Verifique se a folha diz Compatível com o seu receptor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Confirme",
+      "text": "Leia a caixa de diálogo Substituir e toque em Enviar sem backup restaurável."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Aguarde e conclua",
+      "text": "Mantenha a tela aberta até Envio concluído e então toque em Concluído."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/pt-br/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Nenhum resultado para" data-i18n-language="Idioma">
+      <a href="/pt-br/features/">Recursos</a>
       <a href="/pt-br/guide/">Guia do Usuário</a>
       <a href="/pt-br/guide/free-and-pro/">Grátis e Pro</a>
       <a href="/pt-br/guide/supported-receivers/">Receptores</a>
@@ -243,24 +306,58 @@
     <div class="crumb"><a href="/pt-br/">Início</a> &rsaquo; <a href="/pt-br/guide/">Guia do usuário</a> &rsaquo; Enviar para o receiver</div>
     <div class="eyebrow">Enviando</div>
     <h1>Envie uma curva ao seu receiver, <span class="g">verificada antes</span></h1>
-    <p>A janela de envio escolhe o receiver e o preset de alto-falantes, verifica se o arquivo serve e pergunta antes de substituir qualquer coisa. Um envio pode levar vários minutos.</p>
+    <p>Um envio grava um .ady ou .oca armazenado em uma Speaker Preset. O app confere o arquivo com o receptor e pergunta antes de substituir qualquer coisa.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Abra a janela</div><h2>Escolha um receiver e um preset</h2></div>
-<p class="lead">Em uma curva, encontre o cartão <b>Enviar para o receiver</b> e pressione <b>Enviar ao Preset</b> com o número que você quer. Se nenhum receiver estiver pareado, o cartão diz para parear um antes na aba Conectar. A janela tem o título "Enviar ao Preset {n}".</p><table class="t"><thead><tr><th>Campo</th><th>O que faz</th></tr></thead><tbody><tr><td>Receptor</td><td>Blocos de seleção, cada um marcado como DEMO ou LIVE. A demonstração aparece primeiro</td></tr><tr><td>Predefinição de Alto-falantes</td><td>Escolha o Preset 1 ou 2. O preset ativo é marcado. Um cadeado aparece no Preset 2 para usuários do Free</td></tr><tr><td>Curva alvo</td><td>Para arquivos .ady: Flat, Reference ou Off (bypass). Um arquivo .oca mostra "Não guardado neste arquivo"</td></tr></tbody></table><p class="lead">A janela mira o preset que não está ativo, a menos que você mude. Um receiver que não informou quantos presets tem recebe a oferta apenas do Preset 1. Atualize-o em Conectar para ler isso de novo.</p><div class="gallery"><figure><img alt="A janela de envio em uma janela de computador mostrando o receiver de demonstração e uma opção de preset de alto-falantes" srcset="/screenshots/desktop-send-800.webp 800w, /screenshots/desktop-send.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-send.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>A janela de envio com o receiver de demonstração.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pontos de entrada</div><h2>Inicie um envio</h2></div>
+<p class="lead">Um envio grava um arquivo .ady ou .oca armazenado em uma predefinição de alto-falantes do seu receptor. Ele substitui a calibração dessa predefinição. O NexusDeck encontra seu receptor na rede. Antes de gravar qualquer coisa, ele confere o arquivo com o que o receptor informa: a versão do MultEQ, o modelo de receptor para o qual o arquivo foi feito e, para um .oca, o layout de filtros. Uma incompatibilidade é bloqueada e a folha diz o motivo. O app pergunta antes de substituir uma predefinição e então envia para a predefinição de alto-falantes que você escolher. Use para carregar uma calibração feita com o MultEQ Editor, o A1 Evo ou outra ferramenta.</p>
+<p>O NexusDeck envia o arquivo como está armazenado. Ele não mede, não cria curvas e nunca envia medições como .frd, .txt do REW, .liveproject ou .mqx. Um envio grava nessa predefinição os filtros do arquivo e os níveis, distâncias e crossovers dos alto-falantes que o arquivo contém. O NexusDeck não tem como editar esses valores; para alterá-los manualmente, use o AVR Maestro. Há três caminhos:</p>
+<ol class="steps"><li><b>A partir de uma curva.</b> Na página da curva, o cartão <b>Enviar ao receptor</b> tem <b>Enviar para a Preset 1</b> e <b>Enviar para a Preset 2</b>.</li><li><b>A partir do Curve Studio.</b> Os botões de envio de lá fazem o mesmo.</li><li><b>A partir da aba Predefinições.</b> <b>Enviar para a Preset N</b> primeiro pede que você escolha um arquivo, mostrado abaixo.</li></ol>
+<div class="note"><b>O que pode dar errado.</b> Se nenhum receptor estiver pareado, o cartão pede que você pareie um primeiro. Veja <a href="/pt-br/guide/connect-a-receiver/">Conectar um receptor</a>. As capturas desta página vêm do receptor demo integrado, "Marantz CINEMA 30 (DEMO)", então nada saiu do dispositivo.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compatibilidade</div><h2>O app bloqueia arquivos que não servem</h2></div>
-<p class="lead">Antes de qualquer coisa ser gravada, o arquivo é verificado em relação ao receiver. O primeiro problema encontrado bloqueia o envio.</p><table class="t"><thead><tr><th>Veredito</th><th>Significado</th></tr></thead><tbody><tr><td>Compatível</td><td>"Compatível com {receiver}". O nível e o modelo correspondem</td></tr><tr><td>Bloqueado, nível</td><td>O arquivo visa um nível e o receiver informa outro</td></tr><tr><td>Bloqueado, modelo</td><td>O arquivo foi feito para um modelo diferente. Execute sua ferramenta de calibração neste receiver e exporte um novo</td></tr><tr><td>Bloqueado, .oca</td><td>Um arquivo .oca só pode ser enviado a um receiver MultEQ XT32</td></tr><tr><td>Bloqueado, outro</td><td>Um arquivo de exemplo, ou um nível ou modelo que o app não conseguiu ler</td></tr><tr><td>Aviso</td><td>Divergência de versão da interface. Uma caixa "Enviar mesmo assim?" se abre</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Escolha um arquivo</div><h2>Escolha o arquivo a enviar</h2></div>
+<div class="feat"><div><p class="lead">Na aba Predefinições, a primeira folha lista seus arquivos de curva. "Escolha um arquivo. Nada é enviado até você confirmar na próxima etapa."</p>
+<ol class="steps"><li><b>Leia cada linha.</b> Ela traz o nome, o formato, o modelo para o qual foi feito e o número de canais, por exemplo "Sala de estar - Posição principal | .ady · Marantz CINEMA 30 · 13 canais".</li><li><b>Pule uma linha Bloqueado.</b> Um arquivo feito para outro modelo fica esmaecido com o motivo. Aqui: "Bloqueado: este arquivo é para o Marantz SR8012, mas o AVR pareado é o CINEMA 30 (DEMO). O AVR recusará o envio na verificação de chassi no nível do protocolo."</li><li><b>Toque em um arquivo</b> que sirva. A folha de envio abre.</li></ol>
+<p>O arquivo de amostra diz "Nenhum, um arquivo de amostra que não pode ser enviado". Ele existe para mostrar como o app funciona.</p></div>
+<div class="shots one"><img alt="Seletor de arquivo para Enviar para a Preset 1 com uma linha Bloqueado para um arquivo feito para outro modelo e outros quatro arquivos de curva" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Um arquivo bloqueado não pode ser feito para servir. O conselho do app para um modelo incompatível é: "Para gerar um arquivo compatível com o chassi, execute o MultEQ Mobile neste AVR e exporte uma nova calibração." Veja <a href="/pt-br/guide/supported-receivers/">Receptores compatíveis</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirmação e progresso</div><h2>Ele pergunta, depois mantém você informado</h2></div>
-<p class="lead">A caixa de confirmação tem o título "Substituir {preset}?". Se o receiver estiver em standby, o app oferece ligá-lo. Antes de gravar, o app salva um backup das configurações daquele preset. Veja <a href="/pt-br/guide/presets-and-backups/">Presets e backups</a>.</p><p class="lead">O progresso mostra "Etapa {step} de {total}" com a fase, o número de filtros enviados e o tempo decorrido. Mantenha a tela aberta até terminar. Quando termina, você vê "Envio concluído" ou "Falha no envio", e o receiver volta ao preset em que estava.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A folha</div><h2>Configure o envio</h2></div>
+<div class="feat rev"><div><p class="lead">A folha tem o título <b>Enviar para a Preset 1</b> (ou a predefinição que você escolheu). Ela mostra o arquivo, depois três escolhas e uma verificação de compatibilidade.</p>
+<ol class="steps"><li><b>Confira a linha do arquivo</b>, como "MultEQ XT32 · Versão do formato de calibração 00.08 · 13 canais".</li><li><b>Escolha o receptor.</b> O demo aparece primeiro. Os receptores reais são marcados como AO VIVO.</li><li><b>Escolha a Speaker Preset.</b> A ativa é marcada, como em <b>Preset 1 · ativa</b>. Enviar para a predefinição ativa acrescenta "A Speaker Preset 1 é a ativa. Este envio substitui a calibração que você está ouvindo."</li><li><b>Escolha a curva-alvo</b> de um .ady: <b>Plana</b>, <b>Referência</b> ou <b>Desligada (bypass)</b>. Um .oca é enviado como está, e as configurações que ele não contém mostram "Não armazenado neste arquivo".</li><li><b>Leia a linha de compatibilidade</b>, por exemplo "Compatível com Marantz CINEMA 30 (DEMO)", e toque no botão de envio.</li></ol></div>
+<div class="shots one"><img alt="Folha de envio com o receptor demo, a Preset 1 marcada como ativa, as opções de curva-alvo e uma linha de compatibilidade" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Um receptor que não informou quantas predefinições tem recebe apenas a Preset 1. Atualize-o na <a href="/pt-br/guide/connect-a-receiver/">aba Conectar</a>. A curva-alvo é um ajuste do envio, não parte do arquivo.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verificação e falhas</div><h2>O que a verificação pode e não pode comprovar</h2></div>
-<p class="lead">Depois de um envio, o app relê qual preset está ativo. Ele não consegue ler os filtros de volta, então um resultado verificado nunca comprova os coeficientes. Se a verificação sinalizar um problema, a mensagem diz o motivo.</p><p class="lead">Uma falha informa se o preset pode ter sido alterado. Se o preset contém filtros do Dirac Live, o app pergunta antes de apagá-los. Veja <a href="/pt-br/guide/dirac-live/">Dirac Live</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compatibilidade</div><h2>Como o arquivo é verificado</h2></div>
+<p class="lead">Antes de qualquer coisa ser gravada, o arquivo é conferido com o receptor. O resultado é um entre três.</p>
+<table class="t"><thead><tr><th>Resultado</th><th>O que significa</th></tr></thead><tbody><tr><td>Compatível</td><td>Tudo confere. O botão de envio fica ativo.</td></tr><tr><td>Aviso</td><td>O modelo é diferente. Uma caixa de diálogo pergunta antes de o envio continuar.</td></tr><tr><td>Bloqueado</td><td>Um nível de MultEQ errado ou desconhecido, um modelo que o receptor vai recusar ou um arquivo de amostra. O botão de envio fica desativado.</td></tr></tbody></table>
+<p>Um .oca tem mais uma regra: "Bloqueado: um arquivo .oca só pode ser enviado a um receptor MultEQ XT32." O app só conhece o layout de filtros dos receptores XT32, então em qualquer outro ele não envia nada.</p>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envios gratuitos</div><h2>15 para a vida toda, Preset 1</h2></div>
-<p class="lead">Os envios gratuitos vão somente para o Preset de alto-falantes 1, 15 vezes no total, e os envios do Dirac contam. O receiver de demonstração fica isento. A janela mostra "Free: x de 15 envios usados". Se a contagem não puder ser lida, o envio é pausado em vez de assumir zero. O Pro remove o limite e desbloqueia o Preset 2.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirme</div><h2>Confirme a substituição</h2></div>
+<div class="feat"><div><p class="lead">A caixa de confirmação cita a predefinição, aqui <b>Substituir a Speaker Preset 1 · Filmes?</b>. "Filmes" é o nome dado a essa predefinição no app.</p>
+<ol class="steps"><li><b>Leia o texto.</b> Ele cita o arquivo, a predefinição e o receptor, e diz que o arquivo substitui a calibração e as configurações dos alto-falantes dessa predefinição. Para o demo, diz que o envio fica dentro do app e não chega a nenhum receptor.</li><li><b>Observe o backup.</b> Uma cópia da predefinição é salva antes, em Backups na aba Predefinições, mas este app ainda não consegue gravar uma cópia de volta em um receptor.</li><li><b>Toque em Enviar sem backup restaurável</b> para seguir, ou em <b>Cancelar</b>.</li></ol>
+<p>O receptor é trocado para essa predefinição durante o envio e depois volta para a predefinição em que estava. Veja <a href="/pt-br/guide/presets-and-backups/">Predefinições e backups</a>.</p></div>
+<div class="shots one"><img alt="Caixa de confirmação com o título Substituir a Speaker Preset 1 Filmes com Cancelar e Enviar sem backup restaurável" srcset="/screenshots/send-03-confirm-662.webp 662w, /screenshots/send-03-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-03-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Se o backup não pegou algumas configurações dos alto-falantes, uma segunda caixa de diálogo oferece <b>Cancelar</b> ou <b>Enviar mesmo assim</b>. Se a predefinição contiver filtros do Dirac Live, "Apagar o Dirac Live na Speaker Preset 1?" pergunta antes, com <b>Apagar e enviar</b>. Veja <a href="/pt-br/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Standby</div><h2>Se o receptor estiver dormindo</h2></div>
+<p class="lead">Um envio exige o receptor ligado. Se ele estiver em standby, o app pergunta "O receptor está em standby" com <b>Ligar</b> e diz que nada foi enviado ainda.</p>
+<ul><li>"O receptor não informou que ligou em" alguns segundos significa que ele não acordou. Nada mais foi enviado.</li><li>"Não foi possível ler se o receptor está ligado (telnet, porta 23). Nada foi enviado." significa que o app não conseguiu alcançá-lo.</li></ul>
+<p>Mais soluções estão em <a href="/pt-br/guide/troubleshooting/">Solução de problemas</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Progresso</div><h2>Acompanhe o envio e conclua</h2></div>
+<div class="feat rev"><div><p class="lead">A tela de progresso marca sete etapas. Não há porcentagem, e um envio pode levar vários minutos. Mantenha a tela aberta.</p>
+<ol class="steps"><li><b>Aguarde</b> por <b>Conectando e entrando no modo de calibração</b>, <b>Enviando a configuração dos alto-falantes</b>, <b>Enviando as curvas-alvo</b>, <b>Enviando os coeficientes do filtro</b>, <b>Finalizando</b>, <b>Confirmando</b> e <b>Liberando o bloqueio de calibração</b>.</li><li><b>Leia Envio concluído.</b> "Calibração gravada na Speaker Preset 1 do CINEMA 30 (DEMO). O estado anterior dessa predefinição está no seu histórico de backups."</li><li><b>Confira a linha da predefinição.</b> "O receptor está na Speaker Preset 1, a predefinição em que estava antes do envio."</li><li><b>Compartilhe, se quiser.</b> <b>Compartilhar este arquivo</b> "Compartilha o arquivo como está na sua biblioteca. A curva-alvo escolhida na folha de envio não faz parte do arquivo."</li><li><b>Toque em Concluído.</b></li></ol></div>
+<div class="shots one"><img alt="Tela Envio concluído com sete etapas finalizadas, a linha de gravação, Compartilhar este arquivo e Concluído" srcset="/screenshots/send-05-done-662.webp 662w, /screenshots/send-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> "Falha no envio" informa o motivo e diz se a predefinição pode ter sido alterada. Depois de um envio, o app lê qual predefinição está ativa.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grátis</div><h2>Envios gratuitos e a Speaker Preset 2</h2></div>
+<div class="feat"><div><p class="lead">O Free dá 15 envios durante toda a vida útil do app, apenas para a Speaker Preset 1. Os envios do Dirac Live contam para esse total. Os envios ao receptor demo não contam, e o demo está aberto em todas as predefinições.</p>
+<ol class="steps"><li><b>No demo</b>, o Free pode testar um envio para a Preset 2. <b>Enviar para a Preset 2</b> abre o mesmo seletor de arquivo.</li><li><b>Na folha</b>, a Preset 2 pode ser escolhida no demo. Nesta captura, o demo estava na Preset 2, então diz <b>Preset 2 · ativa</b>.</li><li><b>Em um receptor real</b>, a Preset 2 é Pro: "Enviar para a Speaker Preset 2 é um recurso Pro. Desbloqueie o Pro para enviar a qualquer Speaker Preset."</li></ol>
+<p>Um chip na folha mostra quantos envios gratuitos restam, por exemplo "12 de 15 envios gratuitos restantes". Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>.</p></div>
+<div class="gallery"><figure><img alt="Usuário Free escolhendo um arquivo para Enviar para a Preset 2 no receptor demo, com a mesma linha Bloqueado e a mesma lista de arquivos" srcset="/screenshots/free-02-send-preset2-662.webp 662w, /screenshots/free-02-send-preset2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-02-send-preset2.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Etapa 1: escolha um arquivo para a Preset 2.</figcaption></figure><figure><img alt="Folha de envio no demo com a Preset 2 marcada como ativa e a linha dizendo que este envio substitui a calibração que você está ouvindo" srcset="/screenshots/free-03-sheet-preset2-662.webp 662w, /screenshots/free-03-sheet-preset2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-03-sheet-preset2.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Etapa 2: a folha voltada para a Preset 2.</figcaption></figure></div></div>
+<div class="note"><b>O que pode dar errado.</b> "Você usou todos os 15 envios gratuitos. Desbloqueie o Pro para envios ilimitados a qualquer Speaker Preset." Se a contagem não puder ser lida, o envio é pausado em vez de contado como zero. Para enviar uma edição em vez do arquivo armazenado, veja <a href="/pt-br/guide/send-an-edit/">Enviar uma edição</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +366,24 @@
       <div class="eyebrow">Perguntas frequentes</div>
       <h2>Perguntas e respostas</h2>
     </div>
-    <details open><summary>Quantos envios o Free dá?</summary><div class="body">Quinze no total, somente para o Preset de alto-falantes 1. Os envios do Dirac contam entre eles e o receiver de demonstração não conta.</div></details>
-    <details><summary>Por que meu arquivo está bloqueado?</summary><div class="body">O nível ou o modelo do arquivo não corresponde ao receiver, ou é um .oca para um receiver diferente de MultEQ XT32. Crie uma nova calibração para esse receiver.</div></details>
-    <details><summary>O app confirma que os filtros chegaram?</summary><div class="body">Ele relê apenas o preset ativo. O receiver não consegue informar seus filtros de volta, então a verificação nunca os comprova.</div></details>
-    <details><summary>Quanto tempo leva um envio?</summary><div class="body">Pode levar vários minutos. Mantenha a tela de progresso aberta até terminar.</div></details>
+    <details open><summary>Quantos envios o Free dá?</summary><div class="body">Quinze durante toda a vida útil do app, apenas para a Speaker Preset 1. Os envios do Dirac Live contam para esse total. Os envios ao receptor demo não contam.</div></details>
+    <details><summary>Por que meu arquivo está bloqueado?</summary><div class="body">Ele foi feito para outro modelo ou nível de MultEQ, ou é um .oca para um receptor que não é MultEQ XT32. Crie uma nova calibração para este receptor.</div></details>
+    <details><summary>Por que o botão diz sem backup restaurável?</summary><div class="body">O app salva primeiro uma cópia da predefinição, mas ainda não consegue gravá-la de volta em um receptor.</div></details>
+    <details><summary>O app confirma que os filtros chegaram?</summary><div class="body">Ele lê qual predefinição está ativa após o envio. O receptor não consegue informar os filtros de volta, então a verificação nunca os comprova.</div></details>
+    <details><summary>Quanto tempo leva um envio?</summary><div class="body">Pode levar vários minutos. Não há porcentagem; mantenha a tela de progresso aberta até terminar.</div></details>
+    <details><summary>A curva-alvo faz parte do arquivo?</summary><div class="body">Não. Plana, Referência ou Desligada (bypass) é um ajuste do envio. Compartilhar este arquivo compartilha o arquivo como está na sua biblioteca.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continue lendo</div><h2>Guias relacionados</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pt-br/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Editar ganhos da curva</h3><p>Coloque cortes de ganho em uma curva guardada, de 0 a -12 dB, salvos no app ao lado do arquivo.</p></a>
+      <a class="gcard" href="/pt-br/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Enviar uma edição</h3><p>Envie uma edição salva ao Preset de alto-falantes 1 como filtro calculado, depois confirme e veja terminar.</p></a>
+      <a class="gcard" href="/pt-br/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Desfazer um envio editado</h3><p>Desfaça um envio editado enviando o arquivo guardado ao Preset 1 de novo. Isso conta como um envio.</p></a>
+      <a class="gcard" href="/pt-br/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Comparar curvas</h3><p>Pro: sobreponha duas curvas, leia a barra de diferença e a análise A / B, ou grave cada uma em um preset.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +413,7 @@
       <a href="https://www.miyarahub.com/terms.html">Termos de uso</a>
       <a href="/pt-br/legal/">Aviso legal e marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um aplicativo independente e não é afiliado, endossado nem patrocinado pela Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft nem por qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receivers e plataformas com os quais funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um app independente e não é afiliado, endossado nem patrocinado por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas da Apple Inc. Google Play, Android e Firebase são marcas da Google LLC. Microsoft, Windows e Microsoft Store são marcas do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receptores e plataformas com os quais ele funciona.</div>
   </div>
 </footer>
 

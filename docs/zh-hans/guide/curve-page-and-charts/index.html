@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>曲线页面、图表与导出 - NexusDeck</title>
-<meta name="description" content="在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。" />
+<title>曲线页面、图表、导出与 Curve Studio | NexusDeck</title>
+<meta name="description" content="在 NexusDeck 中阅读曲线：选择通道或全通道叠加，发送、比较、编辑增益、导出 PNG 或 CSV、分享文件，并使用 Curve Studio。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="曲线页面、图表与导出 - NexusDeck" />
-<meta property="og:description" content="在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。" />
+<meta property="og:title" content="曲线页面、图表、导出与 Curve Studio | NexusDeck" />
+<meta property="og:description" content="在 NexusDeck 中阅读曲线：选择通道或全通道叠加，发送、比较、编辑增益、导出 PNG 或 CSV、分享文件，并使用 Curve Studio。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="曲线页面、图表与导出 - NexusDeck" />
-<meta name="twitter:description" content="在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。" />
+<meta name="twitter:title" content="曲线页面、图表、导出与 Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck 中阅读曲线：选择通道或全通道叠加，发送、比较、编辑增益、导出 PNG 或 CSV、分享文件，并使用 Curve Studio。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "逐声道读取曲线",
-      "description": "在 NexusDeck 中打开曲线，可读取其频率响应、切换声道、查看脉冲响应和群延迟、导出 PNG 或 CSV，以及分享文件。",
+      "description": "在 NexusDeck 中阅读曲线：选择通道或全通道叠加，发送、比较、编辑增益、导出 PNG 或 CSV、分享文件，并使用 Curve Studio。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hans",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "平滑会改变我的文件吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不会。平滑仅用于显示，绝不会保存到存储的文件中。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "在哪里可以看到脉冲响应和群延迟？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "在 .ady 曲线的“详情”页面。它们由存储的响应推导而来。"
+        "text": "不会。平滑只改变绘图。文件，以及“发送到预设”按钮所发送的内容，保持原样。"
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "分享文件会发送什么？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "原始的存储文件，不做任何改动。"
+        "text": "已存储的文件，与你导入时逐字节一致。你的编辑不在其中。"
       }
     },
     {
       "@type": "Question",
-      "name": "可以导出图表吗？",
+      "name": "如何同时查看所有通道？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "可以。可导出图表的 PNG 图像，或按你选择的分隔符和点集导出 CSV。"
+        "text": "点按“全部”标签。说明文字会变为“所有通道叠加”。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以导出什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "图表的 PNG，或已绘制曲线的 CSV，可选逗号、分号或制表符作为分隔符，并带有可选列。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么发送按钮显示 Preset 2？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "它跟随接收机当前所在的 Speaker Preset。发送到 Preset 2 属于 Pro。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "脉冲响应和群延迟在哪里？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在详情页上，每个通道一张图表。点按曲线页面上的“详情”行。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "如何在 NexusDeck 中把曲线图表导出为 CSV",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "打开曲线",
+      "text": "在“曲线”标签页点按该曲线。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "选择要导出的内容",
+      "text": "点按通道标签，或点按“全部”选择所有通道。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "点按“导出”",
+      "text": "选择“把数据分享为 CSV”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "设置格式",
+      "text": "选择逗号、分号或制表符，以及任何可选列。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "复制或分享",
+      "text": "检查预览，然后复制 CSV 或分享文件。"
     }
   ]
 }
@@ -228,6 +284,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 曲线页面与图表</div>
-    <div class="eyebrow">资料库</div>
+    <div class="eyebrow">你的资料库</div>
     <h1><span class="g">逐声道</span>读取曲线</h1>
-    <p>点按一条曲线即可进入它的页面。图表、声道标签和按钮都在这里。</p>
+    <p>点按一条曲线，它的页面就会打开：滤波器图表、每个通道一个标签，以及针对该文件的所有操作。</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">曲线页面</div>
-      <h2>图表及其按钮</h2>
-    </div>
-<p class="lead">曲线页面绘制频率响应。每个声道都有自己的标签。点按标签可打开或关闭该声道。</p><p class="lead">你用<strong>编辑增益</strong>所做的编辑保存在曲线旁边。原始文件不会改变。</p><p class="lead">按钮有<strong>发送</strong>、<strong>比较</strong>、<strong>编辑增益</strong>和<strong>导出</strong>。另有两行入口：<strong>编辑</strong>和<strong>详情</strong>。发送请参阅<a href="/zh-hans/guide/send-to-receiver/">发送</a>。编辑请参阅<a href="/zh-hans/guide/edit-gains/">编辑</a>。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="带有频率响应图表和声道标签的 NexusDeck 曲线页面" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>曲线页面</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">详情</div>
-      <h2>“详情”页面包含什么</h2>
-    </div>
-<ul><li>名称、来源工具、声道、导入日期和文件信息。</li><li>你的评分、备注、文件夹和标签。请参阅<a href="/zh-hans/guide/folders-tags-search/">文件夹、标签与搜索</a>。</li><li>每个声道一张卡片，附带其统计数据。</li><li><strong>分享文件</strong>会分享原始的存储文件。</li><li>重命名和删除。删除前会先要求你确认。</li></ul><p class="lead">对于 .ady 曲线，该页面还提供<strong>脉冲</strong>和<strong>群延迟</strong>。两者都由存储的响应计算得出，仅供查看。</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">工作室</div>
-      <h2>细看图表</h2>
-    </div>
-<p class="lead">Curve Studio 从“曲线”标签页上的<strong>比较和批量映射</strong>一行打开。它有对数频率轴和 dB 轴。点按或在图表上拖动即可放置光标。读数显示频率和电平，曲线没有数据点的位置则显示<strong>无数据</strong>。</p><p class="lead">平滑提供 1 到 48 的倍频程分数，可选 boxcar 或 gaussian，另有原始曲线开关。平滑只改变屏幕上看到的内容，绝不会保存到文件。</p><p class="lead">坐标轴上的标签标出各个范围：<strong>SUB-BASS</strong>、<strong>BASS</strong>、<strong>MIDRANGE</strong>、<strong>PRESENCE</strong> 和 <strong>BRILLIANCE</strong>。</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">导出</div>
-      <h2>导出图表</h2>
-    </div>
-<ul><li><strong>将图表分享为 PNG</strong> 会生成图表的图像。</li><li><strong>CSV</strong> 会询问分隔符（<strong>逗号</strong>、<strong>分号</strong>或<strong>制表符</strong>）和数据点：<strong>每个点</strong>、<strong>ISO 31 频段</strong>或 <strong>96 个对数步长</strong>。</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">曲线页面</div><h2>打开曲线</h2></div>
+<div class="feat"><div><p class="lead">点按<b>曲线</b>标签页上的任意曲线，它的曲线页面就会打开。在这里你可以阅读滤波器、发送文件、开始编辑、导出图表或分享文件。一条曲线所需的一切都在这一个画面上。</p>
+<ol class="steps"><li><b>点按一条曲线。</b>页面标题是曲线的名称，这里是 <b>Living Room - Main Seat</b>。</li><li><b>阅读图表。</b>它绘制一个通道从 20 Hz 到 20 kHz 的滤波器。说明文字写明通道并给出极值，例如 <b>FRONT LEFT</b>，<b>As drawn: highest -1.1 dB at 135 Hz, lowest -20.1 dB at 36.7 Hz</b>。</li><li><b>使用下方的按钮。</b>先是发送按钮，然后是<b>比较</b>、<b>编辑增益</b>和<b>导出</b>，再是<b>编辑</b>和<b>详情</b>行。</li></ol>
+<p>本页的截图来自内置演示接收机，显示为 Marantz CINEMA 30 (DEMO)。</p></div>
+<div class="shots one"><img alt="Living Room - Main Seat 的曲线页面，带有 Front Left 滤波器图表、通道标签、Send to Preset 1、Compare、Edit gains 和 Export" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果文件无法读取，页面会用说明取代图表，什么也不绘制。0.5.0 版本遗留的 .mdat 条目显示<b>不支持的格式</b>；新的导入必须是 .ady 或 .oca。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">声道</div><h2>选择一个通道，或查看全部</h2></div>
+<div class="feat rev"><div><p class="lead">图表下方的标签决定绘制什么。每个通道一个标签，按扬声器顺序排列，低音炮在最后，最前面是<b>全部</b>标签。</p>
+<ol class="steps"><li><b>点按一个通道标签</b>，例如<b>Center</b>。图表及其说明文字会切换到该通道。</li><li><b>点按“全部”。</b>说明文字变为<b>所有通道叠加</b>，每个通道都绘制在同一张图上。</li><li><b>横向滚动标签</b>，找到 13 个通道文件的其余通道。</li></ol>
+<p>屏幕上的顺序仅用于阅读。文件保持它自己的通道顺序。</p></div>
+<div class="shots one"><img alt="曲线页面，“全部”标签已开启，在“所有通道叠加”下把文件的每个通道一起绘制" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>每个系列都是一种颜色加一种虚线样式，所以两个通道绝不共用一条线。在叠加中不显示最高和最低的线，因为它属于单个通道。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>发送按钮</h2></div>
+<div class="feat"><div><p class="lead">图表下方的宽按钮会把这个已存储的文件发送到正在使用的接收机。它标明将要写入的 Speaker Preset，例如<b>发送到 Preset 1</b>，并跟随接收机当前所在的预设。当前启用的预设未知时，它提供 Preset 1。</p>
+<ol class="steps"><li><b>检查接收机。</b>顶部栏写明正在使用的接收机。</li><li><b>点按发送按钮。</b>上传面板会打开，并对照接收机检查文件。</li><li><b>确认。</b>在你确认之前不会写入任何内容。完整流程见<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。</li></ol></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>示例上没有这个按钮，因为它无法发送。没有配对接收机时，提示为<b>还没有配对接收机。请先在“连接”标签页配对一台。</b>（请参阅<a href="/zh-hans/guide/connect-a-receiver/">连接接收机</a>）。在 Free 上，发送到 Speaker Preset 2 会打开 Pro 面板；请参阅 <a href="/zh-hans/guide/free-and-pro/">Free 与 Pro</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">比较</div><h2>比较</h2></div>
+<div class="feat rev"><div><p class="lead"><b>比较</b>会在比较模式下打开 Curve Studio，并把这个文件作为 A。点按列表中的文件，把它放入 B。比较属于 Pro。</p>
+<p>A 和 B 分析、光标和频段平均值见<a href="/zh-hans/guide/compare-curves/">比较曲线</a>。</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">编辑增益</div><h2>编辑增益</h2></div>
+<div class="feat"><div><p class="lead"><b>编辑增益</b>会打开曲线编辑器，你可以在文件本来就有的滤波器上设置增益衰减。只能衰减，范围从 0 dB 到 -12 dB。编辑保存在曲线旁边，文件不会被更改。</p>
+<p>如何放置、移动和保存点，见<a href="/zh-hans/guide/edit-gains/">编辑增益</a>。发送编辑（仅限 Speaker Preset 1）见<a href="/zh-hans/guide/send-an-edit/">发送编辑</a>。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>示例上的<b>编辑增益</b>是关闭的。编辑器不会根据测量数据生成新曲线，也绝不会添加文件中没有的滤波器。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">导出</div><h2>导出图表或数据</h2></div>
+<div class="feat rev"><div><p class="lead"><b>导出</b>会把绘制的内容交给另一个应用。用它在论坛上发布图表，或把数字载入电子表格。</p>
+<ol class="steps"><li>请先<b>选择通道</b>或<b>全部</b>。导出内容跟随图表上显示的内容。</li><li><b>点按“导出”。</b>面板提供<b>把图表分享为 PNG</b> 和<b>把数据分享为 CSV</b>。</li><li><b>要图片，</b>点按<b>把图表分享为 PNG</b>。你的分享面板会带着图片打开。</li><li><b>要数字，</b>点按<b>把数据分享为 CSV</b>。<b>导出已绘制的曲线</b>对话框会打开。选择<b>分隔符</b>：<b>逗号</b>、<b>分号</b>或<b>制表符</b>。打开任何<b>可选列</b>。检查预览，然后复制或分享文件。</li></ol></div>
+<div class="shots one"><img alt="从曲线页面打开的导出面板，提供“把图表分享为 PNG”和“把数据分享为 CSV”" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果图表尚未绘制完成，应用会显示<b>图表尚未就绪，请重试。</b>无论分隔符是什么，CSV 中的数字始终使用小数点。如果 20 Hz 到 20 kHz 之间没有任何内容，对话框会显示<b>20 Hz 到 20 kHz 之间没有可导出的内容</b>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">编辑与详情</div><h2>“编辑”和“详情”行</h2></div>
+<div class="feat"><div><ul><li><b>编辑</b>显示这条曲线有多少个已保存的编辑，例如<b>0</b>。点按它进入“编辑”卡片，在那里打开某个编辑或新建一个。卡片写道：<b>编辑是你在这条曲线上设置的一组增益衰减。编辑保存在本应用中。编辑后的 .ady 或 .oca 只能作为计算得出（而非实测）的滤波器发送到 Speaker Preset 1。</b></li><li><b>详情</b>，<b>目标、备注、通道</b>，会打开详情页：文件信息、评分、备注、文件夹和标签，以及每个通道的图表。请参阅<a href="/zh-hans/guide/curve-details/">曲线详情</a>和<a href="/zh-hans/guide/folders-tags-search/">文件夹、标签、评分和备注</a>。</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">分享与菜单</div><h2>分享文件、重命名和删除</h2></div>
+<div class="feat rev"><div><p class="lead">曲线页面的顶部栏有<b>分享文件</b>和<b>显示菜单</b>。</p>
+<ol class="steps"><li><b>分享文件。</b>点按<b>分享文件</b>。你的分享面板会收到已存储的文件，与你导入时逐字节一致。编辑不在其中。</li><li><b>打开菜单。</b>点按<b>显示菜单</b>，即三个点。里面有<b>重命名</b>和<b>删除</b>。</li><li><b>重命名。</b>点按<b>重命名</b>，在<b>重命名曲线</b>中输入新名称并保存。只更改资料库中的名称。</li><li><b>删除。</b>点按<b>删除</b>。<b>删除曲线？</b>对话框说明该曲线将从你的资料库中移除，你设备上的原始文件不受影响。如果曲线有编辑，它们也会一并删除。</li></ol></div>
+<div class="shots one"><img alt="曲线页面，已从三点打开菜单，提供重命名和删除" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>删除无法撤销。要保留副本，请先分享文件，或创建<a href="/zh-hans/guide/library-backup/">资料库备份</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio，曲线模式</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio 是更大的工作台。从“曲线”标签页打开它：<b>更多操作</b>，<b>比较与 Batch Map</b>。它的切换器显示<b>Curve</b>、<b>Compare</b>和<b>Batch Map</b>。曲线模式绘制一个文件，控件比曲线页面更多。</p>
+<ol class="steps"><li><b>阅读标题。</b><b>CURVE</b> 写明文件，<b>SEND TO RECEIVER</b> 写明正在使用的接收机，这里是 <b>Marantz CINEMA 30 (DEMO，在本应用内，无网络)</b>。</li><li><b>用标签选择通道</b>，或选择<b>全部</b>。在图表上拖动可读取数值；文件中没有内容的地方显示“无数据”。</li><li><b>平滑绘图。</b>在<b>平滑，仅限屏幕显示</b>下，选择<b>关闭</b>或某个分数，例如 <b>1/3 oct</b>。打开<b>同时显示已存储的曲线</b>，可把已存储的曲线以虚线绘制在它后面。</li><li><b>发送。</b><b>发送到 Preset 1</b> 和 <b>发送到 Preset 2</b> 位于图表下方。</li></ol></div>
+<div class="shots one"><img alt="Curve Studio 的曲线模式，带有滤波器图表、发送到 Preset 1 和 2 的按钮、通道标签和平滑选项" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>平滑只改变绘图。文件，以及“发送到预设”按钮所发送的内容，保持原样。Batch Map 见 <a href="/zh-hans/guide/batch-map/">Batch Map</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">平板</div><h2>平板上的双窗格</h2></div>
+<div class="feat rev"><div><p class="lead">在宽度达到 760 dp 或以上的窗口中，“曲线”标签页会分成两栏。资料库列表留在左侧，曲线页面在右侧打开。</p>
+<ol class="steps"><li>在左侧窗格中<b>点按一条曲线</b>。它的页面会填满右侧窗格，图表、标签和按钮与手机上相同。</li><li><b>点按另一条曲线</b>即可切换，无需返回。</li><li><b>使用右侧窗格的顶部栏</b>，查看<b>分享文件</b>和菜单。</li></ol></div>
+<div class="shots one"><img alt="平板双窗格布局，左侧是曲线列表，右侧打开 Living Room - Main Seat，并带有 Send to Preset 2" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>发送按钮跟随接收机当前启用的预设。在这张截图中，演示接收机处于 Speaker Preset 2，所以按钮显示<b>发送到 Preset 2</b>，这属于 Pro。</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">常见问题</div>
       <h2>常见问题解答</h2>
     </div>
-    <details open><summary>平滑会改变我的文件吗？</summary><div class="body">不会。平滑仅用于显示，绝不会保存到存储的文件中。</div></details>
-    <details><summary>在哪里可以看到脉冲响应和群延迟？</summary><div class="body">在 .ady 曲线的“详情”页面。它们由存储的响应推导而来。</div></details>
-    <details><summary>分享文件会发送什么？</summary><div class="body">原始的存储文件，不做任何改动。</div></details>
-    <details><summary>可以导出图表吗？</summary><div class="body">可以。可导出图表的 PNG 图像，或按你选择的分隔符和点集导出 CSV。</div></details>
+    <details open><summary>平滑会改变我的文件吗？</summary><div class="body">不会。平滑只改变绘图。文件，以及“发送到预设”按钮所发送的内容，保持原样。</div></details>
+    <details><summary>分享文件会发送什么？</summary><div class="body">已存储的文件，与你导入时逐字节一致。你的编辑不在其中。</div></details>
+    <details><summary>如何同时查看所有通道？</summary><div class="body">点按“全部”标签。说明文字会变为“所有通道叠加”。</div></details>
+    <details><summary>我可以导出什么？</summary><div class="body">图表的 PNG，或已绘制曲线的 CSV，可选逗号、分号或制表符作为分隔符，并带有可选列。</div></details>
+    <details><summary>为什么发送按钮显示 Preset 2？</summary><div class="body">它跟随接收机当前所在的 Speaker Preset。发送到 Preset 2 属于 Pro。</div></details>
+    <details><summary>脉冲响应和群延迟在哪里？</summary><div class="body">在详情页上，每个通道一张图表。点按曲线页面上的“详情”行。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>资料库与导入</h3><p>“曲线”标签页、“导入”按钮、哪些文件可以导入，以及 Free 对三个曲线文件的限制。</p></a>
+      <a class="gcard" href="/zh-hans/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>浏览、搜索和排序</h3><p>“曲线”标签页上的搜索、筛选标签、排序、评分筛选，以及网格或列表视图。</p></a>
+      <a class="gcard" href="/zh-hans/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>选择多条曲线</h3><p>长按可选择多条曲线，然后一次性比较、删除、移到文件夹或添加标签。</p></a>
+      <a class="gcard" href="/zh-hans/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>文件夹、标签、评分和备注</h3><p>在曲线的详情页把它放进文件夹、添加标签、评分并写备注。</p></a>
+      <a class="gcard" href="/zh-hans/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>曲线详情</h3><p>详情页：文件信息、你的卡片，以及每个通道的滤波器、脉冲响应和群延迟图表。</p></a>
+      <a class="gcard" href="/zh-hans/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>测量数据</h3><p>查看 .frd、REW 文本、Dirac .liveproject 和 MultEQ-X .mqx 测量，并查看和比较它们的曲线。</p></a>
+    </div>
   </div>
 </section>
 
@@ -321,9 +423,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

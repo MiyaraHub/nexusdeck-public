@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Edycja wzmocnienia krzywej - NexusDeck</title>
-<meta name="description" content="Obniż wzmocnienie zapisanej krzywej Audyssey w NexusDeck: od 0 do -12 dB, do 16 punktów na kanał, zapis obok pliku, który nigdy się nie zmienia." />
+<title>Edytuj wzmocnienie krzywej krok po kroku w NexusDeck | NexusDeck</title>
+<meta name="description" content="Edytuj zapisaną krzywą .ady lub .oca w NexusDeck: dodawaj, przesuwaj i kopiuj cięcia od 0 do -12 dB, zapisz edycję obok pliku, otwórz ją ponownie albo odrzuć zmiany." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Edycja wzmocnienia krzywej - NexusDeck" />
-<meta property="og:description" content="Obniż wzmocnienie zapisanej krzywej Audyssey w NexusDeck: od 0 do -12 dB, do 16 punktów na kanał, zapis obok pliku, który nigdy się nie zmienia." />
+<meta property="og:title" content="Edytuj wzmocnienie krzywej krok po kroku w NexusDeck | NexusDeck" />
+<meta property="og:description" content="Edytuj zapisaną krzywą .ady lub .oca w NexusDeck: dodawaj, przesuwaj i kopiuj cięcia od 0 do -12 dB, zapisz edycję obok pliku, otwórz ją ponownie albo odrzuć zmiany." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Edycja wzmocnienia krzywej - NexusDeck" />
-<meta name="twitter:description" content="Obniż wzmocnienie zapisanej krzywej Audyssey w NexusDeck: od 0 do -12 dB, do 16 punktów na kanał, zapis obok pliku, który nigdy się nie zmienia." />
+<meta name="twitter:title" content="Edytuj wzmocnienie krzywej krok po kroku w NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Edytuj zapisaną krzywą .ady lub .oca w NexusDeck: dodawaj, przesuwaj i kopiuj cięcia od 0 do -12 dB, zapisz edycję obok pliku, otwórz ją ponownie albo odrzuć zmiany." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Obniż wzmocnienie zapisanej krzywej, obok pliku",
-      "description": "Obniż wzmocnienie zapisanej krzywej Audyssey w NexusDeck: od 0 do -12 dB, do 16 punktów na kanał, zapis obok pliku, który nigdy się nie zmienia.",
+      "description": "Edytuj zapisaną krzywą .ady lub .oca w NexusDeck: dodawaj, przesuwaj i kopiuj cięcia od 0 do -12 dB, zapisz edycję obok pliku, otwórz ją ponownie albo odrzuć zmiany.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "pl",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Czy edycja zmienia mój oryginalny plik?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. Edycja jest zapisywana obok pliku w tej aplikacji, a zapisany plik pozostaje nietknięty."
+        "text": "Nie. Edycja jest zapisywana w tej aplikacji obok krzywej, a zapisany plik nigdy się nie zmienia. Usunięcie krzywej usuwa jej edycje."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Czy mogę podbić jakąś częstotliwość?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. Edycje to wyłącznie obniżenia, od 0 dB w dół do -12 dB, między 20 Hz a 20 kHz."
+        "text": "Nie. Edycje to tylko cięcia, od 0 dB w dół do -12 dB, między 20 Hz a 20 kHz. Punkt przesunięty powyżej 0 dB zatrzymuje się na 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Dlaczego edytor mówi, że nie można zbudować filtra?",
+      "name": "Jak dokładnie edytowany filtr podąża za moimi punktami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zbudowany filtr musi odpowiadać Twoim punktom z dokładnością do 0.5 dB. Komunikat podaje przyczynę. Edycję nadal możesz zapisać."
+        "text": "Wiersz stanu mówi to dla każdej edycji, na przykład \"Podąża za Twoimi punktami z dokładnością do 0.01 dB od 20 Hz do 20 kHz.\" Jeśli filtra nie da się zbudować, podaje powód, a edycję nadal można zapisać."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ile punktów może mieć kanał?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Najwyżej 16 punktów na kanał, co najmniej 1/12 oktawy od siebie."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Czy mogę edytować kanał subwoofera?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. Aplikacja nie wysyła filtrów subwoofera, więc tych kanałów nie można edytować."
+        "text": "Nie. Aplikacja nie wysyła filtrów subwoofera, więc kanały subwoofera są w edytorze zablokowane."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Co się stanie, jeśli wyjdę bez zapisania?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aplikacja pyta \"Odrzucić zmiany?\". Kontynuuj edycję wraca do edytora, a Odrzuć porzuca zmiany od ostatniego zapisu."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Jak edytować wzmocnienie zapisanej krzywej",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otwórz edytor",
+      "text": "Otwórz krzywą i dotknij Edytuj wzmocnienie albo otwórz Edycje i dotknij Nowa edycja."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Dodaj punkt",
+      "text": "Dotknij dwukrotnie wykresu albo dotknij Dodaj punkt. Nowy punkt zaczyna się od -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Dostosuj punkt",
+      "text": "Zaznacz go i dotknij 0.5 dB w dół lub 0.5 dB w górę albo przeciągnij. Usuń punkt go kasuje."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Edytuj inne kanały",
+      "text": "Dotknij chipa kanału albo skopiuj punkty bieżącego kanału do grupy kanałów."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Nazwij edycję",
+      "text": "Wpisz nazwę w polu Nazwa edycji albo zachowaj domyślną."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Zapisz",
+      "text": "Dotknij Zapisz. Aplikacja mówi, że edycję zapisano w tej aplikacji, i wraca do krzywej."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Edycja wzmocnienia krzywej</div>
     <div class="eyebrow">Edytor krzywej</div>
     <h1>Obniż wzmocnienie zapisanej krzywej, <span class="g">obok pliku</span></h1>
-    <p>Edytor krzywej pozwala obniżyć odpowiedź kanału nawet o 12 dB. Edycja jest zapisywana obok pliku. Sam plik nigdy się nie zmienia.</p>
+    <p>Edytor krzywych umieszcza cięcia do 12 dB na filtrze, który Twój zapisany plik już zawiera. Edycja jest zapisywana w tej aplikacji, a sam plik nigdy się nie zmienia.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co robi edytor</div><h2>Tylko obniżenia, na filtrze, który plik już zawiera</h2></div>
-<p class="lead">NexusDeck nie tworzy krzywych i niczego nie mierzy. Edytor stosuje obniżenia wzmocnienia do filtra, który Twój zapisany plik już zawiera. Nigdy nie buduje krzywej z pomiaru, nigdy nie dodaje filtra, którego plik nie ma, i nigdy nie zastępuje zapisanego pliku.</p><table class="t"><thead><tr><th>Ograniczenie</th><th>Wartość</th></tr></thead><tbody><tr><td>Wzmocnienie</td><td>Od 0 dB w dół do -12 dB. Legenda podaje "Allowed edits: 0 dB to -12 dB"</td></tr><tr><td>Częstotliwość</td><td>Od 20 Hz do 20 kHz</td></tr><tr><td>Punkty na kanał</td><td>Najwyżej 16</td></tr><tr><td>Odstęp</td><td>Punkty leżą w odstępie co najmniej 1/12 oktawy</td></tr><tr><td>Cofnij</td><td>50 kroków</td></tr></tbody></table><p class="lead">Spróbuj podbić, a edytor powie "Boosts are not allowed" i zatrzyma punkt na górze zakresu. Przeciągnij punkt poza zakres, a trafi na najbliższą dozwoloną wartość.</p><div class="gallery"><figure><img alt="Ekran Edit curve na telefonie z wykresem zapisanej odpowiedzi i elementami edycji" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Edytor krzywej na telefonie.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zacznij tutaj</div><h2>Co robi edytor krzywych</h2></div>
+<div class="feat"><div><p class="lead">Edytor krzywych umieszcza cięcia wzmocnienia na filtrze, który Twój zapisany plik .ady lub .oca już zawiera. Użyj go, gdy jeden kanał ma szczyt, który chcesz obniżyć bez uruchamiania nowej kalibracji.</p>
+<p>NexusDeck nie mierzy i nie tworzy krzywych. Edytor nigdy nie buduje krzywej z pomiaru, nigdy nie dodaje filtra, którego plik nie ma, i nigdy nie zmienia zapisanego pliku. Twoja edycja jest zapisywana w tej aplikacji, obok pliku.</p>
+<ul><li>Tylko cięcia, od 0 dB w dół do -12 dB. Legenda brzmi <b>Dozwolone edycje: od 0 dB do -12 dB</b>.</li><li>Od 20 Hz do 20 kHz.</li><li>Najwyżej 16 punktów na kanał, co najmniej 1/12 oktawy od siebie.</li><li>Kanały subwoofera są zablokowane: "Ta aplikacja nie wysyła filtrów subwoofera, więc nie można ich edytować".</li></ul>
+<ol class="steps"><li><b>Otwórz krzywą.</b> Na <a href="/pl/guide/library-and-import/">zakładce Krzywe</a> otwórz plik .ady lub .oca.</li><li><b>Zacznij edycję.</b> Dotknij <b>Edytuj wzmocnienie</b> albo otwórz wiersz <b>Edycje</b> i dotknij <b>Nowa edycja</b>.</li></ol></div>
+<div class="shots one"><img alt="Ekran Nowa edycja dla Front Left bez żadnych punktów, z podpowiedzią o obróceniu na górze i wyłączonym Zapisz, dopóki nie pojawi się punkt" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli żadnego kanału nie można edytować, edytor mówi "Żadnego kanału w tym pliku nie można edytować" i podaje każdy powód. Układ filtra, którego aplikacja nie zna, jest zablokowany komunikatem "Ten filtr ma układ, którego aplikacja nie zna, więc nie można go edytować". Zrzuty na tej stronie pochodzą z wbudowanego odbiornika demo, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wykonaj edycję</div><h2>Umieść punkty i ukształtuj obniżenie</h2></div>
-<ol><li>Otwórz krzywą z biblioteki i wybierz edycję. Ekran nosi tytuł "Edit curve".</li><li>Dotknij wykresu dwukrotnie, aby dodać punkt, albo naciśnij <b>Add point</b>. Nowy punkt zaczyna od -3 dB w najszerszej wolnej przerwie.</li><li>Przeciągnij punkt albo użyj <b>0.5 dB down</b> i <b>0.5 dB up</b>. Drobny krok to 0.1 dB.</li><li>Użyj <b>Remove point</b>, aby usunąć jeden punkt, albo <b>Clear</b> dla kanału, aby zacząć ten kanał od nowa.</li><li>Wpisz nazwę w <b>Edit name</b> i zapisz. Domyślna nazwa to "{name} edit".</li></ol><p class="lead">Legenda wykresu rozróżnia "Stored in the file", "Your gain change" i "Preview: stored response plus your points". Zsuń palce, aby powiększyć, a przy powiększeniu przeciągnij puste miejsce wykresu, aby się przesuwać. Na telefonie obróć go poziomo, aby uzyskać wykres na pełnym ekranie.</p><p class="lead">Przyciski <b>Copy</b> kopiują punkty jednego kanału do grupy lub do wszystkich pozostałych kanałów. Selektor <b>Reference curve</b> rysuje drugą krzywą wyłącznie do porównania. Nie jest zapisywana razem z edycją.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nowa edycja</div><h2>Ekran edycji</h2></div>
+<div class="feat rev"><div><p class="lead">Nowa edycja otwiera się na pierwszym kanale, z tytułem <b>Nowa edycja</b>. Wykres pokazuje trzy linie, a wiersz stanu pod wykresem mówi, czy edytowany filtr można zbudować.</p>
+<ul><li><b>Zapisany w pliku</b>: filtr taki, jaki zawiera plik.</li><li><b>Twoja zmiana wzmocnienia</b>: cięcia, które umieszczasz.</li><li><b>Podgląd: zapisana odpowiedź plus Twoje punkty</b>: oba razem.</li></ul>
+<p>W telefonie góra ekranu pokazuje "Obróć dla pełnego widoku: obróć telefon na bok, a wykres wypełni ekran." Dotknij <b>Zamknij</b>, aby ukryć podpowiedź. Dopóki nie dodasz punktu, <b>Zapisz</b> jest wyłączone, a ekran mówi "Dodaj co najmniej jeden punkt przed zapisem". Wiersz stanu brzmi "Brak punktów na Front Left, więc nie ma edytowanego filtra do zbudowania."</p>
+<ol class="steps"><li><b>Przeczytaj podpowiedź.</b> "Dotknij dwukrotnie wykresu, aby dodać punkt. Przeciągnij punkt, aby go przesunąć. Tylko cięcia, do -12 dB. Szczypnij, aby powiększyć. Po powiększeniu przeciągnij pusty wykres, aby się po nim poruszać."</li><li><b>Sprawdź kanał.</b> Rząd chipów pod wykresem pokazuje, na którym kanale jesteś.</li></ol></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Zapisany plik nie pasuje do wpisu w bibliotece, więc nie można go edytować. Zaimportuj plik ponownie" oznacza, że plik na urządzeniu zmienił się po imporcie. Zaimportuj go ponownie z <a href="/pl/guide/library-and-import/">biblioteki</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gdzie jest zapisana</div><h2>Obok pliku, nigdy w nim</h2></div>
-<p class="lead">Edycja jest przechowywana w tej aplikacji obok krzywej, powiązana z dokładnie tym plikiem. Jeśli zaimportujesz zmienioną wersję pliku, stara edycja nie ma zastosowania, a aplikacja informuje, że powstała dla innej wersji. Usunięcie krzywej usuwa jej edycje. Edycje są częścią eksportu kopii zapasowej biblioteki.</p><p class="lead">Zapis niczego nie wysyła do amplitunera. Zwykłe przyciski wysyłania używają krzywej w postaci zapisanej, bez Twoich edycji. Aby wysłać edycję, zobacz <a href="/pl/guide/send-an-edit/">Wysyłanie edycji</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Punkty</div><h2>Dodaj punkt</h2></div>
+<div class="feat"><div><p class="lead">Punkt to jedno cięcie przy jednej częstotliwości. Edytor buduje filtr, który podąża za Twoimi punktami, i sprawdza go na bieżąco.</p>
+<ol class="steps"><li><b>Dotknij dwukrotnie wykresu</b> tam, gdzie chcesz cięcia, albo dotknij <b>Dodaj punkt</b>. Nowy punkt zaczyna się od -3 dB.</li><li><b>Przeczytaj punkt.</b> Lista pod <b>PUNKTY NA FRONT LEFT (1)</b> go pokazuje, na przykład "632 Hz, -3.0 dB", i oznacza "Zaznaczony".</li><li><b>Przeczytaj wiersz stanu.</b> Gdy filtr można zbudować, mówi "Edytowany filtr można zbudować. Podąża za Twoimi punktami z dokładnością do 0.01 dB od 20 Hz do 20 kHz. Nie został wysłany do odbiornika."</li></ol>
+<p>Liczba w tym wierszu to dokładność, z jaką zbudowany filtr podąża za Twoimi punktami w tej edycji. Podczas przeciągania wiersz brzmi "Filtr zostanie zbudowany ponownie, gdy puścisz punkt."</p></div>
+<div class="shots one"><img alt="Front Left z jednym punktem przy 632 Hz i -3.0 dB oraz wierszem stanu mówiącym, że filtr podąża za punktami z dokładnością do 0.01 dB" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Kanał zawiera najwyżej 16 punktów", gdy kanał jest pełny. "Za blisko innego punktu. Punkty leżą co najmniej 1/12 oktawy od siebie", gdy nowy punkt ląduje obok istniejącego. "Edytowanego filtra nie da się zbudować" podaje powód, a edycję nadal można zapisać.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kontrola budowy filtra</div><h2>Edytor informuje, czy edycję można wysłać</h2></div>
-<p class="lead">Podczas edycji aplikacja próbuje zbudować edytowany filtr i pokazuje wynik. Gdy się uda, podaje, że filtr odpowiada Twoim punktom z dokładnością do podanej liczby dB i że nie został wysłany. Gdy się nie uda, podaje przyczynę, a edycję nadal możesz zapisać.</p><p class="lead">Kontrola jest ścisła. Zbudowany filtr jest odrzucany, jeśli gdziekolwiek różni się od Twoich punktów o więcej niż 0.5 dB albo jest głośniejszy od zapisanego filtra o więcej niż 0.25 dB.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dostrajanie</div><h2>Przesuń, popchnij i usuń punkt</h2></div>
+<div class="feat rev"><div><p class="lead">Gdy punkt jest zaznaczony, przyciski pod listą zmieniają go krokami. Użyj ich, gdy przeciąganie jest zbyt zgrubne na małym ekranie.</p>
+<ol class="steps"><li><b>Zaznacz punkt.</b> Dotknij go na wykresie albo na liście. Gdy nic nie jest zaznaczone, lista mówi "Dotknij punktu na wykresie lub na liście, aby go zaznaczyć. Strzałki przesuwają go wtedy o 0.5 dB."</li><li><b>Popchnij go.</b> Dotknij <b>0.5 dB w dół</b> lub <b>0.5 dB w górę</b>.</li><li><b>Albo przeciągnij</b> go po wykresie, aby zmienić jednocześnie częstotliwość i głębokość.</li><li><b>Usuń go.</b> Dotknij <b>Usuń punkt</b> albo dotknij <b>Wyczyść Front Left</b>, aby zacząć ten kanał od nowa.</li><li><b>Cofnij się.</b> Użyj <b>Cofnij</b> i <b>Ponów</b> na pasku nad wykresem. Po powiększeniu szczypnięciem <b>Pokaż całą krzywą</b> przywraca pełny zakres.</li></ol></div>
+<div class="shots one"><img alt="Punkt Front Left przesunięty z -3.0 dB do -4.0 dB, nadal zaznaczony, z 0.5 dB w dół, 0.5 dB w górę i Usuń punkt poniżej" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Podbicie nigdy nie jest umieszczane. Przesuń punkt powyżej 0 dB, a edytor mówi "Podbicia nie są dozwolone. Edycje tylko tną, od 0 dB do -12 dB, więc punkt zatrzymuje się na 0 dB." Przeciągnij poniżej -12 dB, a uwaga mówi, że punkt umieszczono w najbliższej wartości.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Czego nie można edytować</div><h2>Blokady, na które możesz trafić</h2></div>
-<ul><li>Kanały subwoofera. Aplikacja nie wysyła filtrów subwoofera, więc nie można ich edytować.</li><li>Filtr o układzie, którego aplikacja nie zna.</li><li>Plik, który nie pasuje już do swojego wpisu w bibliotece. Zaimportuj plik ponownie.</li><li>Wbudowaną próbkę można edytować i zapisać, ale nigdy nie jest wysyłana do amplitunera.</li></ul><p class="lead">Wyjście z niezapisanymi zmianami najpierw pyta "Discard changes?".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanały</div><h2>Edytuj inny kanał</h2></div>
+<div class="feat"><div><p class="lead">Każdy kanał ma własne punkty. Rząd chipów pod wykresem przełącza kanał, a chip pokazuje liczbę punktów, na przykład <b>Front Left (1)</b>.</p>
+<ol class="steps"><li><b>Dotknij chipa kanału</b>, na przykład <b>Center</b>.</li><li><b>Dodaj punkty</b> tak samo. Nagłówek zmienia się na <b>FILTR CENTER</b>, a lista na <b>PUNKTY NA CENTER</b>.</li><li><b>Wróć</b> do dowolnego chipa, aby dalej pracować nad tym kanałem.</li></ol>
+<p>Wybór <b>Krzywej odniesienia</b> może narysować inną krzywą z biblioteki za tą. "Krzywa odniesienia jest rysowana tylko dla porównania. Nie jest zapisywana z edycją." Aby porównać dwa całe pliki, użyj <a href="/pl/guide/compare-curves/">Porównaj</a>.</p></div>
+<div class="shots one"><img alt="Center zaznaczony w chipach kanałów z jednym punktem przy 632 Hz, podczas gdy chip Front Left nadal pokazuje własną liczbę punktów" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Zablokowany kanał pokazuje powód jako wiersz, na przykład subwoofer. Jeśli plik odniesienia nie ma takiego kanału, edytor to mówi i nie rysuje tam odniesienia.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nazwa i kopiowanie</div><h2>Nazwij edycję i skopiuj punkty</h2></div>
+<div class="feat rev"><div><p class="lead">Pod listą punktów są pole <b>Nazwa edycji</b>, przyciski kopiowania i przycisk wysyłania. Przewiń w dół, aby do nich dotrzeć.</p>
+<ol class="steps"><li><b>Nazwij ją.</b> Domyślna nazwa to nazwa krzywej plus "edycja", tu "Living Room - Main Seat edycja". Wpisz nową albo dotknij <b>Wyczyść nazwę</b>. Licznik pokazuje pozostałe znaki.</li><li><b>Kopiuj punkty.</b> Dotknij przycisku kopiowania, aby umieścić punkty bieżącego kanału na innych kanałach: <b>Kopiuj Front Left do Front L/R</b>, <b>Kopiuj Front Left do Center</b>, <b>Kopiuj Front Left do Surround</b>, <b>Kopiuj Front Left do Heights</b> albo <b>Kopiuj Front Left do wszystkich innych kanałów</b>.</li><li><b>Wyślij, jeśli chcesz.</b> <b>Wyślij tę edycję do Preset 1</b> jest opisane w <a href="/pl/guide/send-an-edit/">Wyślij edycję</a>.</li></ol></div>
+<div class="shots one"><img alt="Dolna część edytora z polem Nazwa edycji, przyciskami kopiowania Front Left dla każdej grupy i Wyślij tę edycję do Preset 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Nadaj edycji nazwę przed zapisem", jeśli nazwa jest pusta. "Na tym kanale nie ma punktów do skopiowania", jeśli kanał, z którego kopiujesz, ich nie ma.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zapisz</div><h2>Zapisz edycję</h2></div>
+<div class="feat"><div><p class="lead">Zapisz przechowuje edycję w tej aplikacji, obok krzywej. Nic nie zapisuje w odbiorniku i nie zmienia pliku.</p>
+<ol class="steps"><li><b>Dotknij Zapisz</b> w prawym górnym rogu. Potrzebuje nazwy i co najmniej jednego punktu.</li><li><b>Przeczytaj powiadomienie.</b> Aplikacja mówi "Zapisano \"Living Room - Main Seat edycja\" w tej aplikacji" i zamyka edytor.</li><li><b>Sprawdź stronę krzywej.</b> Wiersz <b>Edycje</b> pokazuje teraz liczbę 1.</li></ol>
+<p>Zwykły przycisk <b>Wyślij do Preset 1</b> na stronie krzywej nadal wysyła plik taki, jak zapisano, bez Twoich edycji. Zobacz <a href="/pl/guide/send-to-receiver/">Wyślij do odbiornika</a>.</p></div>
+<div class="shots one"><img alt="Strona krzywej po zapisie, z wierszem Edycje pokazującym 1 oraz przyciskami Wyślij do Preset 1, Porównaj, Edytuj wzmocnienie i Eksportuj" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Nie zapisano edycji." albo "Nie zapisano:" z powodem oznacza, że nic nie zostało zachowane. Twoje punkty zostają na ekranie, więc spróbuj ponownie. Usunięcie krzywej z biblioteki usuwa też jej edycje.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lista edycji</div><h2>Znajdź, otwórz lub usuń edycję</h2></div>
+<div class="feat rev"><div><p class="lead">Wiersz <b>Edycje</b> na stronie krzywej otwiera listę edycji zapisanych dla tej krzywej. Każdy wiersz podaje nazwę, liczbę punktów na kanał i czas zapisu.</p>
+<p>Lista zaczyna się od uwagi: "Edycja to zestaw cięć wzmocnienia, które ustawiasz na tej krzywej. Edycje są zapisywane w tej aplikacji. Edytowany plik .ady lub .oca można wysłać tylko do Speaker Preset 1, jako obliczony filtr, nie zmierzony."</p>
+<ol class="steps"><li><b>Dotknij Edycje</b> na stronie krzywej.</li><li><b>Przeczytaj wiersz</b>, na przykład "2 punkty: FL 1, C 1".</li><li><b>Otwórz go</b>, dotykając wiersza, albo zacznij kolejną przez <b>Nowa edycja</b>.</li><li><b>Usuń ją</b> przez <b>Usuń edycję</b>. Okno <b>Usunąć edycję?</b> mówi, że edycja "zostanie usunięta z tej aplikacji. Plik krzywej nie zostanie ruszony."</li></ol></div>
+<div class="shots one"><img alt="Arkusz Edycje z jedną zapisaną edycją z dwoma punktami, FL 1 i C 1, jej czasem zapisu, Usuń edycję i Nowa edycja" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Nie wczytano edycji." oznacza, że listy nie dało się odczytać; zamknij ją i otwórz ponownie. Pusta lista brzmi "Ta krzywa nie ma jeszcze edycji."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Otwórz ponownie</div><h2>Otwórz ponownie zapisaną edycję</h2></div>
+<div class="feat"><div><p class="lead">Zapisana edycja otwiera się z tytułem <b>Edytuj krzywą</b>, z każdym punktem tam, gdzie go zostawiłeś. Ekran mówi "Nic się nie zmieniło od zapisania tej edycji", a Zapisz nie ma nic do zrobienia.</p>
+<ol class="steps"><li><b>Otwórz edycję</b> z listy Edycje.</li><li><b>Sprawdź chipy.</b> Kanały z punktami pokazują liczbę, tu <b>Front Left (1)</b> i <b>Center (1)</b>.</li><li><b>Zmień ją</b> i dotknij <b>Zapisz</b> albo wyjdź przyciskiem Wstecz, jeśli nic się nie zmieniło.</li></ol></div>
+<div class="shots one"><img alt="Zapisana edycja otwarta ponownie jako Edytuj krzywą, z Front Left i Center po jednym punkcie i uwagą, że nic się nie zmieniło" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Ta edycja powstała dla innej wersji pliku krzywej, więc jej punkty nie są tu zastosowane" pojawia się, gdy krzywa została zaimportowana ponownie w zmienionej postaci. Edycja jest związana z dokładnie tym plikiem, na którym powstała.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wychodzenie</div><h2>Odrzuć zmiany</h2></div>
+<div class="feat rev"><div><p class="lead">Jeśli wyjdziesz z edytora z niezapisanymi zmianami, aplikacja najpierw zapyta.</p>
+<ol class="steps"><li><b>Dotknij Wstecz</b> z niezapisanymi zmianami.</li><li><b>Przeczytaj okno.</b> "Odrzucić zmiany?" z "Zmiany w tej edycji nie zostały zapisane."</li><li><b>Wybierz.</b> <b>Kontynuuj edycję</b> wraca do edytora. <b>Odrzuć</b> wychodzi i porzuca zmiany od ostatniego zapisu.</li></ol></div>
+<div class="shots one"><img alt="Okno Odrzuć zmiany na tablecie mówiące, że zmiany w tej edycji nie zostały zapisane, z Kontynuuj edycję i Odrzuć" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Odrzucenia nie można cofnąć. Zapisana wersja edycji, jeśli istnieje, zostaje taka, jaka była.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Pionowo i poziomo na tablecie</h2></div>
+<div class="feat"><div><p class="lead">Na tablecie edytor ma te same kontrolki z większą przestrzenią. W pionie wykres jest nad listą punktów i polem nazwy, tak jak w telefonie.</p>
+<ol class="steps"><li><b>Trzymaj go prosto</b> dla układu jeden pod drugim.</li><li><b>Obróć go na bok</b> dla pełnego widoku. Wykres wypełnia lewą stronę, a panel boczny zawiera listę punktów, przyciski przesuwania, <b>KONFIGURACJA KRZYWEJ</b>, nazwę edycji i wybór <b>Kanał</b>.</li><li><b>Przeczytaj uwagę w panelu bocznym:</b> "Edycje są zapisywane tylko w tej aplikacji. Wysyłanie używa krzywej takiej, jak zapisano, bez Twoich edycji."</li></ol></div>
+<div class="gallery"><figure><img alt="Edytor na tablecie w pionie z wykresem nad listą punktów Front Left, przyciskami przesuwania i polem nazwy edycji" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Krok 1: pionowo.</figcaption></figure><figure><img alt="Pełny widok poziomy na tablecie z wykresem po lewej i panelem bocznym z punktami, konfiguracją krzywej i wyborem kanału" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Krok 2: pełny widok poziomy.</figcaption></figure></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Pełny widok wymaga obrócenia urządzenia na bok. Na następny krok zobacz <a href="/pl/guide/send-an-edit/">Wyślij edycję</a> i <a href="/pl/guide/undo-an-edit/">Cofnij wysłaną edycję</a>. Limity Free i Pro są w <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Czy edycja zmienia mój oryginalny plik?</summary><div class="body">Nie. Edycja jest zapisywana obok pliku w tej aplikacji, a zapisany plik pozostaje nietknięty.</div></details>
-    <details><summary>Czy mogę podbić jakąś częstotliwość?</summary><div class="body">Nie. Edycje to wyłącznie obniżenia, od 0 dB w dół do -12 dB, między 20 Hz a 20 kHz.</div></details>
-    <details><summary>Dlaczego edytor mówi, że nie można zbudować filtra?</summary><div class="body">Zbudowany filtr musi odpowiadać Twoim punktom z dokładnością do 0.5 dB. Komunikat podaje przyczynę. Edycję nadal możesz zapisać.</div></details>
-    <details><summary>Czy mogę edytować kanał subwoofera?</summary><div class="body">Nie. Aplikacja nie wysyła filtrów subwoofera, więc tych kanałów nie można edytować.</div></details>
+    <details open><summary>Czy edycja zmienia mój oryginalny plik?</summary><div class="body">Nie. Edycja jest zapisywana w tej aplikacji obok krzywej, a zapisany plik nigdy się nie zmienia. Usunięcie krzywej usuwa jej edycje.</div></details>
+    <details><summary>Czy mogę podbić jakąś częstotliwość?</summary><div class="body">Nie. Edycje to tylko cięcia, od 0 dB w dół do -12 dB, między 20 Hz a 20 kHz. Punkt przesunięty powyżej 0 dB zatrzymuje się na 0 dB.</div></details>
+    <details><summary>Jak dokładnie edytowany filtr podąża za moimi punktami?</summary><div class="body">Wiersz stanu mówi to dla każdej edycji, na przykład "Podąża za Twoimi punktami z dokładnością do 0.01 dB od 20 Hz do 20 kHz." Jeśli filtra nie da się zbudować, podaje powód, a edycję nadal można zapisać.</div></details>
+    <details><summary>Ile punktów może mieć kanał?</summary><div class="body">Najwyżej 16 punktów na kanał, co najmniej 1/12 oktawy od siebie.</div></details>
+    <details><summary>Czy mogę edytować kanał subwoofera?</summary><div class="body">Nie. Aplikacja nie wysyła filtrów subwoofera, więc kanały subwoofera są w edytorze zablokowane.</div></details>
+    <details><summary>Co się stanie, jeśli wyjdę bez zapisania?</summary><div class="body">Aplikacja pyta "Odrzucić zmiany?". Kontynuuj edycję wraca do edytora, a Odrzuć porzuca zmiany od ostatniego zapisu.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Wysyłanie edycji</h3><p>Wyślij zapisaną edycję do Speaker Preset 1 jako obliczony filtr, potem potwierdź i patrz, jak się kończy.</p></a>
+      <a class="gcard" href="/pl/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Cofnij wysłaną edycję</h3><p>Cofnij wysłaną edycję, wysyłając zapisany plik ponownie do Preset 1. To liczy się jako wysyłka.</p></a>
+      <a class="gcard" href="/pl/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Wysyłanie do amplitunera</h3><p>Wyślij zapisany plik .ady lub .oca do Speaker Preset: wybierz, sprawdź, potwierdź i patrz, jak się kończy.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

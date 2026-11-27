@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>示範接收器：不用 AVR 也能試用 NexusDeck | NexusDeck</title>
+<meta name="description" content="新增內建的示範接收器，也就是應用程式內的 CINEMA 30。看看它能做什麼、為什麼傳送到它不會用掉免費傳送次數，以及如何在「設定」中移除。" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="zh_TW" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:title" content="示範接收器：不用 AVR 也能試用 NexusDeck | NexusDeck" />
+<meta property="og:description" content="新增內建的示範接收器，也就是應用程式內的 CINEMA 30。看看它能做什麼、為什麼傳送到它不會用掉免費傳送次數，以及如何在「設定」中移除。" />
+<meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="示範接收器：不用 AVR 也能試用 NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="新增內建的示範接收器，也就是應用程式內的 CINEMA 30。看看它能做什麼、為什麼傳送到它不會用掉免費傳送次數，以及如何在「設定」中移除。" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "適用於 Denon 與 Marantz AV 接收器的校正媒體櫃，支援 .ady、.oca、Dirac Live 和 MultEQ-X 檔案。",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "示範接收器",
+      "description": "新增內建的示範接收器，也就是應用程式內的 CINEMA 30。看看它能做什麼、為什麼傳送到它不會用掉免費傳送次數，以及如何在「設定」中移除。",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "zh-Hant",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "示範接收器會傳送任何東西到我的網路嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。它存在於應用程式內部。它的位址行寫著「在此應用程式內，無網路」。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "傳送到示範接收器會用掉我的 15 次免費傳送嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。傳送到示範接收器不計入免費傳送次數，而且它在每個喇叭預設上都開放。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "示範接收器會保留我傳送的內容嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "它會保留距離和音量微調，但不保留濾波器，而且在應用程式關閉時會忘記一切。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼示範接收器上沒有 Smart Select？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "示範接收器播放的是從真實 CINEMA 30 儲存的回應，而這些回應不包含輸入、音量或音效模式，所以沒有東西可以儲存或叫回。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "示範接收器會計入 Free 的接收器數量限制嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。NexusDeck Free 可配對一台接收器，外加示範接收器。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何移除它？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在「設定」中點選「移除示範接收器」，或在它的接收器頁面選單中點選「移除」。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "如何以示範接收器試用 NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "開啟連線",
+      "text": "點選「連線」分頁。沒有配對任何接收器時，它會顯示「尚無接收器」。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "新增示範接收器",
+      "text": "點選「試用示範接收器」，或使用「設定」中的示範接收器區段。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "使用它",
+      "text": "如果正在使用另一台接收器，請在確認訊息上點選「使用它」。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "試著傳送",
+      "text": "開啟一條曲線，並把它傳送到示範接收器的喇叭預設。這不會用掉免費傳送次數。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "移除它",
+      "text": "用完後，在「設定」中點選「移除示範接收器」。"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用指南",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "示範接收器",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/features/">功能</a>
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
+      <a href="/zh-hant/guide/supported-receivers/">接收器</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/" class="cta">下載</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 示範接收器</div>
+    <div class="eyebrow">入門指南</div>
+    <h1><span class="g">示範接收器</span></h1>
+    <p>一台內建於應用程式中的 Marantz CINEMA 30，資料來自一台真實接收器的讀取結果。不會傳送任何內容到你的網路，你所做的變更會在應用程式關閉時被忘記。</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">它是什麼</div><h2>應用程式內的接收器</h2></div>
+<div class="feat"><div><p class="lead">示範接收器讓你在擁有支援的接收器之前，或在不動用你自己接收器的情況下，試用每一個畫面。「設定」是這樣描述它的：「此應用程式內的 Marantz&reg; CINEMA 30，資料來自一台真實接收器的讀取結果。不會傳送任何內容到接收器或你的網路，你在其中所做的變更會在應用程式關閉時被忘記。」本指南中的截圖都來自它。</p><ol class="steps"><li><b>認出它。</b>它列為 <b>Marantz CINEMA 30 (DEMO)</b>，位址行為<b>在此應用程式內，無網路</b>。</li><li><b>檢查徽章。</b>接收器面板上，它會顯示 <b>DEMO</b> 徽章，真實接收器則顯示 <b>LIVE</b>。</li><li><b>使用「預設」分頁。</b>使用示範接收器時，分頁會顯示兩個喇叭預設、備份、比較預設和喇叭設定。</li></ol></div><div class="shots one"><img alt="手機「預設」分頁，使用示範接收器，預設 2 為活躍，預設 1 附有「設為使用中」，以及備份、比較和喇叭設定列" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>示範接收器根據從真實 CINEMA 30 儲存的讀取結果回應。它不是你的接收器，所以它的數值無法說明你的房間。應用程式關閉後，你在其中做的變更就消失了。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">分辨它</div><h2>如何分辨示範接收器與真實接收器</h2></div>
+<div><p class="lead">應用程式在示範接收器出現的每個地方都做了標記，所以你永遠知道何時傳送的目標是完全沒有接收器。</p><ol class="steps"><li><b>「連線」分頁。</b>它的那一列寫著<b>在此應用程式內，無網路</b>，後面接著使用中的預設。</li><li><b>接收器面板。</b><b>DEMO</b> 徽章附有提示文字「內建於此應用程式的示範接收器。不會透過網路傳送任何內容。」真實接收器則顯示 <b>LIVE</b>。</li><li><b>接收器頁面。</b>卡片以<b>內建示範已回應</b>開頭。請參閱<a href="/zh-hant/guide/receiver-page/">接收器詳細資料</a>。</li><li><b>傳送與備份的目標。</b>示範接收器的名稱是「Marantz CINEMA 30 (DEMO，在此應用程式內，無網路)」。</li></ol></div>
+<div class="note"><b>可能出什麼問題。</b>如果面板或頁面沒有顯示這些標記之一，你看到的就是真實接收器。傳送之前，請檢查<a href="/zh-hant/guide/top-bar/">頂端列</a>中的接收器標籤。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">新增它</div><h2>從「連線」分頁新增示範接收器</h2></div>
+<div class="feat rev"><div><p class="lead">最快的方式是空白的「連線」分頁，或「預設」和「曲線」上的「入門指引」卡片。</p><ol class="steps"><li><b>開啟「連線」。</b>點選<b>連線</b>分頁。沒有配對任何接收器時，它會顯示<b>尚無接收器</b>。</li><li><b>點選「試用示範接收器」。</b>它在<b>尋找我的接收器</b>下方。「入門指引」卡片上有同樣的按鈕。</li><li><b>閱讀訊息。</b>「已新增示範接收器。它存在於此應用程式內；不會傳送任何內容到真實接收器。」</li><li><b>開啟「預設」。</b>示範接收器現在為使用中。在「入門指引」卡片上，第 2 步會變成<b>配對你自己的接收器</b>。</li></ol></div><div class="shots one"><img alt="新增示範接收器後的手機「預設」分頁，顯示「已新增示範接收器」訊息，以及入門指引第 2 步寫著配對你自己的接收器" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>如果示範接收器已經配對，你會看到「示範接收器已在你的清單中。」如果失敗，你會看到「無法新增示範接收器。」請從「設定」中的示範接收器區段再試一次。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">從「設定」新增</div><h2>在「設定」中新增或移除示範接收器</h2></div>
+<div class="feat"><div><p class="lead">「設定」有一個<b>示範接收器</b>區段。它顯示示範接收器的說明和一個按鈕。沒有配對示範接收器時，按鈕是<b>試用示範接收器</b>。已配對示範接收器時，它是<b>移除示範接收器</b>。</p><ol class="steps"><li><b>開啟「設定」。</b>點選頂端列右側的齒輪。</li><li><b>捲動到示範接收器。</b>它在 NexusDeck Pro 區段之後。</li><li><b>點選按鈕。</b>新增時會顯示與「連線」相同的訊息。移除時會顯示「已移除示範接收器。」</li></ol></div><div class="shots one"><img alt="Free 上的手機「設定」，顯示 NexusDeck Pro 表格，其下是示範接收器卡片和「移除示範接收器」" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>Free 方案可配對一台接收器，外加示範接收器。在該計數中，示範接收器永遠不會取代你自己的接收器。請參閱 <a href="/zh-hant/guide/free-and-pro/">Free 與 Pro</a>和<a href="/zh-hant/guide/settings-and-about/">設定與關於</a>。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">已配對</div><h2>當你自己的接收器為使用中</h2></div>
+<div><p class="lead">如果你在另一台接收器使用中時新增示範接收器，示範接收器不會取而代之。確認的訊息附有<b>使用它</b>按鈕。</p><ol class="steps"><li><b>新增示範接收器。</b>使用「設定」或「連線」分頁。</li><li><b>點選「使用它」。</b>你會看到「示範接收器現在是使用中的接收器。」</li><li><b>切換回來。</b>開啟頂端列中的接收器標籤並選擇你自己的接收器，或在「連線」中使用它那一列的<b>使用此接收器</b>。請參閱<a href="/zh-hant/guide/top-bar/">頂端列與接收器面板</a>。</li></ol></div>
+<div class="note"><b>可能出什麼問題。</b>傳送任何內容之前，請檢查使用中的是哪一台接收器。傳送面板會把示範接收器列在最前面，名稱為「Marantz CINEMA 30 (DEMO，在此應用程式內，無網路)」，真實接收器則標為 LIVE。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">能做什麼</div><h2>你可以在示範接收器上做什麼</h2></div>
+<div><p class="lead">上傳、預設切換、重新整理和 Dirac Live 卡片，對示範接收器執行的程式碼與對真實接收器相同。你可以傳送曲線、查看它產生的備份、開啟比較預設，並閱讀喇叭設定。</p><ol class="steps"><li><b>傳送曲線。</b>開啟檔案並把它傳送到喇叭預設。確認文字會說明傳送只在應用程式內進行，不會到達任何接收器。請參閱<a href="/zh-hant/guide/send-to-receiver/">傳送曲線到接收器</a>。</li><li><b>查看備份。</b>每次傳送 .ady 或 .oca 前都會先儲存一份備份。在「預設」中開啟<b>備份</b>。請見<a href="/zh-hant/guide/presets-and-backups/">喇叭預設與備份</a>。</li><li><b>閱讀喇叭。</b><b>喇叭設定</b>顯示示範接收器的數值，並標示「來自內建示範」。請參閱<a href="/zh-hant/guide/speaker-settings/">喇叭設定</a>。</li></ol></div>
+<div class="note"><b>可能出什麼問題。</b>示範接收器會保留距離和音量微調，但不保留濾波器。你傳送的曲線不會儲存為濾波器，一切都會在應用程式關閉時被忘記。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">免費傳送</div><h2>傳送到示範接收器不會用掉你的免費傳送次數</h2></div>
+<div><p class="lead">NexusDeck Free 一生允許 15 次傳送，而且只能傳送到喇叭預設 1。傳送到示範接收器不計入該次數。它也不受預設 1 的限制，所以示範接收器在每個喇叭預設上都開放。</p><ol class="steps"><li><b>盡情練習。</b>想傳送到示範接收器的預設 1 或預設 2 幾次都可以。</li><li><b>檢查計數。</b>「設定」會顯示 15 次免費傳送已用掉多少次。傳送到示範接收器不會改變它。</li><li><b>傳送到你自己的接收器。</b>在 Free 上，每次完成傳送到真實接收器都算一次。</li></ol></div>
+<div class="note"><b>可能出什麼問題。</b>傳送到示範接收器不會讓入門指引第 3 步標為完成。你的真實接收器仍維持 Free 的限制。請參閱 <a href="/zh-hant/guide/free-and-pro/">Free 與 Pro</a>。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">示範接收器上沒有的</div><h2>示範接收器不提供什麼</h2></div>
+<div class="feat rev"><div><p class="lead">有些功能需要真實接收器，示範接收器不提供：診斷探測、<b>尋找此接收器</b>和快速 / Smart Select。在示範接收器上開啟 Smart Select 會顯示「示範接收器上沒有 Smart Select」。</p><ol class="steps"><li><b>閱讀原因。</b>「示範接收器播放的是從真實 CINEMA 30 儲存的回應。這些回應不包含輸入、音量或音效模式，所以這裡沒有東西可以儲存或叫回。」</li><li><b>配對你自己的。</b>點選<b>配對你自己的接收器</b>前往「連線」。請參閱<a href="/zh-hant/guide/connect-a-receiver/">連線接收器</a>。</li></ol></div><div class="shots one"><img alt="手機上示範接收器的 Smart Select 畫面，說明示範接收器上沒有它，並有「配對你自己的接收器」按鈕" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>從頂端列切換喇叭預設，在使用示範接收器時仍是 Pro 功能。在 Free 中，預設標籤會開啟 Pro 面板。示範接收器不會解鎖任何 Pro 功能。</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">移除它</div><h2>移除示範接收器</h2></div>
+<div><p class="lead">你隨時可以移除示範接收器。移除它不會改變任何真實接收器。</p><ol class="steps"><li><b>從「設定」。</b>開啟齒輪，並在示範接收器區段點選<b>移除示範接收器</b>。</li><li><b>或從它的接收器頁面。</b>在「連線」中，開啟「已配對的接收器」下的示範接收器那一列，開啟選單並點選<b>移除</b>。請參閱<a href="/zh-hant/guide/receiver-page/">接收器詳細資料</a>。</li><li><b>檢查訊息。</b>你會看到「已移除示範接收器。」要再新增，方法與先前新增時相同。</li></ol></div>
+<div class="note"><b>可能出什麼問題。</b>在示範接收器上做的備份，在它被移除後就無法開啟，即使你再次新增也一樣。它們從來不在真實接收器上。</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">常見問題</div>
+      <h2>常見問題解答</h2>
+    </div>
+    <details open><summary>示範接收器會傳送任何東西到我的網路嗎？</summary><div class="body">不會。它存在於應用程式內部。它的位址行寫著「在此應用程式內，無網路」。</div></details>
+    <details><summary>傳送到示範接收器會用掉我的 15 次免費傳送嗎？</summary><div class="body">不會。傳送到示範接收器不計入免費傳送次數，而且它在每個喇叭預設上都開放。</div></details>
+    <details><summary>示範接收器會保留我傳送的內容嗎？</summary><div class="body">它會保留距離和音量微調，但不保留濾波器，而且在應用程式關閉時會忘記一切。</div></details>
+    <details><summary>為什麼示範接收器上沒有 Smart Select？</summary><div class="body">示範接收器播放的是從真實 CINEMA 30 儲存的回應，而這些回應不包含輸入、音量或音效模式，所以沒有東西可以儲存或叫回。</div></details>
+    <details><summary>示範接收器會計入 Free 的接收器數量限制嗎？</summary><div class="body">不會。NexusDeck Free 可配對一台接收器，外加示範接收器。</div></details>
+    <details><summary>如何移除它？</summary><div class="body">在「設定」中點選「移除示範接收器」，或在它的接收器頁面選單中點選「移除」。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">繼續閱讀</div><h2>相關指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hant/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>安裝與首次啟動</h3><p>安裝應用程式、回答當機報告的問題，並使用入門指引卡片和說明。</p></a>
+      <a class="gcard" href="/zh-hant/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>四個分頁</h3><p>預設、曲線、備份和連線、齒輪、頂端列，以及版面在平板上如何改變。</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>把所有校正集中在同一處</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck 即將登陸 Android、iPhone、iPad、Mac 和 Windows。請查看各商店的進度。</p>
+    <div class="badges">
+      <a class="store" href="/zh-hant/download/#google-play" data-store="google-play"><span class="sk">即將登陸</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/zh-hant/download/#app-store" data-store="app-store"><span class="sk">即將登陸</span><span class="sn">App Store</span></a>
+      <a class="store" href="/zh-hant/download/#mac-app-store" data-store="mac-app-store"><span class="sk">即將登陸</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/zh-hant/download/#microsoft-store" data-store="microsoft-store"><span class="sk">即將登陸</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/zh-hant/guide/">使用指南</a>
+      <a href="/zh-hant/faq/">FAQ</a>
+      <a href="/zh-hant/download/">下載</a>
+      <a href="/zh-hant/guide/troubleshooting/">疑難排解</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">支援</a>
+      <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
+      <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
+      <a href="https://www.miyarahub.com/terms.html">使用條款</a>
+      <a href="/zh-hant/legal/">法律資訊與商標</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立的應用程式，與本網站提到的 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或任何其他公司或開發者均無隸屬、背書或贊助關係。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 集團旗下公司的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者的工具。所有名稱僅用於說明 NexusDeck 讀取的檔案，以及它支援的接收器和平台。</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

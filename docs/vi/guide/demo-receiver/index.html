@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Đầu thu demo: dùng thử NexusDeck không cần AVR | NexusDeck</title>
+<meta name="description" content="Thêm đầu thu demo tích hợp, một CINEMA 30 bên trong ứng dụng. Xem nó làm được gì, vì sao các lần gửi không dùng lượt gửi miễn phí, và cách xóa nó trong Cài đặt." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Đầu thu demo: dùng thử NexusDeck không cần AVR | NexusDeck" />
+<meta property="og:description" content="Thêm đầu thu demo tích hợp, một CINEMA 30 bên trong ứng dụng. Xem nó làm được gì, vì sao các lần gửi không dùng lượt gửi miễn phí, và cách xóa nó trong Cài đặt." />
+<meta property="og:url" content="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Đầu thu demo: dùng thử NexusDeck không cần AVR | NexusDeck" />
+<meta name="twitter:description" content="Thêm đầu thu demo tích hợp, một CINEMA 30 bên trong ứng dụng. Xem nó làm được gì, vì sao các lần gửi không dùng lượt gửi miễn phí, và cách xóa nó trong Cài đặt." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Thư viện hiệu chỉnh cho các tệp .ady, .oca, Dirac Live và MultEQ-X, dành cho đầu thu AV Denon và Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "vi"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Đầu thu demo",
+      "description": "Thêm đầu thu demo tích hợp, một CINEMA 30 bên trong ứng dụng. Xem nó làm được gì, vì sao các lần gửi không dùng lượt gửi miễn phí, và cách xóa nó trong Cài đặt.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "vi",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Đầu thu demo có gửi gì đến mạng của tôi không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Nó nằm bên trong ứng dụng. Dòng địa chỉ của nó ghi \"bên trong ứng dụng này, không dùng mạng\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gửi đến demo có tốn 15 lượt gửi miễn phí của tôi không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Gửi đến demo bỏ qua bộ đếm lượt gửi miễn phí, và nó mở trên mọi Speaker Preset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Demo có giữ những gì tôi gửi không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nó giữ khoảng cách và mức trim nhưng không giữ bộ lọc, và quên mọi thứ khi ứng dụng đóng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vì sao Smart Select không có trên demo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Demo phát lại các phản hồi đã lưu từ một CINEMA 30 thật, và các phản hồi đó không gồm đầu vào, âm lượng hay chế độ âm thanh, nên không có gì để lưu hay gọi lại."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Demo có tính vào giới hạn đầu thu của Free không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. NexusDeck Free ghép nối một đầu thu, cộng với bản demo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Làm sao để xóa nó?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chạm \"Xóa đầu thu demo\" trong Cài đặt, hoặc Xóa trong menu trên trang đầu thu của nó."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Cách dùng thử NexusDeck với đầu thu demo",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Mở Kết nối",
+      "text": "Chạm vào tab Kết nối. Khi chưa ghép nối gì, nó hiển thị Chưa có đầu thu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Thêm demo",
+      "text": "Chạm Dùng thử đầu thu demo, hoặc dùng mục Đầu thu demo trong Cài đặt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Dùng nó",
+      "text": "Nếu đang dùng một đầu thu khác, chạm Dùng nó trên thông báo xác nhận."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Thử gửi",
+      "text": "Mở một đường cong và gửi nó đến một Speaker Preset của demo. Việc này không tốn lượt gửi miễn phí."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Xóa nó",
+      "text": "Chạm Xóa đầu thu demo trong Cài đặt khi bạn dùng xong."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Trang chủ",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Hướng dẫn sử dụng",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Đầu thu demo",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/vi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Tìm trong hướng dẫn..." data-i18n-empty="Không có kết quả cho" data-i18n-language="Ngôn ngữ">
+      <a href="/vi/features/">Tính năng</a>
+      <a href="/vi/guide/">Hướng dẫn sử dụng</a>
+      <a href="/vi/guide/free-and-pro/">Miễn phí và Pro</a>
+      <a href="/vi/guide/supported-receivers/">Receiver</a>
+      <a href="/vi/faq/">FAQ</a>
+      <a href="/vi/download/" class="cta">Tải về</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/vi/">Trang chủ</a> &rsaquo; <a href="/vi/guide/">Hướng dẫn sử dụng</a> &rsaquo; Đầu thu demo</div>
+    <div class="eyebrow">Bắt đầu</div>
+    <h1><span class="g">Đầu thu demo</span></h1>
+    <p>Một Marantz CINEMA 30 tích hợp trong ứng dụng, dựng từ các lần đọc một chiếc thật. Không có gì được gửi đến mạng của bạn, và những gì bạn thay đổi sẽ bị quên khi ứng dụng đóng.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ứng dụng là gì</div><h2>Một đầu thu bên trong ứng dụng</h2></div>
+<div class="feat"><div><p class="lead">Đầu thu demo cho phép bạn thử mọi màn hình trước khi sở hữu đầu thu được hỗ trợ, hoặc mà không đụng đến đầu thu của bạn. Cài đặt mô tả nó: "Một Marantz&reg; CINEMA 30 bên trong ứng dụng này, dựng từ các lần đọc một chiếc thật. Không có gì được gửi đến đầu thu hay mạng của bạn, và những gì bạn thay đổi trong nó sẽ bị quên khi ứng dụng đóng." Các ảnh chụp màn hình trong hướng dẫn này đều lấy từ nó.</p><ol class="steps"><li><b>Nhận ra nó.</b> Nó được liệt kê là <b>Marantz CINEMA 30 (DEMO)</b>, với dòng địa chỉ <b>bên trong ứng dụng này, không dùng mạng</b>.</li><li><b>Kiểm tra huy hiệu.</b> Bảng đầu thu hiển thị huy hiệu <b>DEMO</b> cho nó, và <b>LIVE</b> cho đầu thu thật.</li><li><b>Dùng tab Cấu hình.</b> Khi đang dùng demo, tab hiển thị hai Speaker Preset, Sao lưu, So sánh cấu hình và Cài đặt loa.</li></ol></div><div class="shots one"><img alt="Tab Cấu hình trên điện thoại với đầu thu demo đang dùng, Preset 2 đang hoạt động, Preset 1 với Đặt làm hoạt động, và các hàng Sao lưu, So sánh và Cài đặt loa" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Demo trả lời từ các lần đọc đã lưu của một CINEMA 30 thật. Nó không phải đầu thu của bạn, nên các giá trị của nó không nói gì về phòng của bạn. Khi ứng dụng đóng, những gì bạn đã thay đổi trong nó sẽ mất.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Phân biệt nó</div><h2>Cách phân biệt demo với đầu thu thật</h2></div>
+<div><p class="lead">Ứng dụng đánh dấu demo ở mọi nơi nó xuất hiện, nên bạn luôn biết khi nào một lần gửi không đến đầu thu nào cả.</p><ol class="steps"><li><b>Tab Kết nối.</b> Hàng của nó ghi <b>bên trong ứng dụng này, không dùng mạng</b>, theo sau là cấu hình đang hoạt động.</li><li><b>Bảng đầu thu.</b> Huy hiệu <b>DEMO</b> có chú giải "Đầu thu demo tích hợp trong ứng dụng này. Không có gì được gửi qua mạng." Đầu thu thật hiển thị <b>LIVE</b>.</li><li><b>Trang đầu thu.</b> Thẻ bắt đầu bằng <b>Demo tích hợp đã trả lời</b>. Xem <a href="/vi/guide/receiver-page/">Chi tiết đầu thu</a>.</li><li><b>Đích gửi và sao lưu.</b> Demo được gọi tên là "Marantz CINEMA 30 (DEMO, bên trong ứng dụng này, không dùng mạng)".</li></ol></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Nếu một bảng hay trang không hiển thị một trong các dấu hiệu này, bạn đang nhìn vào một đầu thu thật. Hãy kiểm tra chip đầu thu trên <a href="/vi/guide/top-bar/">thanh trên cùng</a> trước khi gửi.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Thêm nó</div><h2>Thêm demo từ tab Kết nối</h2></div>
+<div class="feat rev"><div><p class="lead">Cách nhanh nhất là tab Kết nối trống, hoặc thẻ Bắt đầu trên Cấu hình và Đường cong.</p><ol class="steps"><li><b>Mở Kết nối.</b> Chạm vào tab <b>Kết nối</b>. Khi chưa ghép nối gì, nó hiển thị <b>Chưa có đầu thu</b>.</li><li><b>Chạm Dùng thử đầu thu demo.</b> Nó nằm dưới <b>Tìm đầu thu của tôi</b>. Thẻ Bắt đầu có cùng nút này.</li><li><b>Đọc thông báo.</b> "Đã thêm đầu thu demo. Nó nằm bên trong ứng dụng này; không có gì được gửi đến đầu thu thật."</li><li><b>Mở Cấu hình.</b> Demo hiện đang được dùng. Trên thẻ Bắt đầu, bước 2 đổi thành <b>Ghép nối đầu thu của riêng bạn</b>.</li></ol></div><div class="shots one"><img alt="Tab Cấu hình trên điện thoại ngay sau khi thêm demo, với thông báo Đã thêm đầu thu demo và bước 2 của Bắt đầu ghi Ghép nối đầu thu của riêng bạn" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Nếu demo đã được ghép nối, bạn thấy "Đầu thu demo đã có trong danh sách của bạn." Nếu thất bại, bạn thấy "Không thể thêm đầu thu demo." Hãy thử lại từ mục Đầu thu demo trong Cài đặt.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Thêm từ Cài đặt</div><h2>Thêm hoặc xóa demo trong Cài đặt</h2></div>
+<div class="feat"><div><p class="lead">Cài đặt có một mục <b>Đầu thu demo</b>. Nó hiển thị mô tả về demo và một nút. Khi chưa ghép nối demo, nút là <b>Dùng thử đầu thu demo</b>. Khi đã ghép nối, nút là <b>Xóa đầu thu demo</b>.</p><ol class="steps"><li><b>Mở Cài đặt.</b> Chạm vào biểu tượng bánh răng ở bên phải thanh trên cùng.</li><li><b>Cuộn đến Đầu thu demo.</b> Nó nằm sau mục NexusDeck Pro.</li><li><b>Chạm nút.</b> Việc thêm hiển thị cùng thông báo như ở Kết nối. Việc xóa hiển thị "Đã xóa đầu thu demo."</li></ol></div><div class="shots one"><img alt="Cài đặt trên điện thoại ở Free hiển thị bảng NexusDeck Pro và bên dưới là thẻ Đầu thu demo với Xóa đầu thu demo" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Gói Free ghép nối một đầu thu, cộng với demo. Demo không bao giờ chiếm chỗ đầu thu của riêng bạn trong phép đếm đó. Xem <a href="/vi/guide/free-and-pro/">Free và Pro</a> và <a href="/vi/guide/settings-and-about/">Cài đặt và Giới thiệu</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Đã ghép nối</div><h2>Khi đầu thu của riêng bạn đang được dùng</h2></div>
+<div><p class="lead">Nếu bạn thêm demo trong khi đang dùng một đầu thu khác, demo sẽ không chiếm chỗ. Thông báo xác nhận có nút <b>Dùng nó</b>.</p><ol class="steps"><li><b>Thêm demo.</b> Dùng Cài đặt hoặc tab Kết nối.</li><li><b>Chạm Dùng nó.</b> Bạn thấy "Đầu thu demo hiện là đầu thu đang dùng."</li><li><b>Chuyển lại.</b> Mở chip đầu thu trên thanh trên cùng và chọn đầu thu của riêng bạn, hoặc dùng <b>Dùng đầu thu này</b> trên hàng của nó trong Kết nối. Xem <a href="/vi/guide/top-bar/">Thanh trên cùng và bảng đầu thu</a>.</li></ol></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Trước khi gửi bất cứ thứ gì, hãy kiểm tra đầu thu nào đang được dùng. Bảng gửi liệt kê demo đầu tiên là "Marantz CINEMA 30 (DEMO, bên trong ứng dụng này, không dùng mạng)", và các đầu thu thật được đánh dấu LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Những gì dùng được</div><h2>Bạn có thể làm gì trên demo</h2></div>
+<div><p class="lead">Tải lên, chuyển cấu hình, Làm mới và thẻ Dirac Live chạy cùng một mã với demo như với đầu thu thật. Bạn có thể gửi một đường cong, xem bản sao lưu nó tạo ra, mở So sánh cấu hình và đọc Cài đặt loa.</p><ol class="steps"><li><b>Gửi một đường cong.</b> Mở một tệp và gửi nó đến một Speaker Preset. Văn bản xác nhận nói rằng lần gửi ở lại bên trong ứng dụng và không đến đầu thu nào. Xem <a href="/vi/guide/send-to-receiver/">Gửi đường cong đến đầu thu</a>.</li><li><b>Xem bản sao lưu.</b> Mỗi lần gửi .ady hoặc .oca đều lưu một bản sao lưu trước. Mở <b>Sao lưu</b> trong Cấu hình. Xem <a href="/vi/guide/presets-and-backups/">Speaker Preset và bản sao lưu</a>.</li><li><b>Đọc các loa.</b> <b>Cài đặt loa</b> hiển thị các giá trị của demo, đánh dấu "Từ demo tích hợp". Xem <a href="/vi/guide/speaker-settings/">Cài đặt loa</a>.</li></ol></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Demo giữ khoảng cách và mức trim, nhưng không giữ bộ lọc. Một đường cong bạn gửi không được lưu thành bộ lọc, và mọi thứ bị quên khi ứng dụng đóng.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lượt gửi miễn phí</div><h2>Các lần gửi đến demo không tốn lượt gửi miễn phí của bạn</h2></div>
+<div><p class="lead">NexusDeck Free cho phép 15 lần gửi trong suốt vòng đời, chỉ đến Speaker Preset 1. Một lần gửi đến đầu thu demo bỏ qua phép đếm đó. Nó cũng bỏ qua giới hạn Preset 1, nên demo mở trên mọi Speaker Preset.</p><ol class="steps"><li><b>Cứ thoải mái luyện tập.</b> Gửi đến Preset 1 hoặc Preset 2 của demo bao nhiêu lần tùy ý.</li><li><b>Kiểm tra bộ đếm.</b> Cài đặt hiển thị đã dùng bao nhiêu trong 15 lượt gửi miễn phí. Một lần gửi đến demo không làm nó thay đổi.</li><li><b>Gửi đến đầu thu của riêng bạn.</b> Mỗi lần gửi hoàn tất đến một đầu thu thật được tính một lần ở Free.</li></ol></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Bước 3 của Bắt đầu không được đánh dấu hoàn thành bởi một lần gửi đến demo. Đầu thu thật của bạn vẫn giữ các giới hạn của Free. Xem <a href="/vi/guide/free-and-pro/">Free và Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Không có trên demo</div><h2>Những gì demo không cung cấp</h2></div>
+<div class="feat rev"><div><p class="lead">Một số tính năng cần đầu thu thật và không được cung cấp cho demo: Dò chẩn đoán, <b>Tìm đầu thu này</b> và Quick / Smart Select. Mở Smart Select trên demo hiển thị "Smart Select không có trên đầu thu demo".</p><ol class="steps"><li><b>Đọc lý do.</b> "Đầu thu demo phát lại các phản hồi đã lưu từ một CINEMA 30 thật. Các phản hồi đó không gồm đầu vào, âm lượng hay chế độ âm thanh, nên ở đây không có gì để lưu hay gọi lại."</li><li><b>Ghép nối đầu thu của riêng bạn.</b> Chạm <b>Ghép nối đầu thu của riêng bạn</b> để đến Kết nối. Xem <a href="/vi/guide/connect-a-receiver/">Kết nối đầu thu</a>.</li></ol></div><div class="shots one"><img alt="Màn hình Smart Select trên điện thoại cho demo giải thích nó không có trên đầu thu demo, với nút Ghép nối đầu thu của riêng bạn" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Chuyển speaker preset từ thanh trên cùng vẫn là tính năng Pro khi đang dùng demo. Ở Free, chip cấu hình mở bảng Pro. Demo không mở khóa tính năng Pro nào.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Xóa nó</div><h2>Xóa đầu thu demo</h2></div>
+<div><p class="lead">Bạn có thể xóa demo bất cứ lúc nào. Việc xóa không thay đổi gì trên bất kỳ đầu thu thật nào.</p><ol class="steps"><li><b>Từ Cài đặt.</b> Mở biểu tượng bánh răng và chạm <b>Xóa đầu thu demo</b> trong mục Đầu thu demo.</li><li><b>Hoặc từ trang đầu thu của nó.</b> Trong Kết nối, mở hàng demo dưới Đầu thu đã ghép nối, mở menu và chạm <b>Xóa</b>. Xem <a href="/vi/guide/receiver-page/">Chi tiết đầu thu</a>.</li><li><b>Kiểm tra thông báo.</b> Bạn thấy "Đã xóa đầu thu demo." Thêm lại theo cách bạn đã thêm.</li></ol></div>
+<div class="note"><b>Điều có thể xảy ra sai sót.</b> Các bản sao lưu tạo trên demo không thể mở được khi nó đã bị xóa, kể cả khi bạn thêm lại. Chúng chưa bao giờ nằm trên một đầu thu thật.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Câu hỏi thường gặp</div>
+      <h2>Câu hỏi và giải đáp</h2>
+    </div>
+    <details open><summary>Đầu thu demo có gửi gì đến mạng của tôi không?</summary><div class="body">Không. Nó nằm bên trong ứng dụng. Dòng địa chỉ của nó ghi "bên trong ứng dụng này, không dùng mạng".</div></details>
+    <details><summary>Gửi đến demo có tốn 15 lượt gửi miễn phí của tôi không?</summary><div class="body">Không. Gửi đến demo bỏ qua bộ đếm lượt gửi miễn phí, và nó mở trên mọi Speaker Preset.</div></details>
+    <details><summary>Demo có giữ những gì tôi gửi không?</summary><div class="body">Nó giữ khoảng cách và mức trim nhưng không giữ bộ lọc, và quên mọi thứ khi ứng dụng đóng.</div></details>
+    <details><summary>Vì sao Smart Select không có trên demo?</summary><div class="body">Demo phát lại các phản hồi đã lưu từ một CINEMA 30 thật, và các phản hồi đó không gồm đầu vào, âm lượng hay chế độ âm thanh, nên không có gì để lưu hay gọi lại.</div></details>
+    <details><summary>Demo có tính vào giới hạn đầu thu của Free không?</summary><div class="body">Không. NexusDeck Free ghép nối một đầu thu, cộng với bản demo.</div></details>
+    <details><summary>Làm sao để xóa nó?</summary><div class="body">Chạm "Xóa đầu thu demo" trong Cài đặt, hoặc Xóa trong menu trên trang đầu thu của nó.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Đọc tiếp</div><h2>Hướng dẫn liên quan</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/vi/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Cài đặt và lần chạy đầu tiên</h3><p>Cài đặt ứng dụng, trả lời câu hỏi về báo cáo sự cố và dùng thẻ Bắt đầu cùng Trợ giúp.</p></a>
+      <a class="gcard" href="/vi/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Bốn tab</h3><p>Cấu hình, Đường cong, Sao lưu và Kết nối, biểu tượng bánh răng, thanh trên cùng, và cách bố cục thay đổi trên máy tính bảng.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Giữ mọi bản hiệu chỉnh ở một nơi</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck sắp có trên Android, iPhone, iPad, Mac và Windows. Xem từng cửa hàng đang ở bước nào.</p>
+    <div class="badges">
+      <a class="store" href="/vi/download/#google-play" data-store="google-play"><span class="sk">Sắp có trên</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/vi/download/#app-store" data-store="app-store"><span class="sk">Sắp có trên</span><span class="sn">App Store</span></a>
+      <a class="store" href="/vi/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Sắp có trên</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/vi/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Sắp có trên</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/vi/guide/">Hướng dẫn sử dụng</a>
+      <a href="/vi/faq/">FAQ</a>
+      <a href="/vi/download/">Tải về</a>
+      <a href="/vi/guide/troubleshooting/">Khắc phục sự cố</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Hỗ trợ</a>
+      <a href="/vi/guide/privacy-and-data/">Quyền riêng tư và dữ liệu</a>
+      <a href="https://www.miyarahub.com/privacy.html">Chính sách quyền riêng tư</a>
+      <a href="https://www.miyarahub.com/terms.html">Điều khoản sử dụng</a>
+      <a href="/vi/legal/">Pháp lý và nhãn hiệu</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck là ứng dụng độc lập và không có liên kết với, không được bảo trợ hay tài trợ bởi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft hay bất kỳ công ty hoặc nhà phát triển nào khác được nêu trên trang web này. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon và Marantz là nhãn hiệu đã đăng ký của Sound United LLC. Dirac và Dirac Live là nhãn hiệu đã đăng ký của Dirac Research AB. Apple, iPhone, iPad, Mac, macOS và App Store là nhãn hiệu của Apple Inc. Google Play, Android và Firebase là nhãn hiệu của Google LLC. Microsoft, Windows và Microsoft Store là nhãn hiệu của tập đoàn Microsoft. A1 Evo, AcoustiX và REW là công cụ của các nhà phát triển độc lập. Mọi tên gọi chỉ được dùng để chỉ rõ các tệp NexusDeck đọc được cũng như các đầu thu và nền tảng mà ứng dụng hoạt động cùng.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ajustes de altavoces - NexusDeck</title>
-<meta name="description" content="Lee las distancias, los trims y los cruces de altavoces que tu receptor Denon o Marantz informa para un preajuste. NexusDeck los muestra pero nunca los cambia." />
+<title>Ajustes de altavoces: distancias, niveles, crossovers | NexusDeck</title>
+<meta name="description" content="Lee las distancias, niveles y crossovers de altavoces que tu receptor Denon o Marantz informa para un preset, ponle nombre al preset en la app y actualiza la lectura en vivo." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Ajustes de altavoces - NexusDeck" />
-<meta property="og:description" content="Lee las distancias, los trims y los cruces de altavoces que tu receptor Denon o Marantz informa para un preajuste. NexusDeck los muestra pero nunca los cambia." />
+<meta property="og:title" content="Ajustes de altavoces: distancias, niveles, crossovers | NexusDeck" />
+<meta property="og:description" content="Lee las distancias, niveles y crossovers de altavoces que tu receptor Denon o Marantz informa para un preset, ponle nombre al preset en la app y actualiza la lectura en vivo." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/speaker-settings/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Ajustes de altavoces - NexusDeck" />
-<meta name="twitter:description" content="Lee las distancias, los trims y los cruces de altavoces que tu receptor Denon o Marantz informa para un preajuste. NexusDeck los muestra pero nunca los cambia." />
+<meta name="twitter:title" content="Ajustes de altavoces: distancias, niveles, crossovers | NexusDeck" />
+<meta name="twitter:description" content="Lee las distancias, niveles y crossovers de altavoces que tu receptor Denon o Marantz informa para un preset, ponle nombre al preset en la app y actualiza la lectura en vivo." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/speaker-settings/#article",
       "headline": "Ajustes de altavoces",
-      "description": "Lee las distancias, los trims y los cruces de altavoces que tu receptor Denon o Marantz informa para un preajuste. NexusDeck los muestra pero nunca los cambia.",
+      "description": "Lee las distancias, niveles y crossovers de altavoces que tu receptor Denon o Marantz informa para un preset, ponle nombre al preset en la app y actualiza la lectura en vivo.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "es",
-      "image": "https://nexusdeck.app/screenshots/phone-speakers.webp"
+      "image": "https://nexusdeck.app/screenshots/speaker-01-top.webp"
     }
   ]
 }
@@ -171,12 +171,12 @@
       "name": "¿Por qué solo veo valores en vivo de un preajuste?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El receptor solo informa del preajuste activo, así que los valores en vivo solo se pueden leer de ese preajuste de altavoces. Los demás preajustes muestran los valores de la copia de seguridad guardada."
+        "text": "El receptor solo informa del preset activo, así que los valores en vivo solo se pueden leer de ese Speaker Preset. Los demás presets muestran valores de la copia hecha antes del último envío."
       }
     },
     {
       "@type": "Question",
-      "name": "¿El apodo del preajuste llega al receptor?",
+      "name": "¿El nombre del preset va al receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. El nombre se guarda solo en esta app, y el receptor sigue llamando al preajuste por su número."
@@ -184,11 +184,53 @@
     },
     {
       "@type": "Question",
+      "name": "¿Cuánto puede medir el nombre de un preset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hasta 40 caracteres. Movies, Music y Night se ofrecen como sugerencias, y Quitar nombre lo borra."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "¿Abrir esta pantalla cambia algo en mi receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Los valores de los altavoces se leen una vez cada vez que se abre, solo con consultas de lectura. Solo se escribe si usas las tarjetas de Audyssey o Dirac Live de la misma pantalla."
+        "text": "No. Lee una vez por apertura con consultas de solo lectura. Solo se escribe si usas las tarjetas de Dirac Live o Audyssey de la misma pantalla."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/speaker-settings/#howto",
+  "name": "Cómo ponerle nombre a un speaker preset",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abre Ajustes de altavoces",
+      "text": "En la pestaña Presets, elige el preset y toca Ajustes de altavoces."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Toca Poner nombre al Speaker Preset",
+      "text": "El botón está bajo la tarjeta del preset."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Escribe o elige un nombre",
+      "text": "Hasta 40 caracteres, o toca Movies, Music o Night."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Toca Guardar",
+      "text": "El preset se muestra con ese nombre en esta app. No se envía nada al receptor."
     }
   ]
 }
@@ -228,7 +270,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -241,57 +284,71 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Ajustes de altavoces</div>
-    <div class="eyebrow">Receptores</div>
+    <div class="eyebrow">Speaker presets</div>
     <h1><span class="g">Ajustes</span> de altavoces</h1>
-    <p>Consulta las distancias, los trims y los cruces que tu receptor informa para un preajuste de altavoces. NexusDeck solo los lee. Cambiarlos es trabajo de AVR Maestro.</p>
+    <p>Mira las distancias, niveles y crossovers que tu receptor informa para un Speaker Preset, y ponle un nombre al preset. NexusDeck solo lee estos valores. Cambiarlos es trabajo de AVR Maestro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Ábrelo</div><h2>Dónde encontrarlo</h2></div>
-    <ol>
-      <li>Abre la pestaña <b>Preajustes</b>.</li>
-      <li>Toca <b>Ajustes de altavoces</b>. Muestra cuántos canales hay.</li>
-    </ol>
-    <p class="lead">La pantalla marca el preajuste como <b>ACTIVO</b> o <b>NO ACTIVO</b> y tiene secciones de <b>CORRECCIÓN DE SALA</b> y <b>AJUSTES DE ALTAVOCES</b>. Una tabla enumera CANAL DE ALTAVOZ, DISTANCIA y TRIM. Otra enumera GRUPO DE ALTAVOCES y CRUCE.</p>
-    <div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px 0 0">
-      <figure><img alt="Pantalla de ajustes de altavoces del receptor de demostración" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>La pantalla de ajustes de altavoces, mostrada en el receptor de demostración.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Solo lectura</div><h2>Qué lee y cuándo</h2></div>
-    <ul>
-      <li>Lee el receptor una vez cada vez que abres la pantalla. Toca <b>Actualizar</b> para leer de nuevo.</li>
-      <li>Los valores en vivo se muestran solo para el preajuste activo.</li>
-      <li>Para un preajuste que no está activo, muestra los valores de la copia de seguridad guardada con la etiqueta "Antes del último envío" y una hora.</li>
-      <li>Los altavoces que no se sabe si están conectados se ocultan, y una nota explica por qué.</li>
-    </ul>
-    <p class="lead">NexusDeck nunca escribe un nivel, una distancia ni un cruce de altavoces. La única escritura de cruce que se probó en un receptor real movió un ajuste sin camino de vuelta, así que la app no lo hace. Editar niveles, distancias y cruces es trabajo de AVR Maestro.</p>
-    <p class="lead">El receptor de demostración lee estos valores de la memoria, así que nada toca tu red mientras echas un vistazo.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Nombres</div><h2>Ponle nombre a un preajuste de altavoces</h2></div>
-    <p class="lead">Toca <b>Nombre</b> para darle un apodo a un preajuste. Películas, Música y Noche son sugerencias. <b>Quitar nombre</b> lo borra y <b>Guardar</b> lo conserva. El nombre se queda en esta app y no se envía nada al receptor.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Otras tarjetas</div><h2>Tarjetas de la misma pantalla que sí actúan sobre el receptor</h2></div>
-    <ul>
-      <li><b>Tarjeta de Audyssey:</b> la curva MultEQ, Dynamic EQ activado o desactivado y el nivel de referencia de Dynamic EQ (0, 5, 10 o 15 dB). Cada cambio se lee de vuelta del receptor.</li>
-      <li><b>Tarjeta de Dirac Live:</b> se muestra solo cuando el receptor tiene Dirac Live. Consulta <a href="/es/guide/dirac-live/">Dirac Live</a>.</li>
-    </ul>
-    <p class="lead" style="margin-top:18px">Para enviar un archivo de calibración a un preajuste, consulta <a href="/es/guide/send-to-receiver/">Enviar a tu receptor</a>. Para copias de seguridad y preajustes, consulta <a href="/es/guide/presets-and-backups/">Preajustes y copias de seguridad</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resumen</div><h2>Qué muestran los Ajustes de altavoces</h2></div>
+<div class="feat"><div><p class="lead">Los ajustes de altavoces muestran un preajuste de altavoz: su nombre, si está activo, su corrección de sala, la última copia de seguridad y una tabla de distancias, ajustes de nivel y frecuencias de cruce de los altavoces. Abajo del todo están las tarjetas de Dirac Live y Audyssey.</p>
+<ol class="steps"><li><b>Abre Presets.</b> Toca la pestaña <b>Presets</b>. Consulta <a href="/es/guide/presets-and-backups/">La pestaña Presets</a>.</li><li><b>Elige un preset.</b> Toca su fila en la lista.</li><li><b>Toca Ajustes de altavoces.</b> La fila bajo <b>Comparar presets</b> abre la pantalla del preset que elegiste.</li><li><b>Espera la lectura.</b> Si ese preset está activo, la app lee una vez sus ajustes de altavoces del receptor.</li></ol>
+<p>Las capturas de esta página proceden del receptor de demostración integrado, así que la tabla dice "De la demo integrada".</p></div>
+<div class="shots one"><img alt="Ajustes de altavoces del Speaker Preset 1 del receptor de demostración, marcado ACTIVO, con corrección de sala, hora de la última copia y la tabla de canales" srcset="/screenshots/speaker-01-top-662.webp 662w, /screenshots/speaker-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> La pantalla dice «Para cambiar niveles, distancias y frecuencias de cruce, usa AVR Maestro.» Esta pantalla lee estos valores y no tiene forma de cambiarlos; un envío escribe solo los valores que contiene su archivo. No hay botón de edición a propósito.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tarjeta del preset</div><h2>La tarjeta del preset en la parte superior</h2></div>
+<div><div><p class="lead">La primera tarjeta nombra el preset, muestra <b>ACTIVO</b> o <b>NO ACTIVO</b>, el receptor y la línea <b>CORRECCIÓN DE SALA</b>.</p>
+<ol class="steps"><li><b>Revisa la insignia.</b> <b>ACTIVO</b> significa que el receptor está reproduciendo este preset ahora.</li><li><b>Lee la corrección de sala.</b> Por ejemplo "Dirac Live está desactivado. El motor del receptor es Audyssey MultEQ XT32." El receptor la informa solo del preset activo.</li><li><b>Revisa la línea de copia.</b> "Última copia antes de un envío: {time}", o "Aún no se ha enviado nada desde esta app a este preset, así que no hay copia de él."</li></ol>
+<p>Las copias se tratan en <a href="/es/guide/preset-backups/">Copias de presets</a>.</p></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Si el receptor no dice qué preset está activo, la tarjeta dice "El receptor no respondió qué speaker preset está activo." y no se pueden leer valores en vivo: "Los valores en vivo no se pueden leer hasta que el receptor diga qué preset está activo."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ponle nombre a un preset</div><h2>Dale un nombre a un Speaker Preset</h2></div>
+<div class="feat"><div><p class="lead">Un receptor llama a sus presets por número. Puedes darle a cada uno un nombre en la app, como "Movies", para distinguirlos en la pestaña Presets.</p>
+<ol class="steps"><li><b>Toca Poner nombre al Speaker Preset 1.</b> El botón está bajo la tarjeta del preset.</li><li><b>Escribe un nombre.</b> Hasta 40 caracteres. El campo cuenta hacia atrás, por ejemplo "Quedan 40 caracteres".</li><li><b>O toca una sugerencia.</b> <b>Movies</b>, <b>Music</b> o <b>Night</b>.</li><li><b>Toca Guardar.</b> La app dice "El Speaker Preset 1 ahora se muestra como "Movies" en esta app." O toca <b>Cancelar</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="El cuadro de diálogo Poner nombre al Speaker Preset 1 con 40 caracteres restantes, las sugerencias Movies, Music y Night, Cancelar y Guardar" srcset="/screenshots/speaker-03-name-preset-662.webp 662w, /screenshots/speaker-03-name-preset.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-03-name-preset.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Paso 2: escribe un nombre o elige uno.</figcaption></figure><figure><img alt="Ajustes de altavoces tras poner el nombre, con el título de la tarjeta Speaker Preset 1 · Movies y la insignia ACTIVO" srcset="/screenshots/speaker-04-named-662.webp 662w, /screenshots/speaker-04-named.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-04-named.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Paso 4: la tarjeta muestra el nombre.</figcaption></figure></div></div>
+<div class="note"><b>Qué puede salir mal.</b> El cuadro de diálogo dice: "Este nombre se guarda solo en esta app. No se envía nada al receptor, y el receptor sigue llamándolo por su número." Para borrar un nombre, usa <b>Quitar nombre</b>. Si falla el guardado, la app dice "No se guardó el nombre. No se tocó el receptor."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tabla de canales</div><h2>Distancias, niveles y crossovers</h2></div>
+<div class="feat rev"><div><p class="lead">Bajo <b>AJUSTES DE ALTAVOCES</b> hay dos tablas. La primera tiene las columnas <b>CANAL DE ALTAVOZ</b>, <b>DISTANCIA</b> y <b>NIVEL</b>. La segunda tiene <b>GRUPO DE ALTAVOCES</b> y <b>CROSSOVER</b>.</p>
+<ol class="steps"><li><b>Lee una fila de canal.</b> Cada fila tiene el código del receptor y un nombre, como "FL Frontal izquierdo 2.43 m 0.0 dB".</li><li><b>Lee los subwoofers.</b> Aparecen al final, como SW y SW2, con su propia distancia y nivel.</li><li><b>Lee los crossovers.</b> Los crossovers son por grupo de altavoces, como Frontales, Central o Surround, por ejemplo "80 Hz" o "Banda completa".</li></ol>
+<p>"Los canales y grupos de altavoces que el receptor informa sin altavoz no se enumeran." Así que solo aparecen los altavoces que el receptor informa como presentes.</p></div>
+<div class="shots one"><img alt="La tabla de canales de altavoces con distancia y nivel de 13 canales, y luego la tabla de grupos de altavoces con crossovers de 80 Hz" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si una lista se cortó: "El receptor no terminó cada lista, así que pueden faltar filas." Las filas bajo "No se sabe si está conectado" significan que el receptor no dijo si hay un altavoz, así que un valor ahí puede ser su valor por defecto. "Altavoz no reconocido" marca un código que la app no conoce.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fuente</div><h2>De dónde vienen los valores</h2></div>
+<div><div><p class="lead">La línea bajo <b>AJUSTES DE ALTAVOCES</b> dice de dónde vienen los números y cuándo. Revísala antes de fiarte de un valor.</p>
+<ol class="steps"><li><b>"En vivo desde el receptor · {time}".</b> Leído del receptor cuando abriste la pantalla o tocaste <b>Actualizar</b>.</li><li><b>"De la demo integrada · {time}".</b> El receptor de demostración.</li><li><b>"Antes del último envío · {time}".</b> Tomado de la copia guardada antes del último envío. La pantalla añade "Estos son los valores que reemplazó el envío, no lo que tiene ahora el receptor."</li><li><b>"Aún no se ha leído del receptor".</b> Sin lectura en vivo ni copia.</li></ol>
+<p>Por qué solo un preset puede estar en vivo: "El receptor solo informa del preset activo, así que los valores en vivo solo se pueden leer del Preset {preset}." Para ver valores en vivo del otro preset, cambia primero a él. Consulta <a href="/es/guide/switch-speaker-preset/">Cambiar el speaker preset</a>.</p></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> "Los ajustes de altavoces guardados son ilegibles" o "Los ajustes de altavoces no se capturaron con la copia" significa que la copia no tiene una tabla utilizable. Un nuevo <a href="/es/guide/send-to-receiver/">envío</a> o <b>Hacer copia ahora</b> guarda una nueva.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Actualiza</div><h2>Actualizar y la lectura al abrir</h2></div>
+<div><div><p class="lead">Ajustes de altavoces lee el receptor una vez cada vez que lo abres, y solo con consultas de lectura. No vuelve a leer cuando la pantalla se redibuja. <b>Actualizar</b> al final de la tabla vuelve a leer.</p>
+<ol class="steps"><li><b>Abre la pantalla.</b> Si el preset está activo, se ejecuta una lectura.</li><li><b>Toca Actualizar.</b> La app vuelve a leer el preset activo. Si el receptor está en espera, pregunta antes de encenderlo.</li><li><b>Revisa la hora.</b> La línea de origen se actualiza a la nueva lectura.</li></ol>
+<p>Una lectura o una actualización no escribe nada. Solo las tarjetas de Dirac Live y Audyssey de abajo pueden escribir, y solo cuando tocas sus controles.</p></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Si falla la lectura: "El receptor no respondió a la lectura de los ajustes de altavoces." Si abres un preset que no está activo, no se hace ninguna lectura en vivo, y la tabla muestra valores de la copia o "Aún no se ha leído del receptor".</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tableta</div><h2>Ajustes de altavoces en una tableta</h2></div>
+<div class="feat"><div><p class="lead">En una tableta o en cualquier ventana de 600 dp de ancho o más, las pestañas pasan a un carril lateral y la tabla tiene más espacio. El contenido es el mismo que en un teléfono.</p>
+<ol class="steps"><li><b>Gira la tableta.</b> En horizontal el carril va a la izquierda y Ajustes de altavoces a su lado.</li><li><b>Desplázate hacia abajo.</b> Las tarjetas de Dirac Live y Audyssey siguen a la tabla.</li></ol></div>
+<div class="shots one"><img alt="Vista horizontal en tableta de Ajustes de altavoces con el carril de navegación, el Preset 2 marcado ACTIVO y una tabla de crossovers completa" srcset="/screenshots/tablet-06-speaker-settings-landscape-662.webp 662w, /screenshots/tablet-06-speaker-settings-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-06-speaker-settings-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Esta captura muestra el Preset 2 con "Aún no se ha enviado nada desde esta app a este preset, así que no hay copia de él." Es normal en un preset al que no has enviado nada.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bajo la tabla</div><h2>Las tarjetas de Dirac Live y Audyssey</h2></div>
+<div class="feat rev"><div><p class="lead">Dos tarjetas están al final de Ajustes de altavoces. Actúan sobre el receptor tal como está ahora, no sobre el preset que elegiste.</p>
+<ol class="steps"><li><b>DIRAC LIVE.</b> Muestra el estado y los slots de Dirac Live, con <b>Cambiar Dirac Live</b> y <b>Enviar una captura de Dirac</b>. Consulta <a href="/es/guide/dirac-live/">Dirac Live</a>.</li><li><b>AUDYSSEY.</b> Muestra la curva MultEQ, Dynamic EQ y el nivel de referencia de Dynamic EQ, y te permite cambiarlos. Consulta <a href="/es/guide/audyssey-settings/">Ajustes de Audyssey</a>.</li></ol></div>
+<div class="shots one"><img alt="La parte inferior de Ajustes de altavoces con la tarjeta DIRAC LIVE que enumera tres slots y la tarjeta AUDYSSEY con los controles de Dynamic EQ" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> La tarjeta de Dirac Live solo aparece cuando el receptor enumera Dirac Live. Si no la ves, tu receptor no informó de Dirac.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Límites</div><h2>Lo que Ajustes de altavoces no hace</h2></div>
+<div><div><p class="lead">Esta pantalla muestra los niveles, distancias y crossovers que tiene el receptor, y por ahora los configura AVR Maestro. Configurarlos desde NexusDeck llegará <a href="/es/features/#coming-soon">próximamente</a>.</p>
+<ol class="steps"><li><b>Sin escrituras en altavoces.</b> Esta pantalla no envía nada. Un envío de curva escribe los niveles, distancias y frecuencias de cruce que contiene su archivo.</li><li><b>Sin vista de curva.</b> Las curvas están en la pestaña Curvas. Consulta <a href="/es/guide/curve-page-and-charts/">La página de la curva</a>.</li><li><b>Sin nombre de preset en el receptor.</b> Los nombres se quedan en la app.</li><li><b>Sin mediciones.</b> La app no mide tu sala. Las mediciones importadas se abren en su propio visor, consulta <a href="/es/guide/measurements/">Mediciones</a>.</li></ol></div>
+</div>
+<div class="note"><b>Qué puede salir mal.</b> Si los números no parecen correctos para tu sala, corrígelos en el receptor o en AVR Maestro y luego toca <b>Actualizar</b>. Consulta <a href="/es/guide/troubleshooting/">Solución de problemas</a> si la lectura sigue fallando.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -300,9 +357,22 @@
       <h2>Preguntas y respuestas</h2>
     </div>
     <details open><summary>¿Puedo cambiar los niveles, las distancias o los cruces de los altavoces?</summary><div class="body">No. NexusDeck solo los muestra. La pantalla dice: "Para cambiar niveles, distancias y cruces, usa AVR Maestro."</div></details>
-    <details><summary>¿Por qué solo veo valores en vivo de un preajuste?</summary><div class="body">El receptor solo informa del preajuste activo, así que los valores en vivo solo se pueden leer de ese preajuste de altavoces. Los demás preajustes muestran los valores de la copia de seguridad guardada.</div></details>
-    <details><summary>¿El apodo del preajuste llega al receptor?</summary><div class="body">No. El nombre se guarda solo en esta app, y el receptor sigue llamando al preajuste por su número.</div></details>
-    <details><summary>¿Abrir esta pantalla cambia algo en mi receptor?</summary><div class="body">Los valores de los altavoces se leen una vez cada vez que se abre, solo con consultas de lectura. Solo se escribe si usas las tarjetas de Audyssey o Dirac Live de la misma pantalla.</div></details>
+    <details><summary>¿Por qué solo veo valores en vivo de un preajuste?</summary><div class="body">El receptor solo informa del preset activo, así que los valores en vivo solo se pueden leer de ese Speaker Preset. Los demás presets muestran valores de la copia hecha antes del último envío.</div></details>
+    <details><summary>¿El nombre del preset va al receptor?</summary><div class="body">No. El nombre se guarda solo en esta app, y el receptor sigue llamando al preajuste por su número.</div></details>
+    <details><summary>¿Cuánto puede medir el nombre de un preset?</summary><div class="body">Hasta 40 caracteres. Movies, Music y Night se ofrecen como sugerencias, y Quitar nombre lo borra.</div></details>
+    <details><summary>¿Abrir esta pantalla cambia algo en mi receptor?</summary><div class="body">No. Lee una vez por apertura con consultas de solo lectura. Solo se escribe si usas las tarjetas de Dirac Live o Audyssey de la misma pantalla.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/presets-and-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>La pestaña Preajustes</h3><p>La lista de presets, la insignia ACTIVO, Enviar una curva al Preset N y las filas que llevan a las copias de seguridad.</p></a>
+      <a class="gcard" href="/es/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Cambiar el speaker preset</h3><p>Activa otro Speaker Preset, confirma el cambio y lee lo que informa el receptor.</p></a>
+      <a class="gcard" href="/es/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Copias de seguridad de preajustes</h3><p>Haz una copia de un Speaker Preset a mano o antes de cada envío de .ady o .oca, lee las filas y descubre por qué la restauración no está disponible.</p></a>
+      <a class="gcard" href="/es/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Comparar presets</h3><p>Mira qué curvas envió esta app por última vez al Preset 1 y al Preset 2, y compáralas con Comparar último envío.</p></a>
+    </div>
   </div>
 </section>
 
@@ -332,7 +402,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

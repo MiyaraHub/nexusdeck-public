@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Batch Map, mode d'emploi - NexusDeck</title>
-<meta name="description" content="Batch Map dans NexusDeck écrit un fichier dans chaque préréglage d'enceintes en une seule confirmation. Une fonction Pro. Sauvegardes d'abord, et le récepteur est remis en état ensuite." />
+<title>Batch Map : écrire deux speaker presets d'un coup | NexusDeck</title>
+<meta name="description" content="Batch Map dans NexusDeck écrit un fichier dans le Speaker Preset 1 et un dans le Preset 2 en une seule confirmation, sauvegarde chacun d'abord et remet le récepteur en place. Pro uniquement." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Batch Map, mode d'emploi - NexusDeck" />
-<meta property="og:description" content="Batch Map dans NexusDeck écrit un fichier dans chaque préréglage d'enceintes en une seule confirmation. Une fonction Pro. Sauvegardes d'abord, et le récepteur est remis en état ensuite." />
+<meta property="og:title" content="Batch Map : écrire deux speaker presets d'un coup | NexusDeck" />
+<meta property="og:description" content="Batch Map dans NexusDeck écrit un fichier dans le Speaker Preset 1 et un dans le Preset 2 en une seule confirmation, sauvegarde chacun d'abord et remet le récepteur en place. Pro uniquement." />
 <meta property="og:url" content="https://nexusdeck.app/fr/guide/batch-map/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Batch Map, mode d'emploi - NexusDeck" />
-<meta name="twitter:description" content="Batch Map dans NexusDeck écrit un fichier dans chaque préréglage d'enceintes en une seule confirmation. Une fonction Pro. Sauvegardes d'abord, et le récepteur est remis en état ensuite." />
+<meta name="twitter:title" content="Batch Map : écrire deux speaker presets d'un coup | NexusDeck" />
+<meta name="twitter:description" content="Batch Map dans NexusDeck écrit un fichier dans le Speaker Preset 1 et un dans le Preset 2 en une seule confirmation, sauvegarde chacun d'abord et remet le récepteur en place. Pro uniquement." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Une bibliothèque de fichiers de calibrage pour les récepteurs AV Denon et Marantz.",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/batch-map/#article",
       "headline": "Batch Map : un fichier par préréglage, une seule confirmation",
-      "description": "Batch Map dans NexusDeck écrit un fichier dans chaque préréglage d'enceintes en une seule confirmation. Une fonction Pro. Sauvegardes d'abord, et le récepteur est remis en état ensuite.",
+      "description": "Batch Map dans NexusDeck écrit un fichier dans le Speaker Preset 1 et un dans le Preset 2 en une seule confirmation, sauvegarde chacun d'abord et remet le récepteur en place. Pro uniquement.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "fr"
+      "inLanguage": "fr",
+      "image": "https://nexusdeck.app/screenshots/batch-01-top.webp"
     }
   ]
 }
@@ -162,7 +163,7 @@
       "name": "Batch Map est-il gratuit ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. C'est une fonction Pro."
+        "text": "Non. Batch Map est une fonction Pro. Free peut envoyer un fichier à la fois vers le Speaker Preset 1."
       }
     },
     {
@@ -170,7 +171,15 @@
       "name": "Sauvegarde-t-il d'abord mes préréglages ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Une copie des réglages de chaque préréglage est enregistrée d'abord. L'application ne sait pas encore réécrire une copie sur un récepteur."
+        "text": "Oui. Une copie de chaque preset est enregistrée d'abord, sous Sauvegardes dans l'onglet Presets. L'app ne peut pas encore réécrire une copie sur un récepteur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel preset est écrit en premier ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le Speaker Preset 1, puis le Speaker Preset 2. Ensuite, le récepteur est remis sur le preset où il se trouvait."
       }
     },
     {
@@ -178,7 +187,15 @@
       "name": "Que se passe-t-il si une écriture échoue ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le lot s'arrête. Les préréglages non atteints sont signalés comme non tentés, et l'application indique si le récepteur a été remis sur son préréglage d'origine."
+        "text": "Le lot s'arrête. Les presets suivants indiquent non tenté, et l'app dit que le récepteur n'est peut-être pas revenu sur le preset de départ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je définir une courbe cible différente par preset ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Chaque preset .ady a son propre choix Flat, Reference ou Off (bypass), indiqué dans la confirmation."
       }
     },
     {
@@ -186,8 +203,54 @@
       "name": "Pourquoi Batch Map est-il désactivé pour mon récepteur ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Il faut un récepteur appairé qui signale plus d'un préréglage d'enceintes, avec les écritures activées et un fichier envoyable dans la bibliothèque."
+        "text": "Il faut un récepteur utilisé qui rapporte plus d'un speaker preset, les écritures vers le récepteur activées, et un .ady ou .oca envoyable dans la bibliothèque."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/batch-map/#howto",
+  "name": "Comment écrire deux Speaker Presets avec Batch Map",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ouvrir Batch Map",
+      "text": "Ouvrez Curve Studio et touchez Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Choisir deux fichiers",
+      "text": "Touchez deux courbes de votre bibliothèque."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Remplir les presets",
+      "text": "Touchez Remplir les presets dans l'ordre, puis réglez chaque courbe cible."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Écrire",
+      "text": "Touchez Écrire les Speaker Presets 1 et 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Confirmer",
+      "text": "Lisez la boîte de dialogue et touchez Envoyer sans sauvegarde restaurable."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Lire les résultats",
+      "text": "Gardez l'app ouverte, puis lisez la ligne de résultat de chaque preset."
     }
   ]
 }
@@ -227,7 +290,8 @@
     <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
-      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/features/">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
       <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
       <a href="/fr/guide/supported-receivers/">Récepteurs</a>
       <a href="/fr/faq/">FAQ</a>
@@ -242,21 +306,58 @@
     <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; Batch Map</div>
     <div class="eyebrow">Pro</div>
     <h1>Batch Map : un fichier par préréglage, <span class="g">une seule confirmation</span></h1>
-    <p>Batch Map écrit un fichier dans chaque préréglage d'enceintes après une seule confirmation. C'est une fonction Pro.</p>
+    <p>Batch Map écrit un fichier de la bibliothèque dans chaque Speaker Preset après une seule confirmation, le Preset 1 d'abord. Chaque preset est sauvegardé d'abord, et le récepteur est remis en place ensuite.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce qu'il fait</div><h2>Remplir plusieurs préréglages à la fois</h2></div>
-<p class="lead">Batch Map écrit un fichier dans chaque préréglage d'enceintes, en commençant par le préréglage d'enceintes 1. Chaque écriture remplace le calibrage de ce préréglage. Une copie du préréglage est d'abord enregistrée sous Sauvegardes, dans l'onglet Préréglages. Ensuite, le récepteur est remis sur le préréglage qu'il utilise maintenant.</p><p class="lead">Sans Pro, la feuille s'intitule « Batch Map est Pro ».</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce qu'il fait</div><h2>Un fichier dans chaque Speaker Preset</h2></div>
+<div class="feat"><div><p class="lead">Batch Map écrit un fichier de la bibliothèque dans le Speaker Preset 1 et un autre dans le Speaker Preset 2, après une seule confirmation. Utilisez-le quand vous gardez deux calibrations, par exemple une pour les films et une pour la musique, et voulez charger les deux d'un coup.</p>
+<p>L'écran dit ce qu'il fait : « Écrit un fichier dans chaque speaker preset, le Speaker Preset 1 d'abord. Chaque écriture remplace la calibration de ce preset ; une copie du preset est enregistrée d'abord, sous Sauvegardes dans l'onglet Presets. Ensuite, le récepteur est remis sur le preset où il se trouve maintenant. »</p>
+<ol class="steps"><li><b>Ouvrez Curve Studio</b> depuis la ligne <b>Comparer et Batch Map</b> d'une courbe, ou ouvrez Batch Map depuis l'onglet Presets.</li><li><b>Touchez Batch Map</b> dans le sélecteur qui indique <b>Curve</b>, <b>Compare</b>, <b>Batch Map</b>.</li><li><b>Vérifiez le récepteur</b> nommé en haut, ici « Marantz CINEMA 30 (DEMO) ».</li></ol></div>
+<div class="shots one"><img alt="Batch Map avec le récepteur de démonstration nommé en haut, le texte de portée, les emplacements des Speaker Presets 1 et 2 vides et les courbes de la bibliothèque à choisir" srcset="/screenshots/batch-01-top-662.webp 662w, /screenshots/batch-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Le Mappage par lot n'envoie que des fichiers stockés. Il n'envoie pas les modifications (une modification va à la Preset 1 seulement, voir <a href="/fr/guide/send-an-edit/">Envoyer une modification</a>) et n'écrit aucun niveau, distance ou fréquence de coupure au-delà des valeurs que contient chaque fichier. Les captures de cette page viennent du récepteur de démonstration intégré.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Utilisation</div><h2>Choisir les fichiers, puis écrire</h2></div>
-<ol><li>Ouvrez Batch Map depuis votre bibliothèque.</li><li>Pour chaque préréglage, choisissez <b>Laisser ce préréglage tel quel</b> ou sélectionnez une courbe. Vous pouvez en choisir autant que le récepteur a de préréglages.</li><li>Utilisez <b>Remplir les préréglages dans l'ordre</b> ou <b>Échanger les fichiers entre les préréglages</b> pour des dispositions rapides. <b>Inspecter les préréglages programmés</b> montre ce qui s'y trouve.</li><li>Appuyez sur le bouton d'exécution, <b>Écrire le préréglage d'enceintes {preset}</b> ou <b>Écrire les préréglages d'enceintes {first} et {last}</b>.</li><li>Lisez la confirmation et acceptez. Gardez l'application ouverte jusqu'à la fin.</li></ol><p class="lead">Choisissez un fichier pour au moins un préréglage, sinon rien ne s'exécute. Un fichier illisible ne peut pas être écrit.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Choisir</div><h2>Choisir les fichiers</h2></div>
+<div class="feat rev"><div><p class="lead">Sous « Ou choisissez jusqu'à 2 courbes dans votre bibliothèque », l'app liste vos fichiers .ady et .oca. Choisissez-en autant que le récepteur a de presets.</p>
+<ol class="steps"><li><b>Touchez un fichier</b>, par exemple « Living Room - Main Seat ».</li><li><b>Touchez un deuxième fichier</b>, par exemple « Living Room - Front Row ».</li><li><b>Vérifiez le compte.</b> Le bouton indique maintenant <b>Remplir les presets dans l'ordre (2)</b>.</li></ol>
+<p>Chaque emplacement de preset est titré de son numéro et, si vous l'avez nommé dans l'app, de son nom, comme dans « SPEAKER PRESET 1 · Movies ». Tant qu'aucun fichier n'est placé, un emplacement propose <b>Laisser ce preset tel quel</b> et le bouton d'exécution indique « Choisissez un fichier pour au moins un preset ».</p></div>
+<div class="shots one"><img alt="Batch Map avec deux courbes choisies dans la bibliothèque et le bouton Remplir les presets dans l'ordre affichant un compte de 2" srcset="/screenshots/batch-02-two-picked-662.webp 662w, /screenshots/batch-02-two-picked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-02-two-picked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> <b>Importer</b> à côté de la liste ajoute un fichier si celui que vous voulez n'est pas dans la bibliothèque. L'exemple ne peut pas être envoyé, il n'est donc pas proposé. Voir <a href="/fr/guide/library-and-import/">Bibliothèque et import</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">La confirmation</div><h2>Lisez-la avant d'accepter</h2></div>
-<p class="lead">La confirmation s'intitule « Écrire le préréglage d'enceintes {preset} ? » et nomme le récepteur. Elle indique que le calibrage de chaque préréglage est remplacé, et qu'une copie de chacun est enregistrée d'abord. Elle précise aussi que cette application ne sait pas encore réécrire une copie sur un récepteur. Voir <a href="/fr/guide/presets-and-backups/">Préréglages et sauvegardes</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Remplir</div><h2>Remplir les presets et régler chaque courbe cible</h2></div>
+<div class="feat"><div><p class="lead">Remplir place les fichiers choisis dans les presets, le Speaker Preset 1 d'abord. Chaque preset montre alors son fichier, son choix de courbe cible et une ligne de compatibilité.</p>
+<ol class="steps"><li><b>Touchez Remplir les presets dans l'ordre (2).</b> Le Preset 1 reçoit « Living Room - Main Seat (.ady) » et le Preset 2 reçoit « Living Room - Front Row (.ady) ».</li><li><b>Réglez la courbe cible</b> de chaque preset .ady : <b>Flat</b>, <b>Reference</b> ou <b>Off (bypass)</b>.</li><li><b>Lisez chaque ligne de compatibilité</b>, ici « Compatible avec Marantz CINEMA 30 (DEMO) » pour les deux.</li><li><b>Échangez si besoin.</b> <b>Échanger les fichiers entre les presets</b> permute les deux fichiers.</li><li><b>Touchez Écrire les Speaker Presets 1 et 2.</b> Avec un seul fichier placé, le bouton indique <b>Écrire le Speaker Preset 1</b> ou le preset que vous avez rempli.</li></ol></div>
+<div class="shots one"><img alt="Les deux presets remplis, Main Seat sur le Preset 1 et Front Row sur le Preset 2, chacun compatible, avec les choix de courbe cible et le bouton d'écriture" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « Ce fichier n'a pas pu être lu, il ne peut donc pas être écrit. » sur un preset signifie que ce fichier n'est pas envoyé. Une ligne de compatibilité bloquée fonctionne comme dans <a href="/fr/guide/send-to-receiver/">Envoyer vers un récepteur</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Résultats et limites</div><h2>Ce que vous voyez ensuite</h2></div>
-<p class="lead">Chaque préréglage est signalé comme écrit, partiellement écrit, non écrit ou non tenté. Une écriture échouée arrête le lot, les préréglages suivants ne sont donc pas tentés. Certains préréglages peuvent alors déjà avoir été écrits, et l'application indique que le récepteur n'est peut-être pas revenu sur le préréglage de départ. Une ligne vous dit si le récepteur a été remis en état.</p><p class="lead">Batch Map est désactivé quand aucun récepteur n'est utilisé, quand le récepteur signale un seul préréglage ou n'a pas indiqué combien il en a, quand les écritures sont désactivées sur cet appareil, ou quand la bibliothèque ne contient aucun fichier .ady ou .oca envoyable. Un échantillon n'est pas envoyable. Pour une écriture unique, utilisez <a href="/fr/guide/send-to-receiver/">Envoyer vers le récepteur</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirmer</div><h2>Lire la confirmation</h2></div>
+<div class="feat rev"><div><p class="lead">Une seule boîte de dialogue confirme les deux écritures. Elle nomme le récepteur, puis chaque preset avec son fichier et sa courbe cible.</p>
+<ol class="steps"><li><b>Lisez le titre</b>, <b>Écrire les Speaker Presets 1 et 2 ?</b></li><li><b>Vérifiez les lignes.</b> « Récepteur : Marantz CINEMA 30 (DEMO) », « Speaker Preset 1 · Movies : Living Room - Main Seat (Reference) », « Speaker Preset 2 : Living Room - Front Row (Reference) ».</li><li><b>Lisez l'avertissement.</b> « La calibration de chaque preset nommé ci-dessus est remplacée. Une copie de chacun est enregistrée d'abord, sous Sauvegardes dans l'onglet Presets, mais cette app ne peut pas encore réécrire une copie sur un récepteur. Ensuite, le récepteur est remis sur le preset où il se trouve maintenant. »</li><li><b>Touchez Envoyer sans sauvegarde restaurable</b>, ou <b>Annuler</b> pour ne rien écrire.</li></ol></div>
+<div class="shots one"><img alt="Boîte de dialogue de confirmation pour écrire les Speaker Presets 1 et 2, nommant le récepteur, chaque fichier avec sa cible Reference et l'avertissement sur la sauvegarde" srcset="/screenshots/batch-04-confirm-662.webp 662w, /screenshots/batch-04-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-04-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Les sauvegardes sont un enregistrement des réglages des presets. Les sauvegardes de presets affichent « Restauration indisponible » avec la raison. Voir <a href="/fr/guide/presets-and-backups/">Presets et sauvegardes</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Écriture</div><h2>Pendant l'écriture</h2></div>
+<p class="lead">Une surcouche « Écriture vers le récepteur » couvre l'écran : « Gardez l'app ouverte jusqu'à la fin. Le récepteur est remis sur le preset où il se trouvait. »</p>
+<ol class="steps"><li><b>Le Preset 1 d'abord.</b> Le statut indique « Speaker Preset 1 : sauvegarde en cours », puis chaque étape de l'écriture.</li><li><b>Puis le Preset 2</b>, de la même façon.</li><li><b>Puis le retour.</b> « Vérification du speaker preset actif » pendant que le récepteur est remis sur son preset.</li></ol>
+<p>Un seul envoi peut prendre plusieurs minutes, et Batch Map en fait deux.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Résultats</div><h2>Lire les résultats</h2></div>
+<div class="feat"><div><p class="lead">À la fin, chaque preset reçoit une ligne de résultat, et une ligne de plus indique où se trouve le récepteur maintenant.</p>
+<ol class="steps"><li><b>Lisez le Preset 1.</b> « Speaker Preset 1 : écrit. Envoi terminé. La vérification après l'envoi a lu le Speaker Preset 1 comme actif ; ce modèle ne rapporte pas si la calibration a été finalisée. Le preset tel qu'il était se trouve dans l'historique de vos sauvegardes. »</li><li><b>Lisez le Preset 2</b>, de même pour le Speaker Preset 2.</li><li><b>Lisez la dernière ligne</b>, ici « Le récepteur est revenu sur le Speaker Preset 1. »</li><li><b>Recommencez</b> avec <b>Mapper un autre lot</b> si vous voulez écrire une autre paire.</li></ol></div>
+<div class="shots one"><img alt="Résultats de Batch Map avec les deux Speaker Presets écrits, chaque envoi terminé, et le récepteur revenu sur le Speaker Preset 1" srcset="/screenshots/batch-05-done-662.webp 662w, /screenshots/batch-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Une écriture qui échoue arrête le lot. Une présélection peut indiquer « l'écriture a échoué en cours de route, cette présélection est peut-être partiellement modifiée », « non écrite » avec un motif, ou « non tentée, car l'écriture précédente a échoué. » Puis « Batch Map ne s'est pas terminé. Certaines présélections des HP ont peut-être déjà été écrites, et le récepteur n'est peut-être pas revenu sur la présélection des HP de départ. » La vérification lit la présélection active.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Désactivé</div><h2>Quand Batch Map est désactivé</h2></div>
+<p class="lead">Batch Map vous dit pourquoi il ne peut pas s'exécuter. Les cas courants :</p>
+<ul><li>« Aucun récepteur n'est utilisé. Associez-en un d'abord dans l'onglet Connect. » Voir <a href="/fr/guide/connect-a-receiver/">Connecter un récepteur</a>.</li><li>« Ce récepteur rapporte un seul speaker preset, il n'y a donc rien à traiter par lot. Utilisez Envoyer vers un preset. »</li><li>« Ce récepteur n'a pas indiqué combien de speaker presets il possède, Batch Map est donc désactivé pour lui. Utilisez Envoyer vers un preset pour une écriture unique. »</li><li>« Les écritures vers le récepteur sont désactivées sur cet appareil, donc rien ne peut être écrit. »</li><li>« Votre bibliothèque ne contient encore aucune courbe. Importez un fichier .ady ou .oca pour l'associer à un speaker preset. »</li><li>« Votre bibliothèque ne contient que des courbes d'exemple et des courbes que cette app ne peut pas envoyer. »</li></ul>
+<p>Pour un preset à la fois, utilisez <a href="/fr/guide/send-to-receiver/">Envoyer vers un récepteur</a>. Les solutions pour un récepteur qui ne répond pas sont dans <a href="/fr/guide/troubleshooting/">Dépannage</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Batch Map est une fonction Pro</h2></div>
+<div class="feat rev"><div><p class="lead">En Free, le mode Batch Map affiche <b>Batch Map est Pro</b> : « Batch Map écrit un fichier dans chaque speaker preset en une seule confirmation. C'est une fonction Pro. »</p>
+<ol class="steps"><li><b>Touchez Débloquer Pro</b> pour acheter Pro, un achat unique.</li><li><b>Ou envoyez un fichier à la fois</b> vers le Speaker Preset 1, ce que Free autorise 15 fois.</li></ol>
+<p>Voir <a href="/fr/guide/free-and-pro/">Free et Pro</a>. Pour regarder deux fichiers avant de les associer, utilisez <a href="/fr/guide/compare-curves/">Comparer</a>.</p></div>
+<div class="shots one"><img alt="Batch Map verrouillé en Free avec le message Pro, le bouton Débloquer Pro et la liste de la bibliothèque en dessous" srcset="/screenshots/free-09-batch-locked-662.webp 662w, /screenshots/free-09-batch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-09-batch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si vous avez acheté Pro et voyez encore le verrou, utilisez Restaurer les achats sous NexusDeck Pro dans les Réglages. Voir <a href="/fr/guide/settings-and-about/">Réglages et À propos</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -265,10 +366,22 @@
       <div class="eyebrow">Questions fréquentes</div>
       <h2>Vos questions, nos réponses</h2>
     </div>
-    <details open><summary>Batch Map est-il gratuit ?</summary><div class="body">Non. C'est une fonction Pro.</div></details>
-    <details><summary>Sauvegarde-t-il d'abord mes préréglages ?</summary><div class="body">Oui. Une copie des réglages de chaque préréglage est enregistrée d'abord. L'application ne sait pas encore réécrire une copie sur un récepteur.</div></details>
-    <details><summary>Que se passe-t-il si une écriture échoue ?</summary><div class="body">Le lot s'arrête. Les préréglages non atteints sont signalés comme non tentés, et l'application indique si le récepteur a été remis sur son préréglage d'origine.</div></details>
-    <details><summary>Pourquoi Batch Map est-il désactivé pour mon récepteur ?</summary><div class="body">Il faut un récepteur appairé qui signale plus d'un préréglage d'enceintes, avec les écritures activées et un fichier envoyable dans la bibliothèque.</div></details>
+    <details open><summary>Batch Map est-il gratuit ?</summary><div class="body">Non. Batch Map est une fonction Pro. Free peut envoyer un fichier à la fois vers le Speaker Preset 1.</div></details>
+    <details><summary>Sauvegarde-t-il d'abord mes préréglages ?</summary><div class="body">Oui. Une copie de chaque preset est enregistrée d'abord, sous Sauvegardes dans l'onglet Presets. L'app ne peut pas encore réécrire une copie sur un récepteur.</div></details>
+    <details><summary>Quel preset est écrit en premier ?</summary><div class="body">Le Speaker Preset 1, puis le Speaker Preset 2. Ensuite, le récepteur est remis sur le preset où il se trouvait.</div></details>
+    <details><summary>Que se passe-t-il si une écriture échoue ?</summary><div class="body">Le lot s'arrête. Les presets suivants indiquent non tenté, et l'app dit que le récepteur n'est peut-être pas revenu sur le preset de départ.</div></details>
+    <details><summary>Puis-je définir une courbe cible différente par preset ?</summary><div class="body">Oui. Chaque preset .ady a son propre choix Flat, Reference ou Off (bypass), indiqué dans la confirmation.</div></details>
+    <details><summary>Pourquoi Batch Map est-il désactivé pour mon récepteur ?</summary><div class="body">Il faut un récepteur utilisé qui rapporte plus d'un speaker preset, les écritures vers le récepteur activées, et un .ady ou .oca envoyable dans la bibliothèque.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Poursuivre la lecture</div><h2>Guides associés</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fr/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Comparer des courbes</h3><p>Pro : superposez deux courbes, lisez la barre de différence et l'analyse A / B, ou écrivez chacune dans un preset.</p></a>
+      <a class="gcard" href="/fr/guide/library-backup/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>L'onglet Backup</h3><p>Exportez votre bibliothèque dans un fichier .ndbackup et restaurez-la avec Fusionner ou Remplacer. Une fonction Pro.</p></a>
+    </div>
   </div>
 </section>
 
@@ -298,7 +411,7 @@
       <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
       <a href="/fr/legal/">Mentions légales et marques</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une application indépendante et n'est ni affiliée à, ni approuvée par, ni sponsorisée par Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou toute autre société ou tout autre développeur cité sur ce site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous les noms sont utilisés uniquement pour identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
   </div>
 </footer>
 

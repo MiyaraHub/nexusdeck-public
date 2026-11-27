@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Jämför kurvor sida vid sida - NexusDeck</title>
-<meta name="description" content="Välj två kurvor i NexusDeck och jämför dem överlagrade eller sida vid sida, med en differenstabell per band och deltastaplar. Jämförelse är en Pro-funktion." />
+<title>Jämför två kurvor sida vid sida i Curve Studio | NexusDeck</title>
+<meta name="description" content="Jämför två kurvor i NexusDecks Curve Studio: välj A och B, överlagring eller sida vid sida, skillnadsfältet, A / B-analys per band, CSV och skriv till en förinställning." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Jämför kurvor sida vid sida - NexusDeck" />
-<meta property="og:description" content="Välj två kurvor i NexusDeck och jämför dem överlagrade eller sida vid sida, med en differenstabell per band och deltastaplar. Jämförelse är en Pro-funktion." />
+<meta property="og:title" content="Jämför två kurvor sida vid sida i Curve Studio | NexusDeck" />
+<meta property="og:description" content="Jämför två kurvor i NexusDecks Curve Studio: välj A och B, överlagring eller sida vid sida, skillnadsfältet, A / B-analys per band, CSV och skriv till en förinställning." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/compare-curves/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Jämför kurvor sida vid sida - NexusDeck" />
-<meta name="twitter:description" content="Välj två kurvor i NexusDeck och jämför dem överlagrade eller sida vid sida, med en differenstabell per band och deltastaplar. Jämförelse är en Pro-funktion." />
+<meta name="twitter:title" content="Jämför två kurvor sida vid sida i Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Jämför två kurvor i NexusDecks Curve Studio: välj A och B, överlagring eller sida vid sida, skillnadsfältet, A / B-analys per band, CSV och skriv till en förinställning." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/compare-curves/#article",
-      "headline": "Se hur två kurvor egentligen skiljer sig",
-      "description": "Välj två kurvor i NexusDeck och jämför dem överlagrade eller sida vid sida, med en differenstabell per band och deltastaplar. Jämförelse är en Pro-funktion.",
+      "headline": "Se hur två kurvor skiljer sig, band för band",
+      "description": "Jämför två kurvor i NexusDecks Curve Studio: välj A och B, överlagring eller sida vid sida, skillnadsfältet, A / B-analys per band, CSV och skriv till en förinställning.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "sv",
-      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+      "image": "https://nexusdeck.app/screenshots/compare-00-top.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Är jämförelse gratis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Jämförelse av flera kurvor ingår i Pro."
+        "text": "Nej. Jämförelse av flera kurvor är en Pro-funktion. Free kan visa en kurva i taget under Kurva."
       }
     },
     {
@@ -176,19 +176,67 @@
     },
     {
       "@type": "Question",
-      "name": "Kan jag jämföra fler än två kurvor?",
+      "name": "Åt vilket håll går skillnaden?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jämförelsen gäller ett par, kurva A och kurva B."
+        "text": "Varje skillnad med tecken är B minus A. Byt A och B vänder på tecknen."
       }
     },
     {
       "@type": "Question",
-      "name": "Vad säger sammanfattningen?",
+      "name": "Säger Jämför vilken kurva som är bättre?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Den anger den största skillnaden (B minus A) och var den ligger, samt den genomsnittliga skillnaden över de samplade frekvenserna."
+        "text": "Nej. Den ger siffror per band och frekvens, och ingen dom om vilken som låter bäst."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jag skicka en jämförd kurva?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Skriv A till preset 1 och Skriv B till preset 2 startar en vanlig sändning av den filen, med vanligt ark och bekräftelse."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#howto",
+  "name": "Så jämför du två kurvor",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna Curve Studio",
+      "text": "Öppna en kurva och öppna Curve Studio från raden Jämför och Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Byt till Jämför",
+      "text": "Tryck på Jämför. Den öppna filen är kurva A."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Välj kurva B",
+      "text": "Tryck på en fil i listan, eller välj en i B-väljaren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Välj en kanal och en vy",
+      "text": "Välj kanal och Överlagring eller Sida vid sida."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Läs analysen",
+      "text": "Scrolla till A / B-analys för den övergripande skillnaden, bandmedelvärden och fasta frekvenser."
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -242,47 +291,67 @@
   <div class="wrap">
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Jämför kurvor</div>
     <div class="eyebrow">Jämför</div>
-    <h1>Se hur två kurvor <span class="g">egentligen skiljer sig</span></h1>
-    <p>Jämförelsen visar två kalibreringskurvor på en skärm och visar skillnaden band för band. Den kräver Pro.</p>
+    <h1>Se hur två kurvor <span class="g">skiljer sig, band för band</span></h1>
+    <p>Jämför lägger två kurvfiler i ett diagram, visar skillnadens storlek och bryter ner den per band och frekvens. Den läser båda filerna och ändrar ingen av dem. Den kräver Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Öppna den</div>
-      <h2>Starta en jämförelse</h2>
-    </div>
-<p class="lead">Tryck på <strong>Compare</strong> på en kurvsida, eller öppna raden <strong>Compare and Batch Map</strong> på fliken Kurvor och välj Compare. Välj sedan kurva A och kurva B. Skillnader läses alltid som B minus A, så ordningen du väljer påverkar tecknet.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="NexusDecks jämförelseskärm på en dator" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>Jämförelseskärmen</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Vyer</div>
-      <h2>Överlagring eller sida vid sida</h2>
-    </div>
-<ul><li><strong>Överlagring</strong> ritar båda kurvorna i ett diagram.</li><li><strong>Sida vid sida</strong> visar dem bredvid varandra.</li><li>Analyskortet listar skillnaden per band. Ett band visar <strong>no data</strong> där en kurva inte täcker det.</li><li>Deltastaplar visar storleken på varje skillnad.</li><li>Sammanfattningen anger den största skillnaden (B minus A), var den ligger och den genomsnittliga storleken över de samplade frekvenserna från 20 Hz till 20 kHz.</li><li><strong>CSV</strong> exporterar jämförelsen.</li></ul><p class="lead">Jämförelsen är enbart analys. Den slår inte ihop kurvor och bygger ingen ny. NexusDeck skapar aldrig ett filter som den lagrade filen saknar.</p><p class="lead">Båda kurvorna måste redan finnas i ditt bibliotek, så importera dem först. Se <a href="/sv/guide/library-and-import/">Bibliotek och import</a>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Läsa den</div>
-      <h2>Vad sammanfattningen säger dig</h2>
-    </div>
-<p class="lead">När de två kurvorna stämmer överens säger sammanfattningen att A och B ligger inom 0.1 dB från varandra vid alla samplade frekvenser från 20 Hz till 20 kHz.</p><p class="lead">När de skiljer sig anger den den största skillnaden som B minus A och frekvensen där den ligger, därefter den genomsnittliga skillnadens storlek.</p><p class="lead">Om en fil bara täcker en del av området räknar sammanfattningen bara de frekvenser som båda filerna täcker och anger hur många det är. Band som en kurva inte når visar <strong>no data</strong> i stället för noll.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pro</div>
-      <h2>Gratis och Pro</h2>
-    </div>
-<p class="lead">Jämförelse av flera kurvor är en Pro-funktion. På Free är den låst. Pro är ett engångsköp i appen på 19.99. Jämförelsen har en egen <strong>CSV</strong>-knapp, så att du kan ta siffrorna till ett kalkylblad. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Öppna Jämför</div><h2>Öppna Jämför i Curve Studio</h2></div>
+<div class="feat"><div><p class="lead">Jämför lägger två kurvfiler i ett diagram och visar var de skiljer sig. Använd det för att se vad som ändrats mellan två kalibreringar, till exempel två platser eller två körningar av ditt kalibreringsverktyg. Den läser båda filerna och ändrar ingen av dem.</p>
+<ol class="steps"><li><b>Öppna en kurva</b> från <a href="/sv/guide/library-and-import/">fliken Kurvor</a> och öppna sedan Curve Studio från raden <b>Jämför och Batch Map</b>.</li><li><b>Tryck på Jämför</b> i omkopplaren överst, som lyder <b>Kurva</b>, <b>Jämför</b>, <b>Batch Map</b>.</li><li><b>Läs rubriken.</b> Filen du hade öppen är A. "Att trycka på en fil i listan lägger den i B." Rubriken visar "2 KURVOR VALDA" när båda är satta.</li></ol>
+<p>Ett annat sätt in: i biblioteket, tryck länge på en kurva för att starta en markering, markera en andra och tryck sedan på Jämför.</p></div>
+<div class="shots one"><img alt="Curve Studio i läget Jämför med Living Room Main Seat som A, Living Room Front Row som B och kontrollerna för skrivning, byte och vy" srcset="/screenshots/compare-00-top-662.webp 662w, /screenshots/compare-00-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-00-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Jämför är Pro. På Free ser du ett lås, som beskrivs i slutet av den här sidan. Bilderna på den här sidan kommer från demobiblioteket som används med den inbyggda demoreceivern, "Marantz CINEMA 30 (DEMO)".</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Välj</div><h2>Välj kurva A och kurva B</h2></div>
+<div class="feat rev"><div><p class="lead">Både A och B har en väljare i rubriken. Öppna den för att välja valfri .ady eller .oca i ditt bibliotek, eller tryck på en rad i listan under diagrammet för att lägga den filen i B.</p>
+<ol class="steps"><li><b>Öppna B-väljaren.</b> Den listar de andra kurvorna, som "Media Room", "Living Room - A1 Evo" och "Living Room - Front Row".</li><li><b>Tryck på en fil.</b> Diagrammet ritas om med båda kurvorna.</li><li><b>Ändra A på samma sätt</b> om du vill ha en annan första kurva.</li></ol>
+<p>Varje rad i listan anger formatet, namnet, verktyget som skapade den, antal kanaler och datum, till exempel "ADY | Living Room - Front Row | Audyssey MultEQ Editor · 13 kanaler · 26 nov".</p></div>
+<div class="shots one"><img alt="Kurvväljaren öppen i Jämför, med Media Room, A1 Evo-filen, Front Row och exemplet som val för B" srcset="/screenshots/compare-01-pick-662.webp 662w, /screenshots/compare-01-pick.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-01-pick.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "NexusDeck kunde inte öppna \"name\". Jämförelsen är oförändrad." betyder att filen du valde inte kunde läsas. "Inget att jämföra. De valda kurvorna har inga ritbara filterdata." betyder att ingen av filerna har något filter att rita.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Överlagring</div><h2>Läs överlagringsdiagrammet</h2></div>
+<div class="feat"><div><p class="lead">I <b>Överlagring</b> delar båda kurvorna ett diagram, en kanal i taget. "Hel linje är A, streckad linje är B. Fältet nedanför visar skillnadens storlek, och varje skillnad med tecken är B minus A."</p>
+<ol class="steps"><li><b>Välj kanal.</b> <b>Kanal</b> startar på <b>Front Left</b>. Rubriken lyder "KANAL FRONT LEFT - ÖVERLAGRING".</li><li><b>Ställ in området.</b> Under <b>Visat frekvensområde</b>, flytta <b>Från 20 Hz</b> och <b>Till 20 kHz</b> för att zooma in på en del av bandet. <b>Återställ zoom</b> ger tillbaka 20 Hz till 20 kHz.</li><li><b>Exportera den.</b> <b>CSV</b> öppnar "Exportera den ritade kurvan" med Komma, Semikolon eller Tabb, och du kan kopiera eller dela filen.</li></ol></div>
+<div class="shots one"><img alt="Överlagring av två kurvor på Front Left med A hel och B streckad, kanalväljaren, CSV och frekvensområdesreglagen" srcset="/screenshots/compare-02-two-curves-662.webp 662w, /screenshots/compare-02-two-curves.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-02-two-curves.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Inget att exportera mellan 20 Hz och 20 kHz" när den ritade kanalen saknar data. När två kurvor ligger nära varandra, läs A / B-analysen nedanför för siffrorna. CSV-detaljer finns under <a href="/sv/guide/curve-page-and-charts/">Kurvsida och diagram</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Skillnad</div><h2>Skillnadsfältet</h2></div>
+<div class="feat rev"><div><p class="lead">Under överlagringen löper ett fält från 20 Hz till 20 kHz och visar skillnadens storlek mellan A och B längs bandet. Använd det för att se var två kalibreringar går isär innan du läser några siffror.</p>
+<ol class="steps"><li><b>Scrolla</b> strax under diagrammet till fältet märkt "Skillnadens storlek mellan A och B".</li><li><b>Läs det från vänster till höger</b>, från 20 Hz till 20 kHz.</li><li><b>Zooma området</b> med <b>Visat frekvensområde</b> för att titta närmare på en del.</li></ol></div>
+<div class="shots one"><img alt="Skillnadsfält under överlagringsdiagrammet från 20 Hz till 20 kHz som visar skillnadens storlek mellan kurva A och kurva B" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Fältet visar storlek, inte riktning. För tecknet, läs B minus A i analysen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Analys</div><h2>A / B-analys</h2></div>
+<div class="feat"><div><p class="lead">Med exakt två kurvor lägger Jämför till <b>A / B-ANALYS</b>. "A är den första kurvan, B den andra. Varje skillnad är B minus A."</p>
+<ol class="steps"><li><b>ÖVERGRIPANDE SKILLNAD.</b> En rad över 200 samplade frekvenser. Här: "A och B ligger inom 0,1 dB från varandra vid alla 200 samplade frekvenser från 20 Hz till 20 kHz." När de skiljer sig anger den största skillnaden, var den ligger och den genomsnittliga storleken.</li><li><b>FREKVENSMARKÖR.</b> "Tryck på diagrammet för att placera markören, eller håll och dra längs det. Reglaget flyttar samma markör." Rutor visar FREKV, KURVA A, KURVA B och B MINUS A.</li><li><b>BANDMEDELVÄRDEN.</b> Sub-bas 20 Hz till 60 Hz, Bas 60 Hz till 250 Hz, Mellanregister 250 Hz till 800 Hz, Närvaro 800 Hz till 4 kHz, Diskant 4 kHz till 20 kHz.</li><li><b>VID FASTA FREKVENSER.</b> En tabell med A, B och skillnaden vid 12 punkter från 20 Hz till 20 kHz.</li></ol></div>
+<div class="shots one"><img alt="A / B-analys med raden för övergripande skillnad, frekvensmarkören vid 1 kHz och bandmedelvärden från Sub-bas till Diskant" srcset="/screenshots/compare-04-ab-analysis-662.webp 662w, /screenshots/compare-04-ab-analysis.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-04-ab-analysis.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Ett band kan lyda "inga data" (en fil har inget där), "ingen gemensam del" (A och B täcker olika delar av det) eller "oläsligt" (ett värde där är inte ett tal). En kanal som en fil saknar lyder "inte i filen". Analysen ger bara siffror, den säger inte vilken kurva som låter bäst.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vy</div><h2>Sida vid sida</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Sida vid sida</b> ritar A och B i två diagram, vart och ett med sin fil som rubrik, till exempel "LIVING ROOM - MAIN SEAT" och "Audyssey .ady • Front Left". Använd det när två överlagrade linjer är svåra att skilja åt.</p>
+<ol class="steps"><li><b>Tryck på Sida vid sida</b> bredvid <b>Överlagring</b>.</li><li><b>Välj kanal</b> med <b>Kanal</b>. Båda diagrammen följer den.</li><li><b>Tryck på Överlagring</b> för att gå tillbaka till ett diagram och skillnadsfältet.</li></ol></div>
+<div class="shots one"><img alt="Vyn Sida vid sida med Living Room Main Seat och Living Room Front Row, var och en i sitt eget Front Left-diagram" srcset="/screenshots/compare-05-side-by-side-662.webp 662w, /screenshots/compare-05-side-by-side.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-05-side-by-side.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Sida vid sida har inget skillnadsfält. Byt tillbaka till Överlagring för att se det.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Åtgärder</div><h2>Byt, och skriv A eller B till en förinställning</h2></div>
+<p class="lead">Tre knappar sitter under väljarna för A och B.</p>
+<ol class="steps"><li><b>Byt A och B</b> låter dem byta plats, så varje B minus A-värde byter tecken.</li><li><b>Skriv A till preset 1</b> startar en vanlig sändning av fil A till Speaker Preset 1, med samma ark, bekräftelse och förlopp som <a href="/sv/guide/send-to-receiver/">Skicka till receiver</a>.</li><li><b>Skriv B till preset 2</b> gör detsamma för fil B och Speaker Preset 2.</li></ol>
+<p>För att skriva båda med en bekräftelse, använd <a href="/sv/guide/batch-map/">Batch Map</a>. För att jämföra vad du senast skickade till varje förinställning, använd "Jämför senast skickat" på fliken Förinställningar. Den använder appens egna poster och läser inget från receivern. Se <a href="/sv/guide/presets-and-backups/">Förinställningar och säkerhetskopior</a>.</p>
+<div class="note"><b>Vad kan gå fel.</b> Skrivknapparna ersätter kalibreringen i den förinställningen. Varje skrivning bekräftas först, och en kopia av förinställningen sparas under Säkerhetskopior.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Surfplatta</div><h2>Jämför på en surfplatta</h2></div>
+<div class="feat"><div><p class="lead">På en surfplatta som hålls i sidled har Jämför plats för väljarna, skriv- och bytesknapparna och diagrammet på en skärm.</p>
+<ol class="steps"><li><b>Vänd surfplattan i sidled.</b></li><li><b>Använd samma kontroller</b>: <b>Överlagring</b>, <b>Sida vid sida</b>, <b>Kanal</b> och <b>CSV</b>.</li></ol></div>
+<div class="shots one"><img alt="Jämför på en surfplatta i liggande läge med båda kurvorna valda, skriv- och bytesknapparna och överlagringsdiagrammet bredvid" srcset="/screenshots/tablet-05-compare-landscape-662.webp 662w, /screenshots/tablet-05-compare-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-05-compare-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Jämför är en Pro-funktion</h2></div>
+<div class="feat rev"><div><p class="lead">På Free visar läget Jämför <b>Jämförelse av flera kurvor är Pro</b>: "Free-användare kan öppna en enskild bibliotekspost för att se dess frekvenssvar. Att lägga två eller fler kurvor över varandra för att se exakt vad som ändrats mellan kalibreringar låses upp med Pro."</p>
+<ol class="steps"><li><b>Tryck på Lås upp Pro</b> för att köpa Pro, ett engångsköp.</li><li><b>Eller tryck på Kurva</b> för att fortsätta visa en kurva i taget, vilket är gratis.</li></ol>
+<p>Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p></div>
+<div class="shots one"><img alt="Jämför låst på Free med Pro-meddelandet, knappen Lås upp Pro och bibliotekslistan nedanför" srcset="/screenshots/free-08-compare-locked-662.webp 662w, /screenshots/free-08-compare-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-08-compare-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om du köpt Pro och ändå ser låset, använd Återställ köp under NexusDeck Pro i Inställningar. Se <a href="/sv/guide/troubleshooting/">Felsökning</a> och <a href="/sv/guide/settings-and-about/">Inställningar och Om</a>.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +359,20 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Är jämförelse gratis?</summary><div class="body">Nej. Jämförelse av flera kurvor ingår i Pro.</div></details>
+    <details open><summary>Är jämförelse gratis?</summary><div class="body">Nej. Jämförelse av flera kurvor är en Pro-funktion. Free kan visa en kurva i taget under Kurva.</div></details>
     <details><summary>Ändrar jämförelsen mina kurvor?</summary><div class="body">Nej. Den läser båda filerna och visar skillnaden. Ingen av filerna ändras.</div></details>
-    <details><summary>Kan jag jämföra fler än två kurvor?</summary><div class="body">Jämförelsen gäller ett par, kurva A och kurva B.</div></details>
-    <details><summary>Vad säger sammanfattningen?</summary><div class="body">Den anger den största skillnaden (B minus A) och var den ligger, samt den genomsnittliga skillnaden över de samplade frekvenserna.</div></details>
+    <details><summary>Åt vilket håll går skillnaden?</summary><div class="body">Varje skillnad med tecken är B minus A. Byt A och B vänder på tecknen.</div></details>
+    <details><summary>Säger Jämför vilken kurva som är bättre?</summary><div class="body">Nej. Den ger siffror per band och frekvens, och ingen dom om vilken som låter bäst.</div></details>
+    <details><summary>Kan jag skicka en jämförd kurva?</summary><div class="body">Ja. Skriv A till preset 1 och Skriv B till preset 2 startar en vanlig sändning av den filen, med vanligt ark och bekräftelse.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/batch-map/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Batch Map</h3><p>Pro: skriv en fil till Speaker Preset 1 och en till Preset 2 med en enda bekräftelse.</p></a>
+    </div>
   </div>
 </section>
 
@@ -321,9 +400,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

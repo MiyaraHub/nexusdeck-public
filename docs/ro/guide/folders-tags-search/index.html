@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dosare, etichete, evaluări și căutare - NexusDeck</title>
-<meta name="description" content="Organizează-ți biblioteca NexusDeck cu dosare, etichete, evaluări cu stele și note, apoi găsește orice curbă cu căutare, filtre de evaluare și ordini de sortare." />
+<title>Dosare, etichete, evaluări și note pentru curbe | NexusDeck</title>
+<meta name="description" content="Organizează curbele NexusDeck pe pagina Detalii: alege un dosar, creează și adaugă etichete, evaluează cu stele și scrie note. Fișierul de calibrare nu este schimbat niciodată." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Dosare, etichete, evaluări și căutare - NexusDeck" />
-<meta property="og:description" content="Organizează-ți biblioteca NexusDeck cu dosare, etichete, evaluări cu stele și note, apoi găsește orice curbă cu căutare, filtre de evaluare și ordini de sortare." />
+<meta property="og:title" content="Dosare, etichete, evaluări și note pentru curbe | NexusDeck" />
+<meta property="og:description" content="Organizează curbele NexusDeck pe pagina Detalii: alege un dosar, creează și adaugă etichete, evaluează cu stele și scrie note. Fișierul de calibrare nu este schimbat niciodată." />
 <meta property="og:url" content="https://nexusdeck.app/ro/guide/folders-tags-search/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Dosare, etichete, evaluări și căutare - NexusDeck" />
-<meta name="twitter:description" content="Organizează-ți biblioteca NexusDeck cu dosare, etichete, evaluări cu stele și note, apoi găsește orice curbă cu căutare, filtre de evaluare și ordini de sortare." />
+<meta name="twitter:title" content="Dosare, etichete, evaluări și note pentru curbe | NexusDeck" />
+<meta name="twitter:description" content="Organizează curbele NexusDeck pe pagina Detalii: alege un dosar, creează și adaugă etichete, evaluează cu stele și scrie note. Fișierul de calibrare nu este schimbat niciodată." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "O bibliotecă de fișiere de calibrare pentru receivere AV Denon și Marantz.",
+      "description": "O bibliotecă de calibrare pentru fișiere .ady, .oca, Dirac Live și MultEQ-X, pentru receivere AV Denon și Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/folders-tags-search/#article",
-      "headline": "Păstrează o bibliotecă mare ușor de găsit",
-      "description": "Organizează-ți biblioteca NexusDeck cu dosare, etichete, evaluări cu stele și note, apoi găsește orice curbă cu căutare, filtre de evaluare și ordini de sortare.",
+      "headline": "Dosare, etichete, evaluare și note",
+      "description": "Organizează curbele NexusDeck pe pagina Detalii: alege un dosar, creează și adaugă etichete, evaluează cu stele și scrie note. Fișierul de calibrare nu este schimbat niciodată.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "ro",
-      "image": "https://nexusdeck.app/screenshots/desktop-organize.webp"
+      "image": "https://nexusdeck.app/screenshots/detail-09-tagged.webp"
     }
   ]
 }
@@ -160,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Unde sunt dosarele și etichetele?",
+      "name": "Unde setez dosarul și etichetele unei curbe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "În Settings, la Library, apoi Folders and tags. Le atribui unei curbe pe pagina ei Details."
+        "text": "Deschide curba, atinge Detalii și folosește cardul ORGANIZEAZĂ. Setări, Bibliotecă, Dosare și etichete le gestionează pentru toată biblioteca."
       }
     },
     {
@@ -176,10 +176,10 @@
     },
     {
       "@type": "Question",
-      "name": "Schimbă notele fișierul meu de calibrare?",
+      "name": "Schimbă notele sau evaluările fișierul meu de calibrare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nu. Notele, evaluările, dosarele și etichetele sunt stocate lângă curbă. Fișierul în sine nu este atins."
+        "text": "Nu. Sunt stocate lângă curbă, în această aplicație. Fișierul nu este atins și nu se trimite nimic la un receiver."
       }
     },
     {
@@ -187,8 +187,56 @@
       "name": "Cum șterg o evaluare cu stele?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Atinge steaua care corespunde evaluării curente pe pagina Details."
+        "text": "Atinge steaua care corespunde evaluării curente. Indiciul spune care, de exemplu Atinge 4 pentru a șterge."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "De ce nu pot șterge dosarul Audyssey?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Este un dosar de producător în care sunt direcționate importurile. Dosarele de producător pot fi redenumite, dar nu șterse."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/folders-tags-search/#howto",
+  "name": "Cum etichetezi, evaluezi și notezi o curbă în NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Deschide Detalii",
+      "text": "Atinge curba în fila Curbe, apoi atinge rândul Detalii."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Evaluează-o",
+      "text": "Atinge o stea în cardul EVALUARE. Atinge din nou aceeași stea pentru a șterge."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Scrie o notă",
+      "text": "Atinge Adaugă note, scrie în dialogul Editează notele și atinge Salvează."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Alege un dosar",
+      "text": "Atinge câmpul Dosar din cardul ORGANIZEAZĂ și alege un dosar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Adaugă o etichetă",
+      "text": "Atinge o etichetă sau atinge Etichetă nouă, scrie un nume și atinge Creează."
     }
   ]
 }
@@ -213,7 +261,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Dosare, etichete și căutare",
+      "name": "Dosare, etichete, evaluare și note",
       "item": "https://nexusdeck.app/guide/folders-tags-search/"
     }
   ]
@@ -228,7 +276,8 @@
     <a class="brand" href="/ro/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meniu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Căutați în ghid..." data-i18n-empty="Niciun rezultat pentru" data-i18n-language="Limbă">
-      <a href="/ro/guide/">Ghidul utilizatorului</a>
+      <a href="/ro/features/">Funcții</a>
+      <a href="/ro/guide/">Ghid de utilizare</a>
       <a href="/ro/guide/free-and-pro/">Gratuit și Pro</a>
       <a href="/ro/guide/supported-receivers/">Receivere</a>
       <a href="/ro/faq/">Întrebări frecvente</a>
@@ -240,40 +289,74 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Dosare, etichete și căutare</div>
-    <div class="eyebrow">Biblioteca</div>
-    <h1>Păstrează o bibliotecă mare <span class="g">ușor de găsit</span></h1>
-    <p>Dosarele, etichetele, evaluările cu stele și notele stau alături de fiecare curbă. Căutarea și filtrele le regăsesc.</p>
+    <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Dosare, etichete, evaluare și note</div>
+    <div class="eyebrow">Biblioteca ta</div>
+    <h1>Dosare, etichete, evaluare <span class="g">și note</span></h1>
+    <p>Pagina Detalii a fiecărei curbe are un loc pentru ce nu îți spune fișierul: dosarul, etichetele, stelele tale și notele tale.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Organizează</div>
-      <h2>Dosare și etichete</h2>
-    </div>
-<p class="lead">Gestionează-le în <strong>Settings</strong>, apoi <strong>Library</strong>, apoi <strong>Folders and tags</strong>. Acest ecran nu se află în fila Curves.</p><ul><li>Creează, redenumește și șterge propriile dosare.</li><li>Creează, redenumește și șterge etichete. O curbă poate avea multe etichete.</li><li>Dosarele de sistem încorporate nu pot fi șterse.</li></ul><p class="lead">Ca să încadrezi o curbă, deschide pagina ei <strong>Details</strong>. Cardul de organizare are o listă <strong>Folder</strong> și un rând <strong>Tags</strong>. Atinge <strong>New tag</strong> ca să creezi una pe loc.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="NexusDeck pe un ecran de desktop, cu biblioteca organizată" srcset="/screenshots/desktop-organize-800.webp 800w, /screenshots/desktop-organize.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-organize.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>Organizarea bibliotecii</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Evaluează și notează</div>
-      <h2>Stele și note</h2>
-    </div>
-<p class="lead">Pe pagina <strong>Details</strong>, atinge o stea ca să setezi evaluarea de la unu la cinci. Atinge din nou evaluarea curentă ca să o ștergi.</p><p class="lead">Cardul <strong>Notes</strong> conține text liber. Atinge <strong>Add notes</strong> sau <strong>Edit notes</strong> și scrie ce vrei să reții: condițiile din cameră, poziția de ascultare, cu ce ai comparat-o.</p><p class="lead">Sub stele, un indiciu spune <strong>Tap a star to score this curve. Tap the current rating to clear.</strong></p><p class="lead">Câmpul de note afișează până la șase rânduri. <strong>No notes yet</strong> apare până scrii una. Atinge <strong>Save</strong> ca să păstrezi textul sau <strong>Cancel</strong> ca să renunți.</p><p class="lead">Notele, evaluările, dosarele și etichetele sunt stocate lângă curbă. Fișierul original nu se schimbă niciodată. Ele călătoresc în interiorul unei <a href="/ro/guide/library-backup/">copii de rezervă a bibliotecii</a>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Găsește</div>
-      <h2>Caută, filtrează și sortează</h2>
-    </div>
-<ul><li>Câmpul de căutare din fila Curves afișează <strong>Search</strong> și numărul de curbe pe care le ai.</li><li>Chip-ul <strong>Starred</strong> arată doar curbele pe care le-ai evaluat.</li><li><strong>Filter by rating</strong> setează un număr minim de stele.</li><li>Meniul de sortare oferă <strong>Newest first</strong>, <strong>Top rated first</strong> și <strong>Name (A -> Z)</strong>.</li><li>Comută între vizualizarea listă și vizualizarea grilă.</li></ul><p class="lead">Ține apăsat pe un rând din fila Curves ca să selectezi mai multe curbe odată, apoi acționează asupra lor împreună. Fila Curves în sine este descrisă în <a href="/ro/guide/library-and-import/">Biblioteca și importul</a>.</p><p class="lead">Ștergerea tuturor datelor din Settings elimină biblioteca, dosarele, etichetele și măsurătorile. Nimic nu se schimbă pe receiver, iar acțiunea nu poate fi anulată.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Unde</div><h2>Unde se află dosarele, etichetele, evaluarea și notele</h2></div>
+<div class="feat"><div><p class="lead">Fiecare curbă are o pagină <b>Detalii</b>. Cardurile <b>EVALUARE</b>, <b>NOTE</b> și <b>ORGANIZEAZĂ</b> conțin ce știi tu despre fișier și fișierul însuși nu spune: cât de bine a sunat, unde a fost microfonul, cărei camere îi aparține. Folosește-le imediat după import, cât încă îți amintești.</p>
+<ol class="steps"><li><b>Deschide curba.</b> Atinge-o în fila <b>Curbe</b>.</li><li><b>Atinge Detalii.</b> Rândul spune <b>Detalii</b>, <b>Țintă, note, canale</b>, sub butoanele de acțiune de pe <a href="/ro/guide/curve-page-and-charts/">pagina curbei</a>.</li><li><b>Derulează dincolo de datele fișierului.</b> Cardurile de evaluare, note și organizare vin imediat după tabelul din partea de sus. Tabelul însuși este descris la <a href="/ro/guide/curve-details/">Detaliile curbei</a>.</li></ol>
+<p>Capturile de ecran de pe această pagină provin de la receiverul demo încorporat, afișat ca Marantz CINEMA 30 (DEMO), pe curba Living Room - Main Seat.</p></div>
+<div class="shots one"><img alt="Pagina Detalii pentru Living Room - Main Seat, cu evaluare de 4 stele, o notă salvată și eticheta Movie night în cardul Organizează" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Tot ce se află pe aceste carduri este stocat în această aplicație, lângă curbă. Fișierul .ady sau .oca nu este schimbat niciodată, iar nimic din ele nu este trimis la un receiver.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dosar</div><h2>Pune o curbă într-un dosar</h2></div>
+<div class="feat rev"><div><p class="lead">Un dosar grupează curbele după cameră, proiect sau instrument. O curbă stă într-un singur dosar la un moment dat. NexusDeck pune singur fiecare import într-un dosar de producător, de exemplu <b>Audyssey</b> sau <b>A1 Evo / AcoustiX</b>; schimbă-l oricând vrei.</p>
+<ol class="steps"><li><b>Găsește cardul ORGANIZEAZĂ.</b> Subtitlul lui este <b>Dosar și etichete</b>.</li><li><b>Atinge câmpul Dosar.</b> Arată dosarul curent, de exemplu <b>Audyssey</b>. Se deschide o listă de dosare.</li><li><b>Atinge un dosar.</b> Lista de aici conține <b>A1 Evo / AcoustiX</b>, <b>Audyssey</b>, <b>Alte importuri</b> și <b>REW</b>. Alegerea este salvată imediat.</li></ol>
+<p>Pentru a muta mai multe curbe odată, folosește <b>Mută în dosar</b> din <a href="/ro/guide/select-many/">Selectarea mai multor curbe</a>.</p></div>
+<div class="shots one"><img alt="Lista de dosare deschisă din cardul Organizează, care oferă A1 Evo / AcoustiX, Audyssey, Alte importuri și REW" srcset="/screenshots/detail-10-folder-662.webp 662w, /screenshots/detail-10-folder.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-10-folder.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Lista arată doar dosarele care există. Nu poți crea un dosar din acest câmp; creează-l mai întâi în Setări, <b>Bibliotecă</b>, <b>Dosare și etichete</b>, apoi revino.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Etichetă nouă</div><h2>Creează o etichetă din pagina Detalii</h2></div>
+<div class="feat"><div><p class="lead">O etichetă este o marcă pe care o poți pune pe mai multe curbe, de exemplu o cameră, un ascultător sau o țintă. O curbă poate avea oricâte etichete.</p>
+<ol class="steps"><li><b>Atinge Etichetă nouă</b> în cardul ORGANIZEAZĂ. Este eticheta cu semnul plus.</li><li><b>Scrie un nume.</b> Dialogul are titlul <b>Etichetă nouă</b>. Scrie, de exemplu, <b>Movie night</b>.</li><li><b>Atinge Creează.</b> Eticheta este creată și pusă pe această curbă. Atinge <b>Anulează</b> pentru a renunța.</li></ol></div>
+<div class="shots one"><img alt="Dialogul Etichetă nouă cu numele Movie night scris și butoanele Anulează și Creează" srcset="/screenshots/detail-08-new-tag-662.webp 662w, /screenshots/detail-08-new-tag.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-08-new-tag.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> O etichetă nouă primește o culoare proprie, care apare ca un punct pe etichetă. Alege un nume pe care îl vei recunoaște pe o etichetă, deoarece eticheta arată numele și nimic altceva.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Etichetele unei curbe</div><h2>Adaugă și elimină etichete</h2></div>
+<div class="feat rev"><div><p class="lead">Cardul ORGANIZEAZĂ arată fiecare etichetă pe care o ai. O etichetă activă aparține acestei curbe.</p>
+<ol class="steps"><li><b>Atinge o etichetă</b> pentru a pune acea etichetă pe curbă.</li><li><b>Atinge-o din nou</b> pentru a o scoate.</li><li><b>Verifică rezultatul.</b> În captură, <b>Movie night</b> este pe această curbă, iar <b>Etichetă nouă</b> așteaptă lângă ea.</li></ol>
+<p>Etichetele apar și în fila <b>Curbe</b>, după etichetele de dosar. Atinge una acolo pentru a lista toate curbele cu acea etichetă. Vezi <a href="/ro/guide/browse-and-search/">Răsfoiește, caută și sortează</a>.</p></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Scoaterea unei etichete de pe o curbă nu șterge eticheta. Pentru a șterge o etichetă de pe toate curbele, folosește Setări, <b>Bibliotecă</b>, <b>Dosare și etichete</b>; confirmarea spune că eticheta va fi eliminată de pe toate curbele.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Evaluare</div><h2>Evaluează o curbă</h2></div>
+<div class="feat"><div><p class="lead">Cardul <b>EVALUARE</b> conține de la una la cinci stele. Folosește-l pentru a marca calibrările care ți-au plăcut, ca să urce în vârf și să apară sub eticheta <b>Cu stele</b>.</p>
+<ol class="steps"><li><b>Citește indiciul.</b> Fără evaluare, spune <b>Atinge o stea pentru a nota această curbă. Atinge evaluarea curentă pentru a o șterge.</b></li><li><b>Atinge o stea.</b> Atinge a patra stea pentru patru stele.</li><li><b>Schimb-o sau șterge-o.</b> Indiciul spune acum <b>Atinge o altă stea pentru a schimba. Atinge 4 pentru a șterge.</b></li></ol></div>
+<div class="shots one"><img alt="Pagina Detalii cu patru din cinci stele setate și indiciul Atinge o altă stea pentru a schimba, Atinge 4 pentru a șterge, plus o notă salvată" srcset="/screenshots/detail-03-rated-noted-662.webp 662w, /screenshots/detail-03-rated-noted.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-03-rated-noted.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Evaluarea oricărei curbe schimbă ordinea implicită a bibliotecii în <b>Cele mai bine evaluate primele</b>. Dacă cel mai nou import nu mai este în vârf, alege <b>Cele mai noi primele</b> la <b>Mai multe acțiuni</b>, <b>Ordine de sortare</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Note</div><h2>Scrie note</h2></div>
+<div class="feat rev"><div><p class="lead">Cardul <b>NOTE</b> păstrează text liber despre curbă. Fără note, spune <b>Notează condițiile camerei, poziția de ascultare, cu ce ai comparat-o, ce ai preferat.</b> și <b>Încă nicio notă.</b></p>
+<ol class="steps"><li><b>Atinge Adaugă note.</b> Se deschide dialogul <b>Editează notele</b>.</li><li><b>Scrie.</b> De exemplu: <b>Scaun principal, draperii trase, sub la peretele din față. Bas mai strâns decât Front Row.</b></li><li><b>Atinge Salvează.</b> Nota apare pe card, iar butonul spune acum <b>Editează notele</b>. Atinge <b>Anulează</b> pentru a ieși fără a salva.</li></ol></div>
+<div class="shots one"><img alt="Dialogul Editează notele cu o notă despre scaunul principal, draperiile trase și subwooferul, cu Anulează și Salvează" srcset="/screenshots/detail-02-notes-editor-662.webp 662w, /screenshots/detail-02-notes-editor.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-02-notes-editor.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Căutarea citește notele, deci un cuvânt pe care îl scrii aici găsește curba mai târziu. Notele rămân pe acest dispozitiv, dacă nu faci o <a href="/ro/guide/library-backup/">copie de rezervă a bibliotecii</a>, care le include.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Setări</div><h2>Gestionează dosarele și etichetele în Setări</h2></div>
+<div class="feat"><div><p class="lead">Setări, <b>Bibliotecă</b>, <b>Dosare și etichete</b> este locul unde creezi, redenumești și ștergi dosare și etichete pentru toată biblioteca.</p>
+<ol class="steps"><li><b>Deschide Setări.</b> Atinge roata dințată din dreapta barei de sus.</li><li><b>Atinge Dosare și etichete</b> sub <b>Bibliotecă</b>.</li><li><b>Creează unul.</b> Atinge <b>Dosar nou</b> sau <b>Etichetă nouă</b>, scrie un nume și confirmă.</li><li><b>Redenumește unul.</b> Atinge butonul lui de redenumire, numit <b>Redenumește</b> și numele.</li><li><b>Șterge unul.</b> Atinge butonul lui de ștergere și confirmă. Curbele unui dosar șters se mută în dosarul pe care îl numește dialogul.</li></ol>
+<p>Secțiunea Dosare spune <b>Curbele sunt direcționate în dosare de producător la import. Adaugă propriile dosare pentru proiecte sau camere.</b> Dosarele de producător au linia <b>Dosar de producător</b>.</p></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Un dosar de producător poate fi redenumit, dar nu șters. Dacă nu vezi niciun buton de ștergere lângă un dosar, acesta este motivul. Mai multe setări sunt descrise la <a href="/ro/guide/settings-and-about/">Setări și Despre</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limite</div><h2>Ce nu fac acestea</h2></div>
+<div class="feat rev"><div><ul><li>Nu schimbă niciodată fișierul de calibrare și nu sunt trimise niciodată la un receiver.</li><li>O evaluare este nota ta. NexusDeck nu dă nicio notă proprie și nu spune care curbă sună mai bine.</li><li>Dosarele și etichetele nu se sincronizează între dispozitive. O copie de rezervă a bibliotecii le duce pe alt dispozitiv; vezi <a href="/ro/guide/library-backup/">Copia de rezervă a bibliotecii</a>.</li><li>Ștergerea unei curbe îi șterge și notele, evaluarea și etichetele.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Găsește-le din nou</div><h2>Folosirea dosarelor și etichetelor pentru a găsi curbe</h2></div>
+<div class="feat"><div><p class="lead">Dosarele și etichetele se dovedesc utile în fila <b>Curbe</b>. Fiecare dosar și fiecare etichetă are propria etichetă de filtrare sub caseta de căutare.</p>
+<ol class="steps"><li><b>Atinge o etichetă de dosar</b>, de exemplu <b>Audyssey</b>, pentru a lista doar acel dosar.</li><li><b>Atinge o etichetă</b>, de exemplu <b>Movie night</b>, pentru a lista curbele cu acea etichetă.</li><li><b>Caută</b> un cuvânt din notele tale pentru a găsi o curbă după ce ai scris.</li><li><b>Acționează asupra rezultatului.</b> Apasă lung pentru a selecta potrivirile și a le muta sau eticheta împreună; vezi <a href="/ro/guide/select-many/">Selectarea mai multor curbe</a>.</li></ol>
+<p>Restul paginii Detalii, datele fișierului și graficele canalelor, este la <a href="/ro/guide/curve-details/">Detaliile curbei</a>. Curbele evaluate apar și sub <b>Cu stele</b>; vezi <a href="/ro/guide/browse-and-search/">Răsfoiește, caută și sortează</a>.</p></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +364,25 @@
       <div class="eyebrow">Întrebări frecvente</div>
       <h2>Întrebări și răspunsuri</h2>
     </div>
-    <details open><summary>Unde sunt dosarele și etichetele?</summary><div class="body">În Settings, la Library, apoi <strong>Folders and tags</strong>. Le atribui unei curbe pe pagina ei Details.</div></details>
+    <details open><summary>Unde setez dosarul și etichetele unei curbe?</summary><div class="body">Deschide curba, atinge Detalii și folosește cardul ORGANIZEAZĂ. Setări, Bibliotecă, Dosare și etichete le gestionează pentru toată biblioteca.</div></details>
     <details><summary>Poate o curbă să aibă mai multe etichete?</summary><div class="body">Da. O curbă poate avea multe etichete, dar se află într-un singur dosar.</div></details>
-    <details><summary>Schimbă notele fișierul meu de calibrare?</summary><div class="body">Nu. Notele, evaluările, dosarele și etichetele sunt stocate lângă curbă. Fișierul în sine nu este atins.</div></details>
-    <details><summary>Cum șterg o evaluare cu stele?</summary><div class="body">Atinge steaua care corespunde evaluării curente pe pagina Details.</div></details>
+    <details><summary>Schimbă notele sau evaluările fișierul meu de calibrare?</summary><div class="body">Nu. Sunt stocate lângă curbă, în această aplicație. Fișierul nu este atins și nu se trimite nimic la un receiver.</div></details>
+    <details><summary>Cum șterg o evaluare cu stele?</summary><div class="body">Atinge steaua care corespunde evaluării curente. Indiciul spune care, de exemplu Atinge 4 pentru a șterge.</div></details>
+    <details><summary>De ce nu pot șterge dosarul Audyssey?</summary><div class="body">Este un dosar de producător în care sunt direcționate importurile. Dosarele de producător pot fi redenumite, dar nu șterse.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continuă lectura</div><h2>Ghiduri conexe</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ro/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Biblioteca și importul</h3><p>Fila Curbe, butonul Importă, ce fișiere se importă și limita Free de trei fișiere de curbe.</p></a>
+      <a class="gcard" href="/ro/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Răsfoiește, caută și sortează</h3><p>Căutare, etichete de filtrare, ordine de sortare, filtru de evaluare și vizualizare grilă sau listă în fila Curbe.</p></a>
+      <a class="gcard" href="/ro/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Selectarea mai multor curbe</h3><p>Apasă lung pentru a selecta mai multe curbe, apoi compară-le, șterge-le, mută-le într-un dosar sau etichetează-le deodată.</p></a>
+      <a class="gcard" href="/ro/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Pagina curbei și graficele</h3><p>Pagina curbei: grafic, etichete de canal, trimitere, comparare, editarea nivelurilor, export, distribuire și Curve Studio.</p></a>
+      <a class="gcard" href="/ro/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Detaliile curbei</h3><p>Pagina Detalii: datele fișierului, cardurile tale și un grafic de filtru, impuls și întârziere de grup pe canal.</p></a>
+      <a class="gcard" href="/ro/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Măsurători</h3><p>Vezi măsurători .frd, text REW, Dirac .liveproject și MultEQ-X .mqx, și vezi și compară curbele lor.</p></a>
+    </div>
   </div>
 </section>
 
@@ -312,9 +410,9 @@
       <a href="/ro/guide/privacy-and-data/">Confidențialitate și date</a>
       <a href="https://www.miyarahub.com/privacy.html">Politica de confidențialitate</a>
       <a href="https://www.miyarahub.com/terms.html">Termenii de utilizare</a>
-      <a href="/ro/legal/">Informații juridice și mărci comerciale</a>
+      <a href="/ro/legal/">Informații legale și mărci comerciale</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată, aprobată sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau de orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate denumirile sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck și receiverele și platformele cu care funcționează.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată cu, aprobată de sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci comerciale înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci comerciale înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate numele sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck, precum și receiverele și platformele cu care funcționează.</div>
   </div>
 </footer>
 

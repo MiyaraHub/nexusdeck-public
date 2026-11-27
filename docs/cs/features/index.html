@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Funkce NexusDeck: knihovna, editor, odesílání a porovnání</title>
+<meta name="description" content="Každá funkce NexusDeck se skutečným snímkem obrazovky: knihovna křivek, grafy, editor zesílení, odesílání do předvolby, porovnání, Hromadné mapování, Dirac Live a záloha." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/cs/features/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/features/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/features/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/features/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/features/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/features/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/features/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/features/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/features/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/features/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/features/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/features/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/features/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/features/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/features/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/features/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/features/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/features/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/features/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/features/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/features/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/features/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/features/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/features/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/features/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/features/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/features/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/features/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/features/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/features/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/features/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/features/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Funkce NexusDeck: knihovna, editor, odesílání a porovnání" />
+<meta property="og:description" content="Každá funkce NexusDeck se skutečným snímkem obrazovky: knihovna křivek, grafy, editor zesílení, odesílání do předvolby, porovnání, Hromadné mapování, Dirac Live a záloha." />
+<meta property="og:url" content="https://nexusdeck.app/cs/features/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Funkce NexusDeck: knihovna, editor, odesílání a porovnání" />
+<meta name="twitter:description" content="Každá funkce NexusDeck se skutečným snímkem obrazovky: knihovna křivek, grafy, editor zesílení, odesílání do předvolby, porovnání, Hromadné mapování, Dirac Live a záloha." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "cs"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusdeck.app/features/#page",
+      "url": "https://nexusdeck.app/features/",
+      "name": "Vše, co NexusDeck umí, na jedné stránce",
+      "description": "Každá funkce NexusDeck se skutečným snímkem obrazovky: knihovna křivek, grafy, editor zesílení, odesílání do předvolby, porovnání, Hromadné mapování, Dirac Live a záloha.",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "cs"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/features/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Které soubory může NexusDeck odeslat do přijímače?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uložený soubor .ady nebo .oca, upravenou křivku .ady nebo .oca pouze do předvolby reproduktorů 1 a odesílání Dirac Live, které jste sami zaznamenali. Měření jako .frd, REW .txt, .liveproject a .mqx se pouze zobrazují a nikdy se neodesílají."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vytváří editor křivek nové filtry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Editor umisťuje snížení zesílení od 0 dB do -12 dB na filtr, který uložený soubor již obsahuje, a výsledek uchovává jako úpravu vedle tohoto souboru. Uložený soubor se nikdy nenahrazuje."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Které funkce jsou Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porovnávání více křivek, přepínání předvolby reproduktorů přes Nastavit jako aktivní nebo horní lištu, Rychlý výběr / Chytrý výběr, Hromadné mapování a soubory záloh knihovny (.ndbackup). Pro také ruší omezení Free na odesílání, soubory křivek a přijímače."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Může NexusDeck měnit úrovně, vzdálenosti nebo výhybky reproduktorů?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "K jejich změně slouží aplikace AVR Maestro. Nastavení reproduktorů v NexusDeck je zobrazuje."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Funguje to na tabletu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Na tabletu se čtyři karty přesunou do bočního panelu a knihovna zobrazuje seznam a křivku vedle sebe."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Domů",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Funkce",
+      "item": "https://nexusdeck.app/features/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Přejít na obsah</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/" class="active">Funkce</a>
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
+      <a href="/cs/guide/supported-receivers/">Přijímače</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/" class="cta">Stáhnout</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; Funkce</div>
+    <div class="eyebrow">Funkce</div>
+    <h1>Vše, co NexusDeck umí, <span class="g">na jedné stránce</span></h1>
+    <p>Šestnáct funkcí, každá ukázaná na vestavěném ukázkovém přijímači a každá s odkazem na svůj postupný průvodce. A prostý seznam toho, co aplikace nedělá.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Knihovna</div><h2>Každý kalibrační soubor v jedné knihovně</h2></div>
+<div class="feat"><div><p class="lead">Importujte soubory .ady a .oca, které vytvářejí MultEQ Editor, A1 Evo AcoustiX a ratbuddyssey. Každý se při importu zkontroluje a uloží ve vašem zařízení, s kanály, filtry a údaji o reproduktorech připravenými k prohlížení.</p>
+<ul class="lead"><li>Vyhledávání prohledává názvy, poznámky a štítky</li><li>Filtrační štítky pro .ady, .oca, Označené hvězdičkou a vaše složky</li><li>Řazení od nejnovějších, od nejlépe hodnocených nebo podle názvu</li><li>Zobrazení seznamu nebo mřížky a dlouhým stisknutím výběr více položek</li></ul>
+<p><a href="/cs/guide/library-and-import/">Přečtěte si průvodce knihovnou</a></p></div>
+<div class="shots one"><img alt="Karta Křivky se seznamem importovaných kalibračních souborů .ady a .oca s vyhledáváním a filtračními štítky nahoře" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Uspořádání</div><h2>Složky, štítky, hodnocení a poznámky</h2></div>
+<div class="feat rev"><div><p class="lead">Dejte každé křivce hodnocení hvězdičkami, poznámku o místnosti a poslechovém místě, složku a libovolný počet štítků. Jakmile je křivka ohodnocena, knihovna může nejlepší seřadit nahoru.</p>
+<ul class="lead"><li>Složky a štítky se spravují v Nastavení</li><li>Přesun více křivek do složky najednou</li><li>Poznámky se prohledávají spolu s názvy</li><li>Filtrování knihovny podle hodnocení</li></ul>
+<p><a href="/cs/guide/folders-tags-search/">Přečtěte si průvodce uspořádáním</a></p></div>
+<div class="shots one"><img alt="Karta Uspořádat na stránce podrobností křivky se zobrazeným hodnocením, poznámkami, složkou a štítkem Movie night" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grafy</div><h2>Každý kanál v jednom grafu</h2></div>
+<div class="feat"><div><p class="lead">Stránka křivky vykreslí korekci každého kanálu od 20 Hz do 20 kHz. Klepnutím na štítek kanálu jej izolujete, nebo zobrazte všechny kanály najednou a uvidíte, jak na sebe navazují.</p>
+<ul class="lead"><li>Tažením po grafu zobrazíte hodnotu frekvence</li><li>Vyhlazení od 1/1 do 1/48 oktávy, pouze vykreslení</li><li>Uložená křivka zobrazená čárkovaně za vyhlazenou</li><li>Sdílení grafu jako PNG nebo dat jako CSV</li></ul>
+<p><a href="/cs/guide/curve-page-and-charts/">Přečtěte si průvodce grafy</a></p></div>
+<div class="shots one"><img alt="Stránka křivky se všemi kanály vykreslenými společně v jednom grafu frekvenční odezvy" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Podrobnosti</div><h2>Filtry, impuls a skupinové zpoždění</h2></div>
+<div class="feat rev"><div><p class="lead">Stránka podrobností uvádí, co soubor obsahuje: přijímač, ze kterého pochází, typ MultEQ, vzdálenost, úroveň a výhybku každého kanálu a grafy filtru, impulzní odezvy a skupinového zpoždění.</p>
+<ul class="lead"><li>Údaje o souboru v jedné tabulce</li><li>Vzdálenost, úroveň a výhybka každého kanálu, přečtené ze souboru</li><li>Přepínač impulsu a skupinového zpoždění pro každý kanál</li><li>Sdílení uloženého souboru bajt po bajtu</li></ul>
+<p><a href="/cs/guide/curve-details/">Přečtěte si průvodce podrobnostmi</a></p></div>
+<div class="shots one"><img alt="Stránka podrobností křivky s grafem filtru každého kanálu a přepínačem impulsu a skupinového zpoždění" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Porovnání, Pro</div><h2>Položte dvě křivky přes sebe</h2></div>
+<div class="feat"><div><p class="lead">Vyberte křivku A a křivku B a zobrazte je překryté nebo vedle sebe s rozdílem vykresleným pod nimi. Při právě dvou křivkách analýza A / B přidá průměry pásem a tabulku na pevných frekvencích.</p>
+<ul class="lead"><li>Překryv nebo vedle sebe</li><li>Průměry pásem od podbasů po výšky</li><li>Tabulka na 12 pevných frekvencích</li><li>Zapište A do předvolby 1 a B do předvolby 2 ze stejné obrazovky</li></ul>
+<p><a href="/cs/guide/compare-curves/">Přečtěte si průvodce porovnáním</a></p></div>
+<div class="shots one"><img alt="Režim Porovnání v Curve Studio se dvěma překrytými křivkami a rozdílem mezi nimi vykresleným pod nimi" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Editor křivky</div><h2>Umístěte snížení zesílení na uloženou křivku</h2></div>
+<div class="feat rev"><div><p class="lead">Přidejte body na libovolný kanál a stáhněte je dolů, od 0 dB do -12 dB mezi 20 Hz a 20 kHz. Aplikace filtr vypočítá a ukáže, že sleduje vaše body. Úprava se uloží vedle souboru a samotný soubor se nikdy nezmění.</p>
+<ul class="lead"><li>Až 16 bodů na kanál</li><li>Posun po 0,5 dB, zpět a znovu</li><li>Zkopírování bodů jednoho kanálu do skupiny nebo do všech kanálů</li><li>Graf na celou obrazovku na šířku</li></ul>
+<p><a href="/cs/guide/edit-gains/">Přečtěte si průvodce editorem</a></p></div>
+<div class="shots one"><img alt="Editor křivek s umístěným bodem snížení zesílení posunutým dolů na kanálu vpředu vlevo" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odeslání</div><h2>Odeslání souboru do předvolby reproduktorů</h2></div>
+<div class="feat"><div><p class="lead">Vyberte přijímač a předvolbu reproduktorů a NexusDeck soubor zapíše přes vaši domácí síť. Nejprve soubor zkontroluje vůči přijímači a zablokuje soubor, který nesedí.</p>
+<ul class="lead"><li>Cílová křivka Flat, Reference nebo Off pro .ady</li><li>Záloha předvolby se uloží před každým odesláním souboru .ady nebo .oca</li><li>Sedm pojmenovaných kroků při zápisu, nikdy falešná procenta</li><li>Přijímač se vrátí k předvolbě, na které byl</li></ul>
+<p><a href="/cs/guide/send-to-receiver/">Přečtěte si průvodce odesíláním</a></p></div>
+<div class="shots one"><img alt="List odesílání s ukázkovým přijímačem, vybranou předvolbou reproduktorů 1 a cílovou křivkou Flat" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Upravené odeslání</div><h2>Odešlete svou úpravu s vrácením zpět jedním klepnutím</h2></div>
+<div class="feat rev"><div><p class="lead">Upravený soubor .ady nebo .oca jde do předvolby reproduktorů 1 jako vypočítaný filtr a aplikace to říká. Poté tlačítko vrácení zpět znovu odešle uložený soubor a aplikace vám jasně sdělí, že vrácení nelze ověřit.</p>
+<ul class="lead"><li>Pouze předvolba reproduktorů 1, předvolba 2 se nemění</li><li>Označeno jako vypočítané, ne naměřené</li><li>Vrácení zpět znovu odešle uložený soubor</li><li>Nikdy neoznačeno jako ověřené, protože filtry nelze číst zpět</li></ul>
+<p><a href="/cs/guide/send-an-edit/">Přečtěte si průvodce upraveným odesláním</a></p></div>
+<div class="shots one"><img alt="Obrazovka dokončeného odeslání upravené křivky s nabídkou vrácení zpět odesláním uloženého souboru do předvolby 1" srcset="/screenshots/editsend-04-undo-offered-662.webp 662w, /screenshots/editsend-04-undo-offered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-04-undo-offered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hromadné mapování, Pro</div><h2>Naplňte obě předvolby jedním potvrzením</h2></div>
+<div class="feat"><div><p class="lead">Vyberte dva soubory a Hromadné mapování zapíše jeden do předvolby reproduktorů 1 a druhý do předvolby reproduktorů 2. Každá předvolba se nejprve zálohuje a přijímač se vrátí k předvolbě, na které začal.</p>
+<ul class="lead"><li>Naplňte předvolby popořadě, nebo je prohoďte</li><li>Cílová křivka pro každou předvolbu</li><li>Jedno potvrzení pro oba zápisy</li><li>Řádek s výsledkem pro každou předvolbu</li></ul>
+<p><a href="/cs/guide/batch-map/">Přečtěte si průvodce Hromadným mapováním</a></p></div>
+<div class="shots one"><img alt="Hromadné mapování s jedním souborem křivky přiřazeným předvolbě reproduktorů 1 a dalším předvolbě reproduktorů 2" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Předvolby</div><h2>Zobrazení a přepínání předvoleb reproduktorů</h2></div>
+<div class="feat rev"><div><p class="lead">Karta Předvolby ukazuje každou předvolbu reproduktorů v přijímači, která z nich je aktivní a co jí bylo naposledy odesláno. Aktivujte předvolbu se zpětným přečtením a pojmenujte předvolby, abyste věděli, která je která.</p>
+<ul class="lead"><li>Aktivní předvolba je označena na každé obrazovce</li><li>Odešlete křivku přímo do předvolby 1 nebo 2</li><li>Porovnání naposledy odeslaného mezi oběma předvolbami</li><li>Přepínání přes Nastavit jako aktivní nebo horní lištu s Pro</li></ul>
+<p><a href="/cs/guide/presets-and-backups/">Přečtěte si průvodce předvolbami</a></p></div>
+<div class="shots one"><img alt="Karta Předvolby zobrazující předvolbu reproduktorů 1 a předvolbu reproduktorů 2 na ukázkovém přijímači s označenou aktivní" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nastavení reproduktorů</div><h2>Úrovně, vzdálenosti a výhybky, pouze čtení</h2></div>
+<div class="feat"><div><p class="lead">Nastavení reproduktorů přečte úroveň, vzdálenost a dělicí frekvenci každého kanálu z přijímače jednou, když je otevřete. Ke změně použijte AVR Maestro.</p>
+<ul class="lead"><li>Jedno čtení při otevření, pouze čtecí dotazy</li><li>U každé hodnoty je uvedeno, odkud pochází</li><li>Pojmenování předvolby, uchované v této aplikaci</li><li>Aktualizace aktivní předvolby</li></ul>
+<p><a href="/cs/guide/speaker-settings/">Přečtěte si průvodce nastavením reproduktorů</a></p></div>
+<div class="shots one"><img alt="Nastavení reproduktorů se seznamem kanálů s jejich úrovní, vzdáleností a výhybkou přečtenými z ukázkového přijímače" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zálohy předvoleb</div><h2>Záloha před každým odesláním křivky</h2></div>
+<div class="feat rev"><div><p class="lead">Každé odeslání souboru .ady nebo .oca nejprve uloží nastavení předvolby a Zálohovat nyní uloží aktivní předvolbu kdykoli, aniž by se cokoli odeslalo. Seznam uchovává každou zálohu s datem a přijímačem.</p>
+<ul class="lead"><li>Automatická záloha před každým odesláním souboru .ady nebo .oca</li><li>Zálohovat nyní, nic se neodešle</li><li>Odstranění zálohy, kterou už nepotřebujete</li><li>Obnovení je zobrazeno jako nedostupné, s důvody</li></ul>
+<p><a href="/cs/guide/preset-backups/">Přečtěte si průvodce zálohami</a></p></div>
+<div class="shots one"><img alt="Seznam záloh předvoleb se zálohou předvolby reproduktorů 1 uloženou z ukázkového přijímače" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Sloty Dirac Live: čtení, přepínání a odesílání</h2></div>
+<div class="feat"><div><p class="lead">Na přijímači, který uvádí Dirac Live, aplikace čte sloty, přepíná mezi nimi se zpětným přečtením a přehrává odesílání Dirac Live, které jste sami zaznamenali. Filtr nikdy nevytváří ani nemění.</p>
+<ul class="lead"><li>Názvy slotů přečtené z přijímače</li><li>Přepnutí a potvrzení odpovědi přijímače</li><li>Přehrání vašeho vlastního zaznamenaného odesílání do slotu</li><li>Zachováno, nezachováno nebo neznámé, přečteno zpět po odeslání</li></ul>
+<p><a href="/cs/guide/dirac-live/">Přečtěte si průvodce Dirac Live</a></p></div>
+<div class="shots one"><img alt="List Změnit Dirac Live se seznamem slotů, které ukázkový přijímač hlásí" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Měření</div><h2>Měření vedle vašich křivek</h2></div>
+<div class="feat rev"><div><p class="lead">Importujte soubory .frd, REW .txt, Dirac Live .liveproject a MultEQ-X .mqx a prohlédněte si je vedle křivek, které z nich vznikly. Zobrazte v grafu každý reproduktor a pozici mikrofonu a s Pro je porovnávejte.</p>
+<ul class="lead"><li>Odezvy podle reproduktoru a pozice mikrofonu</li><li>Cíle a nastavení reproduktorů MultEQ-X</li><li>Uchovávány pod vlastním nadpisem v knihovně</li><li>Nezapočítávají se do limitu souborů ve Free</li></ul>
+<p><a href="/cs/guide/measurements/">Přečtěte si průvodce měřením</a></p></div>
+<div class="shots one"><img alt="Soubor měření MultEQ-X zobrazený jako graf odezvy v prohlížeči měření" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Záloha knihovny, Pro</div><h2>Celá vaše knihovna v jednom souboru</h2></div>
+<div class="feat"><div><p class="lead">Zálohovat nyní zapíše křivky, měření, složky, štítky a zálohy předvoleb do jednoho souboru .ndbackup. Obnovit ze zálohy jej sloučí do knihovny nebo jím knihovnu nahradí.</p>
+<ul class="lead"><li>Jeden soubor pro celou knihovnu</li><li>Úpravy putují se svými křivkami</li><li>Sloučení nebo nahrazení při obnovení</li><li>Uložené zálohy uvedené na kartě Záloha</li></ul>
+<p><a href="/cs/guide/library-backup/">Přečtěte si průvodce zálohou knihovny</a></p></div>
+<div class="shots one"><img alt="Dialog Exportovat knihovnu se seznamem toho, co soubor .ndbackup obsahuje" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vyzkoušejte to a vezměte si to všude s sebou</div><h2>Ukázkový přijímač, telefon a tablet</h2></div>
+<div class="feat rev"><div><p class="lead">Vestavěný ukázkový přijímač vám umožní projít každý postup dříve, než vlastníte podporovaný přijímač, a odesílání do něj nikdy nespotřebuje bezplatné odeslání. Na tabletu se karty přesunou do bočního panelu a knihovna zobrazuje seznam a křivku vedle sebe.</p>
+<ul class="lead"><li>Ukázka běží uvnitř aplikace, nic v síti</li><li>Odebrání ukázky v Nastavení</li><li>Dvoupanelová knihovna na tabletu</li><li>Editor na celou obrazovku na šířku</li></ul>
+<p><a href="/cs/guide/demo-receiver/">Přečtěte si průvodce ukázkou</a></p></div>
+<div class="shots one"><img alt="Knihovna na tabletu se seznamem křivek vlevo a grafem vybrané křivky vpravo" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section id="coming-soon"><div class="wrap"><div class="section-head"><div class="eyebrow">Už brzy</div><h2>Již brzy</h2></div>
+<ul class="lead">
+<li><span class="status-tag">Již brzy</span> <b>Obnovení zálohy předvolby.</b> Vraťte zálohovanou předvolbu reproduktorů do přijímače přímo z NexusDeck.</li>
+<li><span class="status-tag">Již brzy</span> <b>Nastavení reproduktorů z NexusDeck.</b> Nastavte úroveň, vzdálenost a crossover každého reproduktoru v aplikaci a každou hodnotu si ověřte zpětným přečtením z přijímače.</li>
+<li><span class="status-tag">Již brzy</span> <b>Úprava a odeslání souboru MultEQ-X.</b> Upravte projekt .mqx v NexusDeck a odešlete ho do přijímače.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Poctivá omezení</div><h2>Co NexusDeck nedělá</h2></div>
+<ul class="lead">
+<li>Neměří vaši místnost ani nevytváří křivku. Přineste si soubory z MultEQ Editor, A1 Evo AcoustiX, ratbuddyssey, REW nebo Dirac Live.</li>
+<li>Nastavení reproduktorů zobrazuje úrovně, vzdálenosti a crossovery uložené v přijímači a zatím je nastavuje <a href="https://avrmaestro.com">AVR Maestro</a>. Viz <a href="#coming-soon">Již brzy</a>.</li>
+<li>Nikdy neodesílá měření. Soubory .frd, REW .txt, .liveproject a .mqx slouží k prohlížení.</li>
+<li>Nevytváří ani neupravuje žádný filtr Dirac Live. Přehrává odesílání, které jste sami zaznamenali.</li>
+<li>Úpravy pouze snižují, od 0 dB do -12 dB, a upravená křivka jde pouze do předvolby reproduktorů 1.</li>
+<li>Obnovení zálohy předvolby do přijímače je dnes označeno jako nedostupné, včetně důvodů. Viz <a href="#coming-soon">Již brzy</a>.</li>
+</ul>
+<p><a href="/cs/guide/free-and-pro/">Porovnejte Free a Pro</a> nebo <a href="/cs/guide/">otevřete celou uživatelskou příručku</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Časté dotazy</div>
+      <h2>Dotazy k funkcím</h2>
+    </div>
+    <details open><summary>Které soubory může NexusDeck odeslat do přijímače?</summary><div class="body">Uložený soubor .ady nebo .oca, upravenou křivku .ady nebo .oca pouze do předvolby reproduktorů 1 a odesílání Dirac Live, které jste sami zaznamenali. Měření jako .frd, REW .txt, .liveproject a .mqx se pouze zobrazují a nikdy se neodesílají.</div></details>
+    <details><summary>Vytváří editor křivek nové filtry?</summary><div class="body">Ne. Editor umisťuje snížení zesílení od 0 dB do -12 dB na filtr, který uložený soubor již obsahuje, a výsledek uchovává jako úpravu vedle tohoto souboru. Uložený soubor se nikdy nenahrazuje.</div></details>
+    <details><summary>Které funkce jsou Pro?</summary><div class="body">Porovnávání více křivek, přepínání předvolby reproduktorů přes Nastavit jako aktivní nebo horní lištu, Rychlý výběr / Chytrý výběr, Hromadné mapování a soubory záloh knihovny (.ndbackup). Pro také ruší omezení Free na odesílání, soubory křivek a přijímače.</div></details>
+    <details><summary>Může NexusDeck měnit úrovně, vzdálenosti nebo výhybky reproduktorů?</summary><div class="body">K jejich změně slouží aplikace AVR Maestro. Nastavení reproduktorů v NexusDeck je zobrazuje.</div></details>
+    <details><summary>Funguje to na tabletu?</summary><div class="body">Ano. Na tabletu se čtyři karty přesunou do bočního panelu a knihovna zobrazuje seznam a křivku vedle sebe.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Všechny kalibrace na jednom místě</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck přichází na Android, iPhone, iPad, Mac a Windows. Podívejte se, v jaké fázi je každý obchod.</p>
+    <div class="badges">
+      <a class="store" href="/cs/download/#google-play" data-store="google-play"><span class="sk">Již brzy v</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/cs/download/#app-store" data-store="app-store"><span class="sk">Již brzy v</span><span class="sn">App Store</span></a>
+      <a class="store" href="/cs/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Již brzy v</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/cs/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Již brzy v</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/cs/guide/">Uživatelská příručka</a>
+      <a href="/cs/faq/">FAQ</a>
+      <a href="/cs/download/">Stáhnout</a>
+      <a href="/cs/guide/troubleshooting/">Řešení potíží</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Podpora</a>
+      <a href="/cs/guide/privacy-and-data/">Soukromí a data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Zásady ochrany osobních údajů</a>
+      <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
+      <a href="/cs/legal/">Právní informace a ochranné známky</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

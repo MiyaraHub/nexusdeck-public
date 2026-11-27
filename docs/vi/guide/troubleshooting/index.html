@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Khắc phục sự cố - NexusDeck</title>
-<meta name="description" content="Khắc phục các sự cố thường gặp của NexusDeck: không tìm thấy đầu thu, lượt gửi bị chặn, đầu thu ở chế độ chờ, đã dùng hết lượt gửi miễn phí và không đọc được thông tin đầu thu." />
+<title>Khắc phục sự cố khi gửi, ghép nối và Dirac Live | NexusDeck</title>
+<meta name="description" content="Khắc phục sự cố NexusDeck theo thông báo bạn thấy: không tìm thấy đầu thu, tệp bị Chặn, chế độ chờ, lần gửi miễn phí bị khóa, Không thể khôi phục và lỗi cổng Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Khắc phục sự cố - NexusDeck" />
-<meta property="og:description" content="Khắc phục các sự cố thường gặp của NexusDeck: không tìm thấy đầu thu, lượt gửi bị chặn, đầu thu ở chế độ chờ, đã dùng hết lượt gửi miễn phí và không đọc được thông tin đầu thu." />
+<meta property="og:title" content="Khắc phục sự cố khi gửi, ghép nối và Dirac Live | NexusDeck" />
+<meta property="og:description" content="Khắc phục sự cố NexusDeck theo thông báo bạn thấy: không tìm thấy đầu thu, tệp bị Chặn, chế độ chờ, lần gửi miễn phí bị khóa, Không thể khôi phục và lỗi cổng Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/vi/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Khắc phục sự cố - NexusDeck" />
-<meta name="twitter:description" content="Khắc phục các sự cố thường gặp của NexusDeck: không tìm thấy đầu thu, lượt gửi bị chặn, đầu thu ở chế độ chờ, đã dùng hết lượt gửi miễn phí và không đọc được thông tin đầu thu." />
+<meta name="twitter:title" content="Khắc phục sự cố khi gửi, ghép nối và Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Khắc phục sự cố NexusDeck theo thông báo bạn thấy: không tìm thấy đầu thu, tệp bị Chặn, chế độ chờ, lần gửi miễn phí bị khóa, Không thể khôi phục và lỗi cổng Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Thư viện tệp hiệu chỉnh cho đầu thu AV Denon và Marantz.",
+      "description": "Thư viện hiệu chỉnh cho các tệp .ady, .oca, Dirac Live và MultEQ-X, dành cho đầu thu AV Denon và Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Khắc phục sự cố",
-      "description": "Khắc phục các sự cố thường gặp của NexusDeck: không tìm thấy đầu thu, lượt gửi bị chặn, đầu thu ở chế độ chờ, đã dùng hết lượt gửi miễn phí và không đọc được thông tin đầu thu.",
+      "description": "Khắc phục sự cố NexusDeck theo thông báo bạn thấy: không tìm thấy đầu thu, tệp bị Chặn, chế độ chờ, lần gửi miễn phí bị khóa, Không thể khôi phục và lỗi cổng Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "vi"
+      "inLanguage": "vi",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Vì sao một lần gửi báo là không có gì được gửi?",
+      "name": "Vì sao quét không tìm thấy đầu thu của tôi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ứng dụng từ chối gửi khi không chắc là an toàn, ví dụ khi đầu thu ở chế độ chờ hoặc chưa báo kiểu máy. Hãy đọc thông báo, khắc phục nguyên nhân và thử lại."
+        "text": "Nó có thể ở mạng khác hoặc không tự thông báo. Hãy bật điều khiển mạng trên đầu thu, hoặc thêm nó bằng địa chỉ IP."
       }
     },
     {
       "@type": "Question",
-      "name": "Vì sao Speaker Preset 2 bị khóa?",
+      "name": "Vì sao tệp của tôi bị Chặn cho đầu thu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ở bản Free, lượt gửi chỉ đến Speaker Preset 1, và đường cong đã chỉnh sửa chỉ đến Preset 1. Pro mở khóa mọi Speaker Preset để gửi tệp."
+        "text": "Nó được tạo cho kiểu máy hoặc phiên bản MultEQ khác. Đầu thu từ chối một tệp được tạo cho khung máy khác. Hãy gửi một tệp được tạo cho đầu thu này."
       }
     },
     {
       "@type": "Question",
-      "name": "Tôi đã dùng hết 15 lượt gửi miễn phí. Tôi có thể có thêm không?",
+      "name": "Vì sao tôi không khôi phục được bản sao lưu cấu hình?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Số đếm là tổng trọn đời và còn nguyên sau khi cài đặt lại. Pro bỏ giới hạn. Xem Free và Pro."
+        "text": "Mọi bản sao lưu cấu hình hiện nay đều ghi Không thể khôi phục, vì ghi nó trở lại nghĩa là phải bịa ra các giá trị mà đầu thu không báo cáo."
       }
     },
     {
       "@type": "Question",
-      "name": "Tôi nhận trợ giúp ở đâu?",
+      "name": "Lỗi cổng Dirac Live nghĩa là gì?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Settings > About > Support and Community có Discord Community và một tệp zip nhật ký bạn có thể chia sẻ."
+        "text": "Đầu thu không trả lời trên cổng Dirac Live của nó. Hãy bật nó, chờ đến khi khởi động hoàn toàn, rồi thử lại."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Vì sao việc gửi bị tạm dừng trên Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không đọc được số lần gửi miễn phí. Chạm Kiểm tra lại; ứng dụng không bao giờ coi một số đếm chưa đọc được là không."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Làm sao nhận trợ giúp khi có lỗi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Xuất tất cả nhật ký liên quan từ Giới thiệu và gửi email cho bộ phận hỗ trợ cùng thông báo chính xác."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Cách khắc phục khi NexusDeck không tìm thấy đầu thu",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Kiểm tra mạng",
+      "text": "Đặt thiết bị trên cùng mạng Wi-Fi với đầu thu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Bật điều khiển mạng",
+      "text": "Đặt điều khiển mạng hoặc chế độ chờ mạng thành bật trong phần thiết lập mạng của đầu thu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Quét lại",
+      "text": "Chạm Quét lại trên bảng Thêm đầu thu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Thêm bằng địa chỉ IP",
+      "text": "Gõ địa chỉ của đầu thu và chạm Thêm bằng địa chỉ IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Kiểm tra địa chỉ",
+      "text": "Nếu không có gì trả lời, hãy so sánh địa chỉ với màn hình thông tin mạng của đầu thu."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/vi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Tìm trong hướng dẫn..." data-i18n-empty="Không có kết quả cho" data-i18n-language="Ngôn ngữ">
+      <a href="/vi/features/">Tính năng</a>
       <a href="/vi/guide/">Hướng dẫn sử dụng</a>
       <a href="/vi/guide/free-and-pro/">Miễn phí và Pro</a>
       <a href="/vi/guide/supported-receivers/">Receiver</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/vi/">Trang chủ</a> &rsaquo; <a href="/vi/guide/">Hướng dẫn sử dụng</a> &rsaquo; Khắc phục sự cố</div>
     <div class="eyebrow">Cài đặt và trợ giúp</div>
     <h1>Khắc phục <span class="g">sự cố</span></h1>
-    <p>Tìm thông báo bạn thấy, rồi đọc ý nghĩa của nó và việc cần làm. Mọi dòng ở đây đều lấy từ cách diễn đạt của chính ứng dụng.</p>
+    <p>Tìm thông báo bạn thấy, rồi đọc nguyên nhân và cách khắc phục đánh số. Mọi thông báo được trích ở đây là nguyên văn của chính ứng dụng.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Tìm đầu thu</div><h2>Vấn đề quét mạng và ghép nối</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Bạn thấy gì</th><th>Nên làm gì</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan</td><td>Hãy thêm bằng địa chỉ IP. Nó có thể nằm trên mạng khác hoặc không tự thông báo sự hiện diện.</td></tr>
-        <tr><td>Nothing at the address answered as a Denon or Marantz receiver</td><td>Kiểm tra địa chỉ và xem thiết bị này có cùng mạng không.</td></tr>
-        <tr><td>Quét mạng và nhập IP đều thất bại trên iOS</td><td>Cho phép Local Network trong iOS Settings > Privacy & Security > Local Network.</td></tr>
-        <tr><td>Only one of the two searches could run</td><td>Android có thể đang chặn phản hồi multicast. Hãy thêm đầu thu bằng địa chỉ IP.</td></tr>
-        <tr><td>NexusDeck Free pairs one receiver, plus the demo</td><td>Mở khóa Pro để ghép nối thêm.</td></tr>
-        <tr><td>The receiver stopped answering</td><td>Dùng Refresh receiver details, hoặc Find this receiver trong menu đầu thu. Kiểm tra Network Standby đã bật.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Gửi</div><h2>Vì sao không có gì được gửi</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Bạn thấy gì</th><th>Nên làm gì</th></tr></thead>
-      <tbody>
-        <tr><td>The receiver is in standby. Nothing was sent.</td><td>Hãy bật nguồn và thử lại. NexusDeck không đánh thức đầu thu.</td></tr>
-        <tr><td>Receiver writes are turned off in Settings, so nothing was sent.</td><td>Ghi mặc định là bật. Công tắc nằm trong menu gỡ lỗi của About.</td></tr>
-        <tr><td>The receiver did not report its MultEQ version</td><td>Làm mới đầu thu ở Connect, rồi thử lại.</td></tr>
-        <tr><td>The model was not read, so it is not known whether they match</td><td>Làm mới đầu thu, rồi thử lại.</td></tr>
-        <tr><td>An .oca file is blocked</td><td>Đầu thu không có bố cục bộ lọc nào được biết. Hãy gửi tệp .ady thay thế.</td></tr>
-        <tr><td>Sending to Speaker Preset 2 is a Pro feature</td><td>Gửi đến Speaker Preset 1, hoặc mở khóa Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Xem <a href="/vi/guide/send-to-receiver/">Gửi đến đầu thu của bạn</a> để biết toàn bộ quy trình.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Giới hạn</div><h2>Lượt gửi miễn phí và bộ đếm</h2></div>
-    <p class="lead">Free cho phép 15 lượt gửi trong suốt vòng đời ứng dụng, chỉ đến Speaker Preset 1. Các lượt gửi Dirac Live cũng được tính. Đầu thu demo không bao giờ dùng lượt nào. Nếu không đọc được số đếm, việc gửi tạm dừng và không bao giờ bị coi là không. Chạm Check again hoặc Restore Purchases trong Settings nếu trạng thái Pro của bạn có vẻ sai.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Vẫn bị kẹt</div><h2>Nhận hỗ trợ</h2></div>
-    <p class="lead">Mở Settings > About > Support and Community và xuất <b>All Relevant Logs</b>. Địa chỉ mạng, địa chỉ MAC, số sê-ri và tên mạng luôn được ẩn trong tệp zip. Menu đầu thu cũng có <b>Diagnostic probe</b>. Nó chạy các bước kiểm tra về nguồn và khả năng kết nối, và bạn chọn nơi gửi báo cáo.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tìm đầu thu</div><h2>Quét không tìm thấy đầu thu nào</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Bạn thấy "Không có đầu thu nào trả lời lần quét. Nó có thể ở mạng khác hoặc không tự thông báo. Hãy thêm nó bằng địa chỉ IP bên dưới." Lần quét lắng nghe các đầu thu Denon và Marantz tự thông báo. Đầu thu ở mạng khác, hoặc đã tắt điều khiển mạng, sẽ không trả lời. Trên một số điện thoại, Android chặn các phản hồi multicast, và ứng dụng cho biết chỉ một trong hai cách tìm có thể chạy.</p><ol class="steps"><li><b>Kiểm tra mạng.</b> Đặt điện thoại hoặc máy tính bảng trên cùng mạng Wi-Fi với đầu thu, không phải mạng khách.</li><li><b>Bật điều khiển mạng.</b> Trên đầu thu, đặt điều khiển mạng hoặc chế độ chờ mạng thành bật trong menu thiết lập mạng, để nó trả lời khi ở chế độ chờ.</li><li><b>Chạm Quét lại.</b> Chờ lần quét kết thúc.</li><li><b>Thêm bằng địa chỉ IP.</b> Đọc địa chỉ từ màn hình thông tin mạng của đầu thu, gõ vào <b>Địa chỉ IP</b> và chạm <b>Thêm bằng địa chỉ IP</b>.</li></ol></div>
+<div class="note"><b>Điều gì có thể sai.</b> Trên iPhone hoặc iPad, nếu bạn đã trả lời Don't Allow cho quyền truy cập Mạng cục bộ, hãy bật NexusDeck trong Cài đặt iOS > Quyền riêng tư &amp; Bảo mật > Mạng cục bộ. Nếu lần quét hoàn toàn không bắt đầu được, hãy đi thẳng đến bước 4. Các bước đầy đủ có ở <a href="/vi/guide/connect-a-receiver/">Kết nối đầu thu</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tìm đầu thu</div><h2>Không có gì trả lời tại địa chỉ bạn đã gõ</h2></div>
+<div class="feat"><div><p class="lead"><b>Nguyên nhân.</b> Bạn thấy "Không có gì tại {address} trả lời như một đầu thu Denon hay Marantz. Hãy kiểm tra địa chỉ và rằng thiết bị này ở cùng mạng." Trước khi ghép nối, ứng dụng hỏi địa chỉ về thông tin thiết bị của nó. Không có gì ở đó trả lời như một đầu thu Denon hay Marantz: có thể địa chỉ gõ sai, đầu thu đã chuyển sang địa chỉ mới, hoặc một thiết bị khác ở địa chỉ đó.</p><ol class="steps"><li><b>Kiểm tra địa chỉ.</b> So sánh từng chữ số với màn hình thông tin mạng của chính đầu thu.</li><li><b>Kiểm tra mạng.</b> Thiết bị chạy NexusDeck phải ở cùng mạng.</li><li><b>Gõ lại và chạm Thêm bằng địa chỉ IP.</b> Nếu bạn gõ một tên thay vì các số và thấy "Đó không phải địa chỉ IP hay tên máy chủ.", hãy gõ địa chỉ dạng số.</li></ol></div>
+<div class="shots one"><img alt="Bảng Thêm đầu thu hiển thị thông báo đỏ rằng không có gì tại địa chỉ đã gõ trả lời như một đầu thu Denon hay Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Điều gì có thể sai.</b> Một đầu thu đã ghép nối mà đổi địa chỉ có thể được tìm lại bằng <b>Tìm đầu thu này</b> trong menu của nó trên Kết nối. Ứng dụng chỉ chuyển một địa chỉ đã lưu khi MAC hoặc số sê-ri khớp chính xác.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nguồn điện</div><h2>Đầu thu ở chế độ chờ, hoặc không đọc được nguồn của nó</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Việc gửi, đọc cấu hình hay sao lưu cần đầu thu đang bật. Bạn có thể thấy "Đầu thu đang ở chế độ chờ", "Đầu thu đang ở chế độ chờ. Chưa gửi gì. Hãy bật nguồn rồi thử lại." hoặc "Không đọc được đầu thu đang bật hay không (Telnet, cổng 23). Chưa gửi gì. Hãy kiểm tra nó có trên mạng rồi thử lại."</p><ol class="steps"><li><b>Chạm Bật nguồn</b> khi ứng dụng đưa ra, hoặc bật đầu thu bằng điều khiển từ xa.</li><li><b>Chờ nó khởi động.</b> Nếu bạn thấy "Đầu thu không báo đã bật nguồn trong vòng {seconds} giây. Chưa gửi gì khác.", hãy chờ thêm một chút.</li><li><b>Kiểm tra thanh trên cùng.</b> Trạng thái nguồn phải ghi <b>Bật</b>. <b>Ngoại tuyến</b> hoặc <b>Không rõ</b> nghĩa là ứng dụng không kết nối được, nên hãy kiểm tra mạng.</li><li><b>Thử lại.</b> Lặp lại việc gửi hoặc đọc.</li></ol></div>
+<div class="note"><b>Điều gì có thể sai.</b> Một nhãn cấu hình ghi "Cấu hình ?" nghĩa là "Đầu thu không trả lời speaker preset nào đang hoạt động. Nó có thể ngoài mạng, hoặc đang bận." Hãy chờ, rồi dùng <b>Làm mới chi tiết đầu thu</b> trên trang của nó ở Kết nối.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gửi</div><h2>Một tệp bị Chặn cho kiểu đầu thu khác</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Nguyên nhân.</b> Trong danh sách tệp, bạn thấy một dòng Bị chặn như "Bị chặn: tệp này nhắm đến Marantz SR8012, nhưng AVR đã ghép nối là CINEMA 30 (DEMO). AVR sẽ từ chối lần gửi ở bước kiểm tra khung máy tầng truyền dẫn." Một tệp .ady được tạo cho một kiểu đầu thu. Chính đầu thu tự kiểm tra điều này và từ chối tệp được tạo cho khung máy khác.</p><ol class="steps"><li><b>Chọn đúng tệp.</b> Hãy gửi một tệp được tạo cho đầu thu bạn có.</li><li><b>Hoặc tạo một tệp mới.</b> Như thông báo nói, hãy chạy ứng dụng hiệu chuẩn trên đầu thu này và xuất một hiệu chuẩn mới.</li><li><b>Nhập nó.</b> Thêm tệp mới trên tab Đường cong, rồi gửi.</li></ol></div>
+<div class="shots one"><img alt="Danh sách tệp Gửi đến Cấu hình 1 nơi một tệp .ady được tạo cho Marantz SR8012 hiển thị dòng Bị chặn, phía trên các tệp cho CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Điều gì có thể sai.</b> Ảnh chụp bản demo cũng hiển thị tệp mẫu, "Không có, một tệp mẫu không thể gửi". Nó không bao giờ được gửi đến đầu thu nào. Xem <a href="/vi/guide/send-to-receiver/">Gửi đến đầu thu</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gửi</div><h2>Bị chặn vì phiên bản MultEQ, tệp .oca, hoặc một giá trị chưa đọc được</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Bảng gửi hiển thị một trong: "Bị chặn: tệp nhắm đến {tier} (phiên bản giao diện {n}); AVR báo cáo {tier} (phiên bản giao diện {n}).", "Bị chặn: {receiver} không báo cáo phiên bản MultEQ của nó, nên không biết tệp này có vừa với nó không." hoặc "Bị chặn: kiểu máy của tệp ({model}) hoặc của đầu thu ({model}) chưa được đọc, nên không biết chúng có khớp không." Ứng dụng không bao giờ đoán. Khi không chứng minh được tệp vừa, Tải lên bị tắt. Tệp .oca chỉ đến đầu thu MultEQ XT32, vì ứng dụng không biết bố cục bộ lọc nào khác.</p><ol class="steps"><li><b>Làm mới đầu thu.</b> Trên Kết nối, mở đầu thu và chạm <b>Làm mới chi tiết đầu thu</b>. Bạn thấy "Đã đọc lại chi tiết đầu thu. Thời gian đồng bộ gần nhất đã cập nhật."</li><li><b>Mở lại bảng gửi.</b> Nếu kết quả giờ ghi Tương thích, hãy gửi.</li><li><b>Nếu cấp thực sự khác,</b> hãy dùng một tệp được tạo cho phiên bản MultEQ của đầu thu này.</li></ol></div>
+<div class="note"><b>Điều gì có thể sai.</b> Kết quả CẢNH BÁO, chẳng hạn phiên bản giao diện firmware khác hoặc không được báo cáo, vẫn cho phép bạn gửi sau một bước xác nhận. Hãy kiểm tra kết quả trên đầu thu sau đó.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gửi</div><h2>Giới hạn của Free: Cấu hình 2, hết lượt gửi, đầu thu thứ hai</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Free chỉ gửi đến Speaker Preset 1, 15 lần trong suốt vòng đời ứng dụng. Bạn có thể thấy "Gửi đến Speaker Preset 2 là tính năng của Pro.", "Bạn đã dùng hết 15 lần gửi miễn phí." hoặc "Không đọc được số lần gửi miễn phí của bạn, nên việc gửi bị tạm dừng." Free cũng chỉ ghép nối một đầu thu, cộng với bản demo.</p><ol class="steps"><li><b>Với số đếm không đọc được,</b> chạm <b>Kiểm tra lại</b> sau một lát. Ứng dụng không bao giờ coi một số đếm chưa đọc được là không.</li><li><b>Với Cấu hình 2 hoặc số đếm đã hết,</b> hãy gửi đến đầu thu demo để luyện tập, việc này không bao giờ tốn một lần gửi, hoặc mở khóa Pro.</li><li><b>Với đầu thu thứ hai,</b> hãy gỡ đầu thu thứ nhất từ menu của nó trên Kết nối, rồi ghép nối đầu thu kia.</li><li><b>Nếu bạn đã mua Pro,</b> chạm <b>Khôi phục giao dịch mua</b> trong Cài đặt.</li></ol></div>
+<div class="note"><b>Điều gì có thể sai.</b> Lỗi cửa hàng tự nêu lý do, chẳng hạn "Cửa hàng không tìm thấy giao dịch mua Pro nào trên tài khoản này, nên Pro chưa được khôi phục." Xem <a href="/vi/guide/free-and-pro/">Free và Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gửi</div><h2>Việc ghi vào đầu thu bị tắt</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Bạn thấy "Việc ghi vào đầu thu bị tắt trong Cài đặt, nên chưa gửi gì." hoặc "Việc ghi vào AVR bị tắt trên thiết bị này." Một công tắc trong phần Gỡ lỗi ẩn của Giới thiệu chặn mọi việc ghi. Nó bật theo mặc định, nên có ai đó đã tắt nó.</p><ol class="steps"><li><b>Mở Giới thiệu.</b> Cài đặt > <b>Giới thiệu về NexusDeck</b>.</li><li><b>Mở khóa Gỡ lỗi.</b> Chạm dòng phiên bản bảy lần.</li><li><b>Bật lại việc ghi.</b> Tìm công tắc ghi vào đầu thu trong Gỡ lỗi và bật nó, rồi thử lại.</li></ol></div>
+<div class="note"><b>Điều gì có thể sai.</b> Khi việc ghi bị tắt, nút gửi Dirac Live cũng bị ẩn. Xem thêm ở <a href="/vi/guide/about/">Giới thiệu, pháp lý và báo cáo sự cố</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gửi</div><h2>Gửi thất bại, hoặc đầu thu bị treo</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Một lần gửi chạy từng bước và có thể mất vài phút. Nó có thể dừng với <b>Gửi thất bại</b> nếu mạng rớt, đầu thu chuyển sang chế độ chờ, hoặc trả lời một phản hồi ứng dụng không đọc được. Đầu thu cũng có thể bị để lại hiển thị "Audyssey App, use mobile".</p><ol class="steps"><li><b>Đọc thông báo.</b> Nó cho biết cái gì đã và chưa được ghi. Bản sao lưu cấu hình được tạo trước lần gửi nằm trong lịch sử sao lưu của bạn.</li><li><b>Nếu đầu thu bị treo,</b> hãy tắt rồi bật nó trên đầu thu.</li><li><b>Kiểm tra tệp.</b> Một lần gửi thất bại ngay với lỗi phân tích có thể do một tệp .ady cũ thiếu trường. Hãy mở nó trong MultEQ Editor và xuất lại.</li><li><b>Gửi lại.</b> Nếu thất bại hai lần, hãy gửi <a href="/vi/guide/logs-and-support/">Tất cả nhật ký liên quan</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sao lưu</div><h2>Không thể khôi phục trên một bản sao lưu cấu hình</h2></div>
+<div class="feat"><div><p class="lead"><b>Nguyên nhân.</b> Mọi bản sao lưu cấu hình hiện nay đều hiển thị <b>Không thể khôi phục</b>. Chạm vào nó và ứng dụng ghi "Không thể ghi bản sao lưu này trở lại mà không bịa ra giá trị. Không có gì được gửi đến đầu thu. Không biết:" theo sau là một danh sách, chẳng hạn mã kênh mà đầu thu báo cáo theo kiểu này và nhận theo kiểu khác, kích cỡ loa không được lưu, và cài đặt Audyssey không được lưu cùng bản sao lưu.</p><ol class="steps"><li><b>Đọc danh sách.</b> Mỗi dòng nêu một giá trị và lý do không biết nó.</li><li><b>Chạm OK.</b> Không gửi gì.</li><li><b>Đặt các giá trị trên đầu thu.</b> Dùng bản sao lưu như một bản ghi những gì cấu hình đã chứa. Đổi mức, khoảng cách và tần số phân tần bằng AVR Maestro hoặc menu của chính đầu thu.</li></ol></div>
+<div class="shots one"><img alt="Hộp thoại Không thể khôi phục liệt kê các giá trị ứng dụng không ghi trở lại được, như mã kênh, kích cỡ loa, khoảng cách và Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Điều gì có thể sai.</b> Đây không phải lỗi. Ứng dụng từ chối ghi các giá trị mà nó phải bịa ra. Xem <a href="/vi/guide/preset-backups/">Sao lưu cấu hình</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Cổng Dirac Live không trả lời, hoặc bản ghi thất bại</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Một lần gửi Dirac Live dùng cổng Dirac Live riêng của đầu thu, mà ứng dụng tìm ra khi chạy. Bạn có thể thấy "Đầu thu không trả lời trên cổng Dirac Live của nó. Hãy bật nó rồi thử lại." hoặc "Bản ghi không qua được các bước kiểm tra, nên chưa gửi gì."</p><ol class="steps"><li><b>Bật đầu thu</b> và chờ đến khi nó khởi động hoàn toàn, rồi thử lại.</li><li><b>Kiểm tra bản ghi.</b> Nó phải là lần gửi Dirac Live do chính bạn ghi, một tệp pcap hoặc pcapng. Hãy ghi lại nếu nó không qua các bước kiểm tra.</li><li><b>Đừng thử lại một bước xác nhận đã dừng.</b> Ứng dụng ghi "Đừng thử lại một lần gửi đã dừng ở bước xác nhận. Hãy chờ đầu thu ổn định, rồi đọc slot."</li></ol></div>
+<div class="note"><b>Điều có thể sai.</b> Kết quả gửi cho biết Đã giữ, Không giữ được hoặc Không rõ. Chỉ Đã giữ mới có nghĩa là đã lưu; sau Không giữ được hoặc Không rõ, hãy đọc khe trên thẻ Dirac Live trước khi gửi lại. Đầu thu cũng có thể bỏ qua việc đổi preset trong tối đa 2 phút sau một lần gửi. Xem <a href="/vi/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nhập</div><h2>Một tệp bị từ chối khi nhập</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Ứng dụng đọc các đường cong .ady và .oca và các phép đo .frd, REW .txt, .liveproject và .mqx, tối đa 100 MB. Mọi thứ khác bị từ chối và không nhập gì.</p><ol class="steps"><li><b>REW .mdat.</b> "NexusDeck không đọc dự án REW .mdat." Trong REW, hãy xuất phép đo dưới dạng .frd hoặc văn bản, rồi nhập cái đó.</li><li><b>Sai loại.</b> "Không nhận dạng được định dạng tệp." Hãy kiểm tra phần mở rộng với <a href="/vi/guide/library-and-import/">Thư viện và nhập</a>.</li><li><b>Quá lớn.</b> Thông báo nêu kích thước và giới hạn. Hãy xuất một tệp nhỏ hơn.</li><li><b>Đường cong thứ tư trên Free.</b> "NexusDeck Free giữ ba tệp đường cong, cộng với tệp mẫu." Hãy gỡ một cái hoặc mở khóa Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vẫn bị kẹt</div><h2>Vẫn bị kẹt</h2></div>
+<div><p class="lead"><b>Nguyên nhân.</b> Thông báo không có trên trang này, hoặc một cách khắc phục không hiệu quả.</p><ol class="steps"><li><b>Thu thập nhật ký.</b> Cài đặt > Giới thiệu về NexusDeck > Hỗ trợ và cộng đồng > <b>Tất cả nhật ký liên quan</b>.</li><li><b>Gửi chúng.</b> Chạm <b>Email</b> và mô tả những gì bạn đã làm cùng thông báo chính xác.</li><li><b>Hoặc hỏi cộng đồng</b> với <b>Cộng đồng Discord</b>. Các bước có ở <a href="/vi/guide/logs-and-support/">Nhật ký và hỗ trợ</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Câu hỏi thường gặp</div>
       <h2>Câu hỏi và giải đáp</h2>
     </div>
-    <details open><summary>Vì sao một lần gửi báo là không có gì được gửi?</summary><div class="body">Ứng dụng từ chối gửi khi không chắc là an toàn, ví dụ khi đầu thu ở chế độ chờ hoặc chưa báo kiểu máy. Hãy đọc thông báo, khắc phục nguyên nhân và thử lại.</div></details>
-    <details><summary>Vì sao Speaker Preset 2 bị khóa?</summary><div class="body">Ở bản Free, lượt gửi chỉ đến Speaker Preset 1, và đường cong đã chỉnh sửa chỉ đến Preset 1. Pro mở khóa mọi Speaker Preset để gửi tệp.</div></details>
-    <details><summary>Tôi đã dùng hết 15 lượt gửi miễn phí. Tôi có thể có thêm không?</summary><div class="body">Số đếm là tổng trọn đời và còn nguyên sau khi cài đặt lại. Pro bỏ giới hạn. Xem <a href="/vi/guide/free-and-pro/">Free và Pro</a>.</div></details>
-    <details><summary>Tôi nhận trợ giúp ở đâu?</summary><div class="body">Settings > About > Support and Community có Discord Community và một tệp zip nhật ký bạn có thể chia sẻ.</div></details>
+    <details open><summary>Vì sao quét không tìm thấy đầu thu của tôi?</summary><div class="body">Nó có thể ở mạng khác hoặc không tự thông báo. Hãy bật điều khiển mạng trên đầu thu, hoặc thêm nó bằng địa chỉ IP.</div></details>
+    <details><summary>Vì sao tệp của tôi bị Chặn cho đầu thu?</summary><div class="body">Nó được tạo cho kiểu máy hoặc phiên bản MultEQ khác. Đầu thu từ chối một tệp được tạo cho khung máy khác. Hãy gửi một tệp được tạo cho đầu thu này.</div></details>
+    <details><summary>Vì sao tôi không khôi phục được bản sao lưu cấu hình?</summary><div class="body">Mọi bản sao lưu cấu hình hiện nay đều ghi Không thể khôi phục, vì ghi nó trở lại nghĩa là phải bịa ra các giá trị mà đầu thu không báo cáo.</div></details>
+    <details><summary>Lỗi cổng Dirac Live nghĩa là gì?</summary><div class="body">Đầu thu không trả lời trên cổng Dirac Live của nó. Hãy bật nó, chờ đến khi khởi động hoàn toàn, rồi thử lại.</div></details>
+    <details><summary>Vì sao việc gửi bị tạm dừng trên Free?</summary><div class="body">Không đọc được số lần gửi miễn phí. Chạm Kiểm tra lại; ứng dụng không bao giờ coi một số đếm chưa đọc được là không.</div></details>
+    <details><summary>Làm sao nhận trợ giúp khi có lỗi?</summary><div class="body">Xuất tất cả nhật ký liên quan từ Giới thiệu và gửi email cho bộ phận hỗ trợ cùng thông báo chính xác.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Đọc tiếp</div><h2>Hướng dẫn liên quan</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/vi/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Cài đặt</h3><p>Giao diện, màu nhấn, cỡ chữ, ngôn ngữ, thẻ Pro, đầu thu demo, thư mục và thẻ, và Xóa toàn bộ dữ liệu.</p></a>
+      <a class="gcard" href="/vi/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Giới thiệu, pháp lý và báo cáo sự cố</h3><p>Màn hình Giới thiệu: phiên bản, định dạng được hỗ trợ, liên kết hỗ trợ, thông báo nhãn hiệu và báo cáo sự cố.</p></a>
+      <a class="gcard" href="/vi/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Nhật ký và hỗ trợ</h3><p>Gửi Tất cả nhật ký liên quan bằng Tải xuống, Chia sẻ hoặc Email, xem tệp zip chứa gì và liên hệ hỗ trợ.</p></a>
+      <a class="gcard" href="/vi/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Quyền riêng tư và dữ liệu</h3><p>Không tài khoản, không quảng cáo. Những gì ở lại trên thiết bị của bạn, những gì có thể rời đi và cách báo cáo sự cố hoạt động.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Điều khoản sử dụng</a>
       <a href="/vi/legal/">Pháp lý và nhãn hiệu</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck là ứng dụng độc lập và không liên kết với, không được chứng thực hay tài trợ bởi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft hay bất kỳ công ty hoặc nhà phát triển nào khác được nêu trên trang web này. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon và Marantz là các nhãn hiệu đã đăng ký của Sound United LLC. Dirac và Dirac Live là các nhãn hiệu đã đăng ký của Dirac Research AB. Apple, iPhone, iPad, Mac, macOS và App Store là các nhãn hiệu của Apple Inc. Google Play, Android và Firebase là các nhãn hiệu của Google LLC. Microsoft, Windows và Microsoft Store là các nhãn hiệu của tập đoàn các công ty Microsoft. A1 Evo, AcoustiX và REW là các công cụ của các nhà phát triển độc lập. Tất cả các tên chỉ được dùng để nhận diện những tệp mà NexusDeck đọc cũng như các bộ thu AV và nền tảng mà ứng dụng hoạt động cùng.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck là ứng dụng độc lập và không có liên kết với, không được bảo trợ hay tài trợ bởi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft hay bất kỳ công ty hoặc nhà phát triển nào khác được nêu trên trang web này. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon và Marantz là nhãn hiệu đã đăng ký của Sound United LLC. Dirac và Dirac Live là nhãn hiệu đã đăng ký của Dirac Research AB. Apple, iPhone, iPad, Mac, macOS và App Store là nhãn hiệu của Apple Inc. Google Play, Android và Firebase là nhãn hiệu của Google LLC. Microsoft, Windows và Microsoft Store là nhãn hiệu của tập đoàn Microsoft. A1 Evo, AcoustiX và REW là công cụ của các nhà phát triển độc lập. Mọi tên gọi chỉ được dùng để chỉ rõ các tệp NexusDeck đọc được cũng như các đầu thu và nền tảng mà ứng dụng hoạt động cùng.</div>
   </div>
 </footer>
 

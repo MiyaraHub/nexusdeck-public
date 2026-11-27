@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Wysyłanie edytowanej krzywej - NexusDeck</title>
-<meta name="description" content="Wyślij edytowaną krzywą .ady lub .oca z NexusDeck: tylko Speaker Preset 1, dlaczego Preset 2 jest odrzucany i jak cofnąć przez ponowne wysłanie zapisanego pliku." />
+<title>Wyślij edytowaną krzywą do Speaker Preset 1 | NexusDeck</title>
+<meta name="description" content="Wyślij zapisaną edycję NexusDeck tylko do Speaker Preset 1: arkusz wysyłania, uwaga o wyliczonym filtrze, potwierdzenie, siedem kroków postępu i wynik." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Wysyłanie edytowanej krzywej - NexusDeck" />
-<meta property="og:description" content="Wyślij edytowaną krzywą .ady lub .oca z NexusDeck: tylko Speaker Preset 1, dlaczego Preset 2 jest odrzucany i jak cofnąć przez ponowne wysłanie zapisanego pliku." />
+<meta property="og:title" content="Wyślij edytowaną krzywą do Speaker Preset 1 | NexusDeck" />
+<meta property="og:description" content="Wyślij zapisaną edycję NexusDeck tylko do Speaker Preset 1: arkusz wysyłania, uwaga o wyliczonym filtrze, potwierdzenie, siedem kroków postępu i wynik." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/send-an-edit/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Wysyłanie edytowanej krzywej - NexusDeck" />
-<meta name="twitter:description" content="Wyślij edytowaną krzywą .ady lub .oca z NexusDeck: tylko Speaker Preset 1, dlaczego Preset 2 jest odrzucany i jak cofnąć przez ponowne wysłanie zapisanego pliku." />
+<meta name="twitter:title" content="Wyślij edytowaną krzywą do Speaker Preset 1 | NexusDeck" />
+<meta name="twitter:description" content="Wyślij zapisaną edycję NexusDeck tylko do Speaker Preset 1: arkusz wysyłania, uwaga o wyliczonym filtrze, potwierdzenie, siedem kroków postępu i wynik." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
       "headline": "Wyślij edycję do Speaker Preset 1",
-      "description": "Wyślij edytowaną krzywą .ady lub .oca z NexusDeck: tylko Speaker Preset 1, dlaczego Preset 2 jest odrzucany i jak cofnąć przez ponowne wysłanie zapisanego pliku.",
+      "description": "Wyślij zapisaną edycję NexusDeck tylko do Speaker Preset 1: arkusz wysyłania, uwaga o wyliczonym filtrze, potwierdzenie, siedem kroków postępu i wynik.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "pl",
-      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+      "image": "https://nexusdeck.app/screenshots/editsend-01-sheet.webp"
     }
   ]
 }
@@ -163,15 +163,23 @@
       "name": "Dlaczego edycję mogę wysłać tylko do Preset 1?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zawartość Preset 2 to filtr obliczony, a nie zmierzony. Aplikacja odrzuca wysyłkę edycji do Preset 2, zanim dotknie amplitunera."
+        "text": "Edytowana krzywa to filtr wyliczony, a nie zmierzony, i aplikacja wysyła ją tylko do Speaker Preset 1. Żądanie dla Preset 2 jest odrzucane, zanim jakiekolwiek polecenie trafi do amplitunera."
       }
     },
     {
       "@type": "Question",
-      "name": "Jak cofnąć wysyłkę edycji?",
+      "name": "Czy wysłanie edycji zmienia mój zapisany plik?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wyślij zapisany plik do Preset 1 ponownie przyciskiem cofania. To liczy się jako wysyłka i nie da się tego zweryfikować, bo filtrów nie można odczytać zwrotnie."
+        "text": "Nie. Plik pozostaje taki, jak został zaimportowany. Edycja jest wysyłana jako filtr zbudowany z pliku i Twoich punktów."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy wysłanie edycji zużywa bezpłatne wysłanie w Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Liczy się jako jedno z 15 bezpłatnych wysłań w całym okresie życia. Wysłanie do amplitunera demonstracyjnego się nie liczy."
       }
     },
     {
@@ -179,16 +187,56 @@
       "name": "Czy mogę wysłać edytowany plik .oca?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak, do Preset 1 na amplitunerze MultEQ XT32. Plik z kodem kanału 3 lub 15 jest odrzucany."
+        "text": "Tak, do Speaker Preset 1 na amplitunerze MultEQ XT32. Plik z kodem kanału 3 lub 15 jest odrzucany, zanim cokolwiek zostanie zbudowane."
       }
     },
     {
       "@type": "Question",
-      "name": "Czy wysyłka edycji zużywa wysyłkę Free?",
+      "name": "Jak wrócić po wysłaniu edycji?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak. Liczy się jako jedna z 15 wysyłek Free."
+        "text": "Użyj Cofnij: wyślij zapisany plik do Preset 1 w arkuszu. Wysyła zapisany plik ponownie i liczy się jako wysłanie."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#howto",
+  "name": "Jak wysłać edytowaną krzywą do Speaker Preset 1",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otwórz edycję",
+      "text": "Otwórz zapisaną edycję z listy Edycje na stronie krzywej."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Otwórz arkusz",
+      "text": "Przewiń w dół i dotknij Wyślij tę edycję do Preset 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Sprawdź arkusz",
+      "text": "Sprawdź amplituner, Preset 1, krzywą docelową i wiersz zgodności."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Potwierdź",
+      "text": "Przeczytaj okno Zastąp i dotknij Wyślij bez możliwej do przywrócenia kopii."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Poczekaj na wysłanie",
+      "text": "Nie zamykaj ekranu przez siedem kroków, aż pojawi się Wysyłanie zakończone, a potem dotknij Gotowe."
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -243,21 +292,52 @@
     <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Wysyłanie edycji</div>
     <div class="eyebrow">Wysyłanie edycji</div>
     <h1>Wyślij edycję do <span class="g">Speaker Preset 1</span></h1>
-    <p>Edytowaną krzywą .ady lub .oca można wysłać do Speaker Preset 1 i nigdzie indziej. Aby wrócić, wyślij zapisany plik ponownie.</p>
+    <p>Edytowana krzywa .ady lub .oca trafia do Speaker Preset 1 i nigdzie indziej, jako filtr wyliczony przez aplikację z Twoich punktów. Preset 2 nie jest zmieniany.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zasada</div><h2>Tylko Preset 1</h2></div>
-<p class="lead">W edytorze <b>Send this edit to Preset 1</b> wysyła Twoje edytowane filtry. Aplikacja mówi "An edited curve is sent to Speaker Preset 1 only. Preset 2 is not changed."</p><p class="lead">Żądanie dla Preset 2 jest odrzucane z nazwy, przed bramką wysyłki i zanim jakiekolwiek polecenie trafi do amplitunera. Powód jest taki, że zawartość Preset 2 to filtr obliczony, a nie zmierzony, a aplikacja oznacza ją "Edit applied from a computed filter, not measured."</p><p class="lead">Wysyłka edycji liczy się jako wysyłka. W Free zużywa jedną z 15. Zarówno Free, jak i Pro mogą wysłać edycję.</p><div class="gallery"><figure><img alt="Arkusz wysyłania na telefonie z amplitunerem demo i wyborem presetów głośników" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Arkusz wysyłania na telefonie.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zasada</div><h2>Edycja trafia tylko do Speaker Preset 1</h2></div>
+<div class="feat"><div><p class="lead">Zapisaną edycję można wysłać do amplitunera jako nowy filtr. Trafia do Speaker Preset 1 i nigdzie indziej, a Preset 2 nie jest zmieniany. Użyj tego, gdy chcesz usłyszeć edycję wykonaną w <a href="/pl/guide/edit-gains/">edytorze krzywych</a>.</p>
+<ul><li>Filtr jest wyliczany przez aplikację z Twoich punktów. Arkusz informuje „Edycja zastosowana z wyliczonego filtru, nie zmierzonego.”</li><li>Wysłanie zastępuje kalibrację w Speaker Preset 1, jak każde inne wysłanie.</li><li>Liczy się jako wysłanie. W Free zużywa jedno z Twoich 15 wysłań w całym okresie życia. Wysłanie do amplitunera demonstracyjnego się nie liczy.</li><li>Twój zapisany plik nie zmienia się ani przed, ani po wysłaniu.</li></ul>
+<ol class="steps"><li><b>Otwórz edycję.</b> Na stronie krzywej dotknij <b>Edycje</b> i otwórz edycję albo pracuj dalej w nowej.</li><li><b>Przewiń w dół</b> za listę punktów i przyciski kopiowania.</li><li><b>Dotknij Wyślij tę edycję do Preset 1.</b> Otwiera się arkusz wysyłania.</li></ol></div>
+<div class="shots one"><img alt="Arkusz Wyślij do Preset 1 dla edycji, z amplitunerem demonstracyjnym, Preset 1 jako jedynym presetem i uwagą o wyliczonym filtrze" srcset="/screenshots/editsend-01-sheet-662.webp 662w, /screenshots/editsend-01-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-01-sheet.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> <b>Wyślij tę edycję do Preset 1</b> pozostaje wyłączone, dopóki edycja nie ma co najmniej jednego punktu. Wymaga też amplitunera z Speaker Preset 1. Zrzuty na tej stronie pochodzą z wbudowanego amplitunera demonstracyjnego, „Marantz CINEMA 30 (DEMO)”, więc nic nie opuściło urządzenia.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dwa przyciski</div><h2>Zapisany plik albo Twoja edycja</h2></div>
-<table class="t"><thead><tr><th>Przycisk</th><th>Co jest wysyłane</th></tr></thead><tbody><tr><td>Send stored file to Preset {preset}</td><td>Plik w postaci zapisanej, bez Twoich edycji</td></tr><tr><td>Send the stored file, without your edits</td><td>To samo, z edytora</td></tr><tr><td>Send this edit to Preset 1</td><td>Twoje edytowane filtry, tylko Preset 1</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Arkusz</div><h2>Przeczytaj arkusz wysyłania</h2></div>
+<div class="feat rev"><div><p class="lead">Arkusz ma tytuł <b>Wyślij do Preset 1</b>. Podaje plik, amplituner i preset oraz sprawdza, czy plik pasuje, zanim cokolwiek zostanie zapisane.</p>
+<ol class="steps"><li><b>Sprawdź wiersz pliku.</b> Tutaj „Living Room - Main Seat”, „MultEQ XT32 · Calibration format version 00.08 · 13 kanałów”.</li><li><b>Wybierz amplituner.</b> Demo jest pierwsze, a prawdziwe amplitunery są oznaczone LIVE.</li><li><b>Sprawdź preset.</b> Pod <b>Speaker Preset</b> oferowany jest tylko <b>Preset 1</b>, z informacją „Edytowana krzywa jest wysyłana tylko do Speaker Preset 1. Preset 2 nie jest zmieniany.”</li><li><b>Wybierz krzywą docelową</b> dla .ady: <b>Płaska</b>, <b>Referencyjna</b> lub <b>Wył. (bypass)</b>. Plik .oca jest wysyłany bez zmian.</li><li><b>Przeczytaj wiersz zgodności</b>, na przykład „Zgodny z Marantz CINEMA 30 (DEMO)”.</li></ol></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli wiersz zgodności mówi Zablokowane, przycisk wysyłania jest wyłączony. Powody są takie same jak dla zapisanego pliku, zobacz <a href="/pl/guide/send-to-receiver/">Wysyłanie do amplitunera</a>. Obsługiwane modele są na stronie <a href="/pl/guide/supported-receivers/">Obsługiwane amplitunery</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Cofnij</div><h2>Wyślij zapisany plik ponownie</h2></div>
-<p class="lead">Po wysyłce edycji arkusz oferuje "Undo: send the stored file to Preset 1". Wysyła oryginalny plik ponownie i liczy się jako wysyłka.</p><p class="lead">Amplituner nie potrafi odczytać swoich filtrów zwrotnie, więc aplikacja nigdy nie nazywa cofnięcia zweryfikowanym. Aplikacja zapisuje też kopię ustawień presetu przed każdą wysyłką, ale ta kopia nie zawiera filtrów kalibracji. Zobacz <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Potwierdź</div><h2>Potwierdź zastąpienie</h2></div>
+<div class="feat"><div><p class="lead">Zanim cokolwiek zapisze, aplikacja prosi o potwierdzenie. Okno podaje preset, tutaj <b>Zastąpić Speaker Preset 1 · Movies?</b>, gdzie „Movies” to nazwa nadana temu presetowi w aplikacji.</p>
+<ol class="steps"><li><b>Przeczytaj okno.</b> Mówi, że plik zastępuje kalibrację i ustawienia głośników w tym presecie oraz że kopia presetu jest wcześniej zapisywana w Kopie na karcie Presety.</li><li><b>Dotknij Wyślij bez możliwej do przywrócenia kopii</b>, aby kontynuować, albo <b>Anuluj</b>, aby przerwać bez wysyłania.</li></ol>
+<p>Przycisk mówi „bez możliwej do przywrócenia kopii”, ponieważ aplikacja zapisuje kopię presetu, ale nie potrafi jeszcze zapisać jej z powrotem w amplitunerze. Kopie presetów pokazują „Przywracanie niedostępne” z powodem. Zobacz <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</p></div>
+<div class="shots one"><img alt="Okno potwierdzenia pytające o zastąpienie Speaker Preset 1 o nazwie Movies, z przyciskami Anuluj i Wyślij bez możliwej do przywrócenia kopii" srcset="/screenshots/editsend-02-confirm-662.webp 662w, /screenshots/editsend-02-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-02-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli amplituner jest w stanie gotowości, aplikacja najpierw pyta „Włączyć?” Jeśli preset zawiera Dirac Live, aplikacja pyta „Usunąć Dirac Live z Speaker Preset 1?”, zanim przejdzie dalej. Zobacz <a href="/pl/guide/dirac-live/">Dirac Live</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pliki .oca</div><h2>Dodatkowe kontrole</h2></div>
-<p class="lead">Tylko amplituner MultEQ XT32 ma układ filtra .oca znany aplikacji. Na każdym innym amplitunerze edycja .oca jest odrzucana, zanim cokolwiek zostanie zbudowane. Kanały głośników też są sprawdzane.</p><ul><li>Plik z kodem kanału 3 lub 15 jest odrzucany w całości, niezależnie od tego, który głośnik edytowano.</li><li>Kanału subwoofera nie można wysłać.</li><li>Plik musi zawierać filtr dla każdej częstotliwości próbkowania, którą obejmuje edycja.</li><li>Głośnik wymieniony w pliku dwa razy jest odrzucany.</li></ul><p class="lead">Edycję wykonujesz w <a href="/pl/guide/edit-gains/">edytorze krzywej</a>, a ogólne kroki wysyłania są w <a href="/pl/guide/send-to-receiver/">Wysyłanie do amplitunera</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Postęp</div><h2>Obserwuj wysyłanie</h2></div>
+<div class="feat rev"><div><p class="lead">Ekran postępu wymienia kroki wysyłania i odhacza każdy z nich. Wysyłanie może potrwać kilka minut. Nie zamykaj ekranu, dopóki się nie zakończy.</p>
+<ol class="steps"><li><b>Łączenie i wchodzenie w tryb kalibracji</b></li><li><b>Wysyłanie konfiguracji głośników</b></li><li><b>Wysyłanie krzywych docelowych</b></li><li><b>Wysyłanie współczynników filtrów</b></li><li><b>Finalizowanie</b></li><li><b>Zatwierdzanie</b></li><li><b>Zwalnianie blokady kalibracji</b></li></ol>
+<p>Gdy się kończy, ekran brzmi <b>Wysyłanie zakończone</b> i „Kalibracja zapisana w Speaker Preset 1 na CINEMA 30 (DEMO). Poprzedni stan tego presetu jest w historii kopii.” Druga linia mówi, na którym presecie jest teraz amplituner. Dotknij <b>Gotowe</b>.</p></div>
+<div class="shots one"><img alt="Wysyłanie zakończone dla Speaker Preset 1 ze wszystkimi siedmioma krokami odhaczonymi i linią informującą, że amplituner wrócił na swój preset" srcset="/screenshots/editsend-03-done-662.webp 662w, /screenshots/editsend-03-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-03-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli krok się nie powiedzie, ekran brzmi „Wysyłanie nie powiodło się” z powodem. Awaria informuje, czy preset mógł zostać zmieniony. W przeciwieństwie do wysłania zapisanego pliku, wysłanie edycji nie oferuje <b>Udostępnij ten plik</b>, ponieważ to, co wysłano, nie jest plikiem w Twojej bibliotece.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Potem</div><h2>Co aplikacja sprawdza po wysłaniu</h2></div>
+<p class="lead">Po wysłaniu arkusz pokazuje, co aplikacja odczytała z powrotem: „Wysyłanie zakończone. Sprawdzenie po wysłaniu odczytało Speaker Preset 1 jako aktywny; ten model nie zgłasza, czy kalibracja została sfinalizowana.”</p>
+<p>Ta kontrola odczytuje, który preset jest aktywny. Potwierdza preset, a nie same filtry, więc posłuchaj wyniku i porównaj go z tym, co słyszałeś przed wysyłką. Twoja edycja pozostaje zapisana w aplikacji, więc możesz zmienić punkt i wysłać ponownie. Każda kolejna wysyłka znowu zastępuje Preset 1 i liczy się jako wysyłka. Jeśli chcesz odzyskać oryginał, arkusz oferuje teraz <b>Cofnij: wyślij zapisany plik do Preset 1</b>, co opisano w <a href="/pl/guide/undo-an-edit/">Cofanie edytowanej wysyłki</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Preset 2</div><h2>Dlaczego Preset 2 jest odrzucany</h2></div>
+<p class="lead">Edytowana krzywa to filtr wyliczony, a nie zmierzony, i aplikacja wysyła ją tylko do Speaker Preset 1. Żądanie dla Preset 2 jest odrzucane, zanim jakiekolwiek polecenie trafi do amplitunera.</p>
+<p>Odmowa brzmi „Nic nie zapisano w amplitunerze, ponieważ edycji nie można wysłać: edytowana krzywa jest wysyłana tylko do Speaker Preset 1.” Dotyczy to Free i Pro jednakowo. Pro nadal może wysłać zapisany plik, bez edycji, do Preset 2 z <a href="/pl/guide/send-to-receiver/">Wysyłanie do amplitunera</a> lub <a href="/pl/guide/batch-map/">Batch Map</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pliki .oca</div><h2>Dodatkowe sprawdzenia dla edytowanego .oca</h2></div>
+<p class="lead">Plik .oca można wysłać tylko do amplitunera MultEQ XT32, ponieważ to jedyny układ filtrów, który zna aplikacja. Edycja .oca jest odrzucana, zanim cokolwiek zostanie zbudowane, na każdym innym amplitunerze.</p>
+<ul><li>Plik z kodem kanału 3 lub 15 jest odrzucany.</li><li>Kanału subwoofera nie można edytować ani wysyłać.</li><li>Ustawienia, których .oca nie zawiera, są wymienione w arkuszu i pomijane przy wysyłaniu.</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dwa rodzaje wysyłania</div><h2>Twoja edycja lub zapisany plik</h2></div>
+<p class="lead">Aplikacja trzyma oba wysłania osobno, więc zawsze wiesz, które dotknąłeś.</p>
+<table class="t"><thead><tr><th>Przycisk</th><th>Co jest wysyłane</th></tr></thead><tbody><tr><td><b>Send this edit to Preset 1</b></td><td>Twój edytowany filtr, tylko Speaker Preset 1</td></tr><tr><td><b>Wyślij do Preset 1</b> na stronie krzywej</td><td>Plik w postaci zapisanej, bez Twoich edycji</td></tr><tr><td><b>Send the stored file, without your edits</b></td><td>To samo, z edytora</td></tr><tr><td><b>Cofnij: wyślij zapisany plik do Preset 1</b></td><td>Ponownie zapisany plik, po wysłaniu edycji</td></tr></tbody></table>
+<div class="note"><b>Co może pójść nie tak.</b> W Free, gdy wszystkie 15 wysłań jest zużytych, aplikacja informuje „Zużyto wszystkie 15 bezpłatnych wysłań. Odblokuj Pro, aby wysyłać bez limitu do dowolnego Speaker Preset.” Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a> oraz <a href="/pl/guide/troubleshooting/">Rozwiązywanie problemów</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +346,22 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Dlaczego edycję mogę wysłać tylko do Preset 1?</summary><div class="body">Zawartość Preset 2 to filtr obliczony, a nie zmierzony. Aplikacja odrzuca wysyłkę edycji do Preset 2, zanim dotknie amplitunera.</div></details>
-    <details><summary>Jak cofnąć wysyłkę edycji?</summary><div class="body">Wyślij zapisany plik do Preset 1 ponownie przyciskiem cofania. To liczy się jako wysyłka i nie da się tego zweryfikować, bo filtrów nie można odczytać zwrotnie.</div></details>
-    <details><summary>Czy mogę wysłać edytowany plik .oca?</summary><div class="body">Tak, do Preset 1 na amplitunerze MultEQ XT32. Plik z kodem kanału 3 lub 15 jest odrzucany.</div></details>
-    <details><summary>Czy wysyłka edycji zużywa wysyłkę Free?</summary><div class="body">Tak. Liczy się jako jedna z 15 wysyłek Free.</div></details>
+    <details open><summary>Dlaczego edycję mogę wysłać tylko do Preset 1?</summary><div class="body">Edytowana krzywa to filtr wyliczony, a nie zmierzony, i aplikacja wysyła ją tylko do Speaker Preset 1. Żądanie dla Preset 2 jest odrzucane, zanim jakiekolwiek polecenie trafi do amplitunera.</div></details>
+    <details><summary>Czy wysłanie edycji zmienia mój zapisany plik?</summary><div class="body">Nie. Plik pozostaje taki, jak został zaimportowany. Edycja jest wysyłana jako filtr zbudowany z pliku i Twoich punktów.</div></details>
+    <details><summary>Czy wysłanie edycji zużywa bezpłatne wysłanie w Free?</summary><div class="body">Tak. Liczy się jako jedno z 15 bezpłatnych wysłań w całym okresie życia. Wysłanie do amplitunera demonstracyjnego się nie liczy.</div></details>
+    <details><summary>Czy mogę wysłać edytowany plik .oca?</summary><div class="body">Tak, do Speaker Preset 1 na amplitunerze MultEQ XT32. Plik z kodem kanału 3 lub 15 jest odrzucany, zanim cokolwiek zostanie zbudowane.</div></details>
+    <details><summary>Jak wrócić po wysłaniu edycji?</summary><div class="body">Użyj Cofnij: wyślij zapisany plik do Preset 1 w arkuszu. Wysyła zapisany plik ponownie i liczy się jako wysłanie.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Edycja wzmocnienia krzywej</h3><p>Umieść cięcia wzmocnienia na zapisanej krzywej, od 0 do -12 dB, zapisane w aplikacji obok pliku.</p></a>
+      <a class="gcard" href="/pl/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Cofnij wysłaną edycję</h3><p>Cofnij wysłaną edycję, wysyłając zapisany plik ponownie do Preset 1. To liczy się jako wysyłka.</p></a>
+      <a class="gcard" href="/pl/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Wysyłanie do amplitunera</h3><p>Wyślij zapisany plik .ady lub .oca do Speaker Preset: wybierz, sprawdź, potwierdź i patrz, jak się kończy.</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ฟีเจอร์ของ NexusDeck: คลังเก็บ ตัวแก้ไข การส่ง และการเปรียบเทียบ</title>
+<meta name="description" content="ทุกฟีเจอร์ของ NexusDeck พร้อมภาพหน้าจอจริง: คลังเส้นโค้ง กราฟ ตัวแก้ไขเกน การส่งไปยังพรีเซ็ต การเปรียบเทียบ แมปเป็นชุด Dirac Live และการสำรองข้อมูล" />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/th/features/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/features/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/features/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/features/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/features/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/features/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/features/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/features/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/features/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/features/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/features/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/features/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/features/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/features/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/features/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/features/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/features/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/features/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/features/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/features/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/features/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/features/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/features/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/features/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/features/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/features/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/features/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/features/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/features/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/features/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/features/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/features/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="th_TH" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="ฟีเจอร์ของ NexusDeck: คลังเก็บ ตัวแก้ไข การส่ง และการเปรียบเทียบ" />
+<meta property="og:description" content="ทุกฟีเจอร์ของ NexusDeck พร้อมภาพหน้าจอจริง: คลังเส้นโค้ง กราฟ ตัวแก้ไขเกน การส่งไปยังพรีเซ็ต การเปรียบเทียบ แมปเป็นชุด Dirac Live และการสำรองข้อมูล" />
+<meta property="og:url" content="https://nexusdeck.app/th/features/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ฟีเจอร์ของ NexusDeck: คลังเก็บ ตัวแก้ไข การส่ง และการเปรียบเทียบ" />
+<meta name="twitter:description" content="ทุกฟีเจอร์ของ NexusDeck พร้อมภาพหน้าจอจริง: คลังเส้นโค้ง กราฟ ตัวแก้ไขเกน การส่งไปยังพรีเซ็ต การเปรียบเทียบ แมปเป็นชุด Dirac Live และการสำรองข้อมูล" />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "คลังเก็บการปรับเทียบสำหรับไฟล์ .ady, .oca, Dirac Live และ MultEQ-X สำหรับเครื่องรับ AV ของ Denon และ Marantz",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "th"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusdeck.app/features/#page",
+      "url": "https://nexusdeck.app/features/",
+      "name": "ทุกอย่างที่ NexusDeck ทำได้ ในหน้าเดียว",
+      "description": "ทุกฟีเจอร์ของ NexusDeck พร้อมภาพหน้าจอจริง: คลังเส้นโค้ง กราฟ ตัวแก้ไขเกน การส่งไปยังพรีเซ็ต การเปรียบเทียบ แมปเป็นชุด Dirac Live และการสำรองข้อมูล",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "th"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/features/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "NexusDeck ส่งไฟล์ประเภทใดไปยังเครื่องรับได้บ้าง",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไฟล์ .ady หรือ .oca ที่เก็บไว้ เส้นโค้ง .ady หรือ .oca ที่แก้ไขแล้วไปยังชุดตั้งค่าลำโพง 1 เท่านั้น และการส่ง Dirac Live ที่คุณบันทึกเอง การวัด เช่น .frd, REW .txt, .liveproject และ .mqx ดูได้อย่างเดียวและไม่เคยถูกส่ง"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ตัวแก้ไขเส้นโค้งสร้างฟิลเตอร์ใหม่ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ ตัวแก้ไขวางจุดลดเกนตั้งแต่ 0 dB ถึง -12 dB บนฟิลเตอร์ที่ไฟล์ที่เก็บไว้มีอยู่แล้ว และเก็บผลลัพธ์เป็นการแก้ไขไว้ข้างไฟล์นั้น ไฟล์ที่เก็บไว้ไม่ถูกแทนที่"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ฟีเจอร์ใดเป็น Pro",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "การเปรียบเทียบหลายเส้นโค้ง การสลับชุดตั้งค่าลำโพงจาก ตั้งให้ทำงานอยู่ หรือแถบด้านบน Quick / Smart Select แมปเป็นชุด และไฟล์สำรองข้อมูลคลัง (.ndbackup) Pro ยังยกเลิกขีดจำกัดของรุ่นฟรีสำหรับการส่ง ไฟล์เส้นโค้ง และรีซีฟเวอร์ด้วย"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeck เปลี่ยนระดับเสียง ระยะ หรือครอสโอเวอร์ของลำโพงได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AVR Maestro คือแอปสำหรับเปลี่ยนค่าเหล่านี้ ส่วนการตั้งค่าลำโพงใน NexusDeck จะแสดงค่าเหล่านั้น"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ใช้กับแท็บเล็ตได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ได้ บนแท็บเล็ต สี่แท็บจะย้ายไปอยู่แถบด้านข้าง และคลังเก็บจะแสดงรายการกับเส้นโค้งเคียงข้างกัน"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "หน้าแรก",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ฟีเจอร์",
+      "item": "https://nexusdeck.app/features/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/th/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="เมนู" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="ค้นหาในคู่มือ..." data-i18n-empty="ไม่พบผลลัพธ์สำหรับ" data-i18n-language="ภาษา">
+      <a href="/th/features/" class="active">ฟีเจอร์</a>
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/guide/free-and-pro/">ฟรีและ Pro</a>
+      <a href="/th/guide/supported-receivers/">เครื่องรับ</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/" class="cta">ดาวน์โหลด</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/th/">หน้าแรก</a> &rsaquo; ฟีเจอร์</div>
+    <div class="eyebrow">ฟีเจอร์</div>
+    <h1>ทุกอย่างที่ NexusDeck ทำได้ <span class="g">ในหน้าเดียว</span></h1>
+    <p>ความสามารถสิบหกอย่าง แต่ละอย่างแสดงบนเครื่องรับสาธิตในตัว และลิงก์ไปยังคู่มือทีละขั้นตอน พร้อมรายการตรง ๆ ว่าแอปไม่ทำอะไรบ้าง</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">คลัง</div><h2>ไฟล์การปรับเทียบทุกไฟล์ ในคลังเดียว</h2></div>
+<div class="feat"><div><p class="lead">นำเข้าไฟล์ .ady และ .oca ที่ MultEQ Editor, A1 Evo AcoustiX และ ratbuddyssey สร้างขึ้น ทุกไฟล์จะถูกตรวจสอบเมื่อนำเข้าและเก็บไว้ในอุปกรณ์ของคุณ พร้อมช่องสัญญาณ ฟิลเตอร์ และข้อมูลลำโพงให้เรียกดู</p>
+<ul class="lead"><li>การค้นหาอ่านชื่อ หมายเหตุ และแท็ก</li><li>ชิปตัวกรองสำหรับ .ady, .oca, ติดดาว และโฟลเดอร์ของคุณ</li><li>เรียงตามใหม่สุดก่อน คะแนนสูงสุดก่อน หรือตามชื่อ</li><li>มุมมองรายการหรือตาราง และกดค้างเพื่อเลือกหลายรายการ</li></ul>
+<p><a href="/th/guide/library-and-import/">อ่านคู่มือคลังเก็บ</a></p></div>
+<div class="shots one"><img alt="แท็บเส้นโค้งแสดงไฟล์การปรับเทียบ .ady และ .oca ที่นำเข้า พร้อมช่องค้นหาและชิปตัวกรองที่ด้านบน" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">จัดระเบียบ</div><h2>โฟลเดอร์ แท็ก คะแนน และหมายเหตุ</h2></div>
+<div class="feat rev"><div><p class="lead">ให้ทุกเส้นโค้งมีคะแนนดาว หมายเหตุเกี่ยวกับห้องและตำแหน่งที่นั่ง โฟลเดอร์ และแท็กได้มากเท่าที่ต้องการ เมื่อให้คะแนนเส้นโค้งแล้ว คลังเก็บจะเรียงเส้นโค้งที่ดีที่สุดไว้บนสุดได้</p>
+<ul class="lead"><li>จัดการโฟลเดอร์และแท็กจากการตั้งค่า</li><li>ย้ายหลายเส้นโค้งไปยังโฟลเดอร์พร้อมกัน</li><li>ค้นหาหมายเหตุไปพร้อมกับชื่อ</li><li>กรองคลังเก็บตามคะแนน</li></ul>
+<p><a href="/th/guide/folders-tags-search/">อ่านคู่มือการจัดระเบียบ</a></p></div>
+<div class="shots one"><img alt="การ์ดจัดระเบียบในหน้ารายละเอียดของเส้นโค้งที่แสดงคะแนน หมายเหตุ โฟลเดอร์ และแท็ก Movie night" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">กราฟ</div><h2>ทุกช่องบนกราฟเดียว</h2></div>
+<div class="feat"><div><p class="lead">หน้าเส้นโค้งวาดการแก้ไขของแต่ละช่องสัญญาณตั้งแต่ 20 Hz ถึง 20 kHz แตะชิปช่องสัญญาณเพื่อแยกดูช่องเดียว หรือแสดงทุกช่องพร้อมกันเพื่อดูว่าซ้อนกันอย่างไร</p>
+<ul class="lead"><li>ลากบนกราฟเพื่อดูค่าความถี่</li><li>การทำให้เรียบตั้งแต่ 1/1 ถึง 1/48 อ็อกเทฟ เฉพาะการวาด</li><li>เส้นโค้งที่เก็บไว้แสดงเป็นเส้นประอยู่หลังเส้นที่ทำให้เรียบ</li><li>แชร์กราฟเป็น PNG หรือข้อมูลเป็น CSV</li></ul>
+<p><a href="/th/guide/curve-page-and-charts/">อ่านคู่มือกราฟ</a></p></div>
+<div class="shots one"><img alt="หน้าเส้นโค้งที่วาดทุกช่องสัญญาณรวมกันบนกราฟการตอบสนองความถี่เดียว" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">รายละเอียด</div><h2>ฟิลเตอร์ อิมพัลส์ และกรุ๊ปดีเลย์</h2></div>
+<div class="feat rev"><div><p class="lead">หน้ารายละเอียดแสดงสิ่งที่ไฟล์เก็บไว้: เครื่องรับต้นทาง ประเภท MultEQ ระยะ ระดับเสียง และครอสโอเวอร์ของแต่ละช่องสัญญาณ และกราฟของฟิลเตอร์ การตอบสนองต่ออิมพัลส์ และกรุ๊ปดีเลย์</p>
+<ul class="lead"><li>ข้อมูลไฟล์ในตารางเดียว</li><li>ระยะ ระดับเสียง และครอสโอเวอร์ของแต่ละช่องสัญญาณ อ่านจากไฟล์</li><li>สลับอิมพัลส์และกรุ๊ปดีเลย์ได้ทีละช่องสัญญาณ</li><li>แชร์ไฟล์ที่เก็บไว้แบบไบต์ต่อไบต์</li></ul>
+<p><a href="/th/guide/curve-details/">อ่านคู่มือรายละเอียด</a></p></div>
+<div class="shots one"><img alt="หน้ารายละเอียดเส้นโค้งที่มีกราฟฟิลเตอร์ของแต่ละช่องสัญญาณและตัวสลับอิมพัลส์กับกรุ๊ปดีเลย์" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">เปรียบเทียบ, Pro</div><h2>วางสองเส้นโค้งซ้อนกัน</h2></div>
+<div class="feat"><div><p class="lead">เลือกเส้นโค้ง A และ B แล้วดูแบบซ้อนทับหรือเคียงข้างกัน โดยวาดผลต่างไว้ด้านล่าง เมื่อมีเส้นโค้งสองเส้นพอดี การวิเคราะห์ A / B จะเพิ่มค่าเฉลี่ยตามย่านและตารางที่ความถี่คงที่</p>
+<ul class="lead"><li>ซ้อนทับหรือเคียงข้างกัน</li><li>ค่าเฉลี่ยตามย่านตั้งแต่ซับเบสถึงเสียงแหลม</li><li>ตารางที่ 12 ความถี่คงที่</li><li>เขียน A ลงพรีเซ็ต 1 และ B ลงพรีเซ็ต 2 จากหน้าจอเดียวกัน</li></ul>
+<p><a href="/th/guide/compare-curves/">อ่านคู่มือการเปรียบเทียบ</a></p></div>
+<div class="shots one"><img alt="โหมดเปรียบเทียบของ Curve Studio ที่มีสองเส้นโค้งซ้อนกันและวาดผลต่างระหว่างกันไว้ด้านล่าง" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ตัวแก้ไขเส้นโค้ง</div><h2>วางจุดลดเกนบนเส้นโค้งที่เก็บไว้</h2></div>
+<div class="feat rev"><div><p class="lead">เพิ่มจุดบนช่องสัญญาณใดก็ได้แล้วดึงลง ตั้งแต่ 0 dB ถึง -12 dB ระหว่าง 20 Hz ถึง 20 kHz แอปคำนวณฟิลเตอร์และแสดงว่าฟิลเตอร์ตามจุดของคุณ การแก้ไขถูกเก็บไว้ข้างไฟล์ และตัวไฟล์เองไม่เปลี่ยนแปลง</p>
+<ul class="lead"><li>สูงสุด 16 จุดต่อช่องสัญญาณ</li><li>ขยับทีละ 0.5 dB เลิกทำและทำซ้ำได้</li><li>คัดลอกจุดของช่องสัญญาณหนึ่งไปยังกลุ่มหรือทุกช่องสัญญาณ</li><li>กราฟเต็มหน้าจอในแนวนอน</li></ul>
+<p><a href="/th/guide/edit-gains/">อ่านคู่มือตัวแก้ไข</a></p></div>
+<div class="shots one"><img alt="ตัวแก้ไขเส้นโค้งที่วางจุดลดเกนและขยับลงบนช่องสัญญาณหน้าซ้าย" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ส่ง</div><h2>ส่งไฟล์ไปยังชุดตั้งค่าลำโพง</h2></div>
+<div class="feat"><div><p class="lead">เลือกเครื่องรับและชุดตั้งค่าลำโพง แล้ว NexusDeck จะเขียนไฟล์ผ่านเครือข่ายภายในบ้านของคุณ โดยตรวจสอบไฟล์กับเครื่องรับก่อน และบล็อกไฟล์ที่ไม่เข้ากัน</p>
+<ul class="lead"><li>เส้นโค้งเป้าหมาย Flat, Reference หรือ Off สำหรับ .ady</li><li>ข้อมูลสำรองของพรีเซ็ตถูกบันทึกก่อนการส่ง .ady หรือ .oca ทุกครั้ง</li><li>เจ็ดขั้นตอนที่มีชื่อขณะเขียน ไม่มีเปอร์เซ็นต์ปลอม</li><li>เครื่องรับกลับไปที่พรีเซ็ตเดิมที่ใช้อยู่</li></ul>
+<p><a href="/th/guide/send-to-receiver/">อ่านคู่มือการส่ง</a></p></div>
+<div class="shots one"><img alt="หน้าต่างการส่งที่เลือกเครื่องรับสาธิต ชุดตั้งค่าลำโพง 1 และเส้นโค้งเป้าหมาย Flat" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การส่งที่แก้ไขแล้ว</div><h2>ส่งสิ่งที่คุณแก้ไข พร้อมเลิกทำได้ในการแตะครั้งเดียว</h2></div>
+<div class="feat rev"><div><p class="lead">ไฟล์ .ady หรือ .oca ที่แก้ไขแล้วจะไปที่ชุดตั้งค่าลำโพง 1 ในรูปฟิลเตอร์ที่คำนวณขึ้น และแอปบอกไว้ชัดเจน หลังจากนั้นปุ่มเลิกทำจะส่งไฟล์ที่เก็บไว้อีกครั้ง และแอปบอกตรง ๆ ว่าการเลิกทำนี้ยืนยันไม่ได้</p>
+<ul class="lead"><li>ชุดตั้งค่าลำโพง 1 เท่านั้น พรีเซ็ต 2 ไม่เปลี่ยนแปลง</li><li>ระบุว่าเป็นค่าที่คำนวณ ไม่ใช่ค่าที่วัด</li><li>เลิกทำคือส่งไฟล์ที่เก็บไว้อีกครั้ง</li><li>ไม่เคยระบุว่ายืนยันแล้ว เพราะอ่านฟิลเตอร์กลับไม่ได้</li></ul>
+<p><a href="/th/guide/send-an-edit/">อ่านคู่มือการส่งที่แก้ไขแล้ว</a></p></div>
+<div class="shots one"><img alt="หน้าจอส่งเสร็จสำหรับเส้นโค้งที่แก้ไขแล้วซึ่งเสนอให้เลิกทำโดยส่งไฟล์ที่เก็บไว้ไปยังพรีเซ็ต 1" srcset="/screenshots/editsend-04-undo-offered-662.webp 662w, /screenshots/editsend-04-undo-offered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-04-undo-offered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">แมปเป็นชุด, Pro</div><h2>เติมทั้งสองพรีเซ็ตในการยืนยันครั้งเดียว</h2></div>
+<div class="feat"><div><p class="lead">เลือกสองไฟล์ แล้วแมปเป็นชุดจะเขียนไฟล์หนึ่งลงชุดตั้งค่าลำโพง 1 และอีกไฟล์ลงชุดตั้งค่าลำโพง 2 แต่ละพรีเซ็ตถูกสำรองไว้ก่อน และเครื่องรับกลับไปที่พรีเซ็ตที่เริ่มต้น</p>
+<ul class="lead"><li>เติมพรีเซ็ตตามลำดับ หรือสลับกัน</li><li>เส้นโค้งเป้าหมายต่อพรีเซ็ต</li><li>ยืนยันครั้งเดียวสำหรับการเขียนทั้งสอง</li><li>บรรทัดผลลัพธ์ต่อพรีเซ็ต</li></ul>
+<p><a href="/th/guide/batch-map/">อ่านคู่มือแมปเป็นชุด</a></p></div>
+<div class="shots one"><img alt="แมปเป็นชุดที่กำหนดไฟล์เส้นโค้งหนึ่งไฟล์ให้ชุดตั้งค่าลำโพง 1 และอีกไฟล์ให้ชุดตั้งค่าลำโพง 2" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">พรีเซ็ต</div><h2>ดูและสลับชุดตั้งค่าลำโพง</h2></div>
+<div class="feat rev"><div><p class="lead">แท็บพรีเซ็ตแสดงแต่ละชุดตั้งค่าลำโพงบนเครื่องรับ ชุดไหนใช้งานอยู่ และส่งอะไรไปล่าสุด ทำให้พรีเซ็ตใช้งานได้พร้อมการอ่านกลับ และตั้งชื่อพรีเซ็ตเพื่อจำว่าอันไหนคืออันไหน</p>
+<ul class="lead"><li>พรีเซ็ตที่ใช้งานอยู่ถูกทำเครื่องหมายในทุกหน้าจอ</li><li>ส่งเส้นโค้งตรงไปยังพรีเซ็ต 1 หรือ 2</li><li>เปรียบเทียบสิ่งที่ส่งล่าสุดระหว่างสองพรีเซ็ต</li><li>สลับจาก ตั้งให้ทำงานอยู่ หรือแถบด้านบนเมื่อมี Pro</li></ul>
+<p><a href="/th/guide/presets-and-backups/">อ่านคู่มือพรีเซ็ต</a></p></div>
+<div class="shots one"><img alt="แท็บพรีเซ็ตที่แสดงชุดตั้งค่าลำโพง 1 และชุดตั้งค่าลำโพง 2 บนเครื่องรับสาธิต โดยทำเครื่องหมายชุดที่ใช้งานอยู่" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การตั้งค่าลำโพง</div><h2>ระดับเสียง ระยะ และครอสโอเวอร์ แบบอ่านอย่างเดียว</h2></div>
+<div class="feat"><div><p class="lead">การตั้งค่าลำโพงจะอ่านระดับ ระยะห่าง และครอสโอเวอร์ของแต่ละช่องจากเครื่องรับหนึ่งครั้งเมื่อคุณเปิด หากต้องการเปลี่ยนค่า ให้ใช้ AVR Maestro</p>
+<ul class="lead"><li>อ่านหนึ่งครั้งต่อการเปิด เฉพาะคำสั่งอ่าน</li><li>ระบุที่มาของแต่ละค่า</li><li>ตั้งชื่อพรีเซ็ต เก็บไว้ในแอปนี้</li><li>รีเฟรชพรีเซ็ตที่ใช้งานอยู่</li></ul>
+<p><a href="/th/guide/speaker-settings/">อ่านคู่มือการตั้งค่าลำโพง</a></p></div>
+<div class="shots one"><img alt="การตั้งค่าลำโพงที่แสดงแต่ละช่องสัญญาณพร้อมระดับเสียง ระยะ และครอสโอเวอร์ที่อ่านจากเครื่องรับสาธิต" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การสำรองพรีเซ็ต</div><h2>สำรองข้อมูลก่อนส่งเส้นโค้งทุกครั้ง</h2></div>
+<div class="feat rev"><div><p class="lead">การส่ง .ady หรือ .oca ทุกครั้งจะบันทึกการตั้งค่าของพรีเซ็ตก่อน และสำรองข้อมูลตอนนี้บันทึกพรีเซ็ตที่ใช้งานอยู่ได้ทุกเมื่อโดยไม่ส่งอะไร รายการเก็บข้อมูลสำรองแต่ละชุดพร้อมวันที่และเครื่องรับ</p>
+<ul class="lead"><li>สำรองข้อมูลอัตโนมัติก่อนส่ง .ady หรือ .oca ทุกครั้ง</li><li>สำรองข้อมูลตอนนี้ โดยไม่ส่งอะไร</li><li>ลบข้อมูลสำรองที่ไม่ต้องการแล้ว</li><li>การกู้คืนแสดงว่าไม่พร้อมใช้งาน พร้อมเหตุผล</li></ul>
+<p><a href="/th/guide/preset-backups/">อ่านคู่มือข้อมูลสำรอง</a></p></div>
+<div class="shots one"><img alt="รายการข้อมูลสำรองพรีเซ็ตที่มีข้อมูลสำรองของชุดตั้งค่าลำโพง 1 ที่บันทึกจากเครื่องรับสาธิต" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>ช่อง Dirac Live อ่าน สลับ และส่ง</h2></div>
+<div class="feat"><div><p class="lead">บนเครื่องรับที่แสดง Dirac Live แอปอ่านช่อง สลับระหว่างช่องพร้อมการอ่านกลับ และเล่นซ้ำการส่ง Dirac Live ที่คุณบันทึกเอง แอปไม่สร้างหรือเปลี่ยนฟิลเตอร์</p>
+<ul class="lead"><li>ชื่อช่องที่อ่านจากเครื่องรับ</li><li>สลับและยืนยันคำตอบของเครื่องรับ</li><li>เล่นซ้ำการส่งที่คุณบันทึกเองเข้าช่อง</li><li>บันทึกแล้ว ไม่ได้บันทึก หรือไม่ทราบ อ่านกลับหลังการส่ง</li></ul>
+<p><a href="/th/guide/dirac-live/">อ่านคู่มือ Dirac Live</a></p></div>
+<div class="shots one"><img alt="หน้าต่างเปลี่ยน Dirac Live ที่แสดงช่องที่เครื่องรับสาธิตรายงาน" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">การวัด</div><h2>การวัดข้างเส้นโค้งของคุณ</h2></div>
+<div class="feat rev"><div><p class="lead">นำเข้าไฟล์ .frd, REW .txt, Dirac Live .liveproject และ MultEQ-X .mqx เพื่อดูควบคู่กับเส้นโค้งที่ไฟล์เหล่านั้นสร้างขึ้น สร้างกราฟของลำโพงและตำแหน่งไมค์แต่ละจุด และเปรียบเทียบด้วย Pro</p>
+<ul class="lead"><li>การตอบสนองต่อลำโพงและตำแหน่งไมค์</li><li>เป้าหมายและการตั้งค่าลำโพงของ MultEQ-X</li><li>เก็บไว้ใต้หัวข้อของตัวเองในคลังเก็บ</li><li>ไม่นับรวมในขีดจำกัดไฟล์ของ Free</li></ul>
+<p><a href="/th/guide/measurements/">อ่านคู่มือการวัด</a></p></div>
+<div class="shots one"><img alt="ไฟล์การวัด MultEQ-X ที่แสดงเป็นกราฟการตอบสนองในตัวดูการวัด" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">สำรองข้อมูลคลังเก็บ, Pro</div><h2>คลังเก็บทั้งหมดของคุณในไฟล์เดียว</h2></div>
+<div class="feat"><div><p class="lead">สำรองข้อมูลตอนนี้เขียนเส้นโค้ง การวัด โฟลเดอร์ แท็ก และข้อมูลสำรองพรีเซ็ตลงในไฟล์ .ndbackup เดียว กู้คืนจากข้อมูลสำรองจะผสานเข้ากับคลังเก็บหรือแทนที่คลังเก็บด้วยไฟล์นั้น</p>
+<ul class="lead"><li>ไฟล์เดียวสำหรับทั้งคลังเก็บ</li><li>การแก้ไขไปกับเส้นโค้งของมัน</li><li>ผสานหรือแทนที่เมื่อกู้คืน</li><li>ข้อมูลสำรองที่บันทึกไว้แสดงในแท็บสำรองข้อมูล</li></ul>
+<p><a href="/th/guide/library-backup/">อ่านคู่มือสำรองข้อมูลคลังเก็บ</a></p></div>
+<div class="shots one"><img alt="กล่องโต้ตอบส่งออกคลังที่แสดงสิ่งที่ไฟล์ .ndbackup รวมไว้" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ลองใช้ แล้วพกไปได้ทุกที่</div><h2>เครื่องรับสาธิต โทรศัพท์ และแท็บเล็ต</h2></div>
+<div class="feat rev"><div><p class="lead">เครื่องรับสาธิตในตัวช่วยให้คุณลองทุกขั้นตอนได้ก่อนมีเครื่องรับที่รองรับ และการส่งไปยังเครื่องนี้ไม่ใช้สิทธิ์ส่งฟรี บนแท็บเล็ต แท็บจะย้ายไปอยู่แถบด้านข้าง และคลังเก็บจะแสดงรายการกับเส้นโค้งเคียงข้างกัน</p>
+<ul class="lead"><li>สาธิตทำงานภายในแอป ไม่ใช้เครือข่าย</li><li>ลบเครื่องรับสาธิตออกจากการตั้งค่า</li><li>คลังเก็บสองส่วนบนแท็บเล็ต</li><li>ตัวแก้ไขเต็มหน้าจอในแนวนอน</li></ul>
+<p><a href="/th/guide/demo-receiver/">อ่านคู่มือการสาธิต</a></p></div>
+<div class="shots one"><img alt="คลังเก็บบนแท็บเล็ตที่มีรายการเส้นโค้งทางซ้ายและกราฟของเส้นโค้งที่เลือกทางขวา" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section id="coming-soon"><div class="wrap"><div class="section-head"><div class="eyebrow">กำลังจะมา</div><h2>เร็วๆ นี้</h2></div>
+<ul class="lead">
+<li><span class="status-tag">เร็วๆ นี้</span> <b>กู้คืนข้อมูลสำรองของชุดตั้งค่า</b> นำชุดตั้งค่าลำโพงที่สำรองไว้กลับไปยังเครื่องรับของคุณจาก NexusDeck</li>
+<li><span class="status-tag">เร็วๆ นี้</span> <b>การตั้งค่าลำโพงจาก NexusDeck</b> ตั้งค่าระดับเสียง ระยะห่าง และครอสโอเวอร์ของลำโพงแต่ละตัวในแอป โดยอ่านค่ากลับจากเครื่องรับทุกค่า</li>
+<li><span class="status-tag">เร็วๆ นี้</span> <b>แก้ไขและส่งไฟล์ MultEQ-X</b> แก้ไขโปรเจกต์ .mqx ใน NexusDeck แล้วส่งไปยังเครื่องรับของคุณ</li>
+</ul>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">ข้อจำกัดที่บอกตรงๆ</div><h2>สิ่งที่ NexusDeck ไม่ทำ</h2></div>
+<ul class="lead">
+<li>ไม่วัดห้องของคุณและไม่สร้างเส้นโค้ง นำไฟล์มาจาก MultEQ Editor, A1 Evo AcoustiX, ratbuddyssey, REW หรือ Dirac Live</li>
+<li>การตั้งค่าลำโพงแสดงระดับเสียง ระยะห่าง และครอสโอเวอร์ที่เครื่องรับเก็บไว้ และตอนนี้ใช้ <a href="https://avrmaestro.com">AVR Maestro</a> ในการตั้งค่า ดูที่ <a href="#coming-soon">เร็วๆ นี้</a></li>
+<li>ไม่เคยส่งการวัด ไฟล์ .frd, REW .txt, .liveproject และ .mqx มีไว้สำหรับดูเท่านั้น</li>
+<li>ไม่สร้างและไม่แก้ไขฟิลเตอร์ Dirac Live แต่เล่นซ้ำการส่งที่คุณบันทึกเอง</li>
+<li>การแก้ไขทำได้เฉพาะการลด ตั้งแต่ 0 dB ถึง -12 dB และเส้นโค้งที่แก้ไขแล้วไปที่ชุดตั้งค่าลำโพง 1 เท่านั้น</li>
+<li>ขณะนี้การกู้คืนข้อมูลสำรองของชุดตั้งค่าไปยังเครื่องรับแสดงเป็นยังใช้ไม่ได้ พร้อมเหตุผล ดูที่ <a href="#coming-soon">เร็วๆ นี้</a></li>
+</ul>
+<p><a href="/th/guide/free-and-pro/">เปรียบเทียบ Free และ Pro</a> หรือ<a href="/th/guide/">เปิดคู่มือผู้ใช้ฉบับเต็ม</a></p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">คำถามที่พบบ่อย</div>
+      <h2>คำถามเกี่ยวกับฟีเจอร์</h2>
+    </div>
+    <details open><summary>NexusDeck ส่งไฟล์ประเภทใดไปยังเครื่องรับได้บ้าง</summary><div class="body">ไฟล์ .ady หรือ .oca ที่เก็บไว้ เส้นโค้ง .ady หรือ .oca ที่แก้ไขแล้วไปยังชุดตั้งค่าลำโพง 1 เท่านั้น และการส่ง Dirac Live ที่คุณบันทึกเอง การวัด เช่น .frd, REW .txt, .liveproject และ .mqx ดูได้อย่างเดียวและไม่เคยถูกส่ง</div></details>
+    <details><summary>ตัวแก้ไขเส้นโค้งสร้างฟิลเตอร์ใหม่ไหม</summary><div class="body">ไม่ ตัวแก้ไขวางจุดลดเกนตั้งแต่ 0 dB ถึง -12 dB บนฟิลเตอร์ที่ไฟล์ที่เก็บไว้มีอยู่แล้ว และเก็บผลลัพธ์เป็นการแก้ไขไว้ข้างไฟล์นั้น ไฟล์ที่เก็บไว้ไม่ถูกแทนที่</div></details>
+    <details><summary>ฟีเจอร์ใดเป็น Pro</summary><div class="body">การเปรียบเทียบหลายเส้นโค้ง การสลับชุดตั้งค่าลำโพงจาก ตั้งให้ทำงานอยู่ หรือแถบด้านบน Quick / Smart Select แมปเป็นชุด และไฟล์สำรองข้อมูลคลัง (.ndbackup) Pro ยังยกเลิกขีดจำกัดของรุ่นฟรีสำหรับการส่ง ไฟล์เส้นโค้ง และรีซีฟเวอร์ด้วย</div></details>
+    <details><summary>NexusDeck เปลี่ยนระดับเสียง ระยะ หรือครอสโอเวอร์ของลำโพงได้ไหม</summary><div class="body">AVR Maestro คือแอปสำหรับเปลี่ยนค่าเหล่านี้ ส่วนการตั้งค่าลำโพงใน NexusDeck จะแสดงค่าเหล่านั้น</div></details>
+    <details><summary>ใช้กับแท็บเล็ตได้ไหม</summary><div class="body">ได้ บนแท็บเล็ต สี่แท็บจะย้ายไปอยู่แถบด้านข้าง และคลังเก็บจะแสดงรายการกับเส้นโค้งเคียงข้างกัน</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>เก็บการปรับเทียบทั้งหมดไว้ในที่เดียว</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck กำลังจะมาบน Android, iPhone, iPad, Mac และ Windows ดูว่าแต่ละสโตร์อยู่ที่ขั้นไหน</p>
+    <div class="badges">
+      <a class="store" href="/th/download/#google-play" data-store="google-play"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/th/download/#app-store" data-store="app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">App Store</span></a>
+      <a class="store" href="/th/download/#mac-app-store" data-store="mac-app-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/th/download/#microsoft-store" data-store="microsoft-store"><span class="sk">เร็วๆ นี้บน</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/th/guide/">คู่มือผู้ใช้</a>
+      <a href="/th/faq/">คำถามที่พบบ่อย</a>
+      <a href="/th/download/">ดาวน์โหลด</a>
+      <a href="/th/guide/troubleshooting/">การแก้ไขปัญหา</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">ฝ่ายสนับสนุน</a>
+      <a href="/th/guide/privacy-and-data/">ความเป็นส่วนตัวและข้อมูล</a>
+      <a href="https://www.miyarahub.com/privacy.html">นโยบายความเป็นส่วนตัว</a>
+      <a href="https://www.miyarahub.com/terms.html">ข้อกำหนดการใช้งาน</a>
+      <a href="/th/legal/">ข้อมูลทางกฎหมายและเครื่องหมายการค้า</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC NexusDeck เป็นแอปอิสระ ไม่มีส่วนเกี่ยวข้อง ไม่ได้รับการรับรอง และไม่ได้รับการสนับสนุนจาก Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft หรือบริษัทและนักพัฒนารายอื่นที่ระบุชื่อในเว็บไซต์นี้ Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon และ Marantz เป็นเครื่องหมายการค้าจดทะเบียนของ Sound United LLC Dirac และ Dirac Live เป็นเครื่องหมายการค้าจดทะเบียนของ Dirac Research AB Apple, iPhone, iPad, Mac, macOS และ App Store เป็นเครื่องหมายการค้าของ Apple Inc. Google Play, Android และ Firebase เป็นเครื่องหมายการค้าของ Google LLC Microsoft, Windows และ Microsoft Store เป็นเครื่องหมายการค้าของกลุ่มบริษัท Microsoft A1 Evo, AcoustiX และ REW เป็นเครื่องมือจากนักพัฒนาอิสระ ชื่อทั้งหมดใช้เพื่อระบุไฟล์ที่ NexusDeck อ่าน และเครื่องรับกับแพลตฟอร์มที่ใช้งานร่วมกันได้เท่านั้น</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

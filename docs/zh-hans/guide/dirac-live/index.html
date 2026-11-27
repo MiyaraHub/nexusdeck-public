@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dirac Live 槽位与发送 - NexusDeck</title>
-<meta name="description" content="NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。" />
+<title>Dirac Live 槽位、切换与抓包发送 | NexusDeck</title>
+<meta name="description" content="读取接收机上的 Dirac Live 槽位，用“更改 Dirac Live”切换，并回放你自己录制的发送。结果会显示已保留、未保留或未知。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Dirac Live 槽位与发送 - NexusDeck" />
-<meta property="og:description" content="NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。" />
+<meta property="og:title" content="Dirac Live 槽位、切换与抓包发送 | NexusDeck" />
+<meta property="og:description" content="读取接收机上的 Dirac Live 槽位，用“更改 Dirac Live”切换，并回放你自己录制的发送。结果会显示已保留、未保留或未知。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/dirac-live/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Dirac Live 槽位与发送 - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。" />
+<meta name="twitter:title" content="Dirac Live 槽位、切换与抓包发送 | NexusDeck" />
+<meta name="twitter:description" content="读取接收机上的 Dirac Live 槽位，用“更改 Dirac Live”切换，并回放你自己录制的发送。结果会显示已保留、未保留或未知。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/dirac-live/#article",
       "headline": "Dirac Live：读取、切换、重放你自己的发送",
-      "description": "NexusDeck 对 Dirac Live 所做的事：读取槽位、带回读切换，以及重放你自己录制的发送。发送的滤波器集是暂存的，并未保存。",
+      "description": "读取接收机上的 Dirac Live 槽位，用“更改 Dirac Live”切换，并回放你自己录制的发送。结果会显示已保留、未保留或未知。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "zh-Hans"
+      "inLanguage": "zh-Hans",
+      "image": "https://nexusdeck.app/screenshots/slots-01-card.webp"
     }
   ]
 }
@@ -162,12 +163,12 @@
       "name": "NexusDeck 能生成 Dirac Live 滤波器吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不能。Dirac Live 滤波器来自 Dirac Live 程序。应用只读取槽位、在槽位之间切换，以及重放你自己录制的发送。"
+        "text": "不会。Dirac Live 滤波器由电脑上的 Dirac Live 程序生成。应用读取槽位、在它们之间切换，并重放你自己录制的发送内容。"
       }
     },
     {
       "@type": "Question",
-      "name": "进行 Dirac 发送需要什么？",
+      "name": "Dirac 抓包发送需要什么？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "一份你自己向接收机进行 Dirac Live 发送的 pcap 或 pcapng 录制文件。应用在发送任何内容之前会先检查它。"
@@ -175,19 +176,81 @@
     },
     {
       "@type": "Question",
-      "name": "为什么发送的滤波器会消失？",
+      "name": "发送的滤波器集会被保存吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "发送的滤波器集是暂存的，并未保存。扬声器预设变化时，接收机会丢弃它。"
+        "text": "只有结果显示“已保留”时才会。发送会把滤波器集写入所选槽位，选中该槽位并回读。结果会显示已保留、未保留或未知。在 Cinema 30 的扬声器预设 1 上，已保留的槽位在两次预设往返切换和 70 秒待机后依然存在。"
       }
     },
     {
       "@type": "Question",
-      "name": "我发送曲线时会覆盖我的 Dirac 滤波器吗？",
+      "name": "在提交步骤停止的发送，应该重试吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "只有在你同意时才会。应用会先询问，选择取消则滤波器保持不变。"
+        "text": "不要。请等待接收机稳定下来，然后在 Dirac Live 卡片上读取该槽位。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "发送 Audyssey 曲线会清除我的 Dirac 滤波器吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只有在你同意时才会。应用会先询问“在 Speaker Preset 上清除 Dirac Live”，点按“取消”则不动滤波器。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dirac 发送会消耗一次免费发送吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "会。在 NexusDeck Free 上，Dirac 抓包发送计入 15 次免费发送。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#howto",
+  "name": "如何把录制的 Dirac Live 抓包发送到某个槽位",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "打开面板",
+      "text": "在“扬声器设置”上，点按 DIRAC LIVE 卡片上的“发送 Dirac 抓包”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "选择抓包文件",
+      "text": "点按“选择抓包文件”，选取你的 pcap 或 pcapng 录制文件。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "选择槽位",
+      "text": "在“发送到槽位”下，点按接收机列出的某个槽位，例如Slot 1。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "阅读注意事项",
+      "text": "面板写明 Speaker Preset，并说明该槽位会被替换。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "点按“发送”",
+      "text": "进度显示“正在发送 N / 总数”。不要重试在提交步骤停止的发送。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "查看结果",
+      "text": "应用会告诉你该集已保留、未保留还是未知。"
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -240,26 +304,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; Dirac Live</div>
-    <div class="eyebrow">Dirac Live</div>
+    <div class="eyebrow">Dirac Live 与 Audyssey</div>
     <h1>Dirac Live：读取、切换、<span class="g">重放你自己的发送</span></h1>
-    <p>NexusDeck 读取 Dirac Live 槽位、在槽位之间切换，并重放你自己录制的发送。它不构建任何 Dirac 滤波器，也不编辑任何滤波器。</p>
+    <p>“扬声器设置”下的 DIRAC LIVE 卡片读取槽位、在它们之间切换，并重放你录制的 Dirac Live 发送内容。NexusDeck 不构建也不编辑任何 Dirac 滤波器。</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">应用能做什么</div><h2>三件事，不构建滤波器</h2></div>
-<p class="lead">Dirac Live 滤波器由电脑上的 Dirac Live 程序生成。应用不会生成或更改它们。</p><table class="t"><thead><tr><th>操作</th><th>结果</th></tr></thead><tbody><tr><td>读取</td><td>显示接收机列出的槽位，以及槽位中是否有滤波器</td></tr><tr><td>切换</td><td><b>更改 Dirac Live</b> 会打开“选择 Dirac Live 使用的内容”。接收机的回应会被读回</td></tr><tr><td>重放</td><td><b>发送 Dirac 录制文件</b>会重放你录制的发送</td></tr></tbody></table><p class="lead">Dirac .liveproject 文件仅供查看。它的测量数据会被读取，滤波器不会。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">概览</div><h2>NexusDeck 对 Dirac Live 做什么</h2></div>
+<div><div><p class="lead">Dirac Live 滤波器由电脑上的 Dirac Live 程序生成。NexusDeck 对它们做三件事：读取接收机列出的槽位，通过读回确认在它们之间切换，并重放你自己录制的 Dirac Live 发送内容。</p>
+<p>卡片自己的说法是：“Dirac Live 滤波器由电脑上的 Dirac Live 程序生成。本应用可以在接收机列出的槽位之间切换，并重放你录制的 Dirac Live 发送内容；它绝不会更改滤波器。”</p>
+<ol class="steps"><li><b>打开“预设”。</b>点按<b>预设</b>标签页。请参阅<a href="/zh-hans/guide/presets-and-backups/">“预设”标签页</a>。</li><li><b>打开扬声器设置。</b>点按<b>扬声器设置</b>一行。请参阅<a href="/zh-hans/guide/speaker-settings/">扬声器设置</a>。</li><li><b>滚动到底部。</b><b>DIRAC LIVE</b> 卡片位于扬声器表格下方，<a href="/zh-hans/guide/audyssey-settings/">AUDYSSEY</a> 卡片上方。</li></ol>
+<p>本页的截图来自内置演示接收机。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>只有接收机列出 Dirac Live 时才会显示该卡片。如果你没有看到它，说明你的接收机没有报告 Dirac Live。NexusDeck 不构建也不编辑任何 Dirac 滤波器。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">切换</div><h2>从接收机列出的内容中选择</h2></div>
-<p class="lead">面板上写着“这会从接收机列出的选项中选择一个。不会发送或更改任何 Dirac 滤波器。”按下<b>使用此项</b>。应用随后会报告“Dirac Live 现在是 {state}。接收机已确认。”如果接收机报告了别的结果，应用会如实说明。内容无法读取的槽位不会提供选择。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">卡片</div><h2>DIRAC LIVE 卡片</h2></div>
+<div class="feat rev"><div><p class="lead">卡片显示 Dirac Live 当前使用的内容，然后每个槽位一行。</p>
+<ol class="steps"><li><b>阅读状态。</b>例如“Off”，或正在使用的槽位。</li><li><b>阅读槽位。</b>每个显示为“Slot {slot}，{name}”。如果接收机没有给出名称，则显示“未报告名称”。如果无法读取名称，则显示“未读取名称”。</li><li><b>刷新。</b>刷新图标“再次从接收机读取 Dirac Live”会重新读取卡片。</li></ol>
+<p>槽位属于正在使用的 Speaker Preset。要查看另一个预设的槽位，请先切换。请参阅<a href="/zh-hans/guide/switch-speaker-preset/">切换 Speaker Preset</a>。</p></div>
+<div class="shots one"><img alt="Dirac Live 槽位列表特写，有三个未命名的槽位，以及“应用绝不更改滤波器”的范围说明" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>“未读取名称”表示接收机没有回应名称查询。请点按刷新。如果仍然如此，请检查接收机是否开机且可连接，请参阅<a href="/zh-hans/guide/troubleshooting/">故障排除</a>。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">重放你自己的发送</div><h2>你需要提供什么</h2></div>
-<p class="lead">用 Dirac Live 软件向接收机录制一次 Dirac Live 发送，并保存为 pcap 或 pcapng 数据包捕获文件。用<b>选择录制文件</b>来选取它。应用会把录制文件保存在你的设备上，并先进行检查。它必须包含一次完整的滤波器发送，否则不会发送任何内容。</p><p class="lead">面板标题为“发送 Dirac Live 录制文件”。在<b>发送到槽位</b>下选择一个槽位。它会发送到接收机当前所用的扬声器预设，并替换该槽位中的现有内容。应用按录制内容原样重放，只改写槽位字段。它会在运行时找到接收机的 Dirac Live 端口。</p><p class="lead">最后的提交步骤绝不会重试。如果发送在此处中断，请等待接收机稳定后再读取该槽位。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">切换</div><h2>更改 Dirac Live</h2></div>
+<div class="feat"><div><p class="lead"><b>更改 Dirac Live</b> 会从接收机列出的选项中选择一个，例如某个槽位或关闭。面板写道：“这会从接收机列出的选项中选择一个。不会发送或更改任何 Dirac 滤波器。”</p>
+<ol class="steps"><li><b>点按“更改 Dirac Live”。</b>“选择 Dirac Live 使用的内容”面板会打开。</li><li><b>选择一个选项。</b>只列出接收机报告的选项。</li><li><b>点按“使用此项”。</b>应用发送切换命令，然后再次询问接收机 Dirac Live 正在使用什么。</li><li><b>查看结果。</b>一条消息会说明接收机确认了什么。</li></ol></div>
+<div class="shots one"><img alt="演示接收机上的“选择 Dirac Live 使用的内容”面板，说明没有槽位包含 Dirac Live 滤波器，并带有“关闭”按钮" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>如果没有任何槽位包含滤波器，就没有可选择的内容：“接收机报告所用扬声器预设的任何槽位中都没有 Dirac Live 滤波器，所以这里没有可选择的槽位。”请点按<b>关闭</b>。演示接收机会显示这一点，因为它不保留滤波器。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">暂存，未保存</div><h2>结果的含义</h2></div>
-<p class="lead">接收机暂时持有发送的滤波器集，但不会保存。扬声器预设变化时，它会丢弃该滤波器集。发送之后，应用会选中该槽位并读回，然后告诉你发生了下列哪种情况。</p><ul><li>“已发送并保留”：接收机在该槽位上读到 Dirac Live，且槽位仍保存着你的滤波器集。</li><li>“未保留”：该槽位未被选中，或已不再保存该滤波器集。</li><li>“不确定是否保留”：接收机没有回应。</li></ul><p class="lead">之后最长 2 分钟内，接收机可能会忽略扬声器预设的更改。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">结果</div><h2>切换会报告什么</h2></div>
+<div><div><p class="lead">切换之后，应用会重新读取 Dirac Live 并引述接收机的回答。</p>
+<ol class="steps"><li><b>已确认。</b>“Dirac Live 现在是 {state}。接收机已确认。”</li><li><b>无需更改。</b>“Dirac Live 本来就是 {state}，因此没有发送任何内容。”</li><li><b>回答不同。</b>“请求的 Dirac Live 为 {requested}，但接收机报告为 {reported}。”</li><li><b>没有回应。</b>“请求的 Dirac Live 为 {requested}，但再次询问时接收机没有回应，因此目前使用的是什么未知。”</li></ol></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果结果是“未知”，请先点按卡片上的刷新，再更改其他任何内容。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">擦除保护与免费版</div><h2>保护与限制</h2></div>
-<p class="lead">在任何曲线发送之前，应用会读取目标预设的 Dirac 槽位。如果某个槽位中有滤波器，它会询问“要擦除扬声器预设 {preset} 上的 Dirac Live 吗？”，你可以选择<b>取消</b>或<b>擦除并发送</b>。取消不会写入任何内容，也不计入次数。请参阅<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。</p><p class="lead">Dirac 发送遵循免费版规则：仅限预设 1，计入 15 次之内。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送之前</div><h2>Dirac 抓包发送需要什么</h2></div>
+<div><div><p class="lead"><b>发送 Dirac 抓包</b>会重放你自己录制的发送内容。面板写道：“这会按录制原样重放你自己录制的 Dirac Live 发送内容。滤波器不会在这里被更改或生成。”</p>
+<ol class="steps"><li><b>在 Dirac Live 中制作滤波器。</b>像往常一样使用电脑上的 Dirac Live 程序。</li><li><b>录制它的发送。</b>把这次发往你接收机的发送的网络流量，抓取为 pcap 或 pcapng 文件。</li><li><b>把文件放到此设备上。</b>应用会把所选的抓包文件保留在设备上，供之后的发送使用。</li></ol>
+<p>应用会自行找到接收机的 Dirac Live 端口。只有录制内容中的槽位字段会被更改，因此它会落入你选择的槽位。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>未通过应用检查的抓包不会发送：“抓包未通过检查，因此没有发送任何内容。”如果文件无法保留，应用会显示“无法在此设备上保留该抓包。”</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>发送 Dirac 抓包，分步说明</h2></div>
+<div class="feat rev"><div><p class="lead">每次发送都会替换接收机当前所在 Speaker Preset 的一个槽位。</p>
+<ol class="steps"><li><b>点按“发送 Dirac 抓包”。</b>“发送 Dirac Live 抓包”面板会打开。</li><li><b>点按“选择抓包文件”。</b>选取 pcap 或 pcapng 文件。面板显示“{name}：{calls} 次写入调用”。<b>选择另一个文件</b>可更换它。</li><li><b>选择槽位。</b> 在<b>发送到槽位</b>下，点按接收机列出的某个槽位，例如<b>Slot 1</b>。</li><li><b>阅读注意事项。</b>“接收机处于 Speaker Preset 1。滤波器会发往该预设的 slot 1。”以及“这会替换 slot 1 当前保存的内容。”</li><li><b>点按“发送”。</b>进度显示“正在发送 {sent} / {total}”。一个抓包包含数百次调用。</li></ol></div>
+<div class="shots one"><img alt="Dirac 抓包面板提示 Speaker Preset 1 的 slot 1 将被替换，且该预设随后使用 Dirac Live，并带有“发送”按钮" srcset="/screenshots/slots-03-send-sheet-662.webp 662w, /screenshots/slots-03-send-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-03-send-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>“接收机没有在它的 Dirac Live 端口上应答。请将其开机后重试。”面板还会警告：“发送之后，应用会在 Speaker Preset 1 上为 Dirac Live 选中 Slot 1，以便接收机保留它。该预设随后使用 Dirac Live 而不是 Audyssey。”</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送之后</div><h2>已保留、未保留或未知</h2></div>
+<div><div><p class="lead">发送会用接收机自己的 Dirac Live 命令，把滤波器集写入你选择的槽位，然后选中该槽位，并回读所选结果。结果界面会说明发生了三种情况中的哪一种。只有“已保留”才表示已保存。</p>
+<ol class="steps"><li><b>已保留。</b>“已发送并保留。接收机在 Slot {slot} 上读取到 Dirac Live，且 Slot {slot} 仍保存着你发送的滤波器组。”</li><li><b>未保留。</b>例如“未保留。Slot {slot} 不再保存你发送的滤波器组。”或“未保留。接收机处于 Speaker Preset {now}，而滤波器组发往了 Speaker Preset {sentTo}，因此没有选中该槽位。”</li><li><b>未知。</b>“不确定是否已保留。接收机没有回答 Slot {slot} 是否已被选中并仍保存着你发送的滤波器组。”</li></ol></div>
+</div>
+<div class="note"><b>可能出错的地方。</b>“之后，接收机可能会在最长 2 分钟内忽略扬声器预设的更改。”该扬声器预设现在使用 Dirac Live 而不是 Audyssey。在 Cinema 30 的扬声器预设 1 上实测：已保留的槽位在两次扬声器预设往返切换和 70 秒待机后依然存在。未测量：拔掉接收机电源、音频，或你听到的是哪种校正。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">提交步骤</div><h2>提交步骤之后不要重试</h2></div>
+<div><div><p class="lead">Dirac 发送的最后一步会提交滤波器组。应用绝不会自行重复这一步，你也不应该重复。</p>
+<ol class="steps"><li><b>如果发送在提交步骤停止，</b>请不要再次点按“发送”。</li><li><b>等待。</b>面板写道：“不要重试在提交步骤停止的发送。请等待接收机稳定下来，然后读取该槽位。”</li><li><b>读取槽位。</b>点按 DIRAC LIVE 卡片上的刷新，查看该槽位保存着什么。</li></ol></div>
+</div>
+<div class="note"><b>可能出错的地方。</b>应用本身从不重试提交步骤。该集是否已保留，请看结果界面，参见上一节。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">曲线发送</div><h2>Dirac Live 与 Audyssey 曲线发送</h2></div>
+<div><div><p class="lead">把 .ady 或 .oca 文件发送到使用 Dirac Live 的预设，会清除该预设上的 Dirac Live。应用会先询问：“在 Speaker Preset {preset} 上清除 Dirac Live？”并提供<b>清除并发送</b>。</p>
+<ol class="steps"><li><b>阅读警告。</b>“NexusDeck 不保留 Dirac Live 滤波器的副本。要找回它们，请从 Dirac Live 程序重新发送。”</li><li><b>做出选择。</b>在通常的<a href="/zh-hans/guide/preset-backups/">预设备份</a>之后，<b>清除并发送</b>会继续执行。“取消”则不动滤波器。</li></ol>
+<p>完整的发送流程见<a href="/zh-hans/guide/send-to-receiver/">发送曲线</a>。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果应用无法检查，它会显示“未检查 Speaker Preset {preset} 上的 Dirac Live”。请把它当作发送之前先看一下的理由。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free 与限制</div><h2>Free、Pro 以及不提供的内容</h2></div>
+<div class="feat rev"><div><p class="lead">Dirac 抓包发送计入 15 次免费发送。切换槽位不会发送滤波器。</p>
+<ol class="steps"><li><b>不构建或编辑滤波器。</b>请使用 Dirac Live 程序。</li><li><b>不自动切换预设。</b>Dirac 发送之后，应用绝不会自行切换预设。</li><li><b>写入关闭时不能发送。</b>发送按钮会被隐藏。</li><li><b>项目文件。</b>.liveproject 只显示测量数据，请参阅<a href="/zh-hans/guide/measurements/">测量数据</a>。</li></ol>
+<p>请参阅 <a href="/zh-hans/guide/free-and-pro/">Free 与 Pro</a>。</p></div>
+<div class="shots one"><img alt="演示接收机的扬声器设置，屏幕底部 DIRAC LIVE 卡片位于 AUDYSSEY 卡片上方" srcset="/screenshots/eqcard-01-card-662.webp 662w, /screenshots/eqcard-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/eqcard-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>如果你期待的按钮不见了，请检查接收机写入已开启，并且接收机列出了 Dirac Live。</div>
 </div></section>
 
 <section id="faq">
@@ -268,10 +383,21 @@
       <div class="eyebrow">常见问题</div>
       <h2>常见问题解答</h2>
     </div>
-    <details open><summary>NexusDeck 能生成 Dirac Live 滤波器吗？</summary><div class="body">不能。Dirac Live 滤波器来自 Dirac Live 程序。应用只读取槽位、在槽位之间切换，以及重放你自己录制的发送。</div></details>
-    <details><summary>进行 Dirac 发送需要什么？</summary><div class="body">一份你自己向接收机进行 Dirac Live 发送的 pcap 或 pcapng 录制文件。应用在发送任何内容之前会先检查它。</div></details>
-    <details><summary>为什么发送的滤波器会消失？</summary><div class="body">发送的滤波器集是暂存的，并未保存。扬声器预设变化时，接收机会丢弃它。</div></details>
-    <details><summary>我发送曲线时会覆盖我的 Dirac 滤波器吗？</summary><div class="body">只有在你同意时才会。应用会先询问，选择取消则滤波器保持不变。</div></details>
+    <details open><summary>NexusDeck 能生成 Dirac Live 滤波器吗？</summary><div class="body">不会。Dirac Live 滤波器由电脑上的 Dirac Live 程序生成。应用读取槽位、在它们之间切换，并重放你自己录制的发送内容。</div></details>
+    <details><summary>Dirac 抓包发送需要什么？</summary><div class="body">一份你自己向接收机进行 Dirac Live 发送的 pcap 或 pcapng 录制文件。应用在发送任何内容之前会先检查它。</div></details>
+    <details><summary>发送的滤波器集会被保存吗？</summary><div class="body">只有结果显示“已保留”时才会。发送会把滤波器集写入所选槽位，选中该槽位并回读。结果会显示已保留、未保留或未知。在 Cinema 30 的扬声器预设 1 上，已保留的槽位在两次预设往返切换和 70 秒待机后依然存在。</div></details>
+    <details><summary>在提交步骤停止的发送，应该重试吗？</summary><div class="body">不要。请等待接收机稳定下来，然后在 Dirac Live 卡片上读取该槽位。</div></details>
+    <details><summary>发送 Audyssey 曲线会清除我的 Dirac 滤波器吗？</summary><div class="body">只有在你同意时才会。应用会先询问“在 Speaker Preset 上清除 Dirac Live”，点按“取消”则不动滤波器。</div></details>
+    <details><summary>Dirac 发送会消耗一次免费发送吗？</summary><div class="body">会。在 NexusDeck Free 上，Dirac 抓包发送计入 15 次免费发送。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/audyssey-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Audyssey 设置</h3><p>更改 MultEQ 曲线、Dynamic EQ 和 Dynamic EQ 参考电平，每项都会从接收机读回确认。</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,9 +425,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

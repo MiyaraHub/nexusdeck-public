@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Högtalarinställningar - NexusDeck</title>
-<meta name="description" content="Läs de högtalaravstånd, trimmar och delningsfrekvenser som din mottagare från Denon eller Marantz rapporterar för en preset. NexusDeck visar dem men ändrar dem aldrig." />
+<title>Högtalarinställningar: avstånd, trim, delningsfrekvenser | NexusDeck</title>
+<meta name="description" content="Läs de högtalaravstånd, trimvärden och delningsfrekvenser som din Denon- eller Marantz-receiver rapporterar för ett preset, döp presetet i appen och uppdatera den levande avläsningen." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Högtalarinställningar - NexusDeck" />
-<meta property="og:description" content="Läs de högtalaravstånd, trimmar och delningsfrekvenser som din mottagare från Denon eller Marantz rapporterar för en preset. NexusDeck visar dem men ändrar dem aldrig." />
+<meta property="og:title" content="Högtalarinställningar: avstånd, trim, delningsfrekvenser | NexusDeck" />
+<meta property="og:description" content="Läs de högtalaravstånd, trimvärden och delningsfrekvenser som din Denon- eller Marantz-receiver rapporterar för ett preset, döp presetet i appen och uppdatera den levande avläsningen." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/speaker-settings/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Högtalarinställningar - NexusDeck" />
-<meta name="twitter:description" content="Läs de högtalaravstånd, trimmar och delningsfrekvenser som din mottagare från Denon eller Marantz rapporterar för en preset. NexusDeck visar dem men ändrar dem aldrig." />
+<meta name="twitter:title" content="Högtalarinställningar: avstånd, trim, delningsfrekvenser | NexusDeck" />
+<meta name="twitter:description" content="Läs de högtalaravstånd, trimvärden och delningsfrekvenser som din Denon- eller Marantz-receiver rapporterar för ett preset, döp presetet i appen och uppdatera den levande avläsningen." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/speaker-settings/#article",
       "headline": "Högtalarinställningar",
-      "description": "Läs de högtalaravstånd, trimmar och delningsfrekvenser som din mottagare från Denon eller Marantz rapporterar för en preset. NexusDeck visar dem men ändrar dem aldrig.",
+      "description": "Läs de högtalaravstånd, trimvärden och delningsfrekvenser som din Denon- eller Marantz-receiver rapporterar för ett preset, döp presetet i appen och uppdatera den levande avläsningen.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "sv",
-      "image": "https://nexusdeck.app/screenshots/phone-speakers.webp"
+      "image": "https://nexusdeck.app/screenshots/speaker-01-top.webp"
     }
   ]
 }
@@ -171,12 +171,12 @@
       "name": "Varför ser jag bara live-värden för en preset?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mottagaren rapporterar bara den aktiva presetten, så live-värden kan bara läsas för den högtalarpresetten. Andra presets visar lagrade värden från säkerhetskopior."
+        "text": "Receivern rapporterar bara det aktiva presetet, så levande värden kan bara läsas för det Speaker Presetet. Andra presets visar värden från säkerhetskopian som togs före den senaste sändningen."
       }
     },
     {
       "@type": "Question",
-      "name": "Går presetens smeknamn till mottagaren?",
+      "name": "Går presetnamnet till receivern?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Nej. Namnet sparas bara i den här appen, och mottagaren kallar fortfarande presetten vid dess nummer."
@@ -184,11 +184,53 @@
     },
     {
       "@type": "Question",
+      "name": "Hur långt får ett presetnamn vara?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Upp till 40 tecken. Movies, Music och Night erbjuds som förslag, och Ta bort namn rensar det."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Ändrar något på min mottagare när jag öppnar den här skärmen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Högtalarvärdena läses en gång per öppning, bara med läsfrågor. Skrivningar sker bara om du använder korten Audyssey eller Dirac Live på samma skärm."
+        "text": "Nej. Den läser en gång per öppning med enbart läsfrågor. Skrivningar sker bara om du använder korten Dirac Live eller Audyssey på samma skärm."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/speaker-settings/#howto",
+  "name": "Så döper du ett speaker preset",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna Högtalarinställningar",
+      "text": "På fliken Presets, välj presetet och tryck på Högtalarinställningar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tryck på Namnge Speaker Preset",
+      "text": "Knappen sitter under presetkortet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Skriv eller välj ett namn",
+      "text": "Upp till 40 tecken, eller tryck på Movies, Music eller Night."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Tryck på Spara",
+      "text": "Presetet visas med det namnet i den här appen. Inget skickas till receivern."
     }
   ]
 }
@@ -228,6 +270,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -241,57 +284,71 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Högtalarinställningar</div>
-    <div class="eyebrow">Mottagare</div>
+    <div class="eyebrow">Högtalarförinställningar</div>
     <h1>Högtalar<span class="g">inställningar</span></h1>
-    <p>Se de avstånd, trimmar och delningsfrekvenser som din mottagare rapporterar för en högtalarpreset. NexusDeck läser dem bara. Att ändra dem är AVR Maestros uppgift.</p>
+    <p>Se de avstånd, trimvärden och delningsfrekvenser som din receiver rapporterar för ett Speaker Preset, och ge presetet ett namn. NexusDeck läser bara dessa värden. Att ändra dem är AVR Maestros uppgift.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Öppna den</div><h2>Var du hittar det</h2></div>
-    <ol>
-      <li>Öppna fliken <b>Presets</b>.</li>
-      <li>Tryck på <b>Speaker settings</b>. Den visar hur många kanaler det finns.</li>
-    </ol>
-    <p class="lead">Skärmen markerar presetten <b>ACTIVE</b> eller <b>NOT ACTIVE</b> och har avsnitten <b>ROOM CORRECTION</b> och <b>SPEAKER SETTINGS</b>. En tabell listar SPEAKER CHANNEL, DISTANCE och TRIM. En annan listar SPEAKER GROUP och CROSSOVER.</p>
-    <div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px 0 0">
-      <figure><img alt="Skärmen med högtalarinställningar för demomottagaren" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Skärmen med högtalarinställningar, visad på demomottagaren.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Skrivskyddat</div><h2>Vad den läser, och när</h2></div>
-    <ul>
-      <li>Den läser mottagaren en gång varje gång du öppnar skärmen. Tryck på <b>Refresh</b> för att läsa igen.</li>
-      <li>Live-värden visas bara för den aktiva presetten.</li>
-      <li>För en preset som inte är aktiv visas lagrade värden från säkerhetskopior märkta "Before the last send" med en tid.</li>
-      <li>Högtalare som inte är kända som anslutna döljs, och en notering förklarar varför.</li>
-    </ul>
-    <p class="lead">NexusDeck skriver aldrig en högtalarnivå, ett avstånd eller en delningsfrekvens. Den enda delningsfrekvensskrivning som provades på en riktig mottagare flyttade en inställning utan väg tillbaka, så appen gör det inte. Att redigera nivåer, avstånd och delningsfrekvenser är AVR Maestros uppgift.</p>
-    <p class="lead">Demomottagaren läser dessa värden från minnet, så ingenting rör ditt nätverk medan du tittar runt.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Namn</div><h2>Ge en högtalarpreset ett namn</h2></div>
-    <p class="lead">Tryck på <b>Name</b> för att ge en preset ett smeknamn. Movies, Music och Night är förslag. <b>Remove name</b> rensar det och <b>Save</b> behåller det. Namnet stannar i den här appen och ingenting skickas till mottagaren.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Andra kort</div><h2>Kort på samma skärm som verkligen påverkar mottagaren</h2></div>
-    <ul>
-      <li><b>Audyssey-kortet:</b> MultEQ-kurvan, Dynamic EQ på eller av och Dynamic EQ:s referensnivå (0, 5, 10 eller 15 dB). Varje ändring läses tillbaka från mottagaren.</li>
-      <li><b>Dirac Live-kortet:</b> visas bara när mottagaren har Dirac Live. Se <a href="/sv/guide/dirac-live/">Dirac Live</a>.</li>
-    </ul>
-    <p class="lead" style="margin-top:18px">För att skicka en kalibreringsfil till en preset, se <a href="/sv/guide/send-to-receiver/">Skicka till din mottagare</a>. För säkerhetskopior och presets, se <a href="/sv/guide/presets-and-backups/">Presets och säkerhetskopior</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Översikt</div><h2>Vad Högtalarinställningar visar</h2></div>
+<div class="feat"><div><p class="lead">Högtalarinställningar visar ett högtalarförval: dess namn, om det är aktivt, dess rumskorrigering, senaste säkerhetskopia och en tabell med högtalaravstånd, trimningar och delningsfilter. Längst ned finns korten Dirac Live och Audyssey.</p>
+<ol class="steps"><li><b>Öppna Förinställningar.</b> Tryck på fliken <b>Förinställningar</b>. Se <a href="/sv/guide/presets-and-backups/">Fliken Förinställningar</a>.</li><li><b>Välj ett preset.</b> Tryck på dess rad i listan.</li><li><b>Tryck på Högtalarinställningar.</b> Raden under <b>Jämför presets</b> öppnar skärmen för det preset du valde.</li><li><b>Vänta på avläsningen.</b> Om presetet är aktivt läser appen dess högtalarinställningar från receivern en gång.</li></ol>
+<p>Skärmbilderna på den här sidan kommer från den inbyggda demoreceivern, så tabellen lyder "Från den inbyggda demon".</p></div>
+<div class="shots one"><img alt="Högtalarinställningar för Speaker Preset 1 på demoreceivern, markerat AKTIV, med rumskorrigering, senaste säkerhetskopians tid och kanaltabellen" srcset="/screenshots/speaker-01-top-662.webp 662w, /screenshots/speaker-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad som kan gå fel.</b> Skärmen säger "Använd AVR Maestro för att ändra nivåer, avstånd och delningsfrekvenser." Den här skärmen läser värdena och kan inte ändra dem; en sändning skriver bara de värden som dess fil innehåller. Det finns ingen redigeringsknapp, med flit.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Presetkort</div><h2>Presetkortet högst upp</h2></div>
+<div><div><p class="lead">Det första kortet anger presetet, visar <b>AKTIV</b> eller <b>INTE AKTIV</b>, receivern och raden <b>RUMSKORRIGERING</b>.</p>
+<ol class="steps"><li><b>Kontrollera märket.</b> <b>AKTIV</b> betyder att receivern spelar det här presetet nu.</li><li><b>Läs rumskorrigeringen.</b> Till exempel "Dirac Live är av. Receivermotorn är Audyssey MultEQ XT32." Receivern rapporterar den bara för det aktiva presetet.</li><li><b>Kontrollera säkerhetskopieraden.</b> "Senaste säkerhetskopia före en sändning: {time}", eller "Inget har skickats från den här appen till det här presetet än, så det finns ingen säkerhetskopia av det."</li></ol>
+<p>Säkerhetskopior behandlas under <a href="/sv/guide/preset-backups/">Presetkopior</a>.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om receivern inte säger vilket preset som är aktivt lyder kortet "Receivern svarade inte vilket speaker preset som är aktivt." och levande värden kan inte läsas: "Levande värden kan inte läsas förrän receivern säger vilket preset som är aktivt."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Namnge ett preset</div><h2>Ge ett Speaker Preset ett namn</h2></div>
+<div class="feat"><div><p class="lead">En receiver kallar sina presets med nummer. Du kan ge varje ett namn i appen, till exempel "Movies", så att du kan skilja dem åt på fliken Presets.</p>
+<ol class="steps"><li><b>Tryck på Namnge Speaker Preset 1.</b> Knappen sitter under presetkortet.</li><li><b>Skriv ett namn.</b> Upp till 40 tecken. Fältet räknar ned, till exempel "40 tecken kvar".</li><li><b>Eller tryck på ett förslag.</b> <b>Movies</b>, <b>Music</b> eller <b>Night</b>.</li><li><b>Tryck på Spara.</b> Appen säger "Speaker Preset 1 visas nu som "Movies" i den här appen." Eller tryck på <b>Avbryt</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Dialogrutan Namnge Speaker Preset 1 med 40 tecken kvar, förslagen Movies, Music och Night, Avbryt och Spara" srcset="/screenshots/speaker-03-name-preset-662.webp 662w, /screenshots/speaker-03-name-preset.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-03-name-preset.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Steg 2: skriv ett namn eller välj ett.</figcaption></figure><figure><img alt="Högtalarinställningar efter namngivningen, med kortrubriken Speaker Preset 1 · Movies och märket AKTIV" srcset="/screenshots/speaker-04-named-662.webp 662w, /screenshots/speaker-04-named.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-04-named.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Steg 4: kortet visar namnet.</figcaption></figure></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Dialogrutan säger: "Det här namnet sparas bara i den här appen. Inget skickas till receivern, och receivern fortsätter kalla det vid dess nummer." För att rensa ett namn, använd <b>Ta bort namn</b>. Om sparandet misslyckas säger appen "Namnet sparades inte. Receivern rördes inte."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanaltabell</div><h2>Avstånd, trim och delningsfrekvenser</h2></div>
+<div class="feat rev"><div><p class="lead">Under <b>HÖGTALARINSTÄLLNINGAR</b> finns två tabeller. Den första har kolumnerna <b>HÖGTALARKANAL</b>, <b>AVSTÅND</b> och <b>TRIM</b>. Den andra har <b>HÖGTALARGRUPP</b> och <b>DELNINGSFREKVENS</b>.</p>
+<ol class="steps"><li><b>Läs en kanalrad.</b> Varje rad har receiverns kod och ett namn, till exempel "FL Främre vänster 2.43 m 0.0 dB".</li><li><b>Läs subwoofrarna.</b> De listas sist, till exempel SW och SW2, med eget avstånd och trim.</li><li><b>Läs delningsfrekvenserna.</b> Delningsfrekvenser gäller per högtalargrupp, till exempel Främre, Center eller Surround, till exempel "80 Hz" eller "Fullt band".</li></ol>
+<p>"Kanaler och högtalargrupper som receivern rapporterar utan högtalare listas inte." Så bara de högtalare som receivern rapporterar som närvarande visas.</p></div>
+<div class="shots one"><img alt="Högtalarkanaltabellen med avstånd och trim för 13 kanaler, sedan högtalargruppstabellen med delningsfrekvenser på 80 Hz" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om en lista klipptes av: "Receivern slutförde inte varje lista, så rader kan saknas." Rader under "Inte känd för att vara ansluten" betyder att receivern inte sa om en högtalare finns, så ett värde där kan vara dess standardvärde. "Högtalaren känns inte igen" markerar en kod som appen inte känner till.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Källa</div><h2>Var värdena kommer ifrån</h2></div>
+<div><div><p class="lead">Raden under <b>HÖGTALARINSTÄLLNINGAR</b> anger varifrån siffrorna kom och när. Kontrollera den innan du litar på ett värde.</p>
+<ol class="steps"><li><b>"Live från receivern · {time}".</b> Läst från receivern när du öppnade skärmen eller tryckte på <b>Uppdatera</b>.</li><li><b>"Från den inbyggda demon · {time}".</b> Demoreceivern.</li><li><b>"Före den senaste sändningen · {time}".</b> Hämtat från säkerhetskopian som sparades före den senaste sändningen. Skärmen lägger till "Det här är värdena som sändningen ersatte, inte vad receivern håller nu."</li><li><b>"Inte läst från receivern än".</b> Ingen levande avläsning och ingen säkerhetskopia.</li></ol>
+<p>Varför bara ett preset kan vara levande: "Receivern rapporterar bara det aktiva presetet, så levande värden kan bara läsas för Preset {preset}." För att se levande värden för det andra presetet, växla till det först. Se <a href="/sv/guide/switch-speaker-preset/">Växla speaker preset</a>.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> "Lagrade högtalarinställningar är oläsliga" eller "Högtalarinställningarna hämtades inte med säkerhetskopian" betyder att säkerhetskopian inte har någon användbar tabell. En ny <a href="/sv/guide/send-to-receiver/">sändning</a> eller <b>Säkerhetskopiera nu</b> sparar en ny.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Uppdatera</div><h2>Uppdatera och avläsningen vid öppning</h2></div>
+<div><div><p class="lead">Högtalarinställningar läser receivern en gång varje gång du öppnar den, och bara med läsfrågor. Den läser inte igen när skärmen ritas om. <b>Uppdatera</b> längst ned i tabellen läser igen.</p>
+<ol class="steps"><li><b>Öppna skärmen.</b> Om presetet är aktivt körs en avläsning.</li><li><b>Tryck på Uppdatera.</b> Appen läser det aktiva presetet igen. Om receivern är i standby frågar den innan den slår på den.</li><li><b>Kontrollera tiden.</b> Källraden uppdateras till den nya avläsningen.</li></ol>
+<p>Inget skrivs av en avläsning eller en uppdatering. Bara korten Dirac Live och Audyssey nedanför kan skriva, och bara när du trycker på deras kontroller.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om avläsningen misslyckas: "Receivern svarade inte på läsningen av högtalarinställningarna." Om du öppnar ett preset som inte är aktivt körs ingen levande avläsning, och tabellen visar säkerhetskopierade värden eller "Inte läst från receivern än".</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Surfplatta</div><h2>Högtalarinställningar på en surfplatta</h2></div>
+<div class="feat"><div><p class="lead">På en surfplatta eller ett fönster som är 600 dp brett eller mer flyttas flikarna till ett sidofält och tabellen får mer utrymme. Innehållet är detsamma som på en telefon.</p>
+<ol class="steps"><li><b>Vrid surfplattan.</b> Liggande läge placerar sidofältet till vänster och Högtalarinställningar bredvid.</li><li><b>Rulla ned.</b> Korten Dirac Live och Audyssey följer efter tabellen.</li></ol></div>
+<div class="shots one"><img alt="Surfplattans liggande vy av Högtalarinställningar med navigeringsfältet, Preset 2 markerat AKTIV och en fullständig tabell över delningsfrekvenser" srcset="/screenshots/tablet-06-speaker-settings-landscape-662.webp 662w, /screenshots/tablet-06-speaker-settings-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-06-speaker-settings-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Den här bilden visar Preset 2 med "Inget har skickats från den här appen till det här presetet än, så det finns ingen säkerhetskopia av det." Det är normalt för ett preset du inte har skickat till.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Under tabellen</div><h2>Korten Dirac Live och Audyssey</h2></div>
+<div class="feat rev"><div><p class="lead">Två kort sitter längst ned i Högtalarinställningar. De verkar på receivern som den är nu, inte på det preset du valde.</p>
+<ol class="steps"><li><b>DIRAC LIVE.</b> Visar Dirac Live-läget och slotsen, med <b>Ändra Dirac Live</b> och <b>Skicka en Dirac-inspelning</b>. Se <a href="/sv/guide/dirac-live/">Dirac Live</a>.</li><li><b>AUDYSSEY.</b> Visar MultEQ-kurva, Dynamic EQ och Dynamic EQ-referensnivå, och låter dig ändra dem. Se <a href="/sv/guide/audyssey-settings/">Audyssey-inställningar</a>.</li></ol></div>
+<div class="shots one"><img alt="Nedre delen av Högtalarinställningar med kortet DIRAC LIVE som listar tre slots och kortet AUDYSSEY med Dynamic EQ-kontroller" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Kortet Dirac Live visas bara när receivern listar Dirac Live. Om du inte ser det rapporterade din receiver inte Dirac.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Begränsningar</div><h2>Vad Högtalarinställningar inte gör</h2></div>
+<div><div><p class="lead">Den här skärmen visar de nivåer, avstånd och delningsfrekvenser som receivern har, och AVR Maestro ställer in dem tills vidare. Att ställa in dem från NexusDeck är <a href="/sv/features/#coming-soon">på väg</a>.</p>
+<ol class="steps"><li><b>Inga skrivningar till högtalare.</b> Den här skärmen skickar ingenting. En kurvsändning skriver de nivåer, avstånd och delningsfrekvenser som kurvans fil innehåller.</li><li><b>Ingen kurvvy.</b> Kurvor finns på fliken Kurvor. Se <a href="/sv/guide/curve-page-and-charts/">Kurvsidan</a>.</li><li><b>Inget presetnamn på receivern.</b> Namnen stannar i appen.</li><li><b>Inga mätningar.</b> Appen mäter inte ditt rum. Importerade mätningar öppnas i sin egen visare, se <a href="/sv/guide/measurements/">Mätningar</a>.</li></ol></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om siffrorna ser fel ut för ditt rum, rätta dem på receivern eller i AVR Maestro och tryck sedan på <b>Uppdatera</b>. Se <a href="/sv/guide/troubleshooting/">Felsökning</a> om avläsningen fortsätter misslyckas.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -300,9 +357,22 @@
       <h2>Frågor och svar</h2>
     </div>
     <details open><summary>Kan jag ändra högtalarnivåer, avstånd eller delningsfrekvenser?</summary><div class="body">Nej. NexusDeck visar dem bara. Skärmen säger: "To change levels, distances and crossovers, use AVR Maestro."</div></details>
-    <details><summary>Varför ser jag bara live-värden för en preset?</summary><div class="body">Mottagaren rapporterar bara den aktiva presetten, så live-värden kan bara läsas för den högtalarpresetten. Andra presets visar lagrade värden från säkerhetskopior.</div></details>
-    <details><summary>Går presetens smeknamn till mottagaren?</summary><div class="body">Nej. Namnet sparas bara i den här appen, och mottagaren kallar fortfarande presetten vid dess nummer.</div></details>
-    <details><summary>Ändrar något på min mottagare när jag öppnar den här skärmen?</summary><div class="body">Högtalarvärdena läses en gång per öppning, bara med läsfrågor. Skrivningar sker bara om du använder korten Audyssey eller Dirac Live på samma skärm.</div></details>
+    <details><summary>Varför ser jag bara live-värden för en preset?</summary><div class="body">Receivern rapporterar bara det aktiva presetet, så levande värden kan bara läsas för det Speaker Presetet. Andra presets visar värden från säkerhetskopian som togs före den senaste sändningen.</div></details>
+    <details><summary>Går presetnamnet till receivern?</summary><div class="body">Nej. Namnet sparas bara i den här appen, och mottagaren kallar fortfarande presetten vid dess nummer.</div></details>
+    <details><summary>Hur långt får ett presetnamn vara?</summary><div class="body">Upp till 40 tecken. Movies, Music och Night erbjuds som förslag, och Ta bort namn rensar det.</div></details>
+    <details><summary>Ändrar något på min mottagare när jag öppnar den här skärmen?</summary><div class="body">Nej. Den läser en gång per öppning med enbart läsfrågor. Skrivningar sker bara om du använder korten Dirac Live eller Audyssey på samma skärm.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/presets-and-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Fliken Presets</h3><p>Förinställningslistan, märket AKTIV, Skicka en kurva till Preset N och raderna som leder till säkerhetskopior.</p></a>
+      <a class="gcard" href="/sv/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Byt högtalarförinställning</h3><p>Gör en annan Speaker Preset aktiv, bekräfta bytet och läs vad receivern rapporterar.</p></a>
+      <a class="gcard" href="/sv/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Presetsäkerhetskopior</h3><p>Säkerhetskopiera ett Speaker Preset för hand eller före varje sändning av .ady eller .oca, läs raderna och se varför återställning inte är tillgänglig.</p></a>
+      <a class="gcard" href="/sv/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Jämför förinställningar</h3><p>Se vilka kurvor den här appen senast skickade till Preset 1 och Preset 2, och jämför dem med Jämför senast skickade.</p></a>
+    </div>
   </div>
 </section>
 
@@ -330,9 +400,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

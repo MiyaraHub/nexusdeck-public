@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fonctions de NexusDeck : bibliothèque, éditeur, envoi et comparaison</title>
+<meta name="description" content="Toutes les fonctions de NexusDeck avec de vraies captures d'écran : la bibliothèque de courbes, les graphiques, l'éditeur de gain, l'envoi vers un preset, la comparaison, Batch Map, Dirac Live et la sauvegarde." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/fr/features/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/features/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/features/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/features/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/features/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/features/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/features/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/features/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/features/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/features/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/features/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/features/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/features/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/features/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/features/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/features/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/features/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/features/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/features/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/features/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/features/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/features/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/features/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/features/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/features/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/features/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/features/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/features/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/features/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/features/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/features/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/features/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Fonctions de NexusDeck : bibliothèque, éditeur, envoi et comparaison" />
+<meta property="og:description" content="Toutes les fonctions de NexusDeck avec de vraies captures d'écran : la bibliothèque de courbes, les graphiques, l'éditeur de gain, l'envoi vers un preset, la comparaison, Batch Map, Dirac Live et la sauvegarde." />
+<meta property="og:url" content="https://nexusdeck.app/fr/features/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Fonctions de NexusDeck : bibliothèque, éditeur, envoi et comparaison" />
+<meta name="twitter:description" content="Toutes les fonctions de NexusDeck avec de vraies captures d'écran : la bibliothèque de courbes, les graphiques, l'éditeur de gain, l'envoi vers un preset, la comparaison, Batch Map, Dirac Live et la sauvegarde." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusdeck.app/features/#page",
+      "url": "https://nexusdeck.app/features/",
+      "name": "Tout ce que fait NexusDeck, sur une seule page",
+      "description": "Toutes les fonctions de NexusDeck avec de vraies captures d'écran : la bibliothèque de courbes, les graphiques, l'éditeur de gain, l'envoi vers un preset, la comparaison, Batch Map, Dirac Live et la sauvegarde.",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "fr"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/features/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quels fichiers NexusDeck peut-il envoyer à un récepteur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un fichier .ady ou .oca stocké, une courbe .ady ou .oca modifiée vers le Speaker Preset 1 uniquement, et un envoi Dirac Live que vous avez enregistré vous-même. Les mesures comme .frd, REW .txt, .liveproject et .mqx sont en consultation seule et ne sont jamais envoyées."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'éditeur de courbes crée-t-il de nouveaux filtres ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. L'éditeur place des réductions de gain de 0 dB à -12 dB sur un filtre que le fichier stocké contient déjà et garde le résultat comme une modification à côté de ce fichier. Le fichier stocké n'est jamais remplacé."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles fonctions sont Pro ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comparaison de plusieurs courbes, changement de présélection des HP depuis Rendre actif ou la barre supérieure, Sélect. rapide / Sélect. choix, Mappage par lot et fichiers de sauvegarde de la bibliothèque (.ndbackup). Pro lève aussi les limites de Free sur les envois, les fichiers de courbes et les récepteurs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NexusDeck peut-il changer les niveaux, distances ou fréquences de coupure des enceintes ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AVR Maestro est l'app pour les modifier. Les réglages d'enceintes de NexusDeck les affichent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fonctionne-t-il sur tablette ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Sur tablette, les quatre onglets passent dans une barre latérale et la bibliothèque affiche la liste et la courbe côte à côte."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Fonctionnalités",
+      "item": "https://nexusdeck.app/features/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
+      <a href="/fr/features/" class="active">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
+      <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
+      <a href="/fr/guide/supported-receivers/">Récepteurs</a>
+      <a href="/fr/faq/">FAQ</a>
+      <a href="/fr/download/" class="cta">Télécharger</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; Fonctions</div>
+    <div class="eyebrow">Fonctionnalités</div>
+    <h1>Tout ce que fait NexusDeck, <span class="g">sur une seule page</span></h1>
+    <p>Seize capacités, chacune montrée sur le récepteur de démonstration intégré, chacune liée à son guide pas à pas. Et une liste claire de ce que l'app ne fait pas.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bibliothèque</div><h2>Tous vos fichiers de calibration, dans une seule bibliothèque</h2></div>
+<div class="feat"><div><p class="lead">Importez les fichiers .ady et .oca que produisent MultEQ Editor, A1 Evo AcoustiX et ratbuddyssey. Chacun est vérifié à l'import et conservé sur votre appareil, avec ses canaux, ses filtres et les données d'enceintes prêts à être parcourus.</p>
+<ul class="lead"><li>La recherche lit les noms, les notes et les tags</li><li>Puces de filtre pour .ady, .oca, Favoris et vos dossiers</li><li>Tri par plus récent, mieux noté ou par nom</li><li>Vue liste ou grille, et appui long pour en sélectionner plusieurs</li></ul>
+<p><a href="/fr/guide/library-and-import/">Lire le guide de la bibliothèque</a></p></div>
+<div class="shots one"><img alt="L'onglet Courbes listant les fichiers de calibration .ady et .oca importés, avec la recherche et les puces de filtre en haut" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Organiser</div><h2>Dossiers, tags, notes et remarques</h2></div>
+<div class="feat rev"><div><p class="lead">Donnez à chaque courbe une note en étoiles, une remarque sur la pièce et la place d'écoute, un dossier et autant de tags que vous voulez. Une fois les courbes notées, la bibliothèque peut placer la meilleure en tête.</p>
+<ul class="lead"><li>Dossiers et tags gérés depuis les Réglages</li><li>Déplacer plusieurs courbes vers un dossier en une fois</li><li>Les remarques sont recherchées avec les noms</li><li>Filtrer la bibliothèque par note</li></ul>
+<p><a href="/fr/guide/folders-tags-search/">Lire le guide d'organisation</a></p></div>
+<div class="shots one"><img alt="La carte Organiser sur la page de détails d'une courbe, avec une note, des remarques, un dossier et le tag Movie night" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Graphiques</div><h2>Chaque canal sur un seul graphique</h2></div>
+<div class="feat"><div><p class="lead">La page de la courbe trace la correction de chaque canal de 20 Hz à 20 kHz. Touchez une puce de canal pour l'isoler, ou affichez tous les canaux à la fois pour voir comment ils s'alignent.</p>
+<ul class="lead"><li>Glissez sur le graphique pour lire la fréquence</li><li>Lissage de 1/1 à 1/48 d'octave, tracé uniquement</li><li>La courbe stockée en pointillés derrière la courbe lissée</li><li>Partagez le graphique en PNG ou les données en CSV</li></ul>
+<p><a href="/fr/guide/curve-page-and-charts/">Lire le guide des graphiques</a></p></div>
+<div class="shots one"><img alt="Une page de courbe avec tous les canaux tracés ensemble sur un seul graphique de réponse en fréquence" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Détails</div><h2>Filtres, réponse impulsionnelle et retard de groupe</h2></div>
+<div class="feat rev"><div><p class="lead">La page de détails liste ce que contient le fichier : le récepteur d'origine, le type de MultEQ, la distance, le niveau et la fréquence de coupure de chaque canal, ainsi que les graphiques du filtre, de la réponse impulsionnelle et du retard de groupe.</p>
+<ul class="lead"><li>Les infos du fichier dans un seul tableau</li><li>Distance, niveau et fréquence de coupure par canal, lus dans le fichier</li><li>Bascule réponse impulsionnelle et retard de groupe par canal</li><li>Partagez le fichier stocké octet pour octet</li></ul>
+<p><a href="/fr/guide/curve-details/">Lire le guide des détails</a></p></div>
+<div class="shots one"><img alt="La page de détails d'une courbe avec un graphique de filtre par canal et une bascule réponse impulsionnelle et retard de groupe" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Comparer, Pro</div><h2>Superposer deux courbes</h2></div>
+<div class="feat"><div><p class="lead">Choisissez la courbe A et la courbe B et voyez-les superposées ou côte à côte, avec la différence tracée en dessous. Avec exactement deux courbes, l'analyse A / B ajoute des moyennes par bande et un tableau à fréquences fixes.</p>
+<ul class="lead"><li>Superposition ou côte à côte</li><li>Moyennes par bande, des sub-basses aux aigus</li><li>Un tableau à 12 fréquences fixes</li><li>Écrire A vers le Preset 1 et B vers le Preset 2 depuis le même écran</li></ul>
+<p><a href="/fr/guide/compare-curves/">Lire le guide de comparaison</a></p></div>
+<div class="shots one"><img alt="Le mode Compare de Curve Studio avec deux courbes superposées et leur différence tracée en dessous" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Éditeur de courbe</div><h2>Placer des réductions de gain sur une courbe stockée</h2></div>
+<div class="feat rev"><div><p class="lead">Ajoutez des points sur n'importe quel canal et tirez-les vers le bas, de 0 dB à -12 dB entre 20 Hz et 20 kHz. L'app calcule le filtre et montre qu'il suit vos points. La modification est enregistrée à côté du fichier et le fichier lui-même ne change jamais.</p>
+<ul class="lead"><li>Jusqu'à 16 points par canal</li><li>Ajustez par pas de 0.5 dB, annulez et rétablissez</li><li>Copiez les points d'un canal vers un groupe ou vers tous les canaux</li><li>Un graphique plein écran en paysage</li></ul>
+<p><a href="/fr/guide/edit-gains/">Lire le guide de l'éditeur</a></p></div>
+<div class="shots one"><img alt="L'éditeur de courbes avec un point de réduction de gain placé et abaissé sur le canal avant gauche" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envoyer</div><h2>Envoyer un fichier vers un speaker preset</h2></div>
+<div class="feat"><div><p class="lead">Choisissez un récepteur et un speaker preset, et NexusDeck écrit le fichier sur votre réseau domestique. Il vérifie d'abord le fichier par rapport au récepteur et bloque un fichier qui ne convient pas.</p>
+<ul class="lead"><li>Courbe cible Flat, Reference ou Off pour .ady</li><li>Une sauvegarde du preset est enregistrée avant chaque envoi .ady ou .oca</li><li>Sept étapes nommées pendant l'écriture, jamais un faux pourcentage</li><li>Le récepteur revient au preset où il se trouvait</li></ul>
+<p><a href="/fr/guide/send-to-receiver/">Lire le guide d'envoi</a></p></div>
+<div class="shots one"><img alt="La feuille d'envoi avec le récepteur de démonstration, le Speaker Preset 1 et la courbe cible Flat sélectionnés" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envoi modifié</div><h2>Envoyez votre modification, avec une annulation en une touche</h2></div>
+<div class="feat rev"><div><p class="lead">Un .ady ou .oca modifié va vers le Speaker Preset 1 comme un filtre calculé, et l'app le dit. Ensuite, un bouton d'annulation renvoie le fichier stocké, et l'app vous dit clairement que l'annulation ne peut pas être vérifiée.</p>
+<ul class="lead"><li>Speaker Preset 1 uniquement, le Preset 2 n'est pas modifié</li><li>Indiqué comme calculé, non mesuré</li><li>L'annulation renvoie le fichier stocké</li><li>Jamais qualifié de vérifié, car les filtres ne peuvent pas être relus</li></ul>
+<p><a href="/fr/guide/send-an-edit/">Lire le guide de l'envoi modifié</a></p></div>
+<div class="shots one"><img alt="L'écran d'envoi terminé pour une courbe modifiée, proposant d'annuler en envoyant le fichier stocké vers le Preset 1" srcset="/screenshots/editsend-04-undo-offered-662.webp 662w, /screenshots/editsend-04-undo-offered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-04-undo-offered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Batch Map, Pro</div><h2>Remplir les deux presets en une seule confirmation</h2></div>
+<div class="feat"><div><p class="lead">Choisissez deux fichiers et Batch Map écrit l'un dans le Speaker Preset 1 et l'autre dans le Speaker Preset 2. Chaque preset est sauvegardé d'abord et le récepteur revient au preset où il se trouvait.</p>
+<ul class="lead"><li>Remplir les presets dans l'ordre, ou les échanger</li><li>Une courbe cible par preset</li><li>Une seule confirmation pour les deux écritures</li><li>Une ligne de résultat par preset</li></ul>
+<p><a href="/fr/guide/batch-map/">Lire le guide de Batch Map</a></p></div>
+<div class="shots one"><img alt="Batch Map avec un fichier de courbe attribué au Speaker Preset 1 et un autre au Speaker Preset 2" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Presets</div><h2>Voir et changer les speaker presets</h2></div>
+<div class="feat rev"><div><p class="lead">L'onglet Presets montre chaque speaker preset du récepteur, lequel est actif et ce qui lui a été envoyé en dernier. Activez un preset avec relecture, et nommez les presets pour savoir lequel est lequel.</p>
+<ul class="lead"><li>Preset actif indiqué sur chaque écran</li><li>Envoyer une courbe directement vers le Preset 1 ou 2</li><li>Comparer les derniers envois entre les deux presets</li><li>Changer depuis Rendre actif ou la barre supérieure avec Pro</li></ul>
+<p><a href="/fr/guide/presets-and-backups/">Lire le guide des presets</a></p></div>
+<div class="shots one"><img alt="L'onglet Presets montrant le Speaker Preset 1 et le Speaker Preset 2 sur le récepteur de démonstration, avec l'actif marqué" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Réglages des enceintes</div><h2>Niveaux, distances et fréquences de coupure, en lecture</h2></div>
+<div class="feat"><div><p class="lead">Les réglages d'enceintes lisent le niveau, la distance et le croisement de chaque canal dans le récepteur, une seule fois à l'ouverture. Pour les modifier, utilisez AVR Maestro.</p>
+<ul class="lead"><li>Une lecture par ouverture, requêtes de lecture uniquement</li><li>L'origine de chaque valeur est indiquée</li><li>Nommer un preset, conservé dans cette app</li><li>Actualiser le preset actif</li></ul>
+<p><a href="/fr/guide/speaker-settings/">Lire le guide des réglages des enceintes</a></p></div>
+<div class="shots one"><img alt="Les réglages des enceintes listant chaque canal avec son niveau, sa distance et sa fréquence de coupure lus sur le récepteur de démonstration" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sauvegardes de préréglages</div><h2>Une sauvegarde avant chaque envoi de courbe</h2></div>
+<div class="feat rev"><div><p class="lead">Chaque envoi .ady ou .oca sauvegarde d'abord les réglages du preset, et Sauvegarder maintenant sauvegarde le preset actif à tout moment sans rien envoyer. La liste garde chaque sauvegarde avec sa date et son récepteur.</p>
+<ul class="lead"><li>Sauvegarde automatique avant chaque envoi d'un fichier .ady ou .oca</li><li>Sauvegarder maintenant, rien n'est envoyé</li><li>Supprimer une sauvegarde dont vous n'avez plus besoin</li><li>La restauration est indiquée comme indisponible, avec les raisons</li></ul>
+<p><a href="/fr/guide/preset-backups/">Lire le guide des sauvegardes</a></p></div>
+<div class="shots one"><img alt="La liste des sauvegardes de presets avec une sauvegarde du Speaker Preset 1 faite depuis le récepteur de démonstration" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Slots Dirac Live : lus, changés et envoyés</h2></div>
+<div class="feat"><div><p class="lead">Sur un récepteur qui liste Dirac Live, l'app lit les slots, passe de l'un à l'autre avec relecture, et rejoue un envoi Dirac Live que vous avez enregistré vous-même. Elle ne construit ni ne modifie jamais un filtre.</p>
+<ul class="lead"><li>Noms des slots lus sur le récepteur</li><li>Changer et confirmer la réponse du récepteur</li><li>Rejouer votre propre envoi enregistré vers un slot</li><li>Conservé, non conservé ou inconnu, relu après l'envoi</li></ul>
+<p><a href="/fr/guide/dirac-live/">Lire le guide de Dirac Live</a></p></div>
+<div class="shots one"><img alt="La feuille Changer Dirac Live listant les slots que signale le récepteur de démonstration" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mesures</div><h2>Les mesures à côté de vos courbes</h2></div>
+<div class="feat rev"><div><p class="lead">Importez des fichiers .frd, REW .txt, Dirac Live .liveproject et MultEQ-X .mqx pour les voir à côté des courbes qu'ils ont produites. Tracez chaque enceinte et chaque position de micro, et comparez-les avec Pro.</p>
+<ul class="lead"><li>Réponses par enceinte et par position de micro</li><li>Cibles et réglages d'enceintes MultEQ-X</li><li>Rangées sous leur propre titre dans la bibliothèque</li><li>Ne comptent pas dans la limite de fichiers Free</li></ul>
+<p><a href="/fr/guide/measurements/">Lire le guide des mesures</a></p></div>
+<div class="shots one"><img alt="Un fichier de mesure MultEQ-X affiché comme graphique de réponse dans la visionneuse de mesures" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sauvegarde de la bibliothèque, Pro</div><h2>Toute votre bibliothèque dans un seul fichier</h2></div>
+<div class="feat"><div><p class="lead">Sauvegarder maintenant écrit les courbes, mesures, dossiers, tags et sauvegardes de presets dans un seul fichier .ndbackup. Restaurer depuis une sauvegarde le fusionne avec la bibliothèque ou remplace la bibliothèque par lui.</p>
+<ul class="lead"><li>Un seul fichier pour toute la bibliothèque</li><li>Les modifications voyagent avec leurs courbes</li><li>Fusionner ou remplacer à la restauration</li><li>Les sauvegardes enregistrées sont listées dans l'onglet Sauvegarde</li></ul>
+<p><a href="/fr/guide/library-backup/">Lire le guide de la sauvegarde de bibliothèque</a></p></div>
+<div class="shots one"><img alt="La boîte de dialogue Exporter la bibliothèque listant ce qu'inclut un fichier .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Essayez-le et emportez-le partout</div><h2>Un récepteur de démonstration, téléphone et tablette</h2></div>
+<div class="feat rev"><div><p class="lead">Le récepteur de démonstration intégré vous laisse parcourir chaque flux avant de posséder un récepteur pris en charge, et les envois vers lui n'utilisent jamais un envoi gratuit. Sur tablette, les onglets passent dans une barre latérale et la bibliothèque affiche la liste et la courbe côte à côte.</p>
+<ul class="lead"><li>La démo tourne dans l'app, rien sur le réseau</li><li>Supprimer la démo depuis les Réglages</li><li>Bibliothèque à deux volets sur tablette</li><li>Éditeur plein écran en paysage</li></ul>
+<p><a href="/fr/guide/demo-receiver/">Lire le guide de la démo</a></p></div>
+<div class="shots one"><img alt="La bibliothèque sur tablette avec la liste des courbes à gauche et le graphique de la courbe sélectionnée à droite" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section id="coming-soon"><div class="wrap"><div class="section-head"><div class="eyebrow">En chemin</div><h2>Bientôt disponible</h2></div>
+<ul class="lead">
+<li><span class="status-tag">Bientôt disponible</span> <b>Restaurer une sauvegarde de préréglage.</b> Remettez sur votre récepteur un préréglage d'enceintes sauvegardé, depuis NexusDeck.</li>
+<li><span class="status-tag">Bientôt disponible</span> <b>Réglages d'enceintes depuis NexusDeck.</b> Réglez le niveau, la distance et la fréquence de coupure de chaque enceinte dans l'app, avec chaque valeur relue depuis le récepteur.</li>
+<li><span class="status-tag">Bientôt disponible</span> <b>Modifier et envoyer un fichier MultEQ-X.</b> Modifiez un projet .mqx dans NexusDeck et envoyez-le à votre récepteur.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Des limites assumées</div><h2>Ce que NexusDeck ne fait pas</h2></div>
+<ul class="lead">
+<li>Il ne mesure pas votre pièce et ne génère aucune courbe. Apportez des fichiers de MultEQ Editor, A1 Evo AcoustiX, ratbuddyssey, REW ou Dirac Live.</li>
+<li>Les réglages d'enceintes affichent les niveaux, distances et fréquences de coupure que contient le récepteur, et <a href="https://avrmaestro.com">AVR Maestro</a> les règle pour l'instant. Voir <a href="#coming-soon">Bientôt disponible</a>.</li>
+<li>Il n'envoie jamais de mesure. Les fichiers .frd, REW .txt, .liveproject et .mqx servent à la consultation.</li>
+<li>Il ne construit ni ne modifie aucun filtre Dirac Live. Il rejoue un envoi que vous avez enregistré vous-même.</li>
+<li>Les modifications ne font que réduire, de 0 dB à -12 dB, et une courbe modifiée va uniquement vers le Speaker Preset 1.</li>
+<li>La restauration d'une sauvegarde de préréglage vers le récepteur s'affiche aujourd'hui comme indisponible, avec les raisons. Voir <a href="#coming-soon">Bientôt disponible</a>.</li>
+</ul>
+<p><a href="/fr/guide/free-and-pro/">Comparer Free et Pro</a> ou <a href="/fr/guide/">ouvrir le guide d'utilisation complet</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Questions fréquentes</div>
+      <h2>Questions sur les fonctions</h2>
+    </div>
+    <details open><summary>Quels fichiers NexusDeck peut-il envoyer à un récepteur ?</summary><div class="body">Un fichier .ady ou .oca stocké, une courbe .ady ou .oca modifiée vers le Speaker Preset 1 uniquement, et un envoi Dirac Live que vous avez enregistré vous-même. Les mesures comme .frd, REW .txt, .liveproject et .mqx sont en consultation seule et ne sont jamais envoyées.</div></details>
+    <details><summary>L'éditeur de courbes crée-t-il de nouveaux filtres ?</summary><div class="body">Non. L'éditeur place des réductions de gain de 0 dB à -12 dB sur un filtre que le fichier stocké contient déjà et garde le résultat comme une modification à côté de ce fichier. Le fichier stocké n'est jamais remplacé.</div></details>
+    <details><summary>Quelles fonctions sont Pro ?</summary><div class="body">Comparaison de plusieurs courbes, changement de présélection des HP depuis Rendre actif ou la barre supérieure, Sélect. rapide / Sélect. choix, Mappage par lot et fichiers de sauvegarde de la bibliothèque (.ndbackup). Pro lève aussi les limites de Free sur les envois, les fichiers de courbes et les récepteurs.</div></details>
+    <details><summary>NexusDeck peut-il changer les niveaux, distances ou fréquences de coupure des enceintes ?</summary><div class="body">AVR Maestro est l'app pour les modifier. Les réglages d'enceintes de NexusDeck les affichent.</div></details>
+    <details><summary>Fonctionne-t-il sur tablette ?</summary><div class="body">Oui. Sur tablette, les quatre onglets passent dans une barre latérale et la bibliothèque affiche la liste et la courbe côte à côte.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Gardez chaque calibrage au même endroit</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck arrive sur Android, iPhone, iPad, Mac et Windows. Voyez où en est chaque boutique.</p>
+    <div class="badges">
+      <a class="store" href="/fr/download/#google-play" data-store="google-play"><span class="sk">Bientôt sur</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/fr/download/#app-store" data-store="app-store"><span class="sk">Bientôt sur</span><span class="sn">App Store</span></a>
+      <a class="store" href="/fr/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Bientôt sur</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/fr/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Bientôt sur</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/faq/">FAQ</a>
+      <a href="/fr/download/">Télécharger</a>
+      <a href="/fr/guide/troubleshooting/">Dépannage</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Assistance</a>
+      <a href="/fr/guide/privacy-and-data/">Confidentialité et données</a>
+      <a href="https://www.miyarahub.com/privacy.html">Politique de confidentialité</a>
+      <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
+      <a href="/fr/legal/">Mentions légales et marques</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

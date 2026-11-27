@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Пресети колонок і резервні копії - NexusDeck</title>
-<meta name="description" content="Перегляньте пресети колонок вашого ресивера в NexusDeck, резервну копію, збережену перед кожним надсиланням, що вона містить і чому відновлення недоступне в 1.0.0." />
+<title>Вкладка «Пресети»: пресети акустики на вашому ресивері | NexusDeck</title>
+<meta name="description" content="Користуйтеся вкладкою «Пресети» NexusDeck: список пресетів акустики, позначка АКТИВНИЙ, «Надіслати криву на пресет N», рядки «Резервні копії» та меню «Більше дій»." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Пресети колонок і резервні копії - NexusDeck" />
-<meta property="og:description" content="Перегляньте пресети колонок вашого ресивера в NexusDeck, резервну копію, збережену перед кожним надсиланням, що вона містить і чому відновлення недоступне в 1.0.0." />
+<meta property="og:title" content="Вкладка «Пресети»: пресети акустики на вашому ресивері | NexusDeck" />
+<meta property="og:description" content="Користуйтеся вкладкою «Пресети» NexusDeck: список пресетів акустики, позначка АКТИВНИЙ, «Надіслати криву на пресет N», рядки «Резервні копії» та меню «Більше дій»." />
 <meta property="og:url" content="https://nexusdeck.app/uk/guide/presets-and-backups/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Пресети колонок і резервні копії - NexusDeck" />
-<meta name="twitter:description" content="Перегляньте пресети колонок вашого ресивера в NexusDeck, резервну копію, збережену перед кожним надсиланням, що вона містить і чому відновлення недоступне в 1.0.0." />
+<meta name="twitter:title" content="Вкладка «Пресети»: пресети акустики на вашому ресивері | NexusDeck" />
+<meta name="twitter:description" content="Користуйтеся вкладкою «Пресети» NexusDeck: список пресетів акустики, позначка АКТИВНИЙ, «Надіслати криву на пресет N», рядки «Резервні копії» та меню «Більше дій»." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Бібліотека файлів калібрування для AV-ресиверів Denon і Marantz.",
+      "description": "Бібліотека калібрувальних файлів .ady, .oca, Dirac Live і MultEQ-X для AV-ресиверів Denon і Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/presets-and-backups/#article",
-      "headline": "Пресети колонок і резервні копії",
-      "description": "Перегляньте пресети колонок вашого ресивера в NexusDeck, резервну копію, збережену перед кожним надсиланням, що вона містить і чому відновлення недоступне в 1.0.0.",
+      "headline": "Вкладка Пресети",
+      "description": "Користуйтеся вкладкою «Пресети» NexusDeck: список пресетів акустики, позначка АКТИВНИЙ, «Надіслати криву на пресет N», рядки «Резервні копії» та меню «Більше дій».",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "uk",
-      "image": "https://nexusdeck.app/screenshots/phone-presets.webp"
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
     }
   ]
 }
@@ -160,35 +160,77 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Що містить резервна копія?",
+      "name": "Чому корекцію приміщення показує лише активний пресет?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Налаштування колонок цільового пресета та стан ресивера. Вона не містить фільтрів калібрування."
+        "text": "Ресивер повідомляє корекцію приміщення лише для активного пресета. В інших рядках сказано «Показується, коли цей пресет активний»."
       }
     },
     {
       "@type": "Question",
-      "name": "Чи можна відновити резервну копію?",
+      "name": "Що надсилає «Надіслати криву на пресет N»?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Не в 1.0.0. Відновлення недоступне на жодному ресивері, тож нічого не записується назад."
+        "text": "Збережений файл .ady або .oca з вашої бібліотеки. Файли, які не підійдуть ресиверу, затемнені, а копія пресета спершу зберігається в «Резервні копії»."
       }
     },
     {
       "@type": "Question",
-      "name": "Як повернути попередню криву?",
+      "name": "Чи може NexusDeck Free надсилати на Пресет 2?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Надішліть її збережений файл на пресет знову з бібліотеки. Це зараховується як надсилання."
+        "text": "Не на справжній ресивер. Надсилання у Free йдуть лише на Пресет акустики 1, 15 за весь час користування застосунком. Демо-ресивер відкритий для кожного пресета."
       }
     },
     {
       "@type": "Question",
-      "name": "Чи змінює перейменування пресета ресивер?",
+      "name": "Що є в меню «Більше дій»?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ні. Псевдонім живе лише в цьому застосунку."
+        "text": "«Пакетне зіставлення» та «Quick / Smart Select». Обидва це Pro, а «Quick / Smart Select» недоступне для демо-ресивера."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи змінює вкладка «Пресети» рівні або відстані моїх колонок?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Вона лише їх читає. Змінювати рівні, відстані й кросовери призначено AVR Maestro."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/presets-and-backups/#howto",
+  "name": "Як надіслати криву на пресет акустики з вкладки «Пресети»",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Виберіть пресет",
+      "text": "Торкніться рядка пресета, щоб кнопка показувала «Надіслати криву на Пресет 1» або «Пресет 2»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Торкніться кнопки",
+      "text": "Застосунок перелічує файли .ady і .oca у вашій бібліотеці та затемнює ті, що не підійдуть."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Виберіть файл",
+      "text": "Відкривається вікно завантаження з перевіркою сумісності та підтвердженням, що називає файл, пресет і ресивер."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Підтвердьте",
+      "text": "Копія пресета спершу зберігається в «Резервні копії», потім файл записується."
     }
   ]
 }
@@ -213,7 +255,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Пресети та резервні копії",
+      "name": "Вкладка Пресети",
       "item": "https://nexusdeck.app/guide/presets-and-backups/"
     }
   ]
@@ -228,6 +270,7 @@
     <a class="brand" href="/uk/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Меню" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Пошук у посібнику..." data-i18n-empty="Немає збігів для" data-i18n-language="Мова">
+      <a href="/uk/features/">Можливості</a>
       <a href="/uk/guide/">Посібник користувача</a>
       <a href="/uk/guide/free-and-pro/">Безкоштовно та Pro</a>
       <a href="/uk/guide/supported-receivers/">Ресивери</a>
@@ -240,24 +283,57 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/uk/">Головна</a> &rsaquo; <a href="/uk/guide/">Посібник користувача</a> &rsaquo; Пресети та резервні копії</div>
-    <div class="eyebrow">Вкладка Пресети</div>
-    <h1>Пресети колонок і <span class="g">резервні копії</span></h1>
-    <p>Вкладка Пресети показує пресети колонок вашого ресивера та резервну копію, зроблену перед кожним надсиланням. Копія містить налаштування, а не фільтри калібрування.</p>
+    <div class="crumb"><a href="/uk/">Головна</a> &rsaquo; <a href="/uk/guide/">Посібник користувача</a> &rsaquo; Вкладка «Пресети»</div>
+    <div class="eyebrow">Пресети акустики</div>
+    <h1>Вкладка <span class="g">Пресети</span></h1>
+    <p>Вкладка «Пресети» перелічує пресети акустики вашого ресивера, позначає активний, надсилає збережену криву на пресет і веде до копій, порівняння та налаштувань акустики.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Вкладка Пресети</div><h2>Пресети вашого ресивера в одному місці</h2></div>
-<p class="lead">Вкладка Пресети показує пресети колонок ресивера, резервну копію, зроблену перед кожним надсиланням, і ваші збережені налаштування Quick та Smart Select. Без підключеного ресивера вона просить додати його на вкладці Підключення.</p><p class="lead">Пресету можна дати псевдонім. Назва зберігається лише в цьому застосунку. Нічого не надсилається на ресивер, і він і далі називає його за номером. Пресет показує "Остання копія перед надсиланням" або повідомляє, що на нього ще нічого не надсилали.</p><p class="lead">Порівняння показує останні криві, які цей застосунок завершив надсилати. Їх не зчитано з ресивера.</p><div class="gallery"><figure><img alt="Вкладка Пресети на телефоні з пресетами колонок демонстраційного ресивера" srcset="/screenshots/phone-presets-414.webp 414w, /screenshots/phone-presets.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-presets.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Вкладка Пресети на телефоні.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Огляд</div><h2>Що показує вкладка «Пресети»</h2></div>
+<div class="feat"><div><p class="lead">«Пресети» це перша з чотирьох вкладок, і застосунок відкривається саме на ній. Вона показує пресети акустики активного ресивера, який із них активний, і рядки, що ведуть до копій, порівняння та налаштувань акустики. Знімки екрана на цій сторінці зроблено на вбудованому демо-ресивері, який показано як «Marantz CINEMA 30 (DEMO)».</p>
+<ol class="steps"><li><b>Підключіть ресивер.</b> Якщо жодного ресивера не підключено, вкладка пропонує додати його на вкладці «Підключення». Див. <a href="/uk/guide/connect-a-receiver/">Підключення ресивера</a> або спершу спробуйте демо-ресивер.</li><li><b>Відкрийте вкладку.</b> Торкніться <b>Пресети</b> на нижній панелі на телефоні або на бічній панелі на планшеті.</li><li><b>Прочитайте список.</b> Під <b>ПРЕСЕТИ АКУСТИКИ</b> активний пресет іде першим, із позначкою <b>АКТИВНИЙ</b>.</li><li><b>Виберіть пресет.</b> Торкніться рядка пресета, щоб його вибрати. Кнопка надсилання та рядок <b>Налаштування акустики</b> нижче тоді працюють із цим пресетом.</li></ol></div>
+<div class="shots one"><img alt="Вкладка «Пресети» для демо-Marantz CINEMA 30 з активним Пресетом 2, Пресетом 1 під ним і рядками «Резервні копії», «Порівняти» та «Налаштування акустики»" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Якщо ресивер не повідомив, скільки в нього пресетів акустики, пропонується лише Пресет 1, і застосунок повідомляє: «{model} не повідомив, скільки в нього пресетів акустики, тому пропонується лише Пресет 1. Оновіть його в «Підключення», щоб прочитати це знову». Оновіть відомості про ресивер через його меню в «Підключення».</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Резервні копії</div><h2>Зберігаються перед кожним надсиланням</h2></div>
-<p class="lead">Перед кожним надсиланням застосунок зберігає налаштування цільового пресета. Відкрийте <b>Резервні копії пресетів</b>, щоб їх побачити. Кожен рядок називає пресет і час та каже, що його замінило: іменований файл, файл бібліотеки або файл, якого вже немає в бібліотеці.</p><p class="lead">Неповна резервна копія зберігається, а застосунок питає, чи все одно надсилати. Копії зберігаються на цьому пристрої та входять в експорт бібліотеки. Рядок показує "{model} (інша модель)", коли копія походить від іншої моделі, а <b>Видалити</b> прибирає одну.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Список пресетів</div><h2>Рядки пресетів і позначка АКТИВНИЙ</h2></div>
+<div class="feat rev"><div><p class="lead">Кожен пресет акустики на ресивері має один рядок. Активний має позначку <b>АКТИВНИЙ</b> і рядок про свою корекцію приміщення, наприклад «Dirac Live вимкнено. Рушій ресивера: Audyssey MultEQ XT32».</p>
+<p>Неактивний пресет показує «Показується, коли цей пресет активний. Ресивер повідомляє корекцію приміщення лише для активного пресета». Це обмеження ресивера, а не застосунку. У нього також є кнопка <b>Зробити активним</b>, яка після підтвердження перемикає ресивер на цей пресет. Повний порядок описано в розділі <a href="/uk/guide/switch-speaker-preset/">Перемикання пресета акустики</a>.</p>
+<ol class="steps"><li><b>Знайдіть активний пресет.</b> Це верхній рядок із позначкою <b>АКТИВНИЙ</b>.</li><li><b>Перевірте його корекцію приміщення.</b> Рядок під ним називає рушій і показує, чи ввімкнено Dirac Live.</li><li><b>Побачте назву.</b> Пресет, який ви назвали в застосунку, показує свою назву, наприклад «Movies». Назви задаються в <a href="/uk/guide/speaker-settings/">Налаштування акустики</a> і залишаються в застосунку.</li></ol></div>
+<div class="shots one"><img alt="Вкладка «Пресети» після перемикання: Пресет 1 угорі з позначкою АКТИВНИЙ і кнопка «Надіслати криву на Пресет 1» під списком" srcset="/screenshots/presets-04-preset1-active-662.webp 662w, /screenshots/presets-04-preset1-active.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-04-preset1-active.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Якщо ресивер не відповідає, який пресет активний, жоден рядок не отримує позначки, а індикатор на верхній панелі показує «Пресет ?». Переконайтеся, що ресивер увімкнений і перебуває в тій самій мережі, і знову відкрийте вкладку.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Що містить резервна копія</div><h2>Налаштування, а не крива</h2></div>
-<p class="lead">Резервна копія містить налаштування колонок і стан ресивера. Вона не містить фільтрів калібрування. Застосунок каже це прямо: він не відновлює попередню криву калібрування, бо її перезаписано. Щоб повернути криву, надішліть її вихідний файл знову з бібліотеки.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Надсилання</div><h2>Надіслати криву на пресет N</h2></div>
+<div class="feat"><div><p class="lead">Велика кнопка під списком показує <b>Надіслати криву на Пресет 1</b> або <b>Надіслати криву на Пресет 2</b>, залежно від вибраного пресета. Це найшвидший спосіб помістити збережений файл .ady або .oca в пресет.</p>
+<ol class="steps"><li><b>Виберіть пресет.</b> Торкніться його рядка, щоб кнопка його називала.</li><li><b>Торкніться кнопки.</b> Вона перелічує файли .ady і .oca у вашій бібліотеці та затемнює ті, що не підійдуть цьому ресиверу.</li><li><b>Виберіть файл.</b> Відкривається звичайне вікно завантаження з перевіркою сумісності та підтвердженням, що називає файл, пресет і ресивер.</li><li><b>Підтвердьте.</b> Копія пресета спершу зберігається в <b>Резервні копії</b>, потім файл записується.</li></ol>
+<p>Усі подробиці вікна завантаження є на сторінці <a href="/uk/guide/send-to-receiver/">Надсилання кривої на ресивер</a>. Щоб натомість надіслати відредаговану криву, див. <a href="/uk/guide/send-an-edit/">Надсилання правки</a>.</p></div>
+<div class="shots one"><img alt="Вкладка «Пресети» після створення копії: «Резервні копії» показує 1 збережено, а «Налаштування акустики» показує 13 каналів для Пресета 1" srcset="/screenshots/presets-06-after-backup-662.webp 662w, /screenshots/presets-06-after-backup.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-06-after-backup.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> У NexusDeck Free надсилання на Пресет 2 справжнього ресивера це Pro. Кнопка має замок і рядок «Надсилання на пресет акустики 2 це функція Pro. Розблокуйте Pro, щоб надсилати на будь-який пресет акустики». Демо-ресивер відкритий для кожного пресета. Вимірювання (.frd, .txt, .liveproject, .mqx) тут ніколи не пропонуються, бо застосунок не надсилає вимірювань.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Відновлення</div><h2>Недоступно в 1.0.0</h2></div>
-<p class="lead">Кожна копія показує "Відновлення недоступне". Відновлення означало б запис налаштувань колонок, які застосунок не може записати, не вигадуючи значень, тож нічого не надсилається. Тому кнопка підтвердження надсилання має напис "Надіслати без копії для відновлення".</p><p class="lead">Рівні, відстані та кросовери колонок тут лише для читання. Щоб їх змінити, скористайтеся AVR Maestro. Про надсилання див. <a href="/uk/guide/send-to-receiver/">Надсилання на ресивер</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Рядки</div><h2>Резервні копії, Порівняти пресети й Налаштування акустики</h2></div>
+<div class="feat rev"><div><p class="lead">Під кнопкою надсилання розташовано три рядки. Кожен відкриває власний екран і показує праворуч коротке значення.</p>
+<ol class="steps"><li><b>Резервні копії.</b> Показує, скільки копій збережено, наприклад «0 збережено» або «1 збережено». Відкриває <a href="/uk/guide/preset-backups/">Резервні копії пресетів</a>, де також можна торкнутися <b>Створити копію зараз</b>.</li><li><b>Порівняти пресети.</b> Показує «1 проти 2». Відкриває <a href="/uk/guide/compare-presets/">Порівняти пресети</a>, де порівнюються останні криві, надсилання яких цей застосунок завершив на кожен пресет.</li><li><b>Налаштування акустики.</b> Показує кількість каналів з останньої копії пресета, наприклад «13 каналів». Відкриває <a href="/uk/guide/speaker-settings/">Налаштування акустики</a> для вибраного пресета з картками Dirac Live і Audyssey внизу.</li></ol></div>
+<div class="shots one"><img alt="Вкладка «Пресети» в NexusDeck Free з активним Пресетом 2, Пресетом 1 з назвою «Movies», «Резервні копії» показує 6 збережено та 13 каналів" srcset="/screenshots/free-01-presets-662.webp 662w, /screenshots/free-01-presets.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-01-presets.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> <b>Налаштування акустики</b> не показує кількість каналів, доки не існує копія цього пресета. Це очікувано: кількість береться з копії, а не з живого зчитування. Відкриття екрана все одно зчитує активний пресет із ресивера.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Додаткові дії</div><h2>Меню «Більше дій»: «Пакетне зіставлення» та Smart Select</h2></div>
+<div class="feat"><div><p class="lead">Кнопка <b>Більше дій</b> на верхній панелі відкриває коротке меню з двома пунктами. Обидва це Pro.</p>
+<ol class="steps"><li><b>Відкрийте меню.</b> Торкніться <b>Більше дій</b> на верхній панелі вкладки «Пресети».</li><li><b>Пакетне зіставлення.</b> Записує один файл бібліотеки в Пресет акустики 1 і один у Пресет акустики 2 за одним підтвердженням. Кожен пресет спершу копіюється, Пресет 1 записується першим, а ресивер повертається на початковий пресет. На ресивері з одним пресетом пункт прихований. Див. <a href="/uk/guide/batch-map/">Пакетне зіставлення</a>.</li><li><b>Smart Select.</b> Відкриває екран Quick / Smart Select. Marantz називає це Smart Select, а Denon називає Quick Select, тож підпис залежить від марки вашого ресивера. Для демо-ресивера недоступно.</li></ol></div>
+<div class="shots one"><img alt="Меню «Більше дій», відкрите на вкладці «Пресети», з пунктами «Пакетне зіставлення» та Smart Select" srcset="/screenshots/presets-02-more-menu-662.webp 662w, /screenshots/presets-02-more-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-02-more-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> У Free «Пакетне зіставлення» має замок і відкриває вікно Pro: «Пакетне зіставлення записує по одному файлу в кожен пресет акустики за одним підтвердженням. Це функція Pro». Коли запис на ресивер вимкнено, «Пакетне зіставлення» повідомляє «Запис на ресивер вимкнено на цьому пристрої, тому нічого записати не можна».</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Безкоштовно та Pro</div><h2>Вкладка «Пресети» в NexusDeck Free</h2></div>
+<div class="feat rev"><div><p class="lead">Free читає кожен пресет акустики, тож список, позначки, копії та налаштування акустики працюють. Free обмежує запис.</p>
+<ol class="steps"><li><b>Надсилання.</b> Free має 15 надсилань за весь час користування, лише на Пресет акустики 1. Надсилання Dirac Live теж враховуються.</li><li><b>Перемикання.</b> <b>Зробити активним</b> і індикатор на верхній панелі у Free відкривають вікно Pro. Нічого не надсилається.</li><li><b>Резервні копії.</b> Копія перед надсиланням і <b>Створити копію зараз</b> працюють у Free і в Pro.</li><li><b>Пункти меню.</b> «Пакетне зіставлення» та Quick / Smart Select це Pro.</li></ol>
+<p>Повна таблиця на сторінці <a href="/uk/guide/free-and-pro/">Free і Pro</a>.</p></div>
+<div class="shots one"><img alt="Вікно NexusDeck Pro у Free з повідомленням, що перемикання пресетів із верхньої панелі це Pro, і таблицею функцій Free і Pro" srcset="/screenshots/free-07-preset-switch-locked-662.webp 662w, /screenshots/free-07-preset-switch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-07-preset-switch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Якщо лічильник безкоштовних надсилань не вдається прочитати, надсилання призупиняється: «Лічильник ваших безкоштовних надсилань не вдалося прочитати, тому надсилання призупинено. Перевірте за мить або розблокуйте Pro для необмежених надсилань». Лічильник ніколи не вважається нульовим.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Обмеження</div><h2>Чого вкладка «Пресети» не робить</h2></div>
+<div class="feat"><div><p class="lead">Дещо з того, чого можна очікувати тут, не є частиною застосунку.</p>
+<ol class="steps"><li><b>Жодних змін налаштування акустики.</b> Рівні, відстані й кросовери читаються, але ніколи не записуються. Змінювати їх призначено AVR Maestro.</li><li><b>Жодних створених кривих.</b> Застосунок не вимірює вашу кімнату й не генерує криву. Він надсилає файли, створені MultEQ Editor, A1 Evo або подібним інструментом.</li><li><b>Жодного відновлення пресета.</b> Кожна копія показує «Відновлення недоступне», а діалог пояснює чому. Див. <a href="/uk/guide/preset-backups/">Резервні копії пресетів</a>.</li><li><b>Жодних створених фільтрів Dirac.</b> Картка Dirac Live перемикає слоти й відтворює ваше власне записане надсилання. Див. <a href="/uk/guide/dirac-live/">Dirac Live</a>.</li></ol></div>
+<div class="shots one"><img alt="Діалог підтвердження «Перемкнутися на пресет акустики 1» для демо-ресивера з кнопками «Скасувати» та «Перемкнутися на Пресет 1»" srcset="/screenshots/presets-03-switch-confirm-662.webp 662w, /screenshots/presets-03-switch-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-03-switch-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Що може піти не так.</b> Якщо вкладка здається порожньою чи застарілою, перевірте верхню панель. Ресивер у режимі очікування або поза мережею не може повідомити свій активний пресет. Сторінка <a href="/uk/guide/troubleshooting/">Усунення несправностей</a> перелічує повідомлення та що робити.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +342,23 @@
       <div class="eyebrow">Поширені запитання</div>
       <h2>Питання і відповіді</h2>
     </div>
-    <details open><summary>Що містить резервна копія?</summary><div class="body">Налаштування колонок цільового пресета та стан ресивера. Вона не містить фільтрів калібрування.</div></details>
-    <details><summary>Чи можна відновити резервну копію?</summary><div class="body">Не в 1.0.0. Відновлення недоступне на жодному ресивері, тож нічого не записується назад.</div></details>
-    <details><summary>Як повернути попередню криву?</summary><div class="body">Надішліть її збережений файл на пресет знову з бібліотеки. Це зараховується як надсилання.</div></details>
-    <details><summary>Чи змінює перейменування пресета ресивер?</summary><div class="body">Ні. Псевдонім живе лише в цьому застосунку.</div></details>
+    <details open><summary>Чому корекцію приміщення показує лише активний пресет?</summary><div class="body">Ресивер повідомляє корекцію приміщення лише для активного пресета. В інших рядках сказано «Показується, коли цей пресет активний».</div></details>
+    <details><summary>Що надсилає «Надіслати криву на пресет N»?</summary><div class="body">Збережений файл .ady або .oca з вашої бібліотеки. Файли, які не підійдуть ресиверу, затемнені, а копія пресета спершу зберігається в «Резервні копії».</div></details>
+    <details><summary>Чи може NexusDeck Free надсилати на Пресет 2?</summary><div class="body">Не на справжній ресивер. Надсилання у Free йдуть лише на Пресет акустики 1, 15 за весь час користування застосунком. Демо-ресивер відкритий для кожного пресета.</div></details>
+    <details><summary>Що є в меню «Більше дій»?</summary><div class="body">«Пакетне зіставлення» та «Quick / Smart Select». Обидва це Pro, а «Quick / Smart Select» недоступне для демо-ресивера.</div></details>
+    <details><summary>Чи змінює вкладка «Пресети» рівні або відстані моїх колонок?</summary><div class="body">Ні. Вона лише їх читає. Змінювати рівні, відстані й кросовери призначено AVR Maestro.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Читайте далі</div><h2>Пов'язані посібники</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/uk/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Перемикання пресета акустики</h3><p>Зробіть активним інший пресет акустики, підтвердіть перемикання й прочитайте, що повідомляє ресивер.</p></a>
+      <a class="gcard" href="/uk/guide/speaker-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Налаштування колонок</h3><p>Читайте відстані, рівні й кросовери пресета, давайте пресету ім’я й оновлюйте читання.</p></a>
+      <a class="gcard" href="/uk/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Резервні копії пресетів</h3><p>Зберігайте пресет акустики вручну або перед кожним надсиланням файлу .ady або .oca, читайте рядки та дізнайтеся, чому відновлення недоступне.</p></a>
+      <a class="gcard" href="/uk/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Порівняння пресетів</h3><p>Подивіться, які криві ця програма востаннє надсилала на пресет 1 і пресет 2, і порівняйте їх через «Порівняти останні надіслані».</p></a>
+    </div>
   </div>
 </section>
 
@@ -297,9 +386,9 @@
       <a href="/uk/guide/privacy-and-data/">Конфіденційність і дані</a>
       <a href="https://www.miyarahub.com/privacy.html">Політика конфіденційності</a>
       <a href="https://www.miyarahub.com/terms.html">Умови використання</a>
-      <a href="/uk/legal/">Правова інформація і торговельні марки</a>
+      <a href="/uk/legal/">Юридична інформація та торгові марки</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - це незалежний застосунок, не пов'язаний з Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft чи будь-якою іншою компанією або розробником, згаданими на цьому сайті, не схвалений і не спонсорований ними. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon і Marantz є зареєстрованими торговельними марками Sound United LLC. Dirac і Dirac Live є зареєстрованими торговельними марками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS і App Store є торговельними марками Apple Inc. Google Play, Android і Firebase є торговельними марками Google LLC. Microsoft, Windows і Microsoft Store є торговельними марками групи компаній Microsoft. A1 Evo, AcoustiX і REW - інструменти незалежних розробників. Усі назви використовуються лише для того, щоб указати, які файли читає NexusDeck та з якими ресиверами й платформами він працює.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - незалежна програма, яка не пов’язана з Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft чи будь-якою іншою компанією або розробником, згаданими на цьому сайті, не схвалена й не спонсорована ними. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon і Marantz - зареєстровані торгові марки Sound United LLC. Dirac і Dirac Live - зареєстровані торгові марки Dirac Research AB. Apple, iPhone, iPad, Mac, macOS і App Store - торгові марки Apple Inc. Google Play, Android і Firebase - торгові марки Google LLC. Microsoft, Windows і Microsoft Store - торгові марки групи компаній Microsoft. A1 Evo, AcoustiX і REW - інструменти незалежних розробників. Усі назви використано лише для того, щоб указати файли, які читає NexusDeck, а також ресивери й платформи, з якими він працює.</div>
   </div>
 </footer>
 

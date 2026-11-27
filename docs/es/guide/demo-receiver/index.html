@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Receptor de demostración: prueba NexusDeck sin un AVR | NexusDeck</title>
+<meta name="description" content="Añade el receptor de demostración integrado, un CINEMA 30 dentro de la app. Mira qué funciona en él, por qué sus envíos no gastan envíos gratis y cómo quitarlo en Ajustes." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Receptor de demostración: prueba NexusDeck sin un AVR | NexusDeck" />
+<meta property="og:description" content="Añade el receptor de demostración integrado, un CINEMA 30 dentro de la app. Mira qué funciona en él, por qué sus envíos no gastan envíos gratis y cómo quitarlo en Ajustes." />
+<meta property="og:url" content="https://nexusdeck.app/es/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Receptor de demostración: prueba NexusDeck sin un AVR | NexusDeck" />
+<meta name="twitter:description" content="Añade el receptor de demostración integrado, un CINEMA 30 dentro de la app. Mira qué funciona en él, por qué sus envíos no gastan envíos gratis y cómo quitarlo en Ajustes." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "es"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "El receptor de demostración",
+      "description": "Añade el receptor de demostración integrado, un CINEMA 30 dentro de la app. Mira qué funciona en él, por qué sus envíos no gastan envíos gratis y cómo quitarlo en Ajustes.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "es",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿El receptor de demostración envía algo a mi red?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Vive dentro de la app. Su línea de dirección dice «dentro de esta app, sin red»."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Los envíos a la demostración usan mis 15 envíos gratis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Un envío a la demostración no cuenta como envío gratis, y está abierta en todos los Speaker Presets."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La demostración guarda lo que envío?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Guarda distancias y ajustes de nivel, pero no filtros, y lo olvida todo cuando se cierra la app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Por qué Smart Select no está en la demostración?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La demostración reproduce respuestas guardadas de un CINEMA 30 real, y esas respuestas no incluyen entrada, volumen ni modo de sonido, así que no hay nada que guardar ni recuperar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿La demostración cuenta para el límite de receptores de Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. NexusDeck Free vincula un receptor, además de la demostración."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo la quito?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Toca «Quitar el receptor de demostración» en Ajustes, o Quitar en el menú de su página del receptor."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Cómo probar NexusDeck con el receptor de demostración",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abre Conectar",
+      "text": "Toca la pestaña Conectar. Si no hay nada vinculado, muestra Aún no hay receptores."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Añade la demostración",
+      "text": "Toca Probar un receptor de demostración, o usa la sección Receptor de demostración en Ajustes."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Úsala",
+      "text": "Si hay otro receptor en uso, toca Usarlo en la confirmación."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Prueba un envío",
+      "text": "Abre una curva y envíala a un Speaker Preset de la demostración. No gasta un envío gratis."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Quítala",
+      "text": "Toca Quitar el receptor de demostración en Ajustes cuando termines."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guía de usuario",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "El receptor de demostración",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
+      <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
+      <a href="/es/guide/supported-receivers/">Receptores</a>
+      <a href="/es/faq/">Preguntas frecuentes</a>
+      <a href="/es/download/" class="cta">Descargar</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía de usuario</a> &rsaquo; El receptor de demostración</div>
+    <div class="eyebrow">Primeros pasos</div>
+    <h1>El <span class="g">receptor de demostración</span></h1>
+    <p>Un Marantz CINEMA 30 integrado en la app a partir de lecturas de uno real. No se envía nada a tu red, y lo que cambies se olvida cuando se cierra la app.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Qué es</div><h2>Un receptor dentro de la app</h2></div>
+<div class="feat"><div><p class="lead">El receptor de demostración te deja probar todas las pantallas antes de tener un receptor compatible, o sin tocar el tuyo. Ajustes lo describe así: «Un Marantz&reg; CINEMA 30 dentro de esta app, creado a partir de lecturas de uno real. No se envía nada a un receptor ni a tu red, y lo que cambies en él se olvida cuando se cierra la app». Las capturas de esta guía salen de él.</p><ol class="steps"><li><b>Reconócelo.</b> Aparece como <b>Marantz CINEMA 30 (DEMO)</b>, con la línea de dirección <b>dentro de esta app, sin red</b>.</li><li><b>Mira la insignia.</b> La hoja del receptor muestra una insignia <b>DEMO</b> para él, y <b>LIVE</b> para un receptor real.</li><li><b>Usa la pestaña Presets.</b> Con la demostración en uso, la pestaña muestra dos Speaker Presets, Copias de seguridad, Comparar presets y Ajustes de altavoces.</li></ol></div><div class="shots one"><img alt="Pestaña Presets en teléfono con el receptor de demostración en uso, el Preset 2 activo, el Preset 1 con Activar y las filas Copias de seguridad, Comparar y Ajustes de altavoces" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> La demostración responde con lecturas guardadas de un CINEMA 30 real. No es tu receptor, así que sus valores no dicen nada de tu sala. Cuando se cierra la app, lo que cambiaste en ella desaparece.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Distínguela</div><h2>Cómo distinguir la demostración de un receptor real</h2></div>
+<div><p class="lead">La app marca la demostración dondequiera que aparece, así que siempre sabes cuándo un envío no va a ningún receptor.</p><ol class="steps"><li><b>Pestaña Conectar.</b> Su fila dice <b>dentro de esta app, sin red</b>, seguida del preset activo.</li><li><b>Hoja del receptor.</b> La insignia <b>DEMO</b> tiene el aviso «Receptor de demostración integrado en esta app. No se envía nada por la red». Un receptor real muestra <b>LIVE</b>.</li><li><b>Página del receptor.</b> La tarjeta empieza con <b>Respondió la demostración integrada</b>. Consulta <a href="/es/guide/receiver-page/">Detalles del receptor</a>.</li><li><b>Destinos de envío y de copia de seguridad.</b> La demostración se llama «Marantz CINEMA 30 (DEMO, dentro de esta app, sin red)».</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> Si una hoja o página no muestra ninguna de estas marcas, estás viendo un receptor real. Revisa el chip del receptor en la <a href="/es/guide/top-bar/">barra superior</a> antes de enviar.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Añádela</div><h2>Añade la demostración desde la pestaña Conectar</h2></div>
+<div class="feat rev"><div><p class="lead">La forma más rápida es la pestaña Conectar vacía, o la tarjeta Primeros pasos en Presets y Curvas.</p><ol class="steps"><li><b>Abre Conectar.</b> Toca la pestaña <b>Conectar</b>. Si no hay nada vinculado, muestra <b>Aún no hay receptores</b>.</li><li><b>Toca Probar un receptor de demostración.</b> Está bajo <b>Buscar mi receptor</b>. La tarjeta Primeros pasos tiene el mismo botón.</li><li><b>Lee el mensaje.</b> «Receptor de demostración añadido. Vive dentro de esta app; no se envía nada a un receptor real».</li><li><b>Abre Presets.</b> La demostración ya está en uso. En la tarjeta Primeros pasos, el paso 2 cambia a <b>Vincula tu propio receptor</b>.</li></ol></div><div class="shots one"><img alt="Pestaña Presets en teléfono justo después de añadir la demostración, con el mensaje Receptor de demostración añadido y el paso 2 de Primeros pasos que dice Vincula tu propio receptor" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si la demostración ya está vinculada, ves «El receptor de demostración ya está en tu lista». Si falla, ves «No se pudo añadir el receptor de demostración». Inténtalo de nuevo desde la sección Receptor de demostración en Ajustes.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Añádela desde Ajustes</div><h2>Añade o quita la demostración en Ajustes</h2></div>
+<div class="feat"><div><p class="lead">Ajustes tiene una sección <b>Receptor de demostración</b>. Muestra la descripción de la demostración y un botón. Sin la demostración vinculada, el botón es <b>Probar un receptor de demostración</b>. Con la demostración vinculada, es <b>Quitar el receptor de demostración</b>.</p><ol class="steps"><li><b>Abre Ajustes.</b> Toca el engranaje a la derecha de la barra superior.</li><li><b>Desplázate hasta Receptor de demostración.</b> Viene después de la sección NexusDeck Pro.</li><li><b>Toca el botón.</b> Al añadir se muestra el mismo mensaje que en Conectar. Al quitar se muestra «Receptor de demostración quitado».</li></ol></div><div class="shots one"><img alt="Ajustes en teléfono en Free, con la tabla NexusDeck Pro y, debajo, la tarjeta Receptor de demostración con Quitar el receptor de demostración" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> El plan Free vincula un receptor, además de la demostración. La demostración nunca ocupa el lugar de tu propio receptor en esa cuenta. Consulta <a href="/es/guide/free-and-pro/">Free y Pro</a> y <a href="/es/guide/settings-and-about/">Ajustes y Acerca de</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ya vinculado</div><h2>Cuando tu propio receptor está en uso</h2></div>
+<div><p class="lead">Si añades la demostración mientras otro receptor está en uso, la demostración no toma el control. El mensaje que lo confirma lleva un botón <b>Usarlo</b>.</p><ol class="steps"><li><b>Añade la demostración.</b> Usa Ajustes o la pestaña Conectar.</li><li><b>Toca Usarlo.</b> Ves «El receptor de demostración es ahora el receptor en uso».</li><li><b>Vuelve al tuyo.</b> Abre el chip del receptor en la barra superior y elige tu propio receptor, o usa <b>Usar este receptor</b> en su fila de Conectar. Consulta <a href="/es/guide/top-bar/">Barra superior y hoja del receptor</a>.</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> Antes de enviar nada, comprueba qué receptor está en uso. La hoja de envío lista primero la demostración como «Marantz CINEMA 30 (DEMO, dentro de esta app, sin red)», y los receptores reales marcados LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Qué funciona</div><h2>Qué puedes hacer en la demostración</h2></div>
+<div><p class="lead">Las subidas, el cambio de preset, Actualizar y la tarjeta Dirac Live ejecutan el mismo código contra la demostración que contra un receptor real. Puedes enviar una curva, ver la copia de seguridad que genera, abrir Comparar presets y leer Ajustes de altavoces.</p><ol class="steps"><li><b>Envía una curva.</b> Abre un archivo y envíalo a un Speaker Preset. El texto de confirmación dice que el envío se queda dentro de la app y no llega a ningún receptor. Consulta <a href="/es/guide/send-to-receiver/">Enviar una curva a un receptor</a>.</li><li><b>Mira la copia de seguridad.</b> Cada envío de .ady o .oca guarda primero una copia de seguridad. Abre <b>Copias de seguridad</b> en Presintonizadas. Consulta <a href="/es/guide/presets-and-backups/">Preajustes de altavoz y copias de seguridad</a>.</li><li><b>Lee los altavoces.</b> <b>Ajustes de altavoces</b> muestra los valores de la demostración, marcados «De la demostración integrada». Consulta <a href="/es/guide/speaker-settings/">Ajustes de altavoces</a>.</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> La demostración guarda distancias y ajustes de nivel, pero no filtros. Una curva que envías no se guarda como filtro, y todo se olvida cuando se cierra la app.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envíos gratis</div><h2>Los envíos a la demostración no gastan tus envíos gratis</h2></div>
+<div><p class="lead">NexusDeck Free permite 15 envíos en toda su vida, solo al Speaker Preset 1. Un envío al receptor de demostración no cuenta para ese total. Tampoco aplica el límite del Preset 1, así que la demostración está abierta en todos los Speaker Presets.</p><ol class="steps"><li><b>Practica sin límite.</b> Envía al Preset 1 o al Preset 2 de la demostración tantas veces como quieras.</li><li><b>Mira el contador.</b> Ajustes muestra cuántos de los 15 envíos gratis se han usado. Un envío a la demostración no lo cambia.</li><li><b>Envía a tu propio receptor.</b> Cada envío terminado a un receptor real cuenta una vez en Free.</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> Un envío a la demostración no marca como hecho el paso 3 de Primeros pasos. Tu receptor real mantiene los límites de Free. Consulta <a href="/es/guide/free-and-pro/">Free y Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">No está en la demostración</div><h2>Lo que la demostración no ofrece</h2></div>
+<div class="feat rev"><div><p class="lead">Algunas funciones necesitan un receptor real y no se ofrecen en la demostración: la sonda de diagnóstico, <b>Encontrar este receptor</b> y Quick / Smart Select. Abrir Smart Select en la demostración muestra «Smart Select no está en el receptor de demostración».</p><ol class="steps"><li><b>Lee el motivo.</b> «El receptor de demostración reproduce respuestas guardadas de un CINEMA 30 real. Esas respuestas no incluyen entrada, volumen ni modo de sonido, así que aquí no hay nada que guardar ni recuperar».</li><li><b>Vincula el tuyo.</b> Toca <b>Vincula tu propio receptor</b> para ir a Conectar. Consulta <a href="/es/guide/connect-a-receiver/">Conectar un receptor</a>.</li></ol></div><div class="shots one"><img alt="Pantalla Smart Select en teléfono para la demostración que explica que no está en el receptor de demostración, con un botón Vincula tu propio receptor" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Cambiar el speaker preset desde la barra superior sigue siendo una función Pro con la demostración en uso. En Free, la píldora del preset abre la hoja de Pro. Nada de la demostración desbloquea funciones Pro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Quítala</div><h2>Quita el receptor de demostración</h2></div>
+<div><p class="lead">Puedes quitar la demostración en cualquier momento. Quitarla no cambia nada en ningún receptor real.</p><ol class="steps"><li><b>Desde Ajustes.</b> Abre el engranaje y toca <b>Quitar el receptor de demostración</b> en la sección Receptor de demostración.</li><li><b>O desde su página del receptor.</b> En Conectar, abre la fila de la demostración en Receptores vinculados, abre el menú y toca <b>Quitar</b>. Consulta <a href="/es/guide/receiver-page/">Detalles del receptor</a>.</li><li><b>Comprueba el mensaje.</b> Ves «Receptor de demostración quitado». Vuelve a añadirla igual que la añadiste.</li></ol></div>
+<div class="note"><b>Qué puede salir mal.</b> Las copias de seguridad hechas en la demostración no se pueden abrir una vez quitada, aunque la añadas de nuevo. Nunca estuvieron en un receptor real.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Preguntas frecuentes</div>
+      <h2>Preguntas y respuestas</h2>
+    </div>
+    <details open><summary>¿El receptor de demostración envía algo a mi red?</summary><div class="body">No. Vive dentro de la app. Su línea de dirección dice «dentro de esta app, sin red».</div></details>
+    <details><summary>¿Los envíos a la demostración usan mis 15 envíos gratis?</summary><div class="body">No. Un envío a la demostración no cuenta como envío gratis, y está abierta en todos los Speaker Presets.</div></details>
+    <details><summary>¿La demostración guarda lo que envío?</summary><div class="body">Guarda distancias y ajustes de nivel, pero no filtros, y lo olvida todo cuando se cierra la app.</div></details>
+    <details><summary>¿Por qué Smart Select no está en la demostración?</summary><div class="body">La demostración reproduce respuestas guardadas de un CINEMA 30 real, y esas respuestas no incluyen entrada, volumen ni modo de sonido, así que no hay nada que guardar ni recuperar.</div></details>
+    <details><summary>¿La demostración cuenta para el límite de receptores de Free?</summary><div class="body">No. NexusDeck Free vincula un receptor, además de la demostración.</div></details>
+    <details><summary>¿Cómo la quito?</summary><div class="body">Toca «Quitar el receptor de demostración» en Ajustes, o Quitar en el menú de su página del receptor.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Instalación y primer inicio</h3><p>Instala la app, responde la pregunta sobre informes de fallos y usa la tarjeta Primeros pasos y Ayuda.</p></a>
+      <a class="gcard" href="/es/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Las cuatro pestañas</h3><p>Presets, Curvas, Copia de seguridad y Conectar, el engranaje, la barra superior y cómo cambia el diseño en una tableta.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Todas tus calibraciones en un solo lugar</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck llegará a Android, iPhone, iPad, Mac y Windows. Consulta en qué punto está cada tienda.</p>
+    <div class="badges">
+      <a class="store" href="/es/download/#google-play" data-store="google-play"><span class="sk">Próximamente en</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/es/download/#app-store" data-store="app-store"><span class="sk">Próximamente en</span><span class="sn">App Store</span></a>
+      <a class="store" href="/es/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Próximamente en</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/es/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Próximamente en</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/faq/">Preguntas frecuentes</a>
+      <a href="/es/download/">Descargar</a>
+      <a href="/es/guide/troubleshooting/">Solución de problemas</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Soporte</a>
+      <a href="/es/guide/privacy-and-data/">Privacidad y datos</a>
+      <a href="https://www.miyarahub.com/privacy.html">Política de privacidad</a>
+      <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
+      <a href="/es/legal/">Aviso legal y marcas registradas</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Library Backup and Restore - NexusDeck</title>
-<meta name="description" content="Back up your NexusDeck library to one .ndbackup file and restore it with Merge or Replace. Backup and restore are a Pro feature." />
+<title>Back Up and Restore Your Curve Library | NexusDeck</title>
+<meta name="description" content="On the NexusDeck Backup tab, Back up now writes a .ndbackup file, Restore from backup merges or replaces your library, and Saved backups lists preset backups." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Library Backup and Restore - NexusDeck" />
-<meta property="og:description" content="Back up your NexusDeck library to one .ndbackup file and restore it with Merge or Replace. Backup and restore are a Pro feature." />
+<meta property="og:title" content="Back Up and Restore Your Curve Library | NexusDeck" />
+<meta property="og:description" content="On the NexusDeck Backup tab, Back up now writes a .ndbackup file, Restore from backup merges or replaces your library, and Saved backups lists preset backups." />
 <meta property="og:url" content="https://nexusdeck.app/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Library Backup and Restore - NexusDeck" />
-<meta name="twitter:description" content="Back up your NexusDeck library to one .ndbackup file and restore it with Merge or Replace. Backup and restore are a Pro feature." />
+<meta name="twitter:title" content="Back Up and Restore Your Curve Library | NexusDeck" />
+<meta name="twitter:description" content="On the NexusDeck Backup tab, Back up now writes a .ndbackup file, Restore from backup merges or replaces your library, and Saved backups lists preset backups." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Back up your library to one file",
-      "description": "Back up your NexusDeck library to one .ndbackup file and restore it with Merge or Replace. Backup and restore are a Pro feature.",
+      "description": "On the NexusDeck Backup tab, Back up now writes a .ndbackup file, Restore from backup merges or replaces your library, and Saved backups lists preset backups.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What file does a backup make?",
+      "name": "What file does Back up now make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A .ndbackup file that holds your files, measurements, notes, folders and tags."
+        "text": "A .ndbackup file with every imported curve byte for byte, every measurement, library metadata, your folders and tags, curve edits, preset names and preset backups."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "What is the difference between Merge and Replace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Merge keeps your library and adds what is new. Replace wipes the library first, then rebuilds it from the backup."
+        "text": "Merge keeps your local library and adds anything new. Replace wipes every curve, measurement, folder and tag on this device first, then rebuilds the library from the backup. Replace cannot be undone."
       }
     },
     {
       "@type": "Question",
-      "name": "Is backup free?",
+      "name": "Is library backup free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Exporting and restoring .ndbackup files is part of Pro."
+        "text": "No. Exporting and restoring .ndbackup files is a Pro feature. The backup made before each send is on Free and Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a backup include my measurements?",
+      "name": "Can I restore a speaker preset backup to my receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, including Dirac Live and MultEQ-X projects."
+        "text": "Not today. Every preset backup shows Restore unavailable with the list of values the app cannot write back. A library restore only puts the backup records back in the app."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Why were my preset names not applied after a restore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They need a paired receiver of the same model. Pair it on Connect, then restore again with Merge."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "How to back up and restore your NexusDeck library",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open Backup",
+      "text": "Tap Backup in the bottom bar or side rail."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tap Back up now",
+      "text": "On the EXPORT LIBRARY card, tap Back up now and read the Export library dialog."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Export the file",
+      "text": "Add an optional note, tap Export .ndbackup and pick where the file goes in the share sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Start a restore",
+      "text": "Tap Restore from backup and choose Merge from .ndbackup or Replace with .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Pick and confirm",
+      "text": "Pick the .ndbackup file, check the Restore this backup? preview and tap Restore."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Read the report",
+      "text": "Check the counts and whether preset names and preset backups were applied."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Library backup",
+      "name": "The Backup tab",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Library backup</div>
+    <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; The Backup tab</div>
     <div class="eyebrow">Backup</div>
     <h1>Back up your library <span class="g">to one file</span></h1>
-    <p>One .ndbackup file holds your curves, measurements, folders and tags. Backup and restore are part of Pro.</p>
+    <p>The Backup tab writes your curves, measurements, folders, tags and preset backups to one .ndbackup file, and reads it back with Merge or Replace. Both are part of Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Back up</div>
-      <h2>Back up now</h2>
-    </div>
-<p class="lead">Open the <strong>Backup</strong> tab and tap <strong>Back up now</strong>. You can also use <strong>Export library</strong> and <strong>Export .ndbackup</strong>, then share the file to a drive, email or any cloud.</p><p class="lead">The file includes:</p><ul><li>Every imported file, byte for byte.</li><li>Every measurement, including Dirac Live and MultEQ-X projects.</li><li>Library details such as display name, source tool and notes.</li><li>Your folders and tags.</li><li>A format version, so a later app can restore it.</li><li>Your receiver preset backups.</li></ul><p class="lead"><strong>Saved backups</strong> lists the backups kept on the device. When the file is ready, the app says <strong>Backup ready at</strong> followed by where it is.</p><p class="lead">If the file is not shared, the app says so and warns that the file may be incomplete. Your library is not changed either way.</p><p class="lead">Settings has a <strong>Delete all data</strong> option. It removes the library, folders, tags, measurements and backup files, so keep a copy of your .ndbackup in a drive or cloud first. Back up before you use Replace as well.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Restore</div>
-      <h2>Merge or Replace</h2>
-    </div>
-<p class="lead">Tap <strong>Pick .ndbackup</strong> and choose a file. Restoring asks first and shows what will change. The prompt <strong>Restore this backup?</strong> shows when the backup was made.</p><ul><li><strong>Merge from .ndbackup</strong> keeps your local library and adds anything new.</li><li><strong>Replace with .ndbackup</strong> wipes everything first. A <strong>Replace library?</strong> prompt warns that this cannot be undone.</li></ul><p class="lead">If a restore does not finish, the app says so. With Replace, your library may already have been emptied or only partly restored.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Receiver presets</div>
-      <h2>Preset backups</h2>
-    </div>
-<p class="lead">Preset backups taken from a receiver are kept on this device and travel inside the .ndbackup. A restore puts them back on a paired receiver of the same model.</p><p class="lead">Backup and restore are a Pro feature. Without Pro, your library on the device is not changed. See <a href="/guide/free-and-pro/">Free and Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">The Backup tab</div><h2>What the Backup tab holds</h2></div>
+<div class="feat"><div><p class="lead">Backup is the third of the four tabs. It holds three things: the <b>EXPORT LIBRARY</b> card that writes your whole library to one .ndbackup file, a <b>SAVED BACKUPS</b> list with the latest speaker preset backup of the receiver in use, and two rows at the bottom, <b>Open preset backups</b> and <b>Restore from backup</b>. The screenshots on this page come from the built-in demo receiver, shown as Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Open the tab.</b> Tap <b>Backup</b> in the bottom bar on a phone, or in the side rail on a tablet or a wide window.</li><li><b>Read the top card.</b> <b>EXPORT LIBRARY</b> reads "Curves, measurements, folders, tags and preset backups in one file" and carries the <b>Back up now</b> button.</li><li><b>Check the list.</b> <b>SAVED BACKUPS</b> shows one row per Speaker Preset of the receiver in use, with the time of its latest backup.</li><li><b>Go further.</b> Use <b>Open preset backups</b> for the full history, or <b>Restore from backup</b> to read a .ndbackup file back in.</li></ol></div>
+<div class="shots one"><img alt="Backup tab with the Export library card, Back up now button, two saved Speaker Preset rows and the Open preset backups row" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> System back on the Backup tab returns you to Presets, not to the screen you came from. Two different things are called backup here: the .ndbackup file is a copy of your library, while a preset backup is a copy of a receiver's speaker preset settings. They are explained on this page and on <a href="/guide/presets-and-backups/">Presets and backups</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Export</div><h2>Back up now: export your library</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Back up now</b> writes one .ndbackup file and hands it to your device's share sheet, so you can save it to a drive, a cloud folder or another app. Use it before you move to a new phone, before <a href="/guide/settings-and-about/">Delete all data</a>, or any time you have added files you would hate to lose.</p><ol class="steps"><li><b>Tap Back up now.</b> It sits on the <b>EXPORT LIBRARY</b> card at the top of the tab.</li><li><b>Read the dialog.</b> <b>Export library</b> says it will "Bundle every curve, measurement, folder, and tag into a .ndbackup file" and lists what is included.</li><li><b>Add a note if you like.</b> The field <b>Note for this backup (optional)</b> takes up to 280 characters. The counter under it shows how many are left.</li><li><b>Tap Export .ndbackup.</b> The app shows "Backup ready at" with the file's location, then opens the share sheet. <b>Cancel</b> closes the dialog with nothing written.</li><li><b>Pick where it goes.</b> Choose a drive, a cloud app, a mail app or a file manager in the share sheet.</li></ol></div>
+<div class="shots one"><img alt="Export library dialog listing what a .ndbackup holds, the preset backup note, an empty note field and the Export .ndbackup button" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the share does not finish, the app says "The backup was not shared, and its file may be incomplete. Your library was not changed." Run <b>Back up now</b> again. On iPhone, iPad and Mac the dialog also names AirDrop as a place to send the file.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Contents</div><h2>What a .ndbackup file includes</h2></div>
+<div><p class="lead">The <b>Export library</b> dialog lists the contents in the app's own words. Every item is a copy; your library on the device is not changed by an export.</p><table class="t" style="margin-top:14px"><thead><tr><th>Dialog line</th><th>What it covers</th></tr></thead><tbody><tr><td>Every imported file, byte for byte</td><td>Your .ady and .oca curves exactly as imported</td></tr><tr><td>Every measurement, including Dirac Live and MultEQ-X projects</td><td>.frd, REW .txt, .liveproject and .mqx files from <a href="/guide/measurements/">Measurements</a></td></tr><tr><td>Library metadata (display name, source tool, notes)</td><td>Names and notes you set on the <a href="/guide/curve-page-and-charts/">curve page</a></td></tr><tr><td>Your folders and tags</td><td>Everything from <a href="/guide/folders-tags-search/">Folders, tags and search</a></td></tr><tr><td>A format version, so a later app can restore it</td><td>Lets a newer NexusDeck read an older backup</td></tr></tbody></table><p style="margin-top:14px">Curve edits travel with the curve they belong to, so the gain cuts you saved in <a href="/guide/edit-gains/">Edit gains</a> come back with the file. Speaker preset names and preset backups travel too, keyed by receiver model. Under the list the dialog says: "These are kept on this device and are also saved in the .ndbackup export above. A restore puts them back on a paired receiver of the same model." That is the app's wording. In practice a library restore puts those backup records back into the app's list for a paired receiver of the same model. It does not write anything to the receiver, and writing a preset backup back to a receiver is not available today.</p></div>
+<div class="note"><b>What can go wrong.</b> A .ndbackup holds files, not your purchase. Pro is tied to your store account and comes back with <b>Restore Purchases</b>, see <a href="/guide/free-and-pro/">Free and Pro</a>. The free send count is not in the file either.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Saved backups</div><h2>The Saved backups list</h2></div>
+<div><p class="lead"><b>SAVED BACKUPS</b> is a short view of the receiver in use. Each Speaker Preset gets one row with its latest backup, for example "Speaker Preset 1" and a time stamp followed by "speaker settings saved". The app makes one before every .ady or .oca send, and you can make one yourself with <b>Back up now</b> on the preset backups screen.</p><ol class="steps"><li><b>Pick the receiver.</b> The list follows the receiver named in the top bar. Tap the name to choose another when more than one is paired.</li><li><b>Read the rows.</b> Each row names the preset and when it was saved.</li><li><b>Read the restore control.</b> Today every preset backup shows <b>Restore unavailable</b>. Tap it to see the list of values the app cannot write back without inventing them.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> With no receiver paired the card says "No receiver is paired yet. The app saves a backup of a speaker preset's settings before each send it makes." With a receiver and no sends yet it says "No backups yet. The app saves one before each send it makes to this receiver." The footer line "Restoring asks first and shows what will change." describes how a restore is meant to work; it does not mean a restore is offered. See <a href="/guide/troubleshooting/">Troubleshooting</a> for Restore unavailable.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">History</div><h2>Open preset backups</h2></div>
+<div><p class="lead"><b>Open preset backups</b> opens the full backup history of the receiver in use. Its value shows how many are stored, such as "6 saved". The same screen opens from Presets > <b>Backups</b> and from the receiver menu on Connect.</p><ol class="steps"><li><b>Tap Open preset backups.</b> The row appears only when a receiver is paired.</li><li><b>Browse the history.</b> Each backup shows the preset, the time and, after a send, which library file replaced it.</li><li><b>Make one now.</b> Use <b>Back up now</b> on that screen to save the active preset without sending anything. It reads "Saves the active speaker preset's settings. Nothing is sent and the preset is not changed."</li></ol></div>
+<div class="note"><b>What can go wrong.</b> A preset backup is read from the receiver, so it needs the receiver on and connected. It does not wake a receiver in standby. Removing a receiver from the app means its preset backups can no longer be opened here, even if you pair it again. Details are on <a href="/guide/presets-and-backups/">Presets and backups</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restore</div><h2>Restore from backup: Merge or Replace</h2></div>
+<div class="feat"><div><p class="lead"><b>Restore from backup</b> reads a .ndbackup file into the library. Use <b>Merge</b> to add a backup to what you have, and <b>Replace</b> to make this device match the backup exactly, for example on a new phone.</p><ol class="steps"><li><b>Tap Restore from backup.</b> It is the last row on the tab.</li><li><b>Choose a mode.</b> The dialog says "Merge keeps your local library and adds anything new. Replace wipes everything first." Tap <b>Merge from .ndbackup</b> or <b>Replace with .ndbackup</b>.</li><li><b>Confirm Replace.</b> Replace asks "Replace library?" and warns that it "wipes every curve, measurement, folder, and tag on this device and rebuilds the library from the backup. This cannot be undone." Tap <b>Replace</b> to go on.</li><li><b>Pick the file.</b> The file picker opens with the title <b>Pick .ndbackup</b>.</li><li><b>Check the preview.</b> <b>Restore this backup?</b> shows when it was made and how many curves, measurements, folders and tags it holds. Tap <b>Restore</b>, or <b>Cancel</b> to stop.</li></ol></div>
+<div class="shots one"><img alt="Restore from backup dialog with the Merge from .ndbackup button above the red Replace with .ndbackup button and Cancel" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If a restore stops part way, the app says so. After Merge: "The restore did not finish. Part of the backup may already have been added to your library." After Replace: "The restore did not finish. Your library may already have been emptied or only partly restored." Keep the .ndbackup file until you have checked the library.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Result</div><h2>What the restore report tells you</h2></div>
+<div><p class="lead">When a restore finishes the app shows a one-line report. Read it before you close the tab; it is the only summary of what came in.</p><ul><li><b>Counts.</b> "Imported {n}, skipped {n}, +{n} folders, +{n} tags."</li><li><b>Preset names.</b> "Preset names restored: {n}." or "Preset names not applied, no paired receiver of this model: {models}."</li><li><b>Preset backups.</b> "Receiver preset backups restored: {n}." or "Receiver preset backups not applied, no paired receiver of this model: {models}."</li></ul></div>
+<div class="note"><b>What can go wrong.</b> Names and preset backups need a paired receiver of the same model. Pair it on <a href="/guide/connect-a-receiver/">Connect</a> first, then restore again with Merge.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free</div><h2>Library backup on Free</h2></div>
+<div><p class="lead">On NexusDeck Free the Backup tab looks the same, and <b>SAVED BACKUPS</b> and <b>Open preset backups</b> work as above. <b>Back up now</b>, <b>Merge from .ndbackup</b> and <b>Replace with .ndbackup</b> carry a lock icon, because .ndbackup files are a Pro feature.</p><ol class="steps"><li><b>Tap Back up now or Restore from backup.</b> The <b>NexusDeck Pro</b> sheet opens instead.</li><li><b>Read the reason.</b> It says "Exporting and restoring .ndbackup files is a Pro feature. Your library on this device is not changed." and shows the Free and Pro table.</li><li><b>Unlock or close.</b> Tap <b>Unlock Pro - $19.99</b>, <b>Restore Purchases</b> if you already bought Pro, or <b>Close</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Backup tab on Free with the locked Back up now button and saved preset backups for the demo receiver" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Step 1: the Backup tab on Free. The buttons carry a lock.</figcaption></figure><figure><img alt="NexusDeck Pro sheet saying .ndbackup export and restore is Pro, with the Free and Pro table and Unlock Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Step 2: the NexusDeck Pro sheet that opens instead.</figcaption></figure></div>
+<div class="note"><b>What can go wrong.</b> The lock covers .ndbackup files only. The backup the app saves before each send is made on Free and Pro alike. See <a href="/guide/free-and-pro/">Free and Pro</a> for the full table.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limits</div><h2>What the Backup tab does not do</h2></div>
+<div><p class="lead">A few things a reader might expect are not here.</p><ul><li>It does not back up on a schedule or to a cloud on its own. Every .ndbackup is one you make with <b>Back up now</b>.</li><li>It does not restore a speaker preset to the receiver. Every preset backup shows <b>Restore unavailable</b> today.</li><li>It does not change your files. An export copies them, and Merge only adds.</li><li>It does not carry Pro or the free send count. See <a href="/guide/privacy-and-data/">Privacy and data</a> for where the count lives.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>What file does a backup make?</summary><div class="body">A .ndbackup file that holds your files, measurements, notes, folders and tags.</div></details>
-    <details><summary>What is the difference between Merge and Replace?</summary><div class="body">Merge keeps your library and adds what is new. Replace wipes the library first, then rebuilds it from the backup.</div></details>
-    <details><summary>Is backup free?</summary><div class="body">No. Exporting and restoring .ndbackup files is part of Pro.</div></details>
-    <details><summary>Does a backup include my measurements?</summary><div class="body">Yes, including Dirac Live and MultEQ-X projects.</div></details>
+    <details open><summary>What file does Back up now make?</summary><div class="body">A .ndbackup file with every imported curve byte for byte, every measurement, library metadata, your folders and tags, curve edits, preset names and preset backups.</div></details>
+    <details><summary>What is the difference between Merge and Replace?</summary><div class="body">Merge keeps your local library and adds anything new. Replace wipes every curve, measurement, folder and tag on this device first, then rebuilds the library from the backup. Replace cannot be undone.</div></details>
+    <details><summary>Is library backup free?</summary><div class="body">No. Exporting and restoring .ndbackup files is a Pro feature. The backup made before each send is on Free and Pro.</div></details>
+    <details><summary>Can I restore a speaker preset backup to my receiver?</summary><div class="body">Not today. Every preset backup shows Restore unavailable with the list of values the app cannot write back. A library restore only puts the backup records back in the app.</div></details>
+    <details><summary>Why were my preset names not applied after a restore?</summary><div class="body">They need a paired receiver of the same model. Pair it on Connect, then restore again with Merge.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Settings</h3><p>Theme, accent, text size, language, the Pro card, the demo receiver, folders and tags and Delete all data.</p></a>
+    </div>
   </div>
 </section>
 

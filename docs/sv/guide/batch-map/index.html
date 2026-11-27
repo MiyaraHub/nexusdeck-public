@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Batch Map, användarguide - NexusDeck</title>
-<meta name="description" content="Batch Map i NexusDeck skriver en fil till varje högtalarpreset med en enda bekräftelse. En Pro-funktion. Säkerhetskopior först, och mottagaren återställs efteråt." />
+<title>Batch Map: skriv två högtalarförinställningar samtidigt | NexusDeck</title>
+<meta name="description" content="Batch Map i NexusDeck skriver en fil till Speaker Preset 1 och en till Preset 2 med en bekräftelse, säkerhetskopierar var och en först och sätter tillbaka receivern. Endast Pro." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Batch Map, användarguide - NexusDeck" />
-<meta property="og:description" content="Batch Map i NexusDeck skriver en fil till varje högtalarpreset med en enda bekräftelse. En Pro-funktion. Säkerhetskopior först, och mottagaren återställs efteråt." />
+<meta property="og:title" content="Batch Map: skriv två högtalarförinställningar samtidigt | NexusDeck" />
+<meta property="og:description" content="Batch Map i NexusDeck skriver en fil till Speaker Preset 1 och en till Preset 2 med en bekräftelse, säkerhetskopierar var och en först och sätter tillbaka receivern. Endast Pro." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/batch-map/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Batch Map, användarguide - NexusDeck" />
-<meta name="twitter:description" content="Batch Map i NexusDeck skriver en fil till varje högtalarpreset med en enda bekräftelse. En Pro-funktion. Säkerhetskopior först, och mottagaren återställs efteråt." />
+<meta name="twitter:title" content="Batch Map: skriv två högtalarförinställningar samtidigt | NexusDeck" />
+<meta name="twitter:description" content="Batch Map i NexusDeck skriver en fil till Speaker Preset 1 och en till Preset 2 med en bekräftelse, säkerhetskopierar var och en först och sätter tillbaka receivern. Endast Pro." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/batch-map/#article",
       "headline": "Batch Map: en fil per preset, en bekräftelse",
-      "description": "Batch Map i NexusDeck skriver en fil till varje högtalarpreset med en enda bekräftelse. En Pro-funktion. Säkerhetskopior först, och mottagaren återställs efteråt.",
+      "description": "Batch Map i NexusDeck skriver en fil till Speaker Preset 1 och en till Preset 2 med en bekräftelse, säkerhetskopierar var och en först och sätter tillbaka receivern. Endast Pro.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "sv"
+      "inLanguage": "sv",
+      "image": "https://nexusdeck.app/screenshots/batch-01-top.webp"
     }
   ]
 }
@@ -162,7 +163,7 @@
       "name": "Är Batch Map gratis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Det är en Pro-funktion."
+        "text": "Nej. Batch Map är en Pro-funktion. Free kan skicka en fil i taget till Speaker Preset 1."
       }
     },
     {
@@ -170,7 +171,15 @@
       "name": "Säkerhetskopierar den mina presets först?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. En kopia av varje presets inställningar sparas först. Appen kan ännu inte skriva tillbaka en kopia till en mottagare."
+        "text": "Ja. En kopia av varje förinställning sparas först, under Säkerhetskopior på fliken Förinställningar. Appen kan ännu inte skriva tillbaka en kopia till en receiver."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vilken förinställning skrivs först?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Speaker Preset 1, sedan Speaker Preset 2. Efteråt sätts receivern tillbaka på den förinställning den stod på."
       }
     },
     {
@@ -178,7 +187,15 @@
       "name": "Vad händer om en skrivning misslyckas?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Satsen stoppas. Presets som ännu inte nåtts rapporteras som inte försökta, och appen talar om huruvida mottagaren sattes tillbaka på sin ursprungliga preset."
+        "text": "Körningen stoppas. Senare förinställningar visas som ej försökta, och appen säger att receivern kanske inte är tillbaka på den förinställning den startade på."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jag välja en annan målkurva per förinställning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Varje .ady-förinställning har sitt eget val av Flat, Reference eller Off (förbikoppling), som visas i bekräftelsen."
       }
     },
     {
@@ -186,8 +203,54 @@
       "name": "Varför är Batch Map avstängt för min mottagare?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Det kräver en parkopplad mottagare som rapporterar fler än en högtalarpreset, med skrivning påslagen och en skickbar fil i biblioteket."
+        "text": "Det kräver en receiver som används och som rapporterar mer än en högtalarförinställning, receiverskrivningar påslagna och en sändbar .ady eller .oca i biblioteket."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/batch-map/#howto",
+  "name": "Så skriver du två Speaker Presets med Batch Map",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna Batch Map",
+      "text": "Öppna Curve Studio och tryck på Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Välj två filer",
+      "text": "Tryck på två kurvor från ditt bibliotek."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Fyll förinställningarna",
+      "text": "Tryck på Fyll förinställningarna i ordning och ställ sedan in varje målkurva."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Skriv",
+      "text": "Tryck på Skriv Speaker Presets 1 och 2."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Bekräfta",
+      "text": "Läs dialogen och tryck på Skicka utan återställningsbar säkerhetskopia."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Läs resultaten",
+      "text": "Låt appen vara öppen och läs sedan resultatraden för varje förinställning."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -242,21 +306,58 @@
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Batch Map</div>
     <div class="eyebrow">Pro</div>
     <h1>Batch Map: en fil per preset, <span class="g">en bekräftelse</span></h1>
-    <p>Batch Map skriver en fil till varje högtalarpreset efter en enda bekräftelse. Det är en Pro-funktion.</p>
+    <p>Batch Map skriver en biblioteksfil till varje Speaker Preset efter en enda bekräftelse, Preset 1 först. Varje förinställning säkerhetskopieras först, och receivern sätts tillbaka efteråt.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad den gör</div><h2>Fyll flera presets på en gång</h2></div>
-<p class="lead">Batch Map skriver en fil till varje högtalarpreset, med högtalarpreset 1 först. Varje skrivning ersätter kalibreringen i den presetten. En kopia av presetten sparas först under Säkerhetskopior på fliken Presets. Efteråt sätts mottagaren tillbaka på den preset den står på nu.</p><p class="lead">Utan Pro har arket titeln "Batch Map is Pro".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad den gör</div><h2>En fil till varje Speaker Preset</h2></div>
+<div class="feat"><div><p class="lead">Batch Map skriver en biblioteksfil till Speaker Preset 1 och en annan till Speaker Preset 2, efter en enda bekräftelse. Använd den när du har två kalibreringar, till exempel en för film och en för musik, och vill ladda båda på en gång.</p>
+<p>Skärmen anger vad den gör: "Skriver en fil till varje högtalarförinställning, Speaker Preset 1 först. Varje skrivning ersätter kalibreringen i den förinställningen. En kopia av förinställningen sparas först, under Säkerhetskopior på fliken Förinställningar. Efteråt sätts receivern tillbaka på den förinställning den står på nu."</p>
+<ol class="steps"><li><b>Öppna Curve Studio</b> från en kurvas rad <b>Jämför och Batch Map</b>, eller öppna Batch Map från fliken Förinställningar.</li><li><b>Tryck på Batch Map</b> i omkopplaren som lyder <b>Kurva</b>, <b>Jämför</b>, <b>Batch Map</b>.</li><li><b>Kontrollera receivern</b> som anges överst, här "Marantz CINEMA 30 (DEMO)".</li></ol></div>
+<div class="shots one"><img alt="Batch Map med demoreceivern angiven överst, omfattningstexten, tomma platser för Speaker Preset 1 och 2 och biblioteksskurvorna att välja bland" srcset="/screenshots/batch-01-top-662.webp 662w, /screenshots/batch-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad som kan gå fel.</b> Batch Map skickar bara sparade filer. Den skickar inte redigeringar (en redigering går bara till Preset 1, se <a href="/sv/guide/send-an-edit/">Skicka en redigering</a>) och skriver ingen högtalarnivå, inget avstånd och ingen delningsfrekvens utöver de värden som varje fil innehåller. Bilderna på den här sidan kommer från den inbyggda demoreceivern.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Använda det</div><h2>Välj filer och skriv sedan</h2></div>
-<ol><li>Öppna Batch Map från ditt bibliotek.</li><li>För varje preset väljer du <b>Leave this preset alone</b> eller en kurva. Du kan välja upp till så många presets som mottagaren har.</li><li>Använd <b>Fill the presets in order</b> eller <b>Swap the files between presets</b> för snabba upplägg. <b>Inspect the programmed presets</b> visar vad som finns där.</li><li>Tryck på körknappen, <b>Write Speaker Preset {preset}</b> eller <b>Write Speaker Presets {first} and {last}</b>.</li><li>Läs bekräftelsen och godkänn. Låt appen vara öppen tills den är klar.</li></ol><p class="lead">Välj en fil för minst en preset, annars körs ingenting. En fil som inte kan läsas kan inte skrivas.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Välj</div><h2>Välj filerna</h2></div>
+<div class="feat rev"><div><p class="lead">Under "Eller välj upp till 2 kurvor från ditt bibliotek" listar appen dina .ady- och .oca-filer. Välj lika många som receivern har förinställningar.</p>
+<ol class="steps"><li><b>Tryck på en fil</b>, till exempel "Living Room - Main Seat".</li><li><b>Tryck på en andra fil</b>, till exempel "Living Room - Front Row".</li><li><b>Kontrollera antalet.</b> Knappen lyder nu <b>Fyll förinställningarna i ordning (2)</b>.</li></ol>
+<p>Varje förinställningsplats har sitt nummer som rubrik och, om du namngivit den i appen, sitt namn, som i "SPEAKER PRESET 1 · Movies". Tills en fil placerats erbjuder en plats <b>Lämna den här förinställningen i fred</b> och körknappen lyder "Välj en fil för minst en förinställning".</p></div>
+<div class="shots one"><img alt="Batch Map med två kurvor valda från biblioteket och knappen Fyll förinställningarna i ordning som visar antalet 2" srcset="/screenshots/batch-02-two-picked-662.webp 662w, /screenshots/batch-02-two-picked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-02-two-picked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> <b>Importera</b> bredvid listan lägger till en fil om den du vill ha inte finns i biblioteket. Exemplet kan inte skickas, så det erbjuds inte. Se <a href="/sv/guide/library-and-import/">Bibliotek och import</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bekräftelsen</div><h2>Läs den innan du godkänner</h2></div>
-<p class="lead">Bekräftelsen har titeln "Write Speaker Preset {preset}?" och anger mottagaren. Den säger att kalibreringen i varje preset ersätts och att en kopia av varje sparas först. Den säger också att den här appen ännu inte kan skriva tillbaka en kopia till en mottagare. Se <a href="/sv/guide/presets-and-backups/">Presets och säkerhetskopior</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fyll</div><h2>Fyll förinställningarna och ställ in varje målkurva</h2></div>
+<div class="feat"><div><p class="lead">Fyll placerar de valda filerna i förinställningarna, Speaker Preset 1 först. Varje förinställning visar sedan sin fil, sitt val av målkurva och en kompatibilitetsrad.</p>
+<ol class="steps"><li><b>Tryck på Fyll förinställningarna i ordning (2).</b> Preset 1 får "Living Room - Main Seat (.ady)" och Preset 2 får "Living Room - Front Row (.ady)".</li><li><b>Ställ in målkurvan</b> för varje .ady-förinställning: <b>Flat</b>, <b>Reference</b> eller <b>Off (förbikoppling)</b>.</li><li><b>Läs varje kompatibilitetsrad</b>, här "Kompatibel med Marantz CINEMA 30 (DEMO)" för båda.</li><li><b>Byt plats vid behov.</b> <b>Byt filerna mellan förinställningarna</b> låter de två filerna byta plats.</li><li><b>Tryck på Skriv Speaker Presets 1 och 2.</b> Med en fil placerad lyder knappen <b>Skriv Speaker Preset 1</b> eller den förinställning du fyllde.</li></ol></div>
+<div class="shots one"><img alt="Båda förinställningarna fyllda, Main Seat på Preset 1 och Front Row på Preset 2, båda kompatibla, med val av målkurva och skrivknappen" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Den här filen kunde inte läsas, så den kan inte skrivas." på en förinställning betyder att filen inte skickas. En blockerad kompatibilitetsrad fungerar som i <a href="/sv/guide/send-to-receiver/">Skicka till receiver</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultat och begränsningar</div><h2>Vad du ser efteråt</h2></div>
-<p class="lead">Varje preset rapporteras som skriven, delvis skriven, inte skriven eller inte försökt. En misslyckad skrivning stoppar satsen, så senare presets försöks inte. Vissa presets kan då redan ha skrivits, och appen säger att mottagaren kanske inte är tillbaka på den preset den startade på. En rad talar om huruvida mottagaren sattes tillbaka.</p><p class="lead">Batch Map är avstängt när ingen mottagare används, när mottagaren rapporterar en preset eller inte har rapporterat hur många, när skrivning är avstängd på den här enheten eller när biblioteket saknar en skickbar .ady- eller .oca-fil. Ett exempel går inte att skicka. För en enstaka skrivning använder du <a href="/sv/guide/send-to-receiver/">Skicka till mottagare</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bekräfta</div><h2>Läs bekräftelsen</h2></div>
+<div class="feat rev"><div><p class="lead">En dialog bekräftar båda skrivningarna. Den anger receivern och sedan varje förinställning med sin fil och målkurva.</p>
+<ol class="steps"><li><b>Läs rubriken</b>, <b>Skriva Speaker Presets 1 och 2?</b></li><li><b>Kontrollera raderna.</b> "Receiver: Marantz CINEMA 30 (DEMO)", "Speaker Preset 1 · Movies: Living Room - Main Seat (Reference)", "Speaker Preset 2: Living Room - Front Row (Reference)".</li><li><b>Läs varningen.</b> "Kalibreringen i varje förinställning som anges ovan ersätts. En kopia av varje sparas först, under Säkerhetskopior på fliken Förinställningar, men den här appen kan ännu inte skriva tillbaka en kopia till en receiver. Efteråt sätts receivern tillbaka på den förinställning den står på nu."</li><li><b>Tryck på Skicka utan återställningsbar säkerhetskopia</b>, eller <b>Avbryt</b> för att inte skriva något.</li></ol></div>
+<div class="shots one"><img alt="Bekräftelsedialog för att skriva Speaker Presets 1 och 2 som anger receivern, varje fil med sitt Reference-mål och säkerhetskopieringsvarningen" srcset="/screenshots/batch-04-confirm-662.webp 662w, /screenshots/batch-04-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-04-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Säkerhetskopiorna är en post över förinställningarnas inställningar. Säkerhetskopior av förinställningar visar "Återställning ej tillgänglig" med orsaken. Se <a href="/sv/guide/presets-and-backups/">Förinställningar och säkerhetskopior</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Skriver</div><h2>Medan den skriver</h2></div>
+<p class="lead">Ett överlägg "Skriver till receivern" täcker skärmen: "Låt appen vara öppen tills detta är klart. Receivern sätts tillbaka på den förinställning den stod på."</p>
+<ol class="steps"><li><b>Preset 1 först.</b> Statusen lyder "Speaker Preset 1: sparar en säkerhetskopia", sedan varje steg i skrivningen.</li><li><b>Sedan Preset 2</b>, på samma sätt.</li><li><b>Sedan växlingen tillbaka.</b> "Kontrollerar vilken högtalarförinställning som är aktiv" medan receivern sätts tillbaka på sin förinställning.</li></ol>
+<p>En enda sändning kan ta flera minuter, och Batch Map kör två.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultat</div><h2>Läs resultaten</h2></div>
+<div class="feat"><div><p class="lead">När den är klar får varje förinställning en resultatrad, och en rad till anger var receivern befinner sig nu.</p>
+<ol class="steps"><li><b>Läs Preset 1.</b> "Speaker Preset 1: skriven. Sändningen är klar. Kontrollen efter sändningen läste Speaker Preset 1 som aktiv. Den här modellen rapporterar inte om kalibreringen slutfördes. Förinställningen som den var finns i din säkerhetskopiehistorik."</li><li><b>Läs Preset 2</b>, på samma sätt för Speaker Preset 2.</li><li><b>Läs sista raden</b>, här "Receivern är tillbaka på Speaker Preset 1."</li><li><b>Börja om</b> med <b>Mappa ett nytt parti</b> om du vill skriva ett annat par.</li></ol></div>
+<div class="shots one"><img alt="Resultat i Batch Map med båda Speaker Presets skrivna, varje sändning klar och receivern tillbaka på Speaker Preset 1" srcset="/screenshots/batch-05-done-662.webp 662w, /screenshots/batch-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad som kan gå fel.</b> En misslyckad skrivning stoppar batchen. En förinställning kan visa "skrivningen misslyckades halvvägs, så den här förinställningen kan vara delvis ändrad", "inte skriven" med en orsak, eller "inte försökt, eftersom skrivningen före den misslyckades." Sedan "Batch Map blev inte klar. Vissa högtalarförval kan redan ha skrivits, och receivern kanske inte är tillbaka på det högtalarförval den började på." Kontrollen läser den aktiva förinställningen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Off</div><h2>När Batch Map är avstängd</h2></div>
+<p class="lead">Batch Map talar om varför den inte kan köras. De vanliga fallen:</p>
+<ul><li>"Ingen receiver används. Para ihop en på fliken Anslut först." Se <a href="/sv/guide/connect-a-receiver/">Anslut en receiver</a>.</li><li>"Den här receivern rapporterar en högtalarförinställning, så det finns inget att köra i parti. Använd Skicka till förinställning."</li><li>"Den här receivern har inte rapporterat hur många högtalarförinställningar den har, så Batch Map är avstängd för den. Använd Skicka till förinställning för en enskild skrivning."</li><li>"Receiverskrivningar är avstängda på den här enheten, så ingenting kan skrivas."</li><li>"Ditt bibliotek har inga kurvor än. Importera en .ady- eller .oca-fil för att mappa den till en högtalarförinställning."</li><li>"Ditt bibliotek innehåller bara exempelkurvor och kurvor som den här appen inte kan skicka."</li></ul>
+<p>För en förinställning i taget, använd <a href="/sv/guide/send-to-receiver/">Skicka till receiver</a>. Lösningar för en receiver som inte svarar finns under <a href="/sv/guide/troubleshooting/">Felsökning</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Batch Map är en Pro-funktion</h2></div>
+<div class="feat rev"><div><p class="lead">På Free visar läget Batch Map <b>Batch Map är Pro</b>: "Batch Map skriver en fil till varje högtalarförinställning med en bekräftelse. Det är en Pro-funktion."</p>
+<ol class="steps"><li><b>Tryck på Lås upp Pro</b> för att köpa Pro, ett engångsköp.</li><li><b>Eller skicka en fil i taget</b> till Speaker Preset 1, vilket Free tillåter 15 gånger.</li></ol>
+<p>Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>. För att titta på två filer innan du mappar dem, använd <a href="/sv/guide/compare-curves/">Jämför</a>.</p></div>
+<div class="shots one"><img alt="Batch Map låst på Free med Pro-meddelandet, knappen Lås upp Pro och bibliotekslistan nedanför" srcset="/screenshots/free-09-batch-locked-662.webp 662w, /screenshots/free-09-batch-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-09-batch-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om du köpt Pro och ändå ser låset, använd Återställ köp under NexusDeck Pro i Inställningar. Se <a href="/sv/guide/settings-and-about/">Inställningar och Om</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -265,10 +366,22 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Är Batch Map gratis?</summary><div class="body">Nej. Det är en Pro-funktion.</div></details>
-    <details><summary>Säkerhetskopierar den mina presets först?</summary><div class="body">Ja. En kopia av varje presets inställningar sparas först. Appen kan ännu inte skriva tillbaka en kopia till en mottagare.</div></details>
-    <details><summary>Vad händer om en skrivning misslyckas?</summary><div class="body">Satsen stoppas. Presets som ännu inte nåtts rapporteras som inte försökta, och appen talar om huruvida mottagaren sattes tillbaka på sin ursprungliga preset.</div></details>
-    <details><summary>Varför är Batch Map avstängt för min mottagare?</summary><div class="body">Det kräver en parkopplad mottagare som rapporterar fler än en högtalarpreset, med skrivning påslagen och en skickbar fil i biblioteket.</div></details>
+    <details open><summary>Är Batch Map gratis?</summary><div class="body">Nej. Batch Map är en Pro-funktion. Free kan skicka en fil i taget till Speaker Preset 1.</div></details>
+    <details><summary>Säkerhetskopierar den mina presets först?</summary><div class="body">Ja. En kopia av varje förinställning sparas först, under Säkerhetskopior på fliken Förinställningar. Appen kan ännu inte skriva tillbaka en kopia till en receiver.</div></details>
+    <details><summary>Vilken förinställning skrivs först?</summary><div class="body">Speaker Preset 1, sedan Speaker Preset 2. Efteråt sätts receivern tillbaka på den förinställning den stod på.</div></details>
+    <details><summary>Vad händer om en skrivning misslyckas?</summary><div class="body">Körningen stoppas. Senare förinställningar visas som ej försökta, och appen säger att receivern kanske inte är tillbaka på den förinställning den startade på.</div></details>
+    <details><summary>Kan jag välja en annan målkurva per förinställning?</summary><div class="body">Ja. Varje .ady-förinställning har sitt eget val av Flat, Reference eller Off (förbikoppling), som visas i bekräftelsen.</div></details>
+    <details><summary>Varför är Batch Map avstängt för min mottagare?</summary><div class="body">Det kräver en receiver som används och som rapporterar mer än en högtalarförinställning, receiverskrivningar påslagna och en sändbar .ady eller .oca i biblioteket.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Jämför kurvor</h3><p>Pro: lägg två kurvor över varandra, läs skillnadsfältet och A / B-analysen, eller skriv var och en till en förinställning.</p></a>
+      <a class="gcard" href="/sv/guide/library-backup/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Fliken Säkerhetskopia</h3><p>Exportera ditt bibliotek till en .ndbackup-fil och återställ den med Slå ihop eller Ersätt. En Pro-funktion.</p></a>
+    </div>
   </div>
 </section>
 
@@ -296,9 +409,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

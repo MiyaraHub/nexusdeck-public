@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>편집한 곡선 전송 - NexusDeck</title>
-<meta name="description" content="NexusDeck에서 편집한 .ady 또는 .oca 곡선을 전송하세요: 스피커 프리셋 1에만 가능하며, 프리셋 2가 거부되는 이유와 저장된 파일을 다시 보내 되돌리는 방법." />
+<title>편집한 커브를 Speaker Preset 1로 전송 | NexusDeck</title>
+<meta name="description" content="저장된 NexusDeck 편집본을 Speaker Preset 1로만 전송합니다: 전송 시트, 계산된 필터 안내, 확인, 7단계 진행, 결과." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="편집한 곡선 전송 - NexusDeck" />
-<meta property="og:description" content="NexusDeck에서 편집한 .ady 또는 .oca 곡선을 전송하세요: 스피커 프리셋 1에만 가능하며, 프리셋 2가 거부되는 이유와 저장된 파일을 다시 보내 되돌리는 방법." />
+<meta property="og:title" content="편집한 커브를 Speaker Preset 1로 전송 | NexusDeck" />
+<meta property="og:description" content="저장된 NexusDeck 편집본을 Speaker Preset 1로만 전송합니다: 전송 시트, 계산된 필터 안내, 확인, 7단계 진행, 결과." />
 <meta property="og:url" content="https://nexusdeck.app/ko/guide/send-an-edit/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="편집한 곡선 전송 - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck에서 편집한 .ady 또는 .oca 곡선을 전송하세요: 스피커 프리셋 1에만 가능하며, 프리셋 2가 거부되는 이유와 저장된 파일을 다시 보내 되돌리는 방법." />
+<meta name="twitter:title" content="편집한 커브를 Speaker Preset 1로 전송 | NexusDeck" />
+<meta name="twitter:description" content="저장된 NexusDeck 편집본을 Speaker Preset 1로만 전송합니다: 전송 시트, 계산된 필터 안내, 확인, 7단계 진행, 결과." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Denon 및 Marantz AV 리시버를 위한 보정 파일 라이브러리입니다.",
+      "description": "Denon 및 Marantz AV 리시버를 위한 .ady, .oca, Dirac Live, MultEQ-X 파일 보정 라이브러리입니다.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
       "headline": "편집을 스피커 프리셋 1로 전송",
-      "description": "NexusDeck에서 편집한 .ady 또는 .oca 곡선을 전송하세요: 스피커 프리셋 1에만 가능하며, 프리셋 2가 거부되는 이유와 저장된 파일을 다시 보내 되돌리는 방법.",
+      "description": "저장된 NexusDeck 편집본을 Speaker Preset 1로만 전송합니다: 전송 시트, 계산된 필터 안내, 확인, 7단계 진행, 결과.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "ko",
-      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+      "image": "https://nexusdeck.app/screenshots/editsend-01-sheet.webp"
     }
   ]
 }
@@ -163,15 +163,23 @@
       "name": "편집은 왜 프리셋 1에만 전송할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "프리셋 2의 내용은 측정값이 아니라 계산된 필터입니다. 앱은 리시버를 건드리기 전에 프리셋 2로의 편집 전송을 거부합니다."
+        "text": "편집한 커브는 측정된 것이 아니라 계산된 필터이며, 앱은 이를 Speaker Preset 1로만 전송합니다. Preset 2로의 요청은 리시버에 어떤 명령도 보내기 전에 거부됩니다."
       }
     },
     {
       "@type": "Question",
-      "name": "편집 전송을 되돌리려면 어떻게 하나요?",
+      "name": "편집본을 전송하면 저장된 파일이 바뀌나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "실행 취소 버튼으로 저장된 파일을 프리셋 1에 다시 보내세요. 이는 전송으로 계산되며, 필터를 다시 읽을 수 없으므로 검증할 수 없습니다."
+        "text": "아니요. 파일은 가져온 그대로 유지됩니다. 편집본은 파일과 내가 지정한 포인트로 만든 필터로 전송됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "편집본 전송도 Free 전송 횟수를 사용하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "예. 평생 15회인 Free 전송 중 한 번으로 집계됩니다. 데모 리시버로의 전송은 집계되지 않습니다."
       }
     },
     {
@@ -179,16 +187,56 @@
       "name": "편집한 .oca 파일을 전송할 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "예, MultEQ XT32 리시버의 프리셋 1로 전송할 수 있습니다. 채널 코드 3 또는 15가 들어 있는 파일은 거부됩니다."
+        "text": "예, MultEQ XT32 리시버의 Speaker Preset 1로 가능합니다. 채널 코드 3 또는 15가 들어 있는 파일은 아무것도 만들기 전에 거부됩니다."
       }
     },
     {
       "@type": "Question",
-      "name": "편집 전송도 무료 전송 횟수를 사용하나요?",
+      "name": "편집본을 전송한 뒤 원래대로 되돌리려면 어떻게 하나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "예. 무료 전송 15회 중 1회로 계산됩니다."
+        "text": "실행 취소를 사용하세요. 시트에서 저장된 파일을 Preset 1로 전송합니다. 저장된 파일을 다시 전송하는 것이며 전송으로 집계됩니다."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#howto",
+  "name": "편집한 커브를 Speaker Preset 1로 전송하는 방법",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "편집본 열기",
+      "text": "커브 페이지의 편집 목록에서 저장된 편집본을 여세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "시트 열기",
+      "text": "아래로 스크롤하여 이 편집본을 Preset 1로 전송을 누르세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "시트 확인",
+      "text": "리시버, Preset 1, 타깃 커브, 호환성 줄을 확인하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "확인",
+      "text": "교체 대화상자를 읽고 복원 가능한 백업 없이 전송을 누르세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "전송 기다리기",
+      "text": "전송 완료라고 표시될 때까지 7단계 동안 화면을 켜 두었다가 완료를 누르세요."
     }
   ]
 }
@@ -228,7 +276,8 @@
     <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
-      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/features/">기능</a>
+      <a href="/ko/guide/">사용 설명서</a>
       <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
       <a href="/ko/guide/supported-receivers/">리시버</a>
       <a href="/ko/faq/">FAQ</a>
@@ -243,21 +292,52 @@
     <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 편집 전송</div>
     <div class="eyebrow">편집 전송</div>
     <h1>편집을 <span class="g">스피커 프리셋 1</span>로 전송</h1>
-    <p>편집한 .ady 또는 .oca 곡선은 스피커 프리셋 1에만 전송할 수 있으며 다른 곳에는 보낼 수 없습니다. 되돌리려면 저장된 파일을 다시 전송하세요.</p>
+    <p>편집한 .ady 또는 .oca 커브는 내가 지정한 포인트로 앱이 계산한 필터로서 Speaker Preset 1로만 전송되며 다른 곳으로는 가지 않습니다. Preset 2는 바뀌지 않습니다.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">원칙</div><h2>프리셋 1에만</h2></div>
-<p class="lead">편집기에서 <b>이 편집을 프리셋 1로 전송</b>은 편집한 필터를 보냅니다. 앱은 "편집한 곡선은 스피커 프리셋 1에만 전송됩니다. 프리셋 2는 바뀌지 않습니다."라고 알려 줍니다.</p><p class="lead">프리셋 2 요청은 전송 확인 단계 전, 그리고 리시버에 어떤 명령도 보내기 전에 이름을 밝히며 거부됩니다. 프리셋 2의 내용이 측정값이 아니라 계산된 필터이기 때문이며, 앱은 이를 "계산된 필터에서 적용된 편집이며 측정값이 아닙니다."라고 표시합니다.</p><p class="lead">편집 전송도 전송으로 계산됩니다. 무료에서는 15회 중 1회를 사용합니다. 무료와 Pro 모두 편집을 전송할 수 있습니다.</p><div class="gallery"><figure><img alt="데모 리시버와 스피커 프리셋 선택지를 보여 주는 휴대폰의 전송 시트" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>휴대폰의 전송 시트.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">원칙</div><h2>편집본은 Speaker Preset 1로만 전송됩니다</h2></div>
+<div class="feat"><div><p class="lead">저장된 편집본은 새 필터로 리시버에 전송할 수 있습니다. Speaker Preset 1로만 전송되며 다른 곳으로는 가지 않고 Preset 2는 바뀌지 않습니다. <a href="/ko/guide/edit-gains/">커브 편집기</a>에서 만든 편집을 들어 보고 싶을 때 사용하세요.</p>
+<ul><li>필터는 앱이 내가 지정한 포인트로 계산합니다. 시트에는 "Edit applied from a computed filter, not measured."라고 나옵니다.</li><li>전송은 다른 전송과 마찬가지로 Speaker Preset 1의 보정을 교체합니다.</li><li>전송으로 집계됩니다. Free에서는 평생 15회 중 한 번을 사용합니다. 데모 리시버로의 전송은 집계되지 않습니다.</li><li>저장된 파일은 전송 전에도 후에도 바뀌지 않습니다.</li></ul>
+<ol class="steps"><li><b>편집본을 엽니다.</b> 커브 페이지에서 <b>편집</b>을 눌러 편집본을 열거나, 새 편집본에서 계속 작업하세요.</li><li>포인트 목록과 복사 버튼을 지나 <b>아래로 스크롤합니다.</b></li><li><b>이 편집본을 Preset 1로 전송을 누릅니다.</b> 전송 시트가 열립니다.</li></ol></div>
+<div class="shots one"><img alt="편집본의 Preset 1로 전송 시트: 데모 리시버, 유일한 프리셋인 Preset 1, 계산된 필터 안내" srcset="/screenshots/editsend-01-sheet-662.webp 662w, /screenshots/editsend-01-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-01-sheet.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> <b>이 편집본을 Preset 1로 전송</b>은 편집본에 포인트가 하나 이상 생길 때까지 꺼져 있습니다. 또한 Speaker Preset 1이 있는 리시버가 필요합니다. 이 페이지의 화면은 내장 데모 리시버 "Marantz CINEMA 30 (DEMO)"에서 가져왔으므로 기기 밖으로 나간 것은 없습니다.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">버튼 두 개</div><h2>저장된 파일 또는 내 편집</h2></div>
-<table class="t"><thead><tr><th>버튼</th><th>전송되는 내용</th></tr></thead><tbody><tr><td>저장된 파일을 프리셋 {preset}으로 전송</td><td>편집 내용 없이 저장된 그대로의 파일</td></tr><tr><td>편집 내용 없이 저장된 파일 전송</td><td>같은 동작이며, 편집기에서 실행</td></tr><tr><td>이 편집을 프리셋 1로 전송</td><td>편집한 필터, 프리셋 1에만</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">시트</div><h2>전송 시트 읽기</h2></div>
+<div class="feat rev"><div><p class="lead">시트의 제목은 <b>Preset 1로 전송</b>입니다. 파일, 리시버, 프리셋의 이름을 보여 주며, 아무것도 쓰기 전에 파일이 맞는지 확인합니다.</p>
+<ol class="steps"><li><b>파일 줄을 확인합니다.</b> 여기서는 "Living Room - Main Seat", "MultEQ XT32 · Calibration format version 00.08 · 13 channels"입니다.</li><li><b>리시버를 고릅니다.</b> 데모가 맨 먼저 나열되고 실제 리시버에는 LIVE가 표시됩니다.</li><li><b>프리셋을 확인합니다.</b> <b>스피커 프리셋</b> 아래에는 <b>Preset 1</b>만 제공되며 "편집한 커브는 Speaker Preset 1로만 전송됩니다. Preset 2는 바뀌지 않습니다."라고 나옵니다.</li><li>.ady의 경우 <b>타깃 커브를 고릅니다.</b> <b>평탄</b>, <b>참조</b>, <b>끄기(바이패스)</b> 중에서 고르세요. .oca는 그대로 전송됩니다.</li><li><b>호환성 줄을 읽습니다.</b> 예: "Marantz CINEMA 30 (DEMO)와 호환됩니다".</li></ol></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 호환성 줄에 차단됨이 표시되면 전송 버튼이 꺼집니다. 이유는 저장된 파일의 경우와 같습니다. <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>을 참고하세요. 지원 모델은 <a href="/ko/guide/supported-receivers/">지원 리시버</a>에 있습니다.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">실행 취소</div><h2>저장된 파일 다시 전송</h2></div>
-<p class="lead">편집 전송 후 시트에는 "실행 취소: 저장된 파일을 프리셋 1로 전송"이 표시됩니다. 원본 파일을 다시 전송하며 전송으로 계산됩니다.</p><p class="lead">리시버는 필터를 다시 읽을 수 없으므로 앱은 실행 취소를 검증되었다고 표시하지 않습니다. 앱은 전송할 때마다 프리셋 설정의 백업도 저장하지만, 그 백업에는 보정 필터가 들어 있지 않습니다. <a href="/ko/guide/presets-and-backups/">프리셋과 백업</a>을 참고하세요.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">확인</div><h2>교체 확인</h2></div>
+<div class="feat"><div><p class="lead">쓰기 전에 앱이 확인을 요청합니다. 대화상자에는 프리셋 이름이 나옵니다. 여기서는 <b>Speaker Preset 1 · Movies를 교체할까요?</b>이며, "Movies"는 앱에서 그 프리셋에 붙인 이름입니다.</p>
+<ol class="steps"><li><b>대화상자를 읽습니다.</b> 파일이 해당 프리셋의 보정과 스피커 설정을 교체하며, 프리셋 탭의 백업에 프리셋의 사본이 먼저 저장된다고 나옵니다.</li><li>진행하려면 <b>복원 가능한 백업 없이 전송을 누르고</b>, 아무것도 보내지 않고 멈추려면 <b>취소</b>를 누르세요.</li></ol>
+<p>앱이 프리셋의 사본을 저장하지만 아직 그 사본을 리시버에 다시 쓸 수 없기 때문에 버튼에 "복원 가능한 백업 없이"라고 적혀 있습니다. 프리셋 백업에는 이유와 함께 "복원 불가"가 표시됩니다. <a href="/ko/guide/presets-and-backups/">프리셋과 백업</a>을 참고하세요.</p></div>
+<div class="shots one"><img alt="Movies라는 이름의 Speaker Preset 1을 교체할지 묻는 확인 대화상자: 취소와 복원 가능한 백업 없이 전송" srcset="/screenshots/editsend-02-confirm-662.webp 662w, /screenshots/editsend-02-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-02-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 리시버가 대기 상태이면 앱이 먼저 "전원을 켤까요?"라고 묻습니다. 프리셋에 Dirac Live가 들어 있으면 계속하기 전에 "Speaker Preset 1의 Dirac Live를 지울까요?"라고 묻습니다. <a href="/ko/guide/dirac-live/">Dirac Live</a>를 참고하세요.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 파일</div><h2>추가 검사</h2></div>
-<p class="lead">MultEQ XT32 리시버만 앱이 아는 .oca 필터 구조를 가지고 있습니다. 다른 모든 리시버에서는 .oca 편집을 만들기 전에 거부합니다. 스피커 채널도 검사합니다.</p><ul><li>채널 코드 3 또는 15가 들어 있는 파일은 어느 스피커를 편집했든 전체가 거부됩니다.</li><li>서브우퍼 채널은 전송할 수 없습니다.</li><li>파일에는 편집이 다루는 모든 샘플 레이트의 필터가 들어 있어야 합니다.</li><li>파일에 같은 스피커가 두 번 나오면 거부됩니다.</li></ul><p class="lead">편집은 <a href="/ko/guide/edit-gains/">곡선 편집기</a>에서 하며, 일반적인 전송 단계는 <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>에 있습니다.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">진행</div><h2>전송 지켜보기</h2></div>
+<div class="feat rev"><div><p class="lead">진행 화면에 전송 단계가 나열되고 단계마다 체크 표시가 붙습니다. 전송에는 몇 분이 걸릴 수 있습니다. 끝날 때까지 화면을 켜 두세요.</p>
+<ol class="steps"><li><b>연결하고 보정 모드로 진입 중</b></li><li><b>스피커 구성 전송 중</b></li><li><b>타깃 커브 전송 중</b></li><li><b>필터 계수 전송 중</b></li><li><b>마무리 중</b></li><li><b>커밋 중</b></li><li><b>보정 잠금 해제 중</b></li></ol>
+<p>끝나면 화면에 <b>전송 완료</b>와 "Calibration written to Speaker Preset 1 on CINEMA 30 (DEMO). The previous state of that preset is in your backup history."가 표시됩니다. 둘째 줄에는 리시버가 지금 어느 프리셋에 있는지 나옵니다. <b>완료</b>를 누르세요.</p></div>
+<div class="shots one"><img alt="일곱 단계가 모두 체크된 Speaker Preset 1의 전송 완료 화면과 리시버가 원래 프리셋으로 돌아왔다는 줄" srcset="/screenshots/editsend-03-done-662.webp 662w, /screenshots/editsend-03-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-03-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 단계가 실패하면 화면에 이유와 함께 "Send failed"가 표시됩니다. 실패 시 프리셋이 바뀌었을 수 있는지도 알려 줍니다. 저장된 파일 전송과 달리 편집본 전송은 <b>이 파일 공유</b>를 제공하지 않습니다. 전송된 것이 라이브러리에 있는 파일이 아니기 때문입니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">전송 후</div><h2>전송 후 앱이 확인하는 것</h2></div>
+<p class="lead">전송 후 시트에는 앱이 다시 읽은 내용이 표시됩니다. "Send complete. The check after the send read Speaker Preset 1 as active; this model does not report whether the calibration was finalized."</p>
+<p>이 확인은 어떤 프리셋이 활성화되어 있는지 읽습니다. 확인 대상은 필터 자체가 아니라 프리셋이므로, 결과를 직접 들어 보고 전송 전에 들었던 소리와 비교하세요. 편집한 내용은 앱에 그대로 저장되므로 포인트를 바꿔 다시 보낼 수 있습니다. 새로 보낼 때마다 프리셋 1이 다시 교체되며 전송 횟수에 포함됩니다. 원본으로 되돌리려면 시트에 이제 <b>실행 취소: 저장된 파일을 프리셋 1로 보내기</b>가 표시되며, <a href="/ko/guide/undo-an-edit/">편집 전송 실행 취소</a>에서 설명합니다.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Preset 2</div><h2>Preset 2가 거부되는 이유</h2></div>
+<p class="lead">편집한 커브는 측정된 것이 아니라 계산된 필터이며, 앱은 이를 Speaker Preset 1로만 전송합니다. Preset 2로의 요청은 리시버에 어떤 명령도 보내기 전에 거부됩니다.</p>
+<p>거부 메시지는 "Nothing was written to the receiver, because the edit cannot be sent: an edited curve is sent to Speaker Preset 1 only."입니다. Free와 Pro 모두에 적용됩니다. Pro는 <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>이나 <a href="/ko/guide/batch-map/">배치 맵</a>에서 편집 없이 저장된 파일을 Preset 2로 전송할 수는 있습니다.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 파일</div><h2>편집한 .oca의 추가 확인</h2></div>
+<p class="lead">.oca 파일은 MultEQ XT32 리시버로만 전송할 수 있습니다. 앱이 아는 필터 레이아웃이 그것뿐이기 때문입니다. 다른 리시버에서는 .oca 편집본이 아무것도 만들어지기 전에 거부됩니다.</p>
+<ul><li>채널 코드 3 또는 15가 들어 있는 파일은 거부됩니다.</li><li>서브우퍼 채널은 편집하거나 전송할 수 없습니다.</li><li>.oca에 들어 있지 않은 설정은 시트에 이름이 표시되며 전송에서 제외됩니다.</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">두 가지 전송</div><h2>편집본 또는 저장된 파일</h2></div>
+<p class="lead">앱은 두 전송을 구분해 두므로 어느 쪽을 눌렀는지 항상 알 수 있습니다.</p>
+<table class="t"><thead><tr><th>버튼</th><th>전송되는 내용</th></tr></thead><tbody><tr><td><b>이 편집을 프리셋 1로 전송</b></td><td>편집한 필터, Speaker Preset 1로만</td></tr><tr><td>커브 페이지의 <b>Preset 1로 전송</b></td><td>편집 내용 없이 저장된 그대로의 파일</td></tr><tr><td><b>편집 내용 없이 저장된 파일 전송</b></td><td>같은 동작이며, 편집기에서 실행</td></tr><tr><td><b>실행 취소: 저장된 파일을 Preset 1로 전송</b></td><td>편집본 전송 후 저장된 파일을 다시</td></tr></tbody></table>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> Free에서 15회를 모두 사용하면 앱에 "15회의 무료 전송을 모두 사용했습니다. Pro를 잠금 해제하면 모든 Speaker Preset으로 무제한 전송할 수 있습니다."라고 표시됩니다. <a href="/ko/guide/free-and-pro/">Free와 Pro</a>, <a href="/ko/guide/troubleshooting/">문제 해결</a>을 참고하세요.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +346,22 @@
       <div class="eyebrow">자주 묻는 질문</div>
       <h2>궁금한 점과 답변</h2>
     </div>
-    <details open><summary>편집은 왜 프리셋 1에만 전송할 수 있나요?</summary><div class="body">프리셋 2의 내용은 측정값이 아니라 계산된 필터입니다. 앱은 리시버를 건드리기 전에 프리셋 2로의 편집 전송을 거부합니다.</div></details>
-    <details><summary>편집 전송을 되돌리려면 어떻게 하나요?</summary><div class="body">실행 취소 버튼으로 저장된 파일을 프리셋 1에 다시 보내세요. 이는 전송으로 계산되며, 필터를 다시 읽을 수 없으므로 검증할 수 없습니다.</div></details>
-    <details><summary>편집한 .oca 파일을 전송할 수 있나요?</summary><div class="body">예, MultEQ XT32 리시버의 프리셋 1로 전송할 수 있습니다. 채널 코드 3 또는 15가 들어 있는 파일은 거부됩니다.</div></details>
-    <details><summary>편집 전송도 무료 전송 횟수를 사용하나요?</summary><div class="body">예. 무료 전송 15회 중 1회로 계산됩니다.</div></details>
+    <details open><summary>편집은 왜 프리셋 1에만 전송할 수 있나요?</summary><div class="body">편집한 커브는 측정된 것이 아니라 계산된 필터이며, 앱은 이를 Speaker Preset 1로만 전송합니다. Preset 2로의 요청은 리시버에 어떤 명령도 보내기 전에 거부됩니다.</div></details>
+    <details><summary>편집본을 전송하면 저장된 파일이 바뀌나요?</summary><div class="body">아니요. 파일은 가져온 그대로 유지됩니다. 편집본은 파일과 내가 지정한 포인트로 만든 필터로 전송됩니다.</div></details>
+    <details><summary>편집본 전송도 Free 전송 횟수를 사용하나요?</summary><div class="body">예. 평생 15회인 Free 전송 중 한 번으로 집계됩니다. 데모 리시버로의 전송은 집계되지 않습니다.</div></details>
+    <details><summary>편집한 .oca 파일을 전송할 수 있나요?</summary><div class="body">예, MultEQ XT32 리시버의 Speaker Preset 1로 가능합니다. 채널 코드 3 또는 15가 들어 있는 파일은 아무것도 만들기 전에 거부됩니다.</div></details>
+    <details><summary>편집본을 전송한 뒤 원래대로 되돌리려면 어떻게 하나요?</summary><div class="body">실행 취소를 사용하세요. 시트에서 저장된 파일을 Preset 1로 전송합니다. 저장된 파일을 다시 전송하는 것이며 전송으로 집계됩니다.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">계속 읽기</div><h2>관련 가이드</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ko/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>곡선 게인 편집</h3><p>저장된 커브에 0에서 -12 dB의 게인 컷을 배치하고 앱에서 파일 옆에 저장하세요.</p></a>
+      <a class="gcard" href="/ko/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>편집본 전송 취소</h3><p>저장된 파일을 Preset 1에 다시 전송해 편집본 전송을 취소하세요. 한 번의 전송으로 계산됩니다.</p></a>
+      <a class="gcard" href="/ko/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>리시버로 전송</h3><p>저장된 .ady 또는 .oca를 Speaker Preset으로 전송하세요. 선택하고, 확인하고, 승인하고, 완료되는 것을 지켜보세요.</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
       <a href="/ko/legal/">법적 고지 및 상표</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck은 독립 앱이며, Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 또는 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증 또는 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon 및 Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS 및 App Store는 Apple Inc.의 상표입니다. Google Play, Android 및 Firebase는 Google LLC의 상표입니다. Microsoft, Windows 및 Microsoft Store는 Microsoft 계열 회사의 상표입니다. A1 Evo, AcoustiX 및 REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck이 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 밝히기 위한 목적으로만 사용됩니다.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck는 독립 앱이며 Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 및 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증, 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon, Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS, App Store는 Apple Inc.의 상표입니다. Google Play, Android, Firebase는 Google LLC의 상표입니다. Microsoft, Windows, Microsoft Store는 Microsoft 그룹 계열사의 상표입니다. A1 Evo, AcoustiX, REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck가 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 식별하는 용도로만 사용됩니다.</div>
   </div>
 </footer>
 

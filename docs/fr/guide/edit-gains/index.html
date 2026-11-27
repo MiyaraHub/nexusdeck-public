@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Modifier les gains d'une courbe - NexusDeck</title>
-<meta name="description" content="Atténuez le gain d'une courbe Audyssey conservée dans NexusDeck : 0 à -12 dB, jusqu'à 16 points par canal, enregistré à côté de votre fichier, qui n'est jamais modifié." />
+<title>Modifier les gains d'une courbe pas à pas dans NexusDeck | NexusDeck</title>
+<meta name="description" content="Modifiez une courbe .ady ou .oca stockée dans NexusDeck : ajoutez, ajustez et copiez des réductions de 0 à -12 dB, enregistrez la modification à côté du fichier, rouvrez-la ou annulez les changements." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Modifier les gains d'une courbe - NexusDeck" />
-<meta property="og:description" content="Atténuez le gain d'une courbe Audyssey conservée dans NexusDeck : 0 à -12 dB, jusqu'à 16 points par canal, enregistré à côté de votre fichier, qui n'est jamais modifié." />
+<meta property="og:title" content="Modifier les gains d'une courbe pas à pas dans NexusDeck | NexusDeck" />
+<meta property="og:description" content="Modifiez une courbe .ady ou .oca stockée dans NexusDeck : ajoutez, ajustez et copiez des réductions de 0 à -12 dB, enregistrez la modification à côté du fichier, rouvrez-la ou annulez les changements." />
 <meta property="og:url" content="https://nexusdeck.app/fr/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Modifier les gains d'une courbe - NexusDeck" />
-<meta name="twitter:description" content="Atténuez le gain d'une courbe Audyssey conservée dans NexusDeck : 0 à -12 dB, jusqu'à 16 points par canal, enregistré à côté de votre fichier, qui n'est jamais modifié." />
+<meta name="twitter:title" content="Modifier les gains d'une courbe pas à pas dans NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Modifiez une courbe .ady ou .oca stockée dans NexusDeck : ajoutez, ajustez et copiez des réductions de 0 à -12 dB, enregistrez la modification à côté du fichier, rouvrez-la ou annulez les changements." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Une bibliothèque de fichiers de calibrage pour les récepteurs AV Denon et Marantz.",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Atténuer le gain d'une courbe conservée, à côté du fichier",
-      "description": "Atténuez le gain d'une courbe Audyssey conservée dans NexusDeck : 0 à -12 dB, jusqu'à 16 points par canal, enregistré à côté de votre fichier, qui n'est jamais modifié.",
+      "description": "Modifiez une courbe .ady ou .oca stockée dans NexusDeck : ajoutez, ajustez et copiez des réductions de 0 à -12 dB, enregistrez la modification à côté du fichier, rouvrez-la ou annulez les changements.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "fr",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "La modification change-t-elle mon fichier d'origine ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. La modification est enregistrée à côté du fichier dans cette application, et le fichier conservé reste intact."
+        "text": "Non. La modification est enregistrée dans cette app à côté de la courbe, et le fichier stocké n'est jamais changé. Supprimer la courbe supprime ses modifications."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Puis-je amplifier une fréquence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Les modifications sont uniquement des atténuations, de 0 dB jusqu'à -12 dB, entre 20 Hz et 20 kHz."
+        "text": "Non. Les modifications sont des réductions uniquement, de 0 dB jusqu'à -12 dB, entre 20 Hz et 20 kHz. Un point poussé au-dessus de 0 dB s'arrête à 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Pourquoi l'éditeur dit-il que le filtre ne peut pas être construit ?",
+      "name": "Dans quelle mesure le filtre modifié suit-il mes points ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le filtre construit doit suivre vos points à 0.5 dB près. Le message en donne la raison. Vous pouvez quand même enregistrer la modification."
+        "text": "La ligne d'état le dit pour chaque modification, par exemple « Il suit vos points à 0.01 dB près de 20 Hz à 20 kHz. » Si le filtre ne peut pas être construit, elle donne la raison et la modification peut quand même être enregistrée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de points un canal peut-il contenir ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Au maximum 16 points par canal, espacés d'au moins 1/12 d'octave."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Puis-je modifier un canal de caisson de basses ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. L'application n'envoie pas de filtres de caisson de basses, ces canaux ne peuvent donc pas être modifiés."
+        "text": "Non. L'app n'envoie pas de filtres de subwoofer, les canaux de subwoofer sont donc verrouillés dans l'éditeur."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il si je pars sans enregistrer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'app demande « Abandonner les changements ? ». Continuer à modifier vous ramène à l'éditeur, et Abandonner supprime les changements depuis le dernier enregistrement."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Comment modifier les gains d'une courbe stockée",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ouvrir l'éditeur",
+      "text": "Ouvrez une courbe et touchez Modifier les gains, ou ouvrez Modifications et touchez Nouvelle modification."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Ajouter un point",
+      "text": "Touchez deux fois le graphique ou touchez Ajouter un point. Un nouveau point démarre à -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Ajuster le point",
+      "text": "Sélectionnez-le et touchez 0.5 dB plus bas ou 0.5 dB plus haut, ou faites-le glisser. Retirer le point le supprime."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Modifier d'autres canaux",
+      "text": "Touchez une puce de canal, ou copiez les points du canal actuel vers un groupe de canaux."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Nommer la modification",
+      "text": "Saisissez un nom dans Nom de la modification, ou gardez le nom par défaut."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Enregistrer",
+      "text": "Touchez Enregistrer. L'app indique que la modification a été enregistrée dans cette app et revient à la courbe."
     }
   ]
 }
@@ -228,7 +290,8 @@
     <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
-      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/features/">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
       <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
       <a href="/fr/guide/supported-receivers/">Récepteurs</a>
       <a href="/fr/faq/">FAQ</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; Modifier les gains d'une courbe</div>
     <div class="eyebrow">Éditeur de courbe</div>
     <h1>Atténuer le gain d'une courbe conservée, <span class="g">à côté du fichier</span></h1>
-    <p>L'éditeur de courbe vous permet d'abaisser la réponse d'un canal jusqu'à 12 dB. Votre modification est enregistrée à côté du fichier. Le fichier lui-même n'est jamais modifié.</p>
+    <p>L'éditeur de courbes place des réductions allant jusqu'à 12 dB sur un filtre que votre fichier stocké contient déjà. La modification est enregistrée dans cette app, et le fichier lui-même n'est jamais changé.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce que fait l'éditeur</div><h2>Des atténuations uniquement, sur un filtre que le fichier contient déjà</h2></div>
-<p class="lead">NexusDeck ne crée pas de courbes et ne mesure rien. L'éditeur applique des atténuations de gain à un filtre que votre fichier conservé contient déjà. Il ne construit jamais une courbe à partir d'une mesure, n'ajoute jamais un filtre que le fichier n'a pas et ne remplace jamais le fichier conservé.</p><table class="t"><thead><tr><th>Limite</th><th>Valeur</th></tr></thead><tbody><tr><td>Gain</td><td>De 0 dB jusqu'à -12 dB. La légende indique « Modifications autorisées : 0 dB à -12 dB »</td></tr><tr><td>Fréquence</td><td>20 Hz à 20 kHz</td></tr><tr><td>Points par canal</td><td>16 au maximum</td></tr><tr><td>Espacement</td><td>Les points sont espacés d'au moins 1/12 d'octave</td></tr><tr><td>Annuler</td><td>50 étapes</td></tr></tbody></table><p class="lead">Essayez d'amplifier et l'éditeur dit « Les amplifications ne sont pas autorisées » et arrête le point en haut de la plage. Faites glisser un point hors de la plage et il se place sur la valeur autorisée la plus proche.</p><div class="gallery"><figure><img alt="L'écran Modifier la courbe sur un téléphone, avec un graphique de la réponse conservée et les commandes de modification" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>L'éditeur de courbe sur un téléphone.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Commencez ici</div><h2>Ce que fait l'éditeur de courbes</h2></div>
+<div class="feat"><div><p class="lead">L'éditeur de courbes place des réductions de gain sur un filtre que votre fichier .ady ou .oca stocké contient déjà. Utilisez-le quand un canal a un pic que vous voulez réduire sans lancer une nouvelle calibration.</p>
+<p>NexusDeck ne mesure pas et ne fabrique pas de courbes. L'éditeur ne construit jamais une courbe à partir d'une mesure, n'ajoute jamais un filtre que le fichier n'a pas et ne change jamais le fichier stocké. Votre modification est enregistrée dans cette app, à côté du fichier.</p>
+<ul><li>Réductions uniquement, de 0 dB jusqu'à -12 dB. La légende indique <b>Modifications autorisées : 0 dB à -12 dB</b>.</li><li>De 20 Hz à 20 kHz.</li><li>Au maximum 16 points par canal, espacés d'au moins 1/12 d'octave.</li><li>Les canaux de subwoofer sont verrouillés : « Cette app n'envoie pas de filtres de subwoofer, ils ne peuvent donc pas être modifiés ».</li></ul>
+<ol class="steps"><li><b>Ouvrez une courbe.</b> Dans l'<a href="/fr/guide/library-and-import/">onglet Curves</a>, ouvrez un fichier .ady ou .oca.</li><li><b>Démarrez une modification.</b> Touchez <b>Modifier les gains</b>, ou ouvrez la ligne <b>Modifications</b> et touchez <b>Nouvelle modification</b>.</li></ol></div>
+<div class="shots one"><img alt="Écran Nouvelle modification pour Avant gauche sans aucun point, avec le conseil de rotation en haut et Enregistrer désactivé tant qu'aucun point n'existe" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si aucun canal ne peut être modifié, l'éditeur dit « Aucun canal de ce fichier ne peut être modifié » et donne chaque raison. Une disposition de filtre que l'app ne connaît pas est verrouillée avec « Ce filtre a une disposition que l'app ne connaît pas, il ne peut donc pas être modifié ». Les captures de cette page viennent du récepteur de démonstration intégré, « Marantz CINEMA 30 (DEMO) ».</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Faire une modification</div><h2>Placer des points et façonner l'atténuation</h2></div>
-<ol><li>Ouvrez une courbe depuis la bibliothèque et choisissez de la modifier. L'écran s'intitule « Modifier la courbe ».</li><li>Touchez deux fois le graphique pour ajouter un point, ou appuyez sur <b>Ajouter un point</b>. Un nouveau point démarre à -3 dB dans le plus grand intervalle libre.</li><li>Faites glisser un point, ou utilisez <b>0.5 dB plus bas</b> et <b>0.5 dB plus haut</b>. Le pas fin est de 0.1 dB.</li><li>Utilisez <b>Supprimer le point</b> pour effacer un point, ou <b>Effacer</b> pour un canal afin de repartir de zéro sur ce canal.</li><li>Saisissez un nom dans <b>Nom de la modification</b> et enregistrez. Le nom par défaut est « {name} modifiée ».</li></ol><p class="lead">La légende du graphique distingue « Conservé dans le fichier », « Votre changement de gain » et « Aperçu : réponse conservée plus vos points ». Pincez pour zoomer, et une fois zoomé faites glisser le graphique vide pour vous déplacer. Sur un téléphone, tournez-le sur le côté pour un graphique plein écran.</p><p class="lead">Les boutons <b>Copier</b> copient les points d'un canal vers un groupe ou vers tous les autres canaux. Un sélecteur de <b>Courbe de référence</b> trace une seconde courbe pour comparaison uniquement. Elle n'est pas enregistrée avec la modification.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nouvelle modification</div><h2>L'écran de modification</h2></div>
+<div class="feat rev"><div><p class="lead">Une nouvelle modification s'ouvre sur le premier canal, titrée <b>Nouvelle modification</b>. Le graphique montre trois lignes, et la ligne d'état sous le graphique vous dit si le filtre modifié peut être construit.</p>
+<ul><li><b>Stocké dans le fichier</b> : le filtre tel que le fichier le contient.</li><li><b>Votre changement de gain</b> : les réductions que vous placez.</li><li><b>Aperçu : réponse stockée plus vos points</b> : les deux ensemble.</li></ul>
+<p>Sur téléphone, le haut de l'écran affiche « Tournez pour la vue complète : tournez le téléphone sur le côté et le graphique remplit l'écran. » Touchez <b>Fermer</b> pour masquer le conseil. Tant que vous n'ajoutez pas de point, <b>Enregistrer</b> est désactivé et l'écran dit « Ajoutez au moins un point avant d'enregistrer ». La ligne d'état indique « Aucun point sur Avant gauche, il n'y a donc aucun filtre modifié à construire. »</p>
+<ol class="steps"><li><b>Lisez l'indication.</b> « Touchez deux fois le graphique pour ajouter un point. Faites glisser un point pour le déplacer. Réductions uniquement, jusqu'à -12 dB. Pincez pour zoomer. Une fois zoomé, faites glisser le graphique vide pour vous déplacer. »</li><li><b>Vérifiez le canal.</b> La rangée de puces sous le graphique montre sur quel canal vous êtes.</li></ol></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « Le fichier stocké ne correspond pas à son enregistrement de bibliothèque, il ne peut donc pas être modifié. Importez de nouveau le fichier » signifie que le fichier sur l'appareil a changé après l'import. Importez-le de nouveau depuis la <a href="/fr/guide/library-and-import/">bibliothèque</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Où elle est enregistrée</div><h2>À côté du fichier, jamais dedans</h2></div>
-<p class="lead">La modification est conservée dans cette application à côté de la courbe, liée à ce fichier précis. Si vous importez une version modifiée du fichier, l'ancienne modification ne s'applique pas et l'application indique qu'elle a été faite sur une version différente. Supprimer une courbe supprime ses modifications. Les modifications voyagent avec l'export de sauvegarde de la bibliothèque.</p><p class="lead">Enregistrer n'écrit rien sur un récepteur. Les boutons d'envoi ordinaires utilisent la courbe telle que conservée, sans vos modifications. Pour envoyer une modification, voir <a href="/fr/guide/send-an-edit/">Envoyer une modification</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Points</div><h2>Ajouter un point</h2></div>
+<div class="feat"><div><p class="lead">Un point est une réduction à une fréquence. L'éditeur construit un filtre qui suit vos points et le vérifie au fur et à mesure.</p>
+<ol class="steps"><li><b>Touchez deux fois le graphique</b> là où vous voulez la réduction, ou touchez <b>Ajouter un point</b>. Un nouveau point démarre à -3 dB.</li><li><b>Lisez le point.</b> La liste sous <b>POINTS SUR AVANT GAUCHE (1)</b> le montre, par exemple « 632 Hz, -3.0 dB », et le marque « Sélectionné ».</li><li><b>Lisez la ligne d'état.</b> Quand le filtre peut être construit, elle dit « Le filtre modifié peut être construit. Il suit vos points à 0.01 dB près de 20 Hz à 20 kHz. Il n'a pas été envoyé à un récepteur. »</li></ol>
+<p>Le chiffre de cette ligne indique dans quelle mesure le filtre construit suit vos points pour cette modification. Pendant que vous faites glisser, la ligne indique « Le filtre est reconstruit quand vous relâchez le point. »</p></div>
+<div class="shots one"><img alt="Avant gauche avec un point à 632 Hz et -3.0 dB, et la ligne d'état indiquant que le filtre suit les points à 0.01 dB près" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « Un canal contient au maximum 16 points » quand le canal est plein. « Trop près d'un autre point. Les points sont espacés d'au moins 1/12 d'octave » quand un nouveau point tombe à côté d'un point existant. « Le filtre modifié ne peut pas être construit » donne une raison, et la modification peut quand même être enregistrée.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Le contrôle de construction</div><h2>L'éditeur vous dit si la modification peut être envoyée</h2></div>
-<p class="lead">Pendant que vous modifiez, l'application essaie de construire le filtre modifié et affiche le résultat. Quand elle y parvient, elle indique que le filtre suit vos points à un nombre de dB précisé près et qu'il n'a pas été envoyé. Quand elle n'y parvient pas, elle en donne la raison, et vous pouvez quand même enregistrer la modification.</p><p class="lead">Le contrôle est strict. Le filtre construit est refusé s'il diffère de vos points de plus de 0.5 dB à un endroit quelconque, ou s'il est plus fort de plus de 0.25 dB que le filtre conservé.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Réglage fin</div><h2>Déplacer, ajuster et retirer un point</h2></div>
+<div class="feat rev"><div><p class="lead">Une fois un point sélectionné, les boutons sous la liste le changent par pas. Utilisez-les quand un glissement est trop grossier sur un petit écran.</p>
+<ol class="steps"><li><b>Sélectionnez le point.</b> Touchez-le sur le graphique ou dans la liste. Sans sélection, la liste dit « Touchez un point sur le graphique ou dans la liste pour le sélectionner. Les flèches le déplacent ensuite de 0.5 dB. »</li><li><b>Ajustez-le.</b> Touchez <b>0.5 dB plus bas</b> ou <b>0.5 dB plus haut</b>.</li><li><b>Ou faites-le glisser</b> le long du graphique pour changer à la fois la fréquence et la profondeur.</li><li><b>Retirez-le.</b> Touchez <b>Retirer le point</b>, ou touchez <b>Effacer Avant gauche</b> pour recommencer ce canal.</li><li><b>Revenez en arrière.</b> Utilisez <b>Annuler</b> et <b>Rétablir</b> dans la barre au-dessus du graphique. Après un zoom par pincement, <b>Afficher toute la courbe</b> rétablit la plage complète.</li></ol></div>
+<div class="shots one"><img alt="Le point Avant gauche ajusté de -3.0 dB à -4.0 dB, toujours sélectionné, avec 0.5 dB plus bas, 0.5 dB plus haut et Retirer le point en dessous" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Une augmentation n'est jamais placée. Poussez un point au-dessus de 0 dB et l'éditeur dit « Les augmentations ne sont pas autorisées. Les modifications ne font que des réductions, de 0 dB à -12 dB, le point s'arrête donc à 0 dB. » Faites glisser au-delà de -12 dB et la note dit que le point a été placé à la valeur la plus proche.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ce qui ne peut pas être modifié</div><h2>Verrous que vous pouvez rencontrer</h2></div>
-<ul><li>Les canaux de caisson de basses. L'application n'envoie pas de filtres de caisson de basses, ils ne peuvent donc pas être modifiés.</li><li>Un filtre dont la structure est inconnue de l'application.</li><li>Un fichier qui ne correspond plus à son enregistrement dans la bibliothèque. Importez à nouveau le fichier.</li><li>L'échantillon intégré peut être modifié et enregistré, mais il n'est jamais envoyé à un récepteur.</li></ul><p class="lead">Quitter avec des modifications non enregistrées demande d'abord « Abandonner les modifications ? ».</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Canaux</div><h2>Modifier un autre canal</h2></div>
+<div class="feat"><div><p class="lead">Chaque canal a ses propres points. La rangée de puces sous le graphique change de canal, et une puce affiche son nombre de points, comme <b>Avant gauche (1)</b>.</p>
+<ol class="steps"><li><b>Touchez une puce de canal</b>, par exemple <b>Centre</b>.</li><li><b>Ajoutez des points</b> de la même façon. Le titre devient <b>FILTRE CENTRE</b> et la liste <b>POINTS SUR CENTRE</b>.</li><li><b>Retournez</b> sur n'importe quelle puce pour continuer à travailler sur ce canal.</li></ol>
+<p>Un sélecteur <b>Courbe de référence</b> peut tracer une autre courbe de la bibliothèque derrière celle-ci. « La courbe de référence est tracée pour comparaison seulement. Elle n'est pas enregistrée avec la modification. » Pour comparer deux fichiers entiers, utilisez <a href="/fr/guide/compare-curves/">Comparer</a>.</p></div>
+<div class="shots one"><img alt="Centre sélectionné dans les puces de canal avec un point à 632 Hz, tandis que la puce Avant gauche affiche toujours son propre nombre de points" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Un canal verrouillé affiche sa raison sur une ligne, par exemple un subwoofer. Si le fichier de référence n'a pas un tel canal, l'éditeur le dit et ne trace aucune référence là.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nom et copie</div><h2>Nommer la modification et copier les points</h2></div>
+<div class="feat rev"><div><p class="lead">Sous la liste de points se trouvent le champ <b>Nom de la modification</b>, les boutons de copie et le bouton d'envoi. Faites défiler pour les atteindre.</p>
+<ol class="steps"><li><b>Nommez-la.</b> Le nom par défaut est le nom de la courbe plus « modification », ici « Living Room - Main Seat modification ». Saisissez par-dessus, ou touchez <b>Effacer le nom</b>. Un compteur indique les caractères restants.</li><li><b>Copiez les points.</b> Touchez un bouton de copie pour mettre les points du canal actuel sur d'autres canaux : <b>Copier Avant gauche vers Avant G/D</b>, <b>Copier Avant gauche vers Centre</b>, <b>Copier Avant gauche vers Surrounds</b>, <b>Copier Avant gauche vers Hauteurs</b> ou <b>Copier Avant gauche vers tous les autres canaux</b>.</li><li><b>Envoyez, si vous voulez.</b> <b>Envoyer cette modification vers le Preset 1</b> est expliqué dans <a href="/fr/guide/send-an-edit/">Envoyer une modification</a>.</li></ol></div>
+<div class="shots one"><img alt="Partie basse de l'éditeur avec le champ Nom de la modification, les boutons de copie Avant gauche pour chaque groupe, et Envoyer cette modification vers le Preset 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « Donnez un nom à la modification avant d'enregistrer » si le nom est vide. « Il n'y a aucun point à copier sur ce canal » si le canal d'origine n'en a pas.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enregistrer</div><h2>Enregistrer la modification</h2></div>
+<div class="feat"><div><p class="lead">Enregistrer garde la modification dans cette app, à côté de la courbe. Rien n'est écrit sur un récepteur et le fichier n'est pas changé.</p>
+<ol class="steps"><li><b>Touchez Enregistrer</b> en haut à droite. Il faut un nom et au moins un point.</li><li><b>Lisez la notification.</b> L'app dit "Living Room - Main Seat modification" enregistrée dans cette app et ferme l'éditeur.</li><li><b>Vérifiez la page de courbe.</b> La ligne <b>Modifications</b> affiche maintenant un compte de 1.</li></ol>
+<p>Le bouton ordinaire <b>Envoyer vers le Preset 1</b> sur la page de courbe envoie toujours le fichier tel que stocké, sans vos modifications. Voir <a href="/fr/guide/send-to-receiver/">Envoyer vers un récepteur</a>.</p></div>
+<div class="shots one"><img alt="Page de courbe après l'enregistrement, avec la ligne Modifications indiquant 1 et les boutons Envoyer vers le Preset 1, Comparer, Modifier les gains et Exporter" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « La modification n'a pas été enregistrée. » ou « Non enregistré : » avec une raison signifie que rien n'a été stocké. Vos points restent à l'écran, réessayez donc. Supprimer la courbe de la bibliothèque supprime aussi ses modifications.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Liste des modifications</div><h2>Trouver, ouvrir ou supprimer une modification</h2></div>
+<div class="feat rev"><div><p class="lead">La ligne <b>Modifications</b> sur la page de courbe ouvre la liste des modifications enregistrées pour cette courbe. Chaque ligne donne le nom, le nombre de points par canal et le moment de l'enregistrement.</p>
+<p>La liste commence par la note : « Une modification est un ensemble de réductions de gain que vous placez sur cette courbe. Les modifications sont enregistrées dans cette app. Un .ady ou .oca modifié ne peut être envoyé que vers le Speaker Preset 1, comme un filtre calculé, non mesuré. »</p>
+<ol class="steps"><li><b>Touchez Modifications</b> sur la page de courbe.</li><li><b>Lisez une ligne</b>, par exemple « 2 points : FL 1, C 1 ».</li><li><b>Ouvrez-la</b> en touchant la ligne, ou démarrez-en une autre avec <b>Nouvelle modification</b>.</li><li><b>Supprimez-la</b> avec <b>Supprimer la modification</b>. La boîte de dialogue <b>Supprimer la modification ?</b> dit que la modification « sera retirée de cette app. Le fichier de courbe n'est pas touché. »</li></ol></div>
+<div class="shots one"><img alt="Feuille Modifications listant une modification enregistrée de deux points, FL 1 et C 1, son heure d'enregistrement, Supprimer la modification et Nouvelle modification" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « Les modifications n'ont pas été chargées. » signifie que la liste n'a pas pu être lue ; fermez-la et rouvrez-la. Une liste vide indique « Aucune modification de cette courbe pour l'instant. »</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rouvrir</div><h2>Rouvrir une modification enregistrée</h2></div>
+<div class="feat"><div><p class="lead">Une modification enregistrée s'ouvre sous le titre <b>Modifier la courbe</b>, avec chaque point là où vous l'avez laissé. L'écran dit « Rien n'a changé depuis l'enregistrement de cette modification » et Enregistrer n'a rien à faire.</p>
+<ol class="steps"><li><b>Ouvrez la modification</b> depuis la liste Modifications.</li><li><b>Vérifiez les puces.</b> Les canaux avec des points affichent un nombre, ici <b>Avant gauche (1)</b> et <b>Centre (1)</b>.</li><li><b>Changez-la</b> et touchez <b>Enregistrer</b>, ou quittez avec Retour si rien n'a changé.</li></ol></div>
+<div class="shots one"><img alt="Modification enregistrée rouverte sous Modifier la courbe, avec Avant gauche et Centre contenant chacun un point et la note indiquant que rien n'a changé" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> « Cette modification a été faite sur une autre version du fichier de courbe, ses points ne sont donc pas appliqués ici » apparaît quand la courbe a été importée de nouveau sous une forme changée. Une modification est liée au fichier exact sur lequel elle a été faite.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Quitter</div><h2>Abandonner les changements</h2></div>
+<div class="feat rev"><div><p class="lead">Si vous quittez l'éditeur avec des changements non enregistrés, l'app demande d'abord.</p>
+<ol class="steps"><li><b>Touchez Retour</b> avec des changements non enregistrés.</li><li><b>Lisez la boîte de dialogue.</b> « Abandonner les changements ? » avec « Les changements de cette modification n'ont pas été enregistrés. »</li><li><b>Choisissez.</b> <b>Continuer à modifier</b> vous ramène à l'éditeur. <b>Abandonner</b> quitte et supprime les changements depuis le dernier enregistrement.</li></ol></div>
+<div class="shots one"><img alt="Boîte de dialogue Abandonner les changements sur une tablette indiquant que les changements de cette modification n'ont pas été enregistrés, avec Continuer à modifier et Abandonner" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Abandonner ne peut pas être annulé. Une version enregistrée de la modification, s'il y en a une, reste telle qu'elle était.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablette</div><h2>Portrait et paysage sur une tablette</h2></div>
+<div class="feat"><div><p class="lead">Sur une tablette, l'éditeur utilise les mêmes commandes avec plus de place. En portrait, le graphique est au-dessus de la liste de points et du champ de nom, comme sur un téléphone.</p>
+<ol class="steps"><li><b>Tenez-la droite</b> pour la disposition empilée.</li><li><b>Tournez-la sur le côté</b> pour la vue complète. Le graphique remplit la gauche et un panneau latéral contient la liste de points, les boutons d'ajustement, <b>CONFIGURATION DE LA COURBE</b>, le nom de la modification et un sélecteur de <b>Canal</b>.</li><li><b>Lisez la note du panneau latéral :</b> « Les modifications sont enregistrées dans cette app uniquement. L'envoi utilise la courbe telle que stockée, sans vos modifications. »</li></ol></div>
+<div class="gallery"><figure><img alt="Éditeur sur tablette en portrait avec le graphique au-dessus de la liste de points Avant gauche, des boutons d'ajustement et du champ de nom de la modification" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Étape 1 : portrait.</figcaption></figure><figure><img alt="Vue complète en paysage sur tablette avec le graphique à gauche et un panneau latéral avec points, configuration de la courbe et sélecteur de canal" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Étape 2 : vue complète en paysage.</figcaption></figure></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> La vue complète demande que l'appareil soit tourné sur le côté. Pour l'étape suivante, voir <a href="/fr/guide/send-an-edit/">Envoyer une modification</a> et <a href="/fr/guide/undo-an-edit/">Annuler un envoi modifié</a>. Les limites Free et Pro sont sur <a href="/fr/guide/free-and-pro/">Free et Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Questions fréquentes</div>
       <h2>Vos questions, nos réponses</h2>
     </div>
-    <details open><summary>La modification change-t-elle mon fichier d'origine ?</summary><div class="body">Non. La modification est enregistrée à côté du fichier dans cette application, et le fichier conservé reste intact.</div></details>
-    <details><summary>Puis-je amplifier une fréquence ?</summary><div class="body">Non. Les modifications sont uniquement des atténuations, de 0 dB jusqu'à -12 dB, entre 20 Hz et 20 kHz.</div></details>
-    <details><summary>Pourquoi l'éditeur dit-il que le filtre ne peut pas être construit ?</summary><div class="body">Le filtre construit doit suivre vos points à 0.5 dB près. Le message en donne la raison. Vous pouvez quand même enregistrer la modification.</div></details>
-    <details><summary>Puis-je modifier un canal de caisson de basses ?</summary><div class="body">Non. L'application n'envoie pas de filtres de caisson de basses, ces canaux ne peuvent donc pas être modifiés.</div></details>
+    <details open><summary>La modification change-t-elle mon fichier d'origine ?</summary><div class="body">Non. La modification est enregistrée dans cette app à côté de la courbe, et le fichier stocké n'est jamais changé. Supprimer la courbe supprime ses modifications.</div></details>
+    <details><summary>Puis-je amplifier une fréquence ?</summary><div class="body">Non. Les modifications sont des réductions uniquement, de 0 dB jusqu'à -12 dB, entre 20 Hz et 20 kHz. Un point poussé au-dessus de 0 dB s'arrête à 0 dB.</div></details>
+    <details><summary>Dans quelle mesure le filtre modifié suit-il mes points ?</summary><div class="body">La ligne d'état le dit pour chaque modification, par exemple « Il suit vos points à 0.01 dB près de 20 Hz à 20 kHz. » Si le filtre ne peut pas être construit, elle donne la raison et la modification peut quand même être enregistrée.</div></details>
+    <details><summary>Combien de points un canal peut-il contenir ?</summary><div class="body">Au maximum 16 points par canal, espacés d'au moins 1/12 d'octave.</div></details>
+    <details><summary>Puis-je modifier un canal de caisson de basses ?</summary><div class="body">Non. L'app n'envoie pas de filtres de subwoofer, les canaux de subwoofer sont donc verrouillés dans l'éditeur.</div></details>
+    <details><summary>Que se passe-t-il si je pars sans enregistrer ?</summary><div class="body">L'app demande « Abandonner les changements ? ». Continuer à modifier vous ramène à l'éditeur, et Abandonner supprime les changements depuis le dernier enregistrement.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Poursuivre la lecture</div><h2>Guides associés</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fr/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Envoyer une modification</h3><p>Envoyez une modification enregistrée vers le Speaker Preset 1 comme filtre calculé, puis confirmez et regardez-la se terminer.</p></a>
+      <a class="gcard" href="/fr/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Annuler un envoi modifié</h3><p>Annulez un envoi modifié en envoyant de nouveau le fichier stocké vers le Preset 1. Cela compte comme un envoi.</p></a>
+      <a class="gcard" href="/fr/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Envoyer vers un récepteur</h3><p>Envoyez un .ady ou .oca stocké vers un Speaker Preset : choisissez, vérifiez, confirmez et regardez l'envoi se terminer.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
       <a href="/fr/legal/">Mentions légales et marques</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une application indépendante et n'est ni affiliée à, ni approuvée par, ni sponsorisée par Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou toute autre société ou tout autre développeur cité sur ce site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous les noms sont utilisés uniquement pour identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
   </div>
 </footer>
 

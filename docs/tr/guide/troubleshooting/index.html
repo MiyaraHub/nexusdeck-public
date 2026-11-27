@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sorun Giderme - NexusDeck</title>
-<meta name="description" content="Yaygın NexusDeck sorunlarını giderin: bulunamayan bir alıcı, engellenen bir gönderim, beklemedeki bir alıcı, tükenen ücretsiz gönderimler ve okunamayan alıcı ayrıntıları." />
+<title>Gönderimler, Eşleme ve Dirac Live Sorun Giderme | NexusDeck</title>
+<meta name="description" content="NexusDeck sorunlarını gördüğünüz iletiye göre giderin: alıcı bulunamadı, Engellendi bir dosya, bekleme, kilitli ücretsiz gönderimler, Geri yükleme kullanılamıyor ve Dirac Live port hataları." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Sorun Giderme - NexusDeck" />
-<meta property="og:description" content="Yaygın NexusDeck sorunlarını giderin: bulunamayan bir alıcı, engellenen bir gönderim, beklemedeki bir alıcı, tükenen ücretsiz gönderimler ve okunamayan alıcı ayrıntıları." />
+<meta property="og:title" content="Gönderimler, Eşleme ve Dirac Live Sorun Giderme | NexusDeck" />
+<meta property="og:description" content="NexusDeck sorunlarını gördüğünüz iletiye göre giderin: alıcı bulunamadı, Engellendi bir dosya, bekleme, kilitli ücretsiz gönderimler, Geri yükleme kullanılamıyor ve Dirac Live port hataları." />
 <meta property="og:url" content="https://nexusdeck.app/tr/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sorun Giderme - NexusDeck" />
-<meta name="twitter:description" content="Yaygın NexusDeck sorunlarını giderin: bulunamayan bir alıcı, engellenen bir gönderim, beklemedeki bir alıcı, tükenen ücretsiz gönderimler ve okunamayan alıcı ayrıntıları." />
+<meta name="twitter:title" content="Gönderimler, Eşleme ve Dirac Live Sorun Giderme | NexusDeck" />
+<meta name="twitter:description" content="NexusDeck sorunlarını gördüğünüz iletiye göre giderin: alıcı bulunamadı, Engellendi bir dosya, bekleme, kilitli ücretsiz gönderimler, Geri yükleme kullanılamıyor ve Dirac Live port hataları." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Denon ve Marantz AV alıcıları için bir kalibrasyon dosyası kitaplığı.",
+      "description": "Denon ve Marantz AV alıcıları için .ady, .oca, Dirac Live ve MultEQ-X dosyalarına yönelik bir kalibrasyon kitaplığı.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Sorun Giderme",
-      "description": "Yaygın NexusDeck sorunlarını giderin: bulunamayan bir alıcı, engellenen bir gönderim, beklemedeki bir alıcı, tükenen ücretsiz gönderimler ve okunamayan alıcı ayrıntıları.",
+      "description": "NexusDeck sorunlarını gördüğünüz iletiye göre giderin: alıcı bulunamadı, Engellendi bir dosya, bekleme, kilitli ücretsiz gönderimler, Geri yükleme kullanılamıyor ve Dirac Live port hataları.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "tr"
+      "inLanguage": "tr",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Bir gönderim neden hiçbir şey gönderilmediğini söyledi?",
+      "name": "Tarama neden alıcımı bulmuyor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Uygulama güvenli olduğundan emin olamadığında, örneğin alıcı beklemedeyken veya modelini bildirmemişken göndermeyi reddeder. Mesajı okuyun, nedeni giderin ve yeniden deneyin."
+        "text": "Başka bir ağda olabilir veya kendini duyurmuyor olabilir. Alıcıda ağ denetimini açın ya da IP adresiyle ekleyin."
       }
     },
     {
       "@type": "Question",
-      "name": "Hoparlör Ön Ayarı 2 neden kilitli?",
+      "name": "Dosyam alıcı için neden Engellendi?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ücretsizde gönderimler yalnızca Hoparlör Ön Ayarı 1'e gider ve düzenlenmiş eğriler yalnızca Ön Ayar 1'e gider. Pro, dosya gönderimleri için herhangi bir Hoparlör Ön Ayarının kilidini açar."
+        "text": "Başka bir model veya MultEQ sürümü için hazırlanmış. Alıcı başka bir şasi için hazırlanmış dosyayı reddeder. Bu alıcı için hazırlanmış bir dosya gönderin."
       }
     },
     {
       "@type": "Question",
-      "name": "15 ücretsiz gönderimin hepsini kullandım. Daha fazlasını alabilir miyim?",
+      "name": "Bir ön ayar yedeğini neden geri yükleyemiyorum?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sayı ömür boyu toplamdır ve yeniden yüklemeden sağ çıkar. Pro sınırı kaldırır. Bkz. Ücretsiz ve Pro."
+        "text": "Her ön ayar yedeği bugün Geri yükleme kullanılamıyor gösterir, çünkü geri yazmak alıcının bildirmediği değerleri uydurmak anlamına gelir."
       }
     },
     {
       "@type": "Question",
-      "name": "Yardımı nereden alırım?",
+      "name": "Dirac Live port hatası ne anlama geliyor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Settings > About > Support and Community içinde Discord Community ve paylaşabileceğiniz bir günlük zip dosyası vardır."
+        "text": "Alıcı Dirac Live portunda yanıt vermedi. Açın, tamamen başlamasını bekleyin ve yeniden deneyin."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Gönderimler Free'de neden duraklatıldı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ücretsiz gönderim sayısı okunamadı. Yeniden denetle'ye dokunun; uygulama okunmamış bir sayıyı hiçbir zaman sıfır saymaz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bir arıza için nasıl yardım alırım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hakkında'dan Tüm İlgili Günlükleri dışa aktarın ve tam iletiyle birlikte desteğe e-posta gönderin."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Bulunamayan bir NexusDeck alıcısı nasıl düzeltilir",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ağı denetleyin",
+      "text": "Cihazı alıcıyla aynı Wi-Fi ağına bağlayın."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Ağ denetimini açın",
+      "text": "Alıcının ağ kurulumunda ağ denetimini veya ağ beklemesini açık olarak ayarlayın."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Yeniden tarayın",
+      "text": "Alıcı ekle sayfasında Yeniden tara'ya dokunun."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "IP adresiyle ekleyin",
+      "text": "Alıcının adresini yazın ve IP adresiyle ekle'ye dokunun."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Adresi denetleyin",
+      "text": "Hiçbir şey yanıt vermediyse adresi alıcının ağ bilgisi ekranıyla karşılaştırın."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/tr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Kılavuzda ara..." data-i18n-empty="Eşleşme bulunamadı:" data-i18n-language="Dil">
+      <a href="/tr/features/">Özellikler</a>
       <a href="/tr/guide/">Kullanım Kılavuzu</a>
       <a href="/tr/guide/free-and-pro/">Ücretsiz ve Pro</a>
       <a href="/tr/guide/supported-receivers/">Alıcılar</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/tr/">Ana sayfa</a> &rsaquo; <a href="/tr/guide/">Kullanım Kılavuzu</a> &rsaquo; Sorun giderme</div>
     <div class="eyebrow">Ayarlar ve yardım</div>
     <h1>Sorun <span class="g">giderme</span></h1>
-    <p>Gördüğünüz mesajı bulun, sonra ne anlama geldiğini ve ne yapacağınızı okuyun. Buradaki her satır uygulamanın kendi ifadesinden gelir.</p>
+    <p>Gördüğünüz iletiyi bulun, sonra nedenini ve numaralı çözümü okuyun. Burada alıntılanan her ileti uygulamanın kendi ifadesidir.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Alıcıyı bulma</div><h2>Tarama ve eşleştirme sorunları</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Gördüğünüz</th><th>Ne yapmalı</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan</td><td>IP adresiyle ekleyin. Başka bir ağda olabilir veya kendini duyurmuyor olabilir.</td></tr>
-        <tr><td>Nothing at the address answered as a Denon or Marantz receiver</td><td>Adresi ve bu cihazın aynı ağda olup olmadığını kontrol edin.</td></tr>
-        <tr><td>Scan and IP entry both fail on iOS</td><td>iOS Settings > Privacy & Security > Local Network içinde Local Network'e izin verin.</td></tr>
-        <tr><td>Only one of the two searches could run</td><td>Android çoklu yayın yanıtlarını engelliyor olabilir. Alıcıyı IP adresiyle ekleyin.</td></tr>
-        <tr><td>NexusDeck Free pairs one receiver, plus the demo</td><td>Daha fazlasını eşleştirmek için Pro'yu açın.</td></tr>
-        <tr><td>The receiver stopped answering</td><td>Alıcı menüsündeki Refresh receiver details veya Find this receiver seçeneğini kullanın. Ağ Beklemesinin açık olduğunu kontrol edin.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Gönderimler</div><h2>Neden hiçbir şey gönderilmedi</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Gördüğünüz</th><th>Ne yapmalı</th></tr></thead>
-      <tbody>
-        <tr><td>The receiver is in standby. Nothing was sent.</td><td>Açın ve yeniden deneyin. NexusDeck bir alıcıyı uyandırmaz.</td></tr>
-        <tr><td>Receiver writes are turned off in Settings, so nothing was sent.</td><td>Yazmalar varsayılan olarak açıktır. Anahtar About hata ayıklama menüsündedir.</td></tr>
-        <tr><td>The receiver did not report its MultEQ version</td><td>Connect içinde alıcıyı yenileyin, sonra yeniden deneyin.</td></tr>
-        <tr><td>The model was not read, so it is not known whether they match</td><td>Alıcıyı yenileyin, sonra yeniden deneyin.</td></tr>
-        <tr><td>An .oca file is blocked</td><td>Alıcının bilinen bir filtre düzeni yok. Bunun yerine bir .ady dosyası gönderin.</td></tr>
-        <tr><td>Sending to Speaker Preset 2 is a Pro feature</td><td>Hoparlör Ön Ayarı 1'e gönderin veya Pro'yu açın.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Tam akış için bkz. <a href="/tr/guide/send-to-receiver/">Alıcınıza gönderme</a>.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Sınırlar</div><h2>Ücretsiz gönderimler ve sayı</h2></div>
-    <p class="lead">Ücretsiz sürüm, uygulamanın ömrü boyunca yalnızca Hoparlör Ön Ayarı 1'e 15 gönderime izin verir. Dirac Live gönderimleri de sayılır. Demo alıcı asla bir tane kullanmaz. Sayı okunamazsa gönderim durur ve asla sıfır varsayılmaz. Pro durumunuz yanlış görünüyorsa Settings içinde Check again veya Restore Purchases düğmesine dokunun.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Hâlâ takıldınız</div><h2>Destek alın</h2></div>
-    <p class="lead">Settings > About > Support and Community yolunu açın ve <b>All Relevant Logs</b> dışa aktarın. Ağ adresleri, MAC adresleri, seri numaraları ve ağ adları zip içinde her zaman gizlenir. Alıcı menüsünde ayrıca bir <b>Diagnostic probe</b> vardır. Güç ve erişilebilirlik denetimlerini çalıştırır ve raporun nereye gideceğini siz seçersiniz.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Alıcıyı bulma</div><h2>Tarama hiçbir alıcı bulmuyor</h2></div>
+<div><p class="lead"><b>Neden.</b> “Hiçbir alıcı taramaya yanıt vermedi. Başka bir ağda olabilir veya kendini duyurmuyor olabilir. Aşağıda IP adresiyle ekleyin.” görürsünüz. Tarama, kendini duyuran Denon ve Marantz alıcılarını dinler. Başka bir ağdaki ya da ağ denetimi kapalı bir alıcı yanıt vermez. Bazı telefonlarda Android çok noktaya yayın yanıtlarını engeller ve uygulama iki aramadan yalnızca birinin çalışabildiğini söyler.</p><ol class="steps"><li><b>Ağı denetleyin.</b> Telefonu veya tableti alıcıyla aynı Wi-Fi ağına, misafir ağına değil, bağlayın.</li><li><b>Ağ denetimini açın.</b> Alıcıda, beklemedeyken yanıt vermesi için ağ kurulumu menüsünde ağ denetimini veya ağ beklemesini açık olarak ayarlayın.</li><li><b>Yeniden tara'ya dokunun.</b> Taramanın bitmesini bekleyin.</li><li><b>IP adresiyle ekleyin.</b> Adresi alıcının ağ bilgisi ekranından okuyun, <b>IP adresi</b>'ne yazın ve <b>IP adresiyle ekle</b>'ye dokunun.</li></ol></div>
+<div class="note"><b>Neler ters gidebilir?</b> iPhone veya iPad'de Yerel Ağ erişimine İzin Verme yanıtını verdiyseniz iOS Ayarlar > Gizlilik ve Güvenlik > Yerel Ağ altında NexusDeck'ı açın. Tarama hiç başlayamadıysa doğrudan 4. adıma gidin. Tüm adımlar <a href="/tr/guide/connect-a-receiver/">Bir alıcıya bağlanın</a> sayfasındadır.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Alıcıyı bulma</div><h2>Yazdığınız adreste hiçbir şey yanıt vermedi</h2></div>
+<div class="feat"><div><p class="lead"><b>Neden.</b> “{address} adresindeki hiçbir şey Denon veya Marantz alıcısı olarak yanıt vermedi. Adresi ve bu cihazın aynı ağda olduğunu denetleyin.” görürsünüz. Eşlemeden önce uygulama adresten cihaz bilgilerini ister. Orada hiçbir şey Denon veya Marantz alıcısı olarak yanıt vermedi: yanlış yazılmış bir adres, yeni bir adrese taşınmış bir alıcı ya da o adresteki başka bir cihaz.</p><ol class="steps"><li><b>Adresi denetleyin.</b> Rakam rakam alıcının kendi ağ bilgisi ekranıyla karşılaştırın.</li><li><b>Ağı denetleyin.</b> NexusDeck'ı çalıştıran cihaz aynı ağda olmalıdır.</li><li><b>Yeniden yazın ve IP adresiyle ekle'ye dokunun.</b> Rakamlar yerine bir ad yazdıysanız ve “Bu bir IP adresi veya ana bilgisayar adı değil.” görüyorsanız sayısal adresi yazın.</li></ol></div>
+<div class="shots one"><img alt="Yazılan adreste hiçbir şeyin Denon veya Marantz alıcısı olarak yanıt vermediğini söyleyen kırmızı bir iletiyi gösteren Alıcı ekle sayfası" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Neler ters gidebilir?</b> Adresi değişmiş, zaten eşlenmiş bir alıcı, Bağlan'daki menüsünden <b>Bu alıcıyı bul</b> ile yeniden bulunabilir. Uygulama saklanan bir adresi yalnızca tam MAC veya seri numarası eşleşmesinde taşır.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Güç</div><h2>Alıcı beklemede veya gücü okunamıyor</h2></div>
+<div><p class="lead"><b>Neden.</b> Bir gönderim, bir ön ayar okuması veya bir yedek için alıcının açık olması gerekir. “Alıcı beklemede”, “Alıcı beklemede. Hiçbir şey gönderilmedi. Açın ve yeniden deneyin.” veya “Alıcının açık olup olmadığı okunamadı (telnet, port 23). Hiçbir şey gönderilmedi. Ağda olduğunu denetleyin ve yeniden deneyin.” görebilirsiniz.</p><ol class="steps"><li>Uygulama sunduğunda <b>Aç'a dokunun</b> ya da alıcıyı uzaktan kumandasıyla açın.</li><li><b>Başlamasını bekleyin.</b> “Alıcı {seconds} saniye içinde açıldığını bildirmedi. Başka hiçbir şey gönderilmedi.” görüyorsanız biraz daha bekleyin.</li><li><b>Üst çubuğu denetleyin.</b> Güç durumu <b>Açık</b> yazmalıdır. <b>Çevrimdışı</b> veya <b>Bilinmiyor</b> uygulamanın ona ulaşamadığı anlamına gelir, bu yüzden ağı denetleyin.</li><li><b>Yeniden deneyin.</b> Göndermeyi veya okumayı yineleyin.</li></ol></div>
+<div class="note"><b>Neler ters gidebilir?</b> “Ön Ayar ?” yazan bir ön ayar rozeti, “Alıcı hangi hoparlör ön ayarının etkin olduğunu yanıtlamadı. Ağ dışında olabilir veya meşgul olabilir.” anlamına gelir. Bekleyin, sonra Bağlan'daki sayfasında <b>Alıcı ayrıntılarını yenile</b>'yi kullanın.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gönderme</div><h2>Bir dosya başka bir alıcı modeli için Engellendi</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Neden.</b> Dosya listesinde “Engellendi: bu dosya Marantz SR8012'yi hedefliyor, ama eşleşmiş AVR CINEMA 30 (DEMO). AVR gönderimi kablo düzeyindeki şasi denetiminde reddedecek.” gibi bir Engellendi satırı görürsünüz. Bir .ady dosyası tek bir alıcı modeli için hazırlanır. Alıcı bunu kendisi denetler ve başka bir şasi için hazırlanmış dosyayı reddeder.</p><ol class="steps"><li><b>Doğru dosyayı seçin.</b> Sahip olduğunuz alıcı için hazırlanmış bir dosya gönderin.</li><li><b>Ya da yenisini hazırlayın.</b> İletinin söylediği gibi, kalibrasyon uygulamasını bu alıcıya karşı çalıştırın ve yeni bir kalibrasyon dışa aktarın.</li><li><b>İçe aktarın.</b> Yeni dosyayı Eğriler sekmesine ekleyin, sonra gönderin.</li></ol></div>
+<div class="shots one"><img alt="CINEMA 30 dosyalarının üstünde, bir Marantz SR8012 için hazırlanmış .ady'nin Engellendi satırı gösterdiği Ön Ayar 1'e gönder dosya listesi" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Neler ters gidebilir?</b> Demo ekran görüntüsü örnek dosyayı da gösterir, “Yok, gönderilemeyen bir örnek dosya”. Hiçbir alıcıya gönderilmez. Bkz. <a href="/tr/guide/send-to-receiver/">Alıcıya gönderme</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gönderme</div><h2>MultEQ sürümü, bir .oca veya okunmayan bir değer için Engellendi</h2></div>
+<div><p class="lead"><b>Neden.</b> Gönderim sayfası şunlardan birini gösterir: “Engellendi: dosya {tier} hedefliyor (arayüz sürümü {n}); AVR {tier} bildiriyor (arayüz sürümü {n}).”, “Engellendi: {receiver} MultEQ sürümünü bildirmedi, bu yüzden bu dosyanın ona uyup uymadığı bilinmiyor.” veya “Engellendi: dosyanın modeli ({model}) ya da alıcının modeli ({model}) okunmadı, bu yüzden eşleşip eşleşmedikleri bilinmiyor.” Uygulama hiçbir zaman tahmin etmez. Dosyanın uyduğunu kanıtlayamadığında Yükle kapalıdır. Bir .oca yalnızca MultEQ XT32 alıcıya gider, çünkü uygulama başka bir filtre düzeni bilmez.</p><ol class="steps"><li><b>Alıcıyı yenileyin.</b> Bağlan'da alıcıyı açın ve <b>Alıcı ayrıntılarını yenile</b>'ye dokunun. “Alıcı ayrıntıları yeniden okundu. Son eşitleme zamanı güncellendi.” görürsünüz.</li><li><b>Gönderim sayfasını yeniden açın.</b> Karar şimdi Uyumlu yazıyorsa gönderin.</li><li><b>Sürüm gerçekten farklıysa</b> bu alıcının MultEQ sürümü için hazırlanmış bir dosya kullanın.</li></ol></div>
+<div class="note"><b>Neler ters gidebilir?</b> Farklı veya bildirilmemiş bir donanım yazılımı arayüz sürümü gibi bir UYARI kararı, bir onaydan sonra yine de göndermenize izin verir. Sonrasında sonucu alıcıda denetleyin.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gönderme</div><h2>Free sınırları: Ön Ayar 2, tükenen gönderimler, ikinci bir alıcı</h2></div>
+<div><p class="lead"><b>Neden.</b> Free yalnızca Hoparlör Ön Ayarı 1'e, uygulamanın ömrü boyunca 15 kez gönderir. “Hoparlör Ön Ayarı 2'ye göndermek bir Pro özelliğidir.”, “15 ücretsiz gönderimin hepsini kullandınız.” veya “Ücretsiz gönderim sayınız okunamadı, bu yüzden gönderim duraklatıldı.” görebilirsiniz. Free ayrıca bir alıcıyı ve demoyu eşler.</p><ol class="steps"><li><b>Okunamayan bir sayı için</b> biraz sonra <b>Yeniden denetle</b>'ye dokunun. Uygulama okunmamış bir sayıyı hiçbir zaman sıfır saymaz.</li><li><b>Ön Ayar 2 veya tükenmiş bir sayı için</b> hiçbir zaman bir gönderim harcamayan demo alıcıya göndererek pratik yapın ya da Pro'nun kilidini açın.</li><li><b>İkinci bir alıcı için</b> ilkini Bağlan'daki menüsünden kaldırın, sonra diğerini eşleyin.</li><li><b>Pro'yu zaten satın aldıysanız</b> Ayarlar'da <b>Satın Alımları Geri Yükle</b>'ye dokunun.</li></ol></div>
+<div class="note"><b>Neler ters gidebilir?</b> Mağaza hataları kendi nedenlerini belirtir, örneğin “Mağaza bu hesapta Pro satın alımı bulamadı, bu yüzden Pro geri yüklenmedi.” Bkz. <a href="/tr/guide/free-and-pro/">Free ve Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gönderme</div><h2>Alıcıya yazma kapalı</h2></div>
+<div><p class="lead"><b>Neden.</b> “Alıcıya yazma Ayarlar'da kapalı, bu yüzden hiçbir şey gönderilmedi.” veya “Bu cihazda AVR'ye yazma kapalı.” görürsünüz. Hakkında'nın gizli Hata Ayıklama bölümündeki bir anahtar her yazmayı durdurur. Varsayılan olarak açıktır, yani biri onu kapatmış.</p><ol class="steps"><li><b>Hakkında'yı açın.</b> Ayarlar > <b>NexusDeck Hakkında</b>.</li><li><b>Hata Ayıklama'nın kilidini açın.</b> Sürüm satırına yedi kez dokunun.</li><li><b>Yazmayı yeniden açın.</b> Hata Ayıklama'da alıcıya yazma anahtarını bulun ve açın, sonra yeniden deneyin.</li></ol></div>
+<div class="note"><b>Neler ters gidebilir?</b> Yazma kapalıyken Dirac Live gönderme düğmesi de gizlenir. Daha fazlası <a href="/tr/guide/about/">Hakkında, yasal bilgiler ve çökme raporları</a> sayfasında.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gönderme</div><h2>Gönderim başarısız oldu veya alıcı takıldı</h2></div>
+<div><p class="lead"><b>Neden.</b> Bir gönderim adım adım çalışır ve dakikalar sürebilir. Ağ kesilirse, alıcı beklemeye geçerse veya uygulamanın okuyamadığı bir yanıt verirse <b>Gönderme başarısız</b> ile durabilir. Bir alıcı ayrıca “Audyssey App, use mobile” göstermeye devam edebilir.</p><ol class="steps"><li><b>İletiyi okuyun.</b> Neyin yazılıp neyin yazılmadığını söyler. Gönderimden önce alınan ön ayar yedeği yedek geçmişinizdedir.</li><li><b>Alıcı takıldıysa</b> alıcıdan kapatıp açın.</li><li><b>Dosyayı denetleyin.</b> Hemen bir ayrıştırma hatasıyla başarısız olan bir gönderim, alanları eksik eski bir .ady'den gelebilir. Onu MultEQ Editor'da açın ve yeniden dışa aktarın.</li><li><b>Yeniden gönderin.</b> İki kez başarısız olursa <a href="/tr/guide/logs-and-support/">Tüm İlgili Günlükleri</a> gönderin.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Yedekler</div><h2>Bir ön ayar yedeğinde Geri yükleme kullanılamıyor</h2></div>
+<div class="feat"><div><p class="lead"><b>Neden.</b> Her ön ayar yedeği bugün <b>Geri yükleme kullanılamıyor</b> gösterir. Ona dokunursanız uygulama “Bu yedek değer uydurmadan geri yazılamaz. Alıcıya hiçbir şey gönderilmez. Bilinmeyenler:” der ve ardından bir liste gelir; örneğin alıcının bir şekilde bildirip başka şekilde kabul ettiği kanal kodları, saklanmayan hoparlör boyutları ve yedekle birlikte saklanmayan Audyssey ayarları.</p><ol class="steps"><li><b>Listeyi okuyun.</b> Her satır bir değeri ve neden bilinmediğini adlandırır.</li><li><b>Tamam'a dokunun.</b> Hiçbir şey gönderilmez.</li><li><b>Değerleri alıcıda ayarlayın.</b> Yedeği ön ayarın tuttuklarının kaydı olarak kullanın. Seviyeyi, mesafeyi ve geçişi AVR Maestro ile veya alıcının kendi menüsünden değiştirin.</li></ol></div>
+<div class="shots one"><img alt="Kanal kodları, hoparlör boyutları, mesafeler ve Dynamic EQ gibi uygulamanın geri yazamadığı değerleri listeleyen Geri yükleme kullanılamıyor iletişim kutusu" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Neler ters gidebilir?</b> Bu bir arıza değildir. Uygulama uydurması gereken değerleri yazmayı reddeder. Bkz. <a href="/tr/guide/preset-backups/">Ön ayar yedekleri</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live portu yanıt vermedi veya yakalama başarısız oldu</h2></div>
+<div><p class="lead"><b>Neden.</b> Bir Dirac Live gönderimi, uygulamanın çalışma zamanında bulduğu alıcının kendi Dirac Live portunu kullanır. “Alıcı Dirac Live portunda yanıt vermedi. Açın ve yeniden deneyin.” veya “Yakalama denetimlerini geçemedi, bu yüzden hiçbir şey gönderilmedi.” görebilirsiniz.</p><ol class="steps"><li><b>Alıcıyı açın</b> ve tamamen başlamasını bekleyin, sonra yeniden deneyin.</li><li><b>Yakalamayı denetleyin.</b> Kendi kaydettiğiniz Dirac Live gönderimi, bir pcap veya pcapng dosyası olmalıdır. Denetimleri geçemezse yeniden kaydedin.</li><li><b>Durmuş bir işlemeyi yeniden denemeyin.</b> Uygulama “İşleme adımında duran bir gönderimi yeniden denemeyin. Alıcının oturmasını bekleyin, sonra yuvayı okuyun.” der.</li></ol></div>
+<div class="note"><b>Neler ters gidebilir.</b> Gönderim sonucu Korundu, Korunmadı veya Bilinmiyor der. Yalnızca Korundu kaydedildi anlamına gelir; Korunmadı veya Bilinmiyor sonrasında, yeniden göndermeden önce Dirac Live kartındaki yuvayı okuyun. Alıcı, bir gönderimden sonra 2 dakikaya kadar ön ayar değişikliğini de yok sayabilir. <a href="/tr/guide/dirac-live/">Dirac Live</a> bölümüne bakın.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">İçe aktarma</div><h2>Bir dosya içe aktarmada reddedilir</h2></div>
+<div><p class="lead"><b>Neden.</b> Uygulama .ady ve .oca eğrilerini ve .frd, REW .txt, .liveproject ve .mqx ölçümlerini, 100 MB'a kadar okur. Başka her şey reddedilir ve hiçbir şey içe aktarılmaz.</p><ol class="steps"><li><b>REW .mdat.</b> “NexusDeck REW .mdat projelerini okumaz.” REW'de ölçümü .frd veya metin olarak dışa aktarın, sonra onu içe aktarın.</li><li><b>Yanlış tür.</b> “Dosya biçimi tanınmadı.” Uzantıyı <a href="/tr/guide/library-and-import/">Kitaplık ve içe aktarma</a> ile karşılaştırın.</li><li><b>Çok büyük.</b> İleti boyutu ve sınırı belirtir. Daha küçük bir dosya dışa aktarın.</li><li><b>Free'de dördüncü bir eğri.</b> “NexusDeck Free üç eğri dosyasını ve örneği tutar.” Birini kaldırın veya Pro'nun kilidini açın.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hâlâ takıldınız</div><h2>Hâlâ takıldınız</h2></div>
+<div><p class="lead"><b>Neden.</b> İleti bu sayfada yok ya da bir çözüm işe yaramadı.</p><ol class="steps"><li><b>Günlükleri toplayın.</b> Ayarlar > NexusDeck Hakkında > Destek ve Topluluk > <b>Tüm İlgili Günlükler</b>.</li><li><b>Gönderin.</b> <b>E-posta</b>'ya dokunun ve ne yaptığınızı ve tam iletiyi anlatın.</li><li><b>Ya da topluluğa sorun</b> <b>Discord Topluluğu</b> ile. Adımlar <a href="/tr/guide/logs-and-support/">Günlükler ve destek</a> sayfasındadır.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Sık sorulan sorular</div>
       <h2>Sorular ve yanıtlar</h2>
     </div>
-    <details open><summary>Bir gönderim neden hiçbir şey gönderilmediğini söyledi?</summary><div class="body">Uygulama güvenli olduğundan emin olamadığında, örneğin alıcı beklemedeyken veya modelini bildirmemişken göndermeyi reddeder. Mesajı okuyun, nedeni giderin ve yeniden deneyin.</div></details>
-    <details><summary>Hoparlör Ön Ayarı 2 neden kilitli?</summary><div class="body">Ücretsizde gönderimler yalnızca Hoparlör Ön Ayarı 1'e gider ve düzenlenmiş eğriler yalnızca Ön Ayar 1'e gider. Pro, dosya gönderimleri için herhangi bir Hoparlör Ön Ayarının kilidini açar.</div></details>
-    <details><summary>15 ücretsiz gönderimin hepsini kullandım. Daha fazlasını alabilir miyim?</summary><div class="body">Sayı ömür boyu toplamdır ve yeniden yüklemeden sağ çıkar. Pro sınırı kaldırır. Bkz. <a href="/tr/guide/free-and-pro/">Ücretsiz ve Pro</a>.</div></details>
-    <details><summary>Yardımı nereden alırım?</summary><div class="body">Settings > About > Support and Community içinde Discord Community ve paylaşabileceğiniz bir günlük zip dosyası vardır.</div></details>
+    <details open><summary>Tarama neden alıcımı bulmuyor?</summary><div class="body">Başka bir ağda olabilir veya kendini duyurmuyor olabilir. Alıcıda ağ denetimini açın ya da IP adresiyle ekleyin.</div></details>
+    <details><summary>Dosyam alıcı için neden Engellendi?</summary><div class="body">Başka bir model veya MultEQ sürümü için hazırlanmış. Alıcı başka bir şasi için hazırlanmış dosyayı reddeder. Bu alıcı için hazırlanmış bir dosya gönderin.</div></details>
+    <details><summary>Bir ön ayar yedeğini neden geri yükleyemiyorum?</summary><div class="body">Her ön ayar yedeği bugün Geri yükleme kullanılamıyor gösterir, çünkü geri yazmak alıcının bildirmediği değerleri uydurmak anlamına gelir.</div></details>
+    <details><summary>Dirac Live port hatası ne anlama geliyor?</summary><div class="body">Alıcı Dirac Live portunda yanıt vermedi. Açın, tamamen başlamasını bekleyin ve yeniden deneyin.</div></details>
+    <details><summary>Gönderimler Free'de neden duraklatıldı?</summary><div class="body">Ücretsiz gönderim sayısı okunamadı. Yeniden denetle'ye dokunun; uygulama okunmamış bir sayıyı hiçbir zaman sıfır saymaz.</div></details>
+    <details><summary>Bir arıza için nasıl yardım alırım?</summary><div class="body">Hakkında'dan Tüm İlgili Günlükleri dışa aktarın ve tam iletiyle birlikte desteğe e-posta gönderin.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Okumaya devam edin</div><h2>İlgili kılavuzlar</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/tr/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Ayarlar</h3><p>Tema, vurgu, metin boyutu, dil, Pro kartı, demo alıcı, klasörler ve etiketler ile Tüm verileri sil.</p></a>
+      <a class="gcard" href="/tr/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Hakkında, yasal bilgiler ve çökme raporları</h3><p>Hakkında ekranı: sürüm, desteklenen biçimler, destek bağlantıları, ticari marka bildirimi ve çökme raporlama.</p></a>
+      <a class="gcard" href="/tr/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Günlükler ve destek</h3><p>Tüm İlgili Günlükleri İndir, Paylaş veya E-posta ile gönderin, zip dosyasının neleri içerdiğini görün ve desteğe ulaşın.</p></a>
+      <a class="gcard" href="/tr/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Gizlilik ve veriler</h3><p>Hesap yok, reklam yok. Cihazınızda neyin kaldığı, neyin ayrılabileceği ve çökme raporlarının nasıl çalıştığı.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Kullanım koşulları</a>
       <a href="/tr/legal/">Yasal bilgiler ve ticari markalar</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck bağımsız bir uygulamadır; Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft veya bu sitede adı geçen başka herhangi bir şirket ya da geliştiriciyle bağlantılı değildir, onlar tarafından onaylanmamış veya desteklenmemiştir. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ve Marantz, Sound United LLC'nin tescilli ticari markalarıdır. Dirac ve Dirac Live, Dirac Research AB'nin tescilli ticari markalarıdır. Apple, iPhone, iPad, Mac, macOS ve App Store, Apple Inc.'in ticari markalarıdır. Google Play, Android ve Firebase, Google LLC'nin ticari markalarıdır. Microsoft, Windows ve Microsoft Store, Microsoft şirketler grubunun ticari markalarıdır. A1 Evo, AcoustiX ve REW bağımsız geliştiricilerin araçlarıdır. Tüm adlar yalnızca NexusDeck'in okuduğu dosyaları ve birlikte çalıştığı alıcıları ve platformları belirtmek için kullanılmaktadır.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck bağımsız bir uygulamadır; Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft veya bu sitede adı geçen başka herhangi bir şirket ya da geliştirici ile bağlantılı değildir, onlar tarafından onaylanmamıştır ve desteklenmemektedir. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ve Marantz, Sound United LLC'nin tescilli ticari markalarıdır. Dirac ve Dirac Live, Dirac Research AB'nin tescilli ticari markalarıdır. Apple, iPhone, iPad, Mac, macOS ve App Store, Apple Inc.'in ticari markalarıdır. Google Play, Android ve Firebase, Google LLC'nin ticari markalarıdır. Microsoft, Windows ve Microsoft Store, Microsoft şirketler grubunun ticari markalarıdır. A1 Evo, AcoustiX ve REW bağımsız geliştiricilerin araçlarıdır. Tüm adlar yalnızca NexusDeck'in okuduğu dosyaları ve birlikte çalıştığı alıcıları ve platformları belirtmek için kullanılır.</div>
   </div>
 </footer>
 

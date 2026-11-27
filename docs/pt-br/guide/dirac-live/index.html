@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Slots e envios do Dirac Live - NexusDeck</title>
-<meta name="description" content="O que o NexusDeck faz com o Dirac Live: ler slots, alternar com leitura de confirmação e reproduzir o seu próprio envio gravado. Um conjunto enviado fica em preparação, não salvo." />
+<title>Slots do Dirac Live, troca e envio de captura | NexusDeck</title>
+<meta name="description" content="Leia os slots do Dirac Live no seu receptor, troque com Alterar Dirac Live e reproduza o seu próprio envio gravado. O resultado diz mantido, não mantido ou desconhecido." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Slots e envios do Dirac Live - NexusDeck" />
-<meta property="og:description" content="O que o NexusDeck faz com o Dirac Live: ler slots, alternar com leitura de confirmação e reproduzir o seu próprio envio gravado. Um conjunto enviado fica em preparação, não salvo." />
+<meta property="og:title" content="Slots do Dirac Live, troca e envio de captura | NexusDeck" />
+<meta property="og:description" content="Leia os slots do Dirac Live no seu receptor, troque com Alterar Dirac Live e reproduza o seu próprio envio gravado. O resultado diz mantido, não mantido ou desconhecido." />
 <meta property="og:url" content="https://nexusdeck.app/pt-br/guide/dirac-live/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Slots e envios do Dirac Live - NexusDeck" />
-<meta name="twitter:description" content="O que o NexusDeck faz com o Dirac Live: ler slots, alternar com leitura de confirmação e reproduzir o seu próprio envio gravado. Um conjunto enviado fica em preparação, não salvo." />
+<meta name="twitter:title" content="Slots do Dirac Live, troca e envio de captura | NexusDeck" />
+<meta name="twitter:description" content="Leia os slots do Dirac Live no seu receptor, troque com Alterar Dirac Live e reproduza o seu próprio envio gravado. O resultado diz mantido, não mantido ou desconhecido." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Uma biblioteca de arquivos de calibração para receivers AV Denon e Marantz.",
+      "description": "Uma biblioteca de calibração para arquivos .ady, .oca, Dirac Live e MultEQ-X, para receptores AV Denon e Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/dirac-live/#article",
       "headline": "Dirac Live: ler, alternar, reproduzir o seu próprio envio",
-      "description": "O que o NexusDeck faz com o Dirac Live: ler slots, alternar com leitura de confirmação e reproduzir o seu próprio envio gravado. Um conjunto enviado fica em preparação, não salvo.",
+      "description": "Leia os slots do Dirac Live no seu receptor, troque com Alterar Dirac Live e reproduza o seu próprio envio gravado. O resultado diz mantido, não mantido ou desconhecido.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "image": "https://nexusdeck.app/screenshots/slots-01-card.webp"
     }
   ]
 }
@@ -162,12 +163,12 @@
       "name": "O NexusDeck pode criar um filtro do Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. Os filtros do Dirac Live vêm do programa Dirac Live. O app apenas lê slots, alterna entre eles e reproduz o seu próprio envio gravado."
+        "text": "Não. Os filtros do Dirac Live são criados pelo programa Dirac Live em um computador. O app lê os slots, alterna entre eles e reproduz seu próprio envio gravado."
       }
     },
     {
       "@type": "Question",
-      "name": "O que preciso para um envio do Dirac?",
+      "name": "O que preciso para enviar uma captura do Dirac?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Uma gravação pcap ou pcapng do seu próprio envio do Dirac Live ao receiver. O app a verifica antes de enviar qualquer coisa."
@@ -175,19 +176,81 @@
     },
     {
       "@type": "Question",
-      "name": "Por que um filtro enviado desaparece?",
+      "name": "Um conjunto de filtros enviado fica salvo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Um conjunto enviado fica em preparação, não salvo. O receiver o descarta quando o Preset de alto-falantes muda."
+        "text": "Somente quando o resultado diz mantido. O envio grava o conjunto de filtros no slot escolhido, seleciona esse slot e lê de volta. O resultado diz mantido, não mantido ou desconhecido. Em um Cinema 30, Predefinição de alto-falantes 1, um slot mantido permaneceu após duas idas e vindas de predefinição e 70 segundos em espera."
       }
     },
     {
       "@type": "Question",
-      "name": "Ele vai sobrescrever meus filtros do Dirac quando eu enviar uma curva?",
+      "name": "Devo repetir um envio que parou na etapa de confirmação?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Somente se você concordar. O app pergunta antes, e Cancelar deixa os filtros intactos."
+        "text": "Não. Espere o receptor se estabilizar e depois leia o slot no cartão Dirac Live."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Enviar uma curva Audyssey apaga meus filtros Dirac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Só se você concordar. O app pergunta antes Apagar o Dirac Live no Preset de alto-falantes, e Cancelar deixa os filtros em paz."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Um envio do Dirac usa um envio grátis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. No NexusDeck Free, um envio de captura do Dirac conta nos 15 envios grátis."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#howto",
+  "name": "Como enviar a um slot uma captura gravada do Dirac Live",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abra a janela",
+      "text": "Em Configurações dos alto-falantes, toque em Enviar uma captura do Dirac no cartão DIRAC LIVE."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Escolha a captura",
+      "text": "Toque em Escolher arquivo de captura e selecione sua gravação pcap ou pcapng."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Escolha um slot",
+      "text": "Em Enviar para o slot, toque em um dos slots que o receptor lista, como o Slot 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Leia as notas",
+      "text": "A folha nomeia o Preset de alto-falantes e diz que o slot será substituído."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Toque em Enviar",
+      "text": "O progresso diz Enviando N de total. Não repita um envio que parou na etapa de confirmação."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Leia o resultado",
+      "text": "O app diz se o conjunto foi mantido, não mantido ou desconhecido."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/pt-br/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Nenhum resultado para" data-i18n-language="Idioma">
+      <a href="/pt-br/features/">Recursos</a>
       <a href="/pt-br/guide/">Guia do Usuário</a>
       <a href="/pt-br/guide/free-and-pro/">Grátis e Pro</a>
       <a href="/pt-br/guide/supported-receivers/">Receptores</a>
@@ -240,26 +304,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/pt-br/">Início</a> &rsaquo; <a href="/pt-br/guide/">Guia do usuário</a> &rsaquo; Dirac Live</div>
-    <div class="eyebrow">Dirac Live</div>
+    <div class="eyebrow">Dirac Live e Audyssey</div>
     <h1>Dirac Live: ler, alternar, <span class="g">reproduzir o seu próprio envio</span></h1>
-    <p>O NexusDeck lê os slots do Dirac Live, alterna entre eles e reproduz um envio que você mesmo gravou. Ele não cria nenhum filtro do Dirac nem edita nenhum.</p>
+    <p>O cartão DIRAC LIVE em Configurações dos alto-falantes lê os slots, alterna entre eles e reproduz um envio do Dirac Live que você gravou. O NexusDeck não cria nem edita nenhum filtro Dirac.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">O que o app faz</div><h2>Três coisas, sem criar filtros</h2></div>
-<p class="lead">Os filtros do Dirac Live são criados pelo programa Dirac Live em um computador. O app não os cria nem os altera.</p><table class="t"><thead><tr><th>Ação</th><th>O que acontece</th></tr></thead><tbody><tr><td>Ler</td><td>Mostra os slots que o receiver lista e se um slot contém um filtro</td></tr><tr><td>Alternar</td><td><b>Alterar o Dirac Live</b> abre "Escolha o que o Dirac Live usa". A resposta do receiver é lida de volta</td></tr><tr><td>Reproduzir</td><td><b>Enviar uma captura do Dirac</b> reproduz um envio que você gravou</td></tr></tbody></table><p class="lead">Um arquivo .liveproject do Dirac é somente para visualização. As medições dele são lidas, os filtros não.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Visão geral</div><h2>O que o NexusDeck faz com o Dirac Live</h2></div>
+<div><div><p class="lead">Os filtros do Dirac Live são criados pelo programa Dirac Live em um computador. O NexusDeck faz três coisas com eles: lê os slots que o receptor lista, alterna entre eles com uma leitura de confirmação e reproduz um envio do Dirac Live que você mesmo gravou.</p>
+<p>As palavras do próprio cartão: "Os filtros do Dirac Live são criados pelo programa Dirac Live em um computador. Este app pode alternar entre os slots que o receptor lista e reproduzir um envio do Dirac Live que você gravou; ele nunca altera os filtros."</p>
+<ol class="steps"><li><b>Abra Presets.</b> Toque na aba <b>Presets</b>. Veja <a href="/pt-br/guide/presets-and-backups/">A aba Presets</a>.</li><li><b>Abra as Configurações dos alto-falantes.</b> Toque na linha <b>Configurações dos alto-falantes</b>. Veja <a href="/pt-br/guide/speaker-settings/">Configurações dos alto-falantes</a>.</li><li><b>Role até o fim.</b> O cartão <b>DIRAC LIVE</b> fica abaixo da tabela de alto-falantes, acima do cartão <a href="/pt-br/guide/audyssey-settings/">AUDYSSEY</a>.</li></ol>
+<p>As capturas de tela desta página vêm do receptor demo integrado.</p></div>
+</div>
+<div class="note"><b>O que pode dar errado.</b> O cartão só aparece quando o receptor lista o Dirac Live. Se você não o vê, seu receptor não informou o Dirac Live. O NexusDeck não cria nem edita nenhum filtro Dirac.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Alternando</div><h2>Escolha entre o que o receiver lista</h2></div>
-<p class="lead">A janela diz "Isto escolhe uma das opções que o receiver lista. Nenhum filtro do Dirac é enviado ou alterado." Pressione <b>Usar este</b>. O app então informa "O Dirac Live agora está {state}. O receiver confirmou." Se o receiver informar outra coisa, o app avisa. Um slot cujo conteúdo não pôde ser lido não é oferecido.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">O cartão</div><h2>O cartão DIRAC LIVE</h2></div>
+<div class="feat rev"><div><p class="lead">O cartão mostra o que o Dirac Live está usando agora e depois uma linha por slot.</p>
+<ol class="steps"><li><b>Leia o estado.</b> Por exemplo "Desligado", ou o slot em uso.</li><li><b>Leia os slots.</b> Cada um diz "Slot {slot}, {name}". Se o receptor não informa um nome, diz "nenhum nome informado". Se o nome não pôde ser lido, "nome não lido".</li><li><b>Atualizar.</b> O ícone de atualizar, "Ler o Dirac Live do receptor de novo", lê o cartão de novo.</li></ol>
+<p>Os slots pertencem ao Preset de alto-falantes em uso. Para ver os slots do outro preset, troque antes. Veja <a href="/pt-br/guide/switch-speaker-preset/">Trocar o preset de alto-falantes</a>.</p></div>
+<div class="shots one"><img alt="Vista de perto da lista de slots do Dirac Live com três slots sem nome e a linha de escopo dizendo que o app nunca altera os filtros" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> "nome não lido" significa que o receptor não respondeu à consulta do nome. Toque em atualizar. Se continuar, confira se o receptor está ligado e acessível, veja <a href="/pt-br/guide/troubleshooting/">Solução de problemas</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Reproduza o seu próprio envio</div><h2>O que você fornece</h2></div>
-<p class="lead">Grave um envio do Dirac Live do software Dirac Live para o seu receiver e salve-o como uma captura de pacotes pcap ou pcapng. Escolha-a com <b>Escolher arquivo de captura</b>. O app mantém a captura no seu dispositivo e a verifica antes. Ela precisa conter um envio de filtro completo, ou nada é enviado.</p><p class="lead">A janela tem o título "Enviar uma captura do Dirac Live". Escolha um slot em <b>Enviar para o slot</b>. O envio vai para o preset de alto-falantes em que o receiver está e substitui o que esse slot contém. O app reproduz a gravação como foi gravada e reescreve apenas os campos do slot. Ele encontra a porta do Dirac Live do receiver em tempo de execução.</p><p class="lead">A etapa final de confirmação nunca é repetida. Se um envio parar ali, aguarde o receiver se estabilizar e leia o slot.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Alternar</div><h2>Alterar Dirac Live</h2></div>
+<div class="feat"><div><p class="lead"><b>Alterar Dirac Live</b> escolhe uma das opções que o receptor lista, como um slot ou desligado. A folha diz: "Isto escolhe uma das opções que o receptor lista. Nenhum filtro Dirac é enviado ou alterado."</p>
+<ol class="steps"><li><b>Toque em Alterar Dirac Live.</b> A folha "Escolha o que o Dirac Live usa" abre.</li><li><b>Escolha uma opção.</b> Só as opções que o receptor informa são listadas.</li><li><b>Toque em Usar este.</b> O app envia a troca e depois pergunta de novo ao receptor o que o Dirac Live usa.</li><li><b>Leia o resultado.</b> Uma mensagem diz o que o receptor confirmou.</li></ol></div>
+<div class="shots one"><img alt="A folha Escolha o que o Dirac Live usa no demo dizendo que nenhum slot guarda um filtro Dirac Live, com um botão Fechar" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Se nenhum slot guarda um filtro, não há o que escolher: "O receptor informa que nenhum slot do preset de alto-falantes em uso tem um filtro Dirac Live, então não há slot para escolher aqui." Toque em <b>Fechar</b>. O demo mostra isso, porque não guarda filtros.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Em preparação, não salvo</div><h2>O que o resultado significa</h2></div>
-<p class="lead">O receiver mantém um conjunto de filtros enviado por enquanto, mas não o salva. Ele descarta o conjunto quando o Preset de alto-falantes muda. Depois do envio, o app seleciona o slot e o lê de volta, e então informa qual destas situações ocorreu.</p><ul><li>"Enviado e mantido": o receiver mostra Dirac Live naquele slot e o slot ainda contém o seu conjunto.</li><li>"Não mantido": o slot não foi selecionado ou não contém mais o conjunto.</li><li>"Não se sabe se foi mantido": o receiver não respondeu.</li></ul><p class="lead">O receiver pode ignorar uma mudança de Preset de alto-falantes por até 2 minutos depois.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultado</div><h2>O que uma troca informa</h2></div>
+<div><div><p class="lead">Depois de uma troca, o app lê o Dirac Live de novo e cita o receptor.</p>
+<ol class="steps"><li><b>Confirmado.</b> "O Dirac Live agora está {state}. O receptor confirmou."</li><li><b>Nenhuma mudança necessária.</b> "O Dirac Live já estava {state}, então nada foi enviado."</li><li><b>Resposta diferente.</b> "Pedido o Dirac Live {requested}, mas o receptor informa {reported}."</li><li><b>Sem resposta.</b> "Pedido o Dirac Live {requested}, mas o receptor não respondeu quando perguntado de novo, então não se sabe o que ele usa agora."</li></ol></div>
+</div>
+<div class="note"><b>O que pode dar errado.</b> Se o resultado for "não conhecido", toque em atualizar no cartão antes de mudar qualquer outra coisa.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Proteção contra apagamento e Free</div><h2>Proteção e limites</h2></div>
-<p class="lead">Antes de qualquer envio de curva, o app lê os slots do Dirac do preset de destino. Se um deles contém um filtro, ele pergunta "Apagar o Dirac Live no Preset de alto-falantes {preset}?" e você escolhe <b>Cancelar</b> ou <b>Apagar e enviar</b>. Cancelar não grava nada e não conta nada. Veja <a href="/pt-br/guide/send-to-receiver/">Enviar para o receiver</a>.</p><p class="lead">Um envio do Dirac segue as regras do Free: somente o Preset 1, contado entre os 15.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Antes de enviar</div><h2>O que você precisa para enviar uma captura do Dirac</h2></div>
+<div><div><p class="lead"><b>Enviar uma captura do Dirac</b> reproduz um envio que você mesmo gravou. A folha diz: "Isto reproduz um envio do Dirac Live que você gravou, exatamente como gravado. Os filtros não são alterados nem criados aqui."</p>
+<ol class="steps"><li><b>Crie o filtro no Dirac Live.</b> Use o programa Dirac Live em um computador, como de costume.</li><li><b>Grave o envio dele.</b> Capture o tráfego de rede desse envio ao seu receptor como um arquivo pcap ou pcapng.</li><li><b>Coloque o arquivo neste dispositivo.</b> O app guarda no dispositivo a captura escolhida para envios futuros.</li></ol>
+<p>O app encontra sozinho a porta do Dirac Live do receptor. Só os campos de slot da gravação são alterados, então ela cai no slot que você escolher.</p></div>
+</div>
+<div class="note"><b>O que pode dar errado.</b> Uma captura que falha nas verificações do app não é enviada: "A captura falhou nas verificações, então nada foi enviado." Se o arquivo não pode ser guardado, o app diz "Não foi possível guardar a captura neste dispositivo."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviar</div><h2>Enviar uma captura do Dirac, passo a passo</h2></div>
+<div class="feat rev"><div><p class="lead">Cada envio substitui um slot do Preset de alto-falantes em que o receptor está.</p>
+<ol class="steps"><li><b>Toque em Enviar uma captura do Dirac.</b> A folha "Enviar uma captura do Dirac Live" abre.</li><li><b>Toque em Escolher arquivo de captura.</b> Selecione o arquivo pcap ou pcapng. A folha mostra "{name}: {calls} chamadas de gravação". <b>Escolher outro arquivo</b> o troca.</li><li><b>Escolha um slot.</b> Em <b>Enviar para o slot</b>, toque em um dos slots que o receptor lista, como o <b>Slot 1</b>.</li><li><b>Leia as notas.</b> "O receptor está no Preset de alto-falantes 1. Os filtros vão para o slot 1 desse preset." e "Isto substitui o que o slot 1 guarda agora."</li><li><b>Toque em Enviar.</b> O progresso diz "Enviando {sent} de {total}". Uma captura tem centenas de chamadas.</li></ol></div>
+<div class="shots one"><img alt="A folha de captura do Dirac avisando que o slot 1 do Preset de alto-falantes 1 será substituído e que o preset passa a usar o Dirac Live, com um botão Enviar" srcset="/screenshots/slots-03-send-sheet-662.webp 662w, /screenshots/slots-03-send-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-03-send-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> "O receptor não respondeu na porta do Dirac Live. Ligue-o e tente de novo." A folha também avisa: "Depois do envio, o app seleciona o Slot 1 do Dirac Live no Preset de alto-falantes 1 para o receptor mantê-lo. Esse preset passa então a usar o Dirac Live em vez do Audyssey."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Depois do envio</div><h2>Mantido, não mantido ou desconhecido</h2></div>
+<div><div><p class="lead">O envio grava o conjunto de filtros no slot que você escolheu e depois seleciona esse slot, com o próprio comando do Dirac Live do receptor, e lê a escolha de volta. A tela de resultado diz qual das três situações aconteceu. Só Mantido significa salvo.</p>
+<ol class="steps"><li><b>Mantido.</b> "Enviado e mantido. O receptor lê o Dirac Live no Slot {slot}, e o Slot {slot} ainda guarda o conjunto de filtros que você enviou."</li><li><b>Não mantido.</b> Por exemplo "Não mantido. O Slot {slot} não guarda mais o conjunto de filtros que você enviou." ou "Não mantido. O receptor está no Preset de alto-falantes {now}, e o conjunto de filtros foi ao Preset de alto-falantes {sentTo}, então o slot não foi selecionado."</li><li><b>Desconhecido.</b> "Não se sabe se foi mantido. O receptor não respondeu se o Slot {slot} está selecionado e ainda guarda o conjunto de filtros que você enviou."</li></ol></div>
+</div>
+<div class="note"><b>O que pode dar errado.</b> "Depois, o receptor pode ignorar uma troca de Predefinição de alto-falantes por até 2 minutos." Essa Predefinição de alto-falantes passa a usar o Dirac Live em vez do Audyssey. Medido em um Cinema 30, Predefinição de alto-falantes 1: um slot mantido permaneceu após duas idas e vindas de Predefinição de alto-falantes e 70 segundos em espera. Não medido: desconectar o receptor da tomada, o áudio ou qual correção você ouve.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Etapa de confirmação</div><h2>Não repita depois da etapa de confirmação</h2></div>
+<div><div><p class="lead">A última etapa de um envio do Dirac confirma o conjunto de filtros. O app nunca a repete por conta própria, e você também não deve.</p>
+<ol class="steps"><li><b>Se um envio parou na etapa de confirmação,</b> não toque em Enviar de novo.</li><li><b>Espere.</b> A folha diz: "Não repita um envio que parou na etapa de confirmação. Espere o receptor se estabilizar e depois leia o slot."</li><li><b>Leia o slot.</b> Toque em atualizar no cartão DIRAC LIVE e confira o que o slot guarda.</li></ol></div>
+</div>
+<div class="note"><b>O que pode dar errado.</b> O próprio app nunca repete a etapa de confirmação. Se o conjunto foi mantido, isso aparece na tela de resultado, veja a seção acima.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Envios de curva</div><h2>Dirac Live e o envio de uma curva Audyssey</h2></div>
+<div><div><p class="lead">Enviar um arquivo .ady ou .oca a um preset que usa o Dirac Live apaga o Dirac Live nesse preset. O app pergunta antes: "Apagar o Dirac Live no Preset de alto-falantes {preset}?" com <b>Apagar e enviar</b>.</p>
+<ol class="steps"><li><b>Leia o aviso.</b> "O NexusDeck não guarda cópia dos filtros do Dirac Live. Para recuperá-los, envie-os de novo pelo programa Dirac Live."</li><li><b>Escolha.</b> <b>Apagar e enviar</b> segue em frente, depois do <a href="/pt-br/guide/preset-backups/">backup do preset</a> de sempre. Cancelar deixa os filtros em paz.</li></ol>
+<p>O envio completo está em <a href="/pt-br/guide/send-to-receiver/">Enviar uma curva</a>.</p></div>
+</div>
+<div class="note"><b>O que pode dar errado.</b> Se o app não pôde verificar, ele diz "O Dirac Live no Preset de alto-falantes {preset} não foi verificado". Trate isso como motivo para olhar antes de enviar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free e limites</div><h2>Free, Pro e o que não é oferecido</h2></div>
+<div class="feat rev"><div><p class="lead">Um envio de captura do Dirac conta nos 15 envios grátis. Trocar de slot não envia filtros.</p>
+<ol class="steps"><li><b>Sem criar nem editar filtros.</b> Use o programa Dirac Live.</li><li><b>Sem troca automática de preset.</b> O app nunca troca o preset por conta própria depois de um envio do Dirac.</li><li><b>Sem envio com as gravações desligadas.</b> O botão de enviar fica oculto.</li><li><b>Arquivos de projeto.</b> Um .liveproject mostra só medições, veja <a href="/pt-br/guide/measurements/">Medições</a>.</li></ol>
+<p>Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>.</p></div>
+<div class="shots one"><img alt="Configurações dos alto-falantes do demo com o cartão DIRAC LIVE acima do cartão AUDYSSEY na parte de baixo da tela" srcset="/screenshots/eqcard-01-card-662.webp 662w, /screenshots/eqcard-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/eqcard-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Se o botão que você espera não está lá, confira se as gravações no receptor estão ligadas e se o receptor lista o Dirac Live.</div>
 </div></section>
 
 <section id="faq">
@@ -268,10 +383,21 @@
       <div class="eyebrow">Perguntas frequentes</div>
       <h2>Perguntas e respostas</h2>
     </div>
-    <details open><summary>O NexusDeck pode criar um filtro do Dirac Live?</summary><div class="body">Não. Os filtros do Dirac Live vêm do programa Dirac Live. O app apenas lê slots, alterna entre eles e reproduz o seu próprio envio gravado.</div></details>
-    <details><summary>O que preciso para um envio do Dirac?</summary><div class="body">Uma gravação pcap ou pcapng do seu próprio envio do Dirac Live ao receiver. O app a verifica antes de enviar qualquer coisa.</div></details>
-    <details><summary>Por que um filtro enviado desaparece?</summary><div class="body">Um conjunto enviado fica em preparação, não salvo. O receiver o descarta quando o Preset de alto-falantes muda.</div></details>
-    <details><summary>Ele vai sobrescrever meus filtros do Dirac quando eu enviar uma curva?</summary><div class="body">Somente se você concordar. O app pergunta antes, e Cancelar deixa os filtros intactos.</div></details>
+    <details open><summary>O NexusDeck pode criar um filtro do Dirac Live?</summary><div class="body">Não. Os filtros do Dirac Live são criados pelo programa Dirac Live em um computador. O app lê os slots, alterna entre eles e reproduz seu próprio envio gravado.</div></details>
+    <details><summary>O que preciso para enviar uma captura do Dirac?</summary><div class="body">Uma gravação pcap ou pcapng do seu próprio envio do Dirac Live ao receiver. O app a verifica antes de enviar qualquer coisa.</div></details>
+    <details><summary>Um conjunto de filtros enviado fica salvo?</summary><div class="body">Somente quando o resultado diz mantido. O envio grava o conjunto de filtros no slot escolhido, seleciona esse slot e lê de volta. O resultado diz mantido, não mantido ou desconhecido. Em um Cinema 30, Predefinição de alto-falantes 1, um slot mantido permaneceu após duas idas e vindas de predefinição e 70 segundos em espera.</div></details>
+    <details><summary>Devo repetir um envio que parou na etapa de confirmação?</summary><div class="body">Não. Espere o receptor se estabilizar e depois leia o slot no cartão Dirac Live.</div></details>
+    <details><summary>Enviar uma curva Audyssey apaga meus filtros Dirac?</summary><div class="body">Só se você concordar. O app pergunta antes Apagar o Dirac Live no Preset de alto-falantes, e Cancelar deixa os filtros em paz.</div></details>
+    <details><summary>Um envio do Dirac usa um envio grátis?</summary><div class="body">Sim. No NexusDeck Free, um envio de captura do Dirac conta nos 15 envios grátis.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continue lendo</div><h2>Guias relacionados</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pt-br/guide/audyssey-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Configurações Audyssey</h3><p>Mude a curva MultEQ, o Dynamic EQ e o nível de referência do Dynamic EQ, cada um confirmado por leitura do receptor.</p></a>
+    </div>
   </div>
 </section>
 
@@ -301,7 +427,7 @@
       <a href="https://www.miyarahub.com/terms.html">Termos de uso</a>
       <a href="/pt-br/legal/">Aviso legal e marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um aplicativo independente e não é afiliado, endossado nem patrocinado pela Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft nem por qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receivers e plataformas com os quais funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um app independente e não é afiliado, endossado nem patrocinado por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas da Apple Inc. Google Play, Android e Firebase são marcas da Google LLC. Microsoft, Windows e Microsoft Store são marcas do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receptores e plataformas com os quais ele funciona.</div>
   </div>
 </footer>
 

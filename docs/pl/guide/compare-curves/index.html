@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Porównanie krzywych obok siebie - NexusDeck</title>
-<meta name="description" content="Wybierz w NexusDeck dwie krzywe i porównaj je nałożone lub obok siebie, z tabelą różnic dla każdego pasma i słupkami delta. Porównywanie to funkcja Pro." />
+<title>Porównaj dwie krzywe obok siebie w Curve Studio | NexusDeck</title>
+<meta name="description" content="Porównaj dwie krzywe w Curve Studio w NexusDeck: wybierz A i B, nakładka lub obok siebie, pasek różnicy, analiza A / B według pasm, CSV i zapis do presetu." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Porównanie krzywych obok siebie - NexusDeck" />
-<meta property="og:description" content="Wybierz w NexusDeck dwie krzywe i porównaj je nałożone lub obok siebie, z tabelą różnic dla każdego pasma i słupkami delta. Porównywanie to funkcja Pro." />
+<meta property="og:title" content="Porównaj dwie krzywe obok siebie w Curve Studio | NexusDeck" />
+<meta property="og:description" content="Porównaj dwie krzywe w Curve Studio w NexusDeck: wybierz A i B, nakładka lub obok siebie, pasek różnicy, analiza A / B według pasm, CSV i zapis do presetu." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/compare-curves/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Porównanie krzywych obok siebie - NexusDeck" />
-<meta name="twitter:description" content="Wybierz w NexusDeck dwie krzywe i porównaj je nałożone lub obok siebie, z tabelą różnic dla każdego pasma i słupkami delta. Porównywanie to funkcja Pro." />
+<meta name="twitter:title" content="Porównaj dwie krzywe obok siebie w Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Porównaj dwie krzywe w Curve Studio w NexusDeck: wybierz A i B, nakładka lub obok siebie, pasek różnicy, analiza A / B według pasm, CSV i zapis do presetu." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/compare-curves/#article",
-      "headline": "Zobacz, czym naprawdę różnią się dwie krzywe",
-      "description": "Wybierz w NexusDeck dwie krzywe i porównaj je nałożone lub obok siebie, z tabelą różnic dla każdego pasma i słupkami delta. Porównywanie to funkcja Pro.",
+      "headline": "Zobacz, czym różnią się dwie krzywe, pasmo po paśmie",
+      "description": "Porównaj dwie krzywe w Curve Studio w NexusDeck: wybierz A i B, nakładka lub obok siebie, pasek różnicy, analiza A / B według pasm, CSV i zapis do presetu.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "pl",
-      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+      "image": "https://nexusdeck.app/screenshots/compare-00-top.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Czy Porównywanie jest darmowe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. Porównywanie wielu krzywych należy do Pro."
+        "text": "Nie. Porównywanie wielu krzywych jest funkcją Pro. Free może oglądać jedną krzywą naraz w Krzywej."
       }
     },
     {
@@ -176,19 +176,67 @@
     },
     {
       "@type": "Question",
-      "name": "Czy mogę porównać więcej niż dwie krzywe?",
+      "name": "W którą stronę liczona jest różnica?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Porównywanie działa na parze: krzywa A i krzywa B."
+        "text": "Każda różnica ze znakiem to B minus A. Zamień A i B odwraca znaki."
       }
     },
     {
       "@type": "Question",
-      "name": "Co mówi podsumowanie?",
+      "name": "Czy Porównaj mówi, która krzywa jest lepsza?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Podaje największą różnicę (B minus A) i miejsce jej wystąpienia oraz średnią różnicę dla próbkowanych częstotliwości."
+        "text": "Nie. Podaje liczby według pasma i częstotliwości, bez werdyktu, która brzmi lepiej."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę wysłać porównywaną krzywą?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Zapisz A do preset 1 i Zapisz B do preset 2 rozpoczynają zwykłe wysłanie tego pliku, ze zwykłym arkuszem i potwierdzeniem."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#howto",
+  "name": "Jak porównać dwie krzywe",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otwórz Curve Studio",
+      "text": "Otwórz krzywą i otwórz Curve Studio z wiersza Porównaj i Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Przełącz na Porównaj",
+      "text": "Dotknij Porównaj. Otwarty plik to krzywa A."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Wybierz krzywą B",
+      "text": "Dotknij pliku na liście albo wybierz jeden w selektorze B."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Wybierz kanał i widok",
+      "text": "Wybierz kanał oraz Nakładka lub Obok siebie."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Przeczytaj analizę",
+      "text": "Przewiń do Analiza A / B, aby zobaczyć ogólną różnicę, średnie pasm i stałe częstotliwości."
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -242,47 +291,67 @@
   <div class="wrap">
     <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Porównaj krzywe</div>
     <div class="eyebrow">Porównaj</div>
-    <h1>Zobacz, czym <span class="g">naprawdę różnią się</span> dwie krzywe</h1>
-    <p>Funkcja Porównaj pokazuje dwie krzywe kalibracji na jednym ekranie i różnicę pasmo po paśmie. Wymaga Pro.</p>
+    <h1>Zobacz, czym dwie krzywe <span class="g">różnią się, pasmo po paśmie</span></h1>
+    <p>Porównaj umieszcza dwa pliki krzywych na jednym wykresie, pokazuje wielkość różnicy i rozkłada ją na pasma i częstotliwości. Czyta oba pliki i żadnego nie zmienia. Wymaga Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Otwórz</div>
-      <h2>Rozpocznij porównanie</h2>
-    </div>
-<p class="lead">Dotknij <strong>Compare</strong> na stronie krzywej albo otwórz wiersz <strong>Compare and Batch Map</strong> na karcie Krzywe i wybierz Compare. Następnie wskaż krzywą A i krzywą B. Różnice zawsze liczy się jako B minus A, więc kolejność wyboru wpływa na znak.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="Ekran porównania NexusDeck na komputerze" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>Ekran porównania</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Widoki</div>
-      <h2>Nałożone lub obok siebie</h2>
-    </div>
-<ul><li><strong>Overlay</strong> rysuje obie krzywe na jednym wykresie.</li><li><strong>Side by side</strong> pokazuje je obok siebie.</li><li>Karta analizy wylicza różnicę dla każdego pasma. Pasmo pokazuje <strong>no data</strong>, jeśli krzywa go nie obejmuje.</li><li>Słupki delta pokazują wielkość każdej różnicy.</li><li>Podsumowanie wskazuje największą różnicę (B minus A), miejsce jej wystąpienia i średnią wielkość dla próbkowanych częstotliwości od 20 Hz do 20 kHz.</li><li><strong>CSV</strong> eksportuje porównanie.</li></ul><p class="lead">Porównanie służy tylko do analizy. Nie łączy krzywych i nie tworzy nowej. NexusDeck nigdy nie tworzy filtra, którego zapisany plik nie zawiera.</p><p class="lead">Obie krzywe muszą już być w bibliotece, więc najpierw je zaimportuj. Zobacz <a href="/pl/guide/library-and-import/">Biblioteka i import</a>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Odczyt</div>
-      <h2>Co mówi podsumowanie</h2>
-    </div>
-<p class="lead">Gdy obie krzywe są zgodne, podsumowanie mówi, że A i B różnią się o mniej niż 0.1 dB przy wszystkich próbkowanych częstotliwościach od 20 Hz do 20 kHz.</p><p class="lead">Gdy się różnią, podaje największą różnicę jako B minus A i częstotliwość, przy której występuje, a potem średnią wielkość różnicy.</p><p class="lead">Jeśli plik obejmuje tylko część zakresu, podsumowanie liczy wyłącznie częstotliwości, które pokrywają oba pliki, i podaje ich liczbę. Pasma, do których krzywa nie sięga, pokazują <strong>no data</strong>, a nie zero.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pro</div>
-      <h2>Bezpłatna i Pro</h2>
-    </div>
-<p class="lead">Porównywanie wielu krzywych to funkcja Pro. W wersji Free jest zablokowane. Pro to jednorazowy zakup w aplikacji za 19.99. Porównanie ma własny przycisk <strong>CSV</strong>, więc liczby można przenieść do arkusza kalkulacyjnego. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Otwórz Porównaj</div><h2>Otwórz Porównaj w Curve Studio</h2></div>
+<div class="feat"><div><p class="lead">Porównaj umieszcza dwa pliki krzywych na jednym wykresie i pokazuje, gdzie się różnią. Użyj go, by zobaczyć, co zmieniło się między dwiema kalibracjami, na przykład dla dwóch miejsc słuchania albo dwóch przebiegów narzędzia kalibracyjnego. Czyta oba pliki i żadnego nie zmienia.</p>
+<ol class="steps"><li><b>Otwórz krzywą</b> z <a href="/pl/guide/library-and-import/">zakładki Krzywe</a>, a potem otwórz Curve Studio z wiersza <b>Porównaj i Batch Map</b>.</li><li><b>Dotknij Porównaj</b> w przełączniku u góry, który brzmi <b>Krzywa</b>, <b>Porównaj</b>, <b>Batch Map</b>.</li><li><b>Przeczytaj nagłówek.</b> Plik, który miałeś otwarty, to A. "Dotknięcie pliku na liście umieszcza go w B." Nagłówek pokazuje "WYBRANO 2 KRZYWE", gdy oba są ustawione.</li></ol>
+<p>Inny sposób: w bibliotece przytrzymaj krzywą, aby zacząć zaznaczanie, zaznacz drugą, a potem dotknij Porównaj.</p></div>
+<div class="shots one"><img alt="Curve Studio w trybie Porównaj z Living Room Main Seat jako A, Living Room Front Row jako B oraz kontrolkami zapisu, zamiany i widoku" srcset="/screenshots/compare-00-top-662.webp 662w, /screenshots/compare-00-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-00-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Porównaj jest w Pro; we Free widać kłódkę, opisaną na końcu tej strony. Zrzuty na tej stronie pochodzą z biblioteki demo używanej z wbudowanym odbiornikiem demo, "Marantz CINEMA 30 (DEMO)".</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wybierz</div><h2>Wybierz krzywą A i krzywą B</h2></div>
+<div class="feat rev"><div><p class="lead">A i B mają w nagłówku po selektorze. Otwórz go, aby wybrać dowolny plik .ady lub .oca z biblioteki, albo dotknij wiersza na liście pod wykresem, aby umieścić ten plik w B.</p>
+<ol class="steps"><li><b>Otwórz selektor B.</b> Wymienia pozostałe krzywe, takie jak "Media Room", "Living Room - A1 Evo" i "Living Room - Front Row".</li><li><b>Dotknij pliku.</b> Wykres rysuje się ponownie z obiema krzywymi.</li><li><b>Zmień A w ten sam sposób</b>, jeśli chcesz inną pierwszą krzywą.</li></ol>
+<p>Każdy wiersz listy podaje format, nazwę, narzędzie, które go wykonało, liczbę kanałów i datę, na przykład "ADY | Living Room - Front Row | Audyssey MultEQ Editor · 13 kanałów · 26 lis".</p></div>
+<div class="shots one"><img alt="Selektor krzywych otwarty w Porównaj, wymieniający Media Room, plik A1 Evo, Front Row i próbkę jako wybory dla B" srcset="/screenshots/compare-01-pick-662.webp 662w, /screenshots/compare-01-pick.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-01-pick.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "NexusDeck nie mógł otworzyć \"name\". Porównanie jest bez zmian." oznacza, że wybranego pliku nie dało się odczytać. "Nie ma czego porównywać. Wybrane krzywe nie mają danych filtra do narysowania." oznacza, że żaden plik nie ma filtra do narysowania.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nakładka</div><h2>Przeczytaj wykres nakładki</h2></div>
+<div class="feat"><div><p class="lead">W trybie <b>Nakładka</b> obie krzywe dzielą jeden wykres, po jednym kanale naraz. "Linia ciągła to A, linia przerywana to B. Pasek poniżej pokazuje wielkość różnicy, a każda różnica ze znakiem to B minus A."</p>
+<ol class="steps"><li><b>Wybierz kanał.</b> <b>Kanał</b> zaczyna od <b>Front Left</b>. Nagłówek brzmi "KANAŁ FRONT LEFT - NAKŁADKA".</li><li><b>Ustaw zakres.</b> W <b>Pokazany zakres częstotliwości</b> przesuń <b>Od 20 Hz</b> i <b>Do 20 kHz</b>, aby przybliżyć część pasma. <b>Resetuj powiększenie</b> przywraca od 20 Hz do 20 kHz.</li><li><b>Wyeksportuj.</b> <b>CSV</b> otwiera "Eksportuj narysowaną krzywą" z Przecinkiem, Średnikiem lub Tabulatorem i możesz skopiować lub udostępnić plik.</li></ol></div>
+<div class="shots one"><img alt="Nakładka dwóch krzywych na Front Left z A ciągłą i B przerywaną, selektorem kanału, CSV i suwakami zakresu częstotliwości" srcset="/screenshots/compare-02-two-curves-662.webp 662w, /screenshots/compare-02-two-curves.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-02-two-curves.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> "Nie ma czego eksportować między 20 Hz a 20 kHz", gdy narysowany kanał nie zawiera danych. Gdy dwie krzywe są blisko siebie, liczby znajdziesz w analizie A / B poniżej. Szczegóły CSV są w <a href="/pl/guide/curve-page-and-charts/">Strona krzywej i wykresy</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Różnica</div><h2>Pasek różnicy</h2></div>
+<div class="feat rev"><div><p class="lead">Pod nakładką pasek biegnie od 20 Hz do 20 kHz i pokazuje wielkość różnicy między A i B wzdłuż pasma. Użyj go, aby zauważyć, gdzie dwie kalibracje się rozchodzą, zanim przeczytasz jakiekolwiek liczby.</p>
+<ol class="steps"><li><b>Przewiń</b> tuż pod wykres do paska opisanego "Wielkość różnicy między A i B".</li><li><b>Czytaj od lewej do prawej</b>, od 20 Hz do 20 kHz.</li><li><b>Przybliż zakres</b> przez <b>Pokazany zakres częstotliwości</b>, aby przyjrzeć się bliżej jednej części.</li></ol></div>
+<div class="shots one"><img alt="Pasek różnicy pod wykresem nakładki od 20 Hz do 20 kHz pokazujący wielkość różnicy między krzywą A i krzywą B" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Pasek pokazuje wielkość, nie kierunek. Znak odczytasz z B minus A w analizie.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Analiza</div><h2>Analiza A / B</h2></div>
+<div class="feat"><div><p class="lead">Przy dokładnie dwóch krzywych Porównaj dodaje <b>ANALIZĘ A / B</b>. "A to pierwsza krzywa, B druga. Każda różnica to B minus A."</p>
+<ol class="steps"><li><b>OGÓLNA RÓŻNICA.</b> Jeden wiersz dla 200 próbkowanych częstotliwości. Tu: "A i B różnią się o mniej niż 0,1 dB przy wszystkich 200 próbkowanych częstotliwościach od 20 Hz do 20 kHz." Gdy się różnią, podaje największą różnicę, gdzie występuje, i średnią wielkość.</li><li><b>KURSOR CZĘSTOTLIWOŚCI.</b> "Dotknij wykresu, aby ustawić kursor, albo przytrzymaj i przeciągaj wzdłuż niego. Suwak porusza ten sam kursor." Kafelki pokazują CZĘST., KRZYWA A, KRZYWA B i B MINUS A.</li><li><b>ŚREDNIE PASM.</b> Sub-bass od 20 Hz do 60 Hz, Bass od 60 Hz do 250 Hz, Midrange od 250 Hz do 800 Hz, Presence od 800 Hz do 4 kHz, Treble od 4 kHz do 20 kHz.</li><li><b>PRZY STAŁYCH CZĘSTOTLIWOŚCIACH.</b> Tabela A, B i różnicy w 12 punktach od 20 Hz do 20 kHz.</li></ol></div>
+<div class="shots one"><img alt="Analiza A i B z wierszem ogólnej różnicy, kursorem częstotliwości przy 1 kHz i średnimi pasm od Sub-bass do Treble" srcset="/screenshots/compare-04-ab-analysis-662.webp 662w, /screenshots/compare-04-ab-analysis.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-04-ab-analysis.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Pasmo może pokazać "brak danych" (plik nic tam nie zawiera), "brak części wspólnej" (A i B obejmują różne jego części) albo "nieczytelne" (wartość tam nie jest liczbą). Kanał, którego brakuje w jednym pliku, pokazuje "brak w pliku". Analiza podaje tylko liczby; nie mówi, która krzywa brzmi lepiej.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Widok</div><h2>Porównanie</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Obok siebie</b> rysuje A i B na dwóch wykresach, każdy zatytułowany swoim plikiem, na przykład "LIVING ROOM - MAIN SEAT" i "Audyssey .ady • Front Left". Użyj go, gdy dwie nałożone linie trudno odróżnić.</p>
+<ol class="steps"><li><b>Dotknij Obok siebie</b> obok <b>Nakładka</b>.</li><li><b>Wybierz kanał</b> przez <b>Kanał</b>. Oba wykresy za nim podążają.</li><li><b>Dotknij Nakładka</b>, aby wrócić do jednego wykresu i paska różnicy.</li></ol></div>
+<div class="shots one"><img alt="Widok obok siebie z Living Room Main Seat i Living Room Front Row, każdy na własnym wykresie Front Left" srcset="/screenshots/compare-05-side-by-side-662.webp 662w, /screenshots/compare-05-side-by-side.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-05-side-by-side.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Obok siebie nie ma paska różnicy. Wróć do Nakładki, aby go zobaczyć.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Akcje</div><h2>Zamień oraz zapisz A lub B do presetu</h2></div>
+<p class="lead">Trzy przyciski są pod selektorami A i B.</p>
+<ol class="steps"><li><b>Zamień A i B</b> wymienia je, więc każda wartość B minus A zmienia znak.</li><li><b>Zapisz A do preset 1</b> rozpoczyna zwykłe wysłanie pliku A do Speaker Preset 1, z tym samym arkuszem, potwierdzeniem i postępem co <a href="/pl/guide/send-to-receiver/">Wyślij do odbiornika</a>.</li><li><b>Zapisz B do preset 2</b> robi to samo dla pliku B i Speaker Preset 2.</li></ol>
+<p>Aby zapisać oba jednym potwierdzeniem, użyj <a href="/pl/guide/batch-map/">Batch Map</a>. Aby porównać, co ostatnio wysłano do każdego presetu, użyj "Porównaj ostatnio wysłane" na zakładce Presety; korzysta z własnych zapisów aplikacji i niczego nie odczytuje z odbiornika. Zobacz <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</p>
+<div class="note"><b>Co może pójść nie tak.</b> Przyciski zapisu zastępują kalibrację w tym presecie. Każdy zapis jest najpierw potwierdzany, a kopia presetu jest zapisywana w Kopiach zapasowych.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Porównaj na tablecie</h2></div>
+<div class="feat"><div><p class="lead">Na tablecie trzymanym poziomo Porównaj ma miejsce na selektory, przyciski zapisu i zamiany oraz wykres na jednym ekranie.</p>
+<ol class="steps"><li><b>Obróć tablet poziomo.</b></li><li><b>Użyj tych samych kontrolek</b>: <b>Nakładka</b>, <b>Obok siebie</b>, <b>Kanał</b> i <b>CSV</b>.</li></ol></div>
+<div class="shots one"><img alt="Porównaj na tablecie w orientacji poziomej z wybranymi obiema krzywymi, przyciskami zapisu i zamiany oraz wykresem nakładki obok nich" srcset="/screenshots/tablet-05-compare-landscape-662.webp 662w, /screenshots/tablet-05-compare-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-05-compare-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Porównaj jest funkcją Pro</h2></div>
+<div class="feat rev"><div><p class="lead">We Free tryb Porównaj pokazuje <b>Porównywanie wielu krzywych jest w Pro</b>: "Użytkownicy Free mogą otworzyć dowolny pojedynczy wpis biblioteki, aby zobaczyć jego odpowiedź częstotliwościową. Nakładanie dwóch lub więcej krzywych, aby zobaczyć dokładnie, co zmieniło się między kalibracjami, odblokowuje się w Pro."</p>
+<ol class="steps"><li><b>Dotknij Odblokuj Pro</b>, aby kupić Pro, jednorazowy zakup.</li><li><b>Albo dotknij Krzywa</b>, aby nadal oglądać jedną krzywą naraz, co jest darmowe.</li></ol>
+<p>Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</p></div>
+<div class="shots one"><img alt="Porównaj zablokowane we Free z komunikatem Pro, przyciskiem Odblokuj Pro i listą biblioteki poniżej" srcset="/screenshots/free-08-compare-locked-662.webp 662w, /screenshots/free-08-compare-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-08-compare-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli kupiłeś Pro, a nadal widzisz blokadę, użyj Przywróć zakupy w NexusDeck Pro w Ustawieniach. Zobacz <a href="/pl/guide/troubleshooting/">Rozwiązywanie problemów</a> i <a href="/pl/guide/settings-and-about/">Ustawienia i O aplikacji</a>.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +359,20 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Czy Porównywanie jest darmowe?</summary><div class="body">Nie. Porównywanie wielu krzywych należy do Pro.</div></details>
+    <details open><summary>Czy Porównywanie jest darmowe?</summary><div class="body">Nie. Porównywanie wielu krzywych jest funkcją Pro. Free może oglądać jedną krzywą naraz w Krzywej.</div></details>
     <details><summary>Czy Porównywanie zmienia moje krzywe?</summary><div class="body">Nie. Odczytuje oba pliki i pokazuje różnicę. Żaden plik nie jest zmieniany.</div></details>
-    <details><summary>Czy mogę porównać więcej niż dwie krzywe?</summary><div class="body">Porównywanie działa na parze: krzywa A i krzywa B.</div></details>
-    <details><summary>Co mówi podsumowanie?</summary><div class="body">Podaje największą różnicę (B minus A) i miejsce jej wystąpienia oraz średnią różnicę dla próbkowanych częstotliwości.</div></details>
+    <details><summary>W którą stronę liczona jest różnica?</summary><div class="body">Każda różnica ze znakiem to B minus A. Zamień A i B odwraca znaki.</div></details>
+    <details><summary>Czy Porównaj mówi, która krzywa jest lepsza?</summary><div class="body">Nie. Podaje liczby według pasma i częstotliwości, bez werdyktu, która brzmi lepiej.</div></details>
+    <details><summary>Czy mogę wysłać porównywaną krzywą?</summary><div class="body">Tak. Zapisz A do preset 1 i Zapisz B do preset 2 rozpoczynają zwykłe wysłanie tego pliku, ze zwykłym arkuszem i potwierdzeniem.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/batch-map/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Batch Map</h3><p>Pro: zapisz jeden plik w Speaker Preset 1 i jeden w Preset 2 jednym potwierdzeniem.</p></a>
+    </div>
   </div>
 </section>
 
@@ -323,7 +402,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

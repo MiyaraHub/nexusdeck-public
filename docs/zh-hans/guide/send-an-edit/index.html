@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>发送编辑后的曲线 - NexusDeck</title>
-<meta name="description" content="从 NexusDeck 发送编辑后的 .ady 或 .oca 曲线：仅限扬声器预设 1，为什么预设 2 会被拒绝，以及如何通过再次发送存储的文件来撤销。" />
+<title>把编辑过的曲线发送到 Speaker Preset 1 | NexusDeck</title>
+<meta name="description" content="只把保存的 NexusDeck 编辑发送到 Speaker Preset 1：发送面板、计算得出的滤波器说明、确认提示、七个进度步骤和结果。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="发送编辑后的曲线 - NexusDeck" />
-<meta property="og:description" content="从 NexusDeck 发送编辑后的 .ady 或 .oca 曲线：仅限扬声器预设 1，为什么预设 2 会被拒绝，以及如何通过再次发送存储的文件来撤销。" />
+<meta property="og:title" content="把编辑过的曲线发送到 Speaker Preset 1 | NexusDeck" />
+<meta property="og:description" content="只把保存的 NexusDeck 编辑发送到 Speaker Preset 1：发送面板、计算得出的滤波器说明、确认提示、七个进度步骤和结果。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/send-an-edit/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="发送编辑后的曲线 - NexusDeck" />
-<meta name="twitter:description" content="从 NexusDeck 发送编辑后的 .ady 或 .oca 曲线：仅限扬声器预设 1，为什么预设 2 会被拒绝，以及如何通过再次发送存储的文件来撤销。" />
+<meta name="twitter:title" content="把编辑过的曲线发送到 Speaker Preset 1 | NexusDeck" />
+<meta name="twitter:description" content="只把保存的 NexusDeck 编辑发送到 Speaker Preset 1：发送面板、计算得出的滤波器说明、确认提示、七个进度步骤和结果。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
       "headline": "把编辑发送到扬声器预设 1",
-      "description": "从 NexusDeck 发送编辑后的 .ady 或 .oca 曲线：仅限扬声器预设 1，为什么预设 2 会被拒绝，以及如何通过再次发送存储的文件来撤销。",
+      "description": "只把保存的 NexusDeck 编辑发送到 Speaker Preset 1：发送面板、计算得出的滤波器说明、确认提示、七个进度步骤和结果。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hans",
-      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+      "image": "https://nexusdeck.app/screenshots/editsend-01-sheet.webp"
     }
   ]
 }
@@ -163,15 +163,23 @@
       "name": "为什么我只能把编辑发送到预设 1？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "预设 2 的内容是计算得出的滤波器，而不是实测的。应用在接触接收机之前就会拒绝向预设 2 发送编辑。"
+        "text": "编辑过的曲线是计算得出的滤波器，而不是实测的，应用只把它发送到 Speaker Preset 1。对 Preset 2 的请求会在任何命令发送给接收机之前被拒绝。"
       }
     },
     {
       "@type": "Question",
-      "name": "如何撤销一次编辑发送？",
+      "name": "发送编辑会更改我存储的文件吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "用撤销按钮把存储的文件再次发送到预设 1。这会计为一次发送，且由于无法读回滤波器，所以无法验证。"
+        "text": "不会。文件保持导入时的样子。编辑是作为由文件加上你的点构建的滤波器发送的。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "发送编辑会用掉一次 Free 发送吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "会。它算作 15 次终身 Free 发送中的一次。发送到演示接收机不计数。"
       }
     },
     {
@@ -179,16 +187,56 @@
       "name": "可以发送编辑后的 .oca 文件吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "可以，发送到 MultEQ XT32 接收机的预设 1。包含声道代码 3 或 15 的文件会被拒绝。"
+        "text": "可以，发送到 MultEQ XT32 接收机的 Speaker Preset 1。含通道代码 3 或 15 的文件会在构建任何内容之前被拒绝。"
       }
     },
     {
       "@type": "Question",
-      "name": "编辑发送会占用一次免费发送吗？",
+      "name": "编辑发送之后如何恢复原状？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "会。它计为 15 次免费发送中的一次。"
+        "text": "使用“撤销”：在面板上把已存储的文件发送到 Preset 1。它会再次发送已存储的文件，并算作一次发送。"
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#howto",
+  "name": "如何把编辑过的曲线发送到 Speaker Preset 1",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "打开编辑",
+      "text": "从曲线页面的“编辑”列表中打开一个已保存的编辑。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "打开面板",
+      "text": "向下滚动并点按“将此编辑发送到 Preset 1”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "检查面板",
+      "text": "检查接收机、Preset 1、目标曲线和兼容性提示行。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "确认",
+      "text": "阅读“替换”对话框，并点按“无可恢复备份，仍然发送”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "等待发送",
+      "text": "在七个步骤期间保持屏幕打开，直到显示“发送完成”，然后点按“完成”。"
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -243,21 +292,52 @@
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 发送编辑</div>
     <div class="eyebrow">发送编辑</div>
     <h1>把编辑发送到<span class="g">扬声器预设 1</span></h1>
-    <p>编辑后的 .ady 或 .oca 曲线只能发送到扬声器预设 1，别处不行。要恢复，请再次发送存储的文件。</p>
+    <p>编辑过的 .ady 或 .oca 曲线只会发送到 Speaker Preset 1，不会发送到其他任何地方，它是应用根据你的点计算出的滤波器。Preset 2 不会改变。</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">规则</div><h2>仅限预设 1</h2></div>
-<p class="lead">在编辑器中，<b>将此编辑发送到预设 1</b>会发送你编辑后的滤波器。应用会提示“编辑后的曲线仅发送到扬声器预设 1。预设 2 不会改变。”</p><p class="lead">对预设 2 的请求会在发送关卡之前、在任何命令发往接收机之前，被点名拒绝。原因是预设 2 的内容是计算得出的滤波器，而不是实测的，应用把它标为“编辑基于计算得出的滤波器，而非实测。”</p><p class="lead">编辑发送计为一次发送。在免费版中，它会占用你 15 次中的一次。免费版和 Pro 版都可以发送编辑。</p><div class="gallery"><figure><img alt="手机上的发送面板，显示演示接收机和扬声器预设选项" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>手机上的发送面板。</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">规则</div><h2>编辑只会发送到 Speaker Preset 1</h2></div>
+<div class="feat"><div><p class="lead">保存的编辑可以作为新的滤波器发送到你的接收机。它只会发送到 Speaker Preset 1，不会发送到其他任何地方，Preset 2 不会改变。当你想听听自己在<a href="/zh-hans/guide/edit-gains/">曲线编辑器</a>中做的编辑时使用它。</p>
+<ul><li>该滤波器是应用根据你的点计算出的。面板写着“Edit applied from a computed filter, not measured.”</li><li>与其他任何发送一样，这次发送会替换 Speaker Preset 1 中的校准。</li><li>它算作一次发送。在 Free 中，它会用掉你 15 次终身发送中的一次。发送到演示接收机不计数。</li><li>发送之前和之后，你存储的文件都不会改变。</li></ul>
+<ol class="steps"><li><b>打开编辑。</b>在曲线页面点按<b>编辑</b>并打开该编辑，或在新的编辑中继续工作。</li><li><b>向下滚动</b>，越过点列表和复制按钮。</li><li><b>点按“将此编辑发送到 Preset 1”。</b>发送面板会打开。</li></ol></div>
+<div class="shots one"><img alt="编辑的“发送到 Preset 1”面板，含演示接收机、作为唯一预设的 Preset 1 和计算得出的滤波器说明" srcset="/screenshots/editsend-01-sheet-662.webp 662w, /screenshots/editsend-01-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-01-sheet.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>在编辑至少有一个点之前，<b>将此编辑发送到 Preset 1</b>保持不可用。它还需要一台拥有 Speaker Preset 1 的接收机。本页的截图来自内置的演示接收机“Marantz CINEMA 30 (DEMO)”，所以没有任何内容离开设备。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">两个按钮</div><h2>存储的文件或你的编辑</h2></div>
-<table class="t"><thead><tr><th>按钮</th><th>发送的内容</th></tr></thead><tbody><tr><td>将存储的文件发送到预设 {preset}</td><td>存储状态的文件，不含你的编辑</td></tr><tr><td>发送存储的文件，不含你的编辑</td><td>同上，在编辑器中</td></tr><tr><td>将此编辑发送到预设 1</td><td>你编辑后的滤波器，仅限预设 1</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">面板</div><h2>阅读发送面板</h2></div>
+<div class="feat rev"><div><p class="lead">面板标题为<b>发送到 Preset 1</b>。它写明文件、接收机和预设，并在写入任何内容之前检查文件是否适合。</p>
+<ol class="steps"><li><b>查看文件行。</b>此处为“Living Room - Main Seat”，“MultEQ XT32 · Calibration format version 00.08 · 13 channels”。</li><li><b>选择接收机。</b>演示接收机排在最前，真实接收机标有 LIVE。</li><li><b>查看预设。</b>在<b>Speaker Preset</b>下只提供<b>Preset 1</b>，并附有“编辑过的曲线只会发送到 Speaker Preset 1。Preset 2 不会改变。”</li><li>对 .ady <b>选择目标曲线</b>：<b>Flat</b>、<b>Reference</b>或<b>关闭（旁路）</b>。.oca 按原样发送。</li><li><b>阅读兼容性提示行</b>，例如“与 Marantz CINEMA 30 (DEMO) 兼容”。</li></ol></div></div>
+<div class="note"><b>可能出什么问题。</b>如果兼容性提示行显示“已阻止”，发送按钮会不可用。原因与已存储文件相同，参见<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。支持的型号见<a href="/zh-hans/guide/supported-receivers/">支持的接收机</a>。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">撤销</div><h2>再次发送存储的文件</h2></div>
-<p class="lead">编辑发送之后，面板会提供“撤销：将存储的文件发送到预设 1”。它会再次发送原始文件，并计为一次发送。</p><p class="lead">接收机无法读回它的滤波器，因此应用绝不会称撤销已验证。应用还会在每次发送前保存预设设置的备份，但该备份不包含校准滤波器。请参阅<a href="/zh-hans/guide/presets-and-backups/">预设与备份</a>。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">确认</div><h2>确认替换</h2></div>
+<div class="feat"><div><p class="lead">写入之前，应用会请你确认。对话框写明预设，此处为<b>替换 Speaker Preset 1 · Movies？</b>，其中“Movies”是你在应用中给该预设起的名称。</p>
+<ol class="steps"><li><b>阅读对话框。</b>它说明该文件会替换该预设中的校准和扬声器设置，并且会先在预设标签页的“备份”下保存预设的副本。</li><li><b>点按“无可恢复备份，仍然发送”</b>继续，或点按<b>取消</b>停止，不发送任何内容。</li></ol>
+<p>按钮之所以写“无可恢复备份”，是因为应用会保存预设的副本，但目前还无法把该副本写回接收机。预设备份会显示“无法恢复”并附上原因。参见<a href="/zh-hans/guide/presets-and-backups/">预设与备份</a>。</p></div>
+<div class="shots one"><img alt="确认对话框，询问是否替换名为 Movies 的 Speaker Preset 1，含“取消”和“无可恢复备份，仍然发送”" srcset="/screenshots/editsend-02-confirm-662.webp 662w, /screenshots/editsend-02-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-02-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>如果接收机处于待机，应用会先询问“要开机吗？”如果预设中有 Dirac Live，应用会在继续之前询问“要清除 Speaker Preset 1 上的 Dirac Live 吗？”参见 <a href="/zh-hans/guide/dirac-live/">Dirac Live</a>。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 文件</div><h2>额外检查</h2></div>
-<p class="lead">只有 MultEQ XT32 接收机具有应用已知的 .oca 滤波器布局。在任何其他接收机上，.oca 编辑会在构建任何内容之前被拒绝。扬声器声道也会被检查。</p><ul><li>包含声道代码 3 或 15 的文件会整个被拒绝，无论你编辑的是哪个扬声器。</li><li>低音炮声道无法发送。</li><li>文件必须为编辑所涉及的每个采样率都包含滤波器。</li><li>文件中同一个扬声器出现两次会被拒绝。</li></ul><p class="lead">你的编辑在<a href="/zh-hans/guide/edit-gains/">曲线编辑器</a>中完成，通用的发送步骤见<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">进度</div><h2>观察发送</h2></div>
+<div class="feat rev"><div><p class="lead">进度界面列出发送的各个步骤，并逐一打勾。一次发送可能需要几分钟。在完成之前请保持屏幕打开。</p>
+<ol class="steps"><li><b>正在连接并进入校准模式</b></li><li><b>正在发送扬声器配置</b></li><li><b>正在发送目标曲线</b></li><li><b>正在发送滤波器系数</b></li><li><b>正在完成</b></li><li><b>正在提交</b></li><li><b>正在释放校准锁定</b></li></ol>
+<p>结束时，界面显示<b>发送完成</b>和“校准已写入 CINEMA 30 (DEMO) 上的 Speaker Preset 1。该预设之前的状态保存在你的备份历史中。”另一行说明接收机现在处于哪个预设。点按<b>完成</b>。</p></div>
+<div class="shots one"><img alt="Speaker Preset 1 发送完成，七个步骤全部打勾，并有一行说明接收机已回到它原来的预设" srcset="/screenshots/editsend-03-done-662.webp 662w, /screenshots/editsend-03-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-03-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>如果某个步骤失败，界面会显示“发送失败”和原因。失败信息会说明预设是否可能已被更改。与已存储文件的发送不同，编辑发送不提供<b>分享此文件</b>，因为发送的内容并不是你资料库中的文件。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">之后</div><h2>发送之后应用会检查什么</h2></div>
+<p class="lead">发送之后，面板会显示应用读回的内容：“发送完成。发送后的检查读到 Speaker Preset 1 处于启用状态；此型号不报告校准是否已完成。”</p>
+<p>该检查会读取当前是哪个预设。检查确认的是预设，而不是滤波器本身，所以请听一听结果，并与发送前听到的对比。你的编辑仍保存在应用中，你可以修改一个点再次发送。每次新的发送都会再次替换 Preset 1，并计为一次发送。如果想要回原文件，面板现在提供<b>撤消：把已保存的文件发送到 Preset 1</b>，详见<a href="/zh-hans/guide/undo-an-edit/">撤消已发送的编辑</a>。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Preset 2</div><h2>为什么 Preset 2 被拒绝</h2></div>
+<p class="lead">编辑过的曲线是计算得出的滤波器，而不是实测的，应用只把它发送到 Speaker Preset 1。对 Preset 2 的请求会在任何命令发送给接收机之前被拒绝。</p>
+<p>拒绝信息写道“没有向接收机写入任何内容，因为无法发送该编辑：编辑过的曲线只会发送到 Speaker Preset 1。”Free 和 Pro 都一样。Pro 仍然可以从<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>或<a href="/zh-hans/guide/batch-map/">批量映射</a>把已存储的文件（不含编辑）发送到 Preset 2。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 文件</div><h2>编辑过的 .oca 的额外检查</h2></div>
+<p class="lead">.oca 文件只能发送到 MultEQ XT32 接收机，因为这是应用唯一了解的滤波器布局。在任何其他接收机上，.oca 编辑会在构建任何内容之前被拒绝。</p>
+<ul><li>含通道代码 3 或 15 的文件会被拒绝。</li><li>低音炮通道无法编辑或发送。</li><li>.oca 中没有的设置会在面板上注明，并且不包含在发送中。</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">两种发送</div><h2>你的编辑或已存储的文件</h2></div>
+<p class="lead">应用把这两种发送区分开，所以你始终知道自己点按的是哪一种。</p>
+<table class="t"><thead><tr><th>按钮</th><th>发送的内容</th></tr></thead><tbody><tr><td><b>将此编辑发送到预设 1</b></td><td>你编辑过的滤波器，只发送到 Speaker Preset 1</td></tr><tr><td>曲线页面上的<b>发送到 Preset 1</b></td><td>存储状态的文件，不含你的编辑</td></tr><tr><td><b>发送存储的文件，不含你的编辑</b></td><td>同上，在编辑器中</td></tr><tr><td><b>撤销：将已存储的文件发送到 Preset 1</b></td><td>编辑发送之后，再次发送已存储的文件</td></tr></tbody></table>
+<div class="note"><b>可能出什么问题。</b>在 Free 中，当 15 次发送用完后，应用会提示“你已用完全部 15 次免费发送。解锁 Pro 即可无限次发送到任何 Speaker Preset。”参见 <a href="/zh-hans/guide/free-and-pro/">Free 与 Pro</a>和<a href="/zh-hans/guide/troubleshooting/">故障排除</a>。</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +346,22 @@
       <div class="eyebrow">常见问题</div>
       <h2>常见问题解答</h2>
     </div>
-    <details open><summary>为什么我只能把编辑发送到预设 1？</summary><div class="body">预设 2 的内容是计算得出的滤波器，而不是实测的。应用在接触接收机之前就会拒绝向预设 2 发送编辑。</div></details>
-    <details><summary>如何撤销一次编辑发送？</summary><div class="body">用撤销按钮把存储的文件再次发送到预设 1。这会计为一次发送，且由于无法读回滤波器，所以无法验证。</div></details>
-    <details><summary>可以发送编辑后的 .oca 文件吗？</summary><div class="body">可以，发送到 MultEQ XT32 接收机的预设 1。包含声道代码 3 或 15 的文件会被拒绝。</div></details>
-    <details><summary>编辑发送会占用一次免费发送吗？</summary><div class="body">会。它计为 15 次免费发送中的一次。</div></details>
+    <details open><summary>为什么我只能把编辑发送到预设 1？</summary><div class="body">编辑过的曲线是计算得出的滤波器，而不是实测的，应用只把它发送到 Speaker Preset 1。对 Preset 2 的请求会在任何命令发送给接收机之前被拒绝。</div></details>
+    <details><summary>发送编辑会更改我存储的文件吗？</summary><div class="body">不会。文件保持导入时的样子。编辑是作为由文件加上你的点构建的滤波器发送的。</div></details>
+    <details><summary>发送编辑会用掉一次 Free 发送吗？</summary><div class="body">会。它算作 15 次终身 Free 发送中的一次。发送到演示接收机不计数。</div></details>
+    <details><summary>可以发送编辑后的 .oca 文件吗？</summary><div class="body">可以，发送到 MultEQ XT32 接收机的 Speaker Preset 1。含通道代码 3 或 15 的文件会在构建任何内容之前被拒绝。</div></details>
+    <details><summary>编辑发送之后如何恢复原状？</summary><div class="body">使用“撤销”：在面板上把已存储的文件发送到 Preset 1。它会再次发送已存储的文件，并算作一次发送。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>编辑曲线增益</h3><p>在已存储的曲线上设置 0 到 -12 dB 的增益衰减，保存在应用中文件的旁边。</p></a>
+      <a class="gcard" href="/zh-hans/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>撤销已编辑的发送</h3><p>通过再次把已存储的文件发送到 Preset 1 来撤销已编辑的发送。它计为一次发送。</p></a>
+      <a class="gcard" href="/zh-hans/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>发送到接收机</h3><p>把已存储的 .ady 或 .oca 发送到某个 Speaker Preset：选择、检查、确认并观察它完成。</p></a>
+    </div>
   </div>
 </section>
 
@@ -297,9 +389,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

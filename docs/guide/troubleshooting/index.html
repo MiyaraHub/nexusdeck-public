@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Troubleshooting - NexusDeck</title>
-<meta name="description" content="Fix common NexusDeck problems: a receiver that is not found, a send that is blocked, a receiver in standby, free sends used up and unreadable receiver details." />
+<title>Troubleshooting Sends, Pairing and Dirac Live | NexusDeck</title>
+<meta name="description" content="Fix NexusDeck problems by the message you see: receiver not found, a Blocked file, standby, locked free sends, Restore unavailable and Dirac Live port errors." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Troubleshooting - NexusDeck" />
-<meta property="og:description" content="Fix common NexusDeck problems: a receiver that is not found, a send that is blocked, a receiver in standby, free sends used up and unreadable receiver details." />
+<meta property="og:title" content="Troubleshooting Sends, Pairing and Dirac Live | NexusDeck" />
+<meta property="og:description" content="Fix NexusDeck problems by the message you see: receiver not found, a Blocked file, standby, locked free sends, Restore unavailable and Dirac Live port errors." />
 <meta property="og:url" content="https://nexusdeck.app/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Troubleshooting - NexusDeck" />
-<meta name="twitter:description" content="Fix common NexusDeck problems: a receiver that is not found, a send that is blocked, a receiver in standby, free sends used up and unreadable receiver details." />
+<meta name="twitter:title" content="Troubleshooting Sends, Pairing and Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Fix NexusDeck problems by the message you see: receiver not found, a Blocked file, standby, locked free sends, Restore unavailable and Dirac Live port errors." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Troubleshooting",
-      "description": "Fix common NexusDeck problems: a receiver that is not found, a send that is blocked, a receiver in standby, free sends used up and unreadable receiver details.",
+      "description": "Fix NexusDeck problems by the message you see: receiver not found, a Blocked file, standby, locked free sends, Restore unavailable and Dirac Live port errors.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Why did a send say nothing was sent?",
+      "name": "Why does the scan not find my receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The app refuses to send when it cannot be sure it is safe, for example when the receiver is in standby or has not reported its model. Read the message, fix the cause and try again."
+        "text": "It may be on another network or not announcing itself. Turn on network control on the receiver, or add it by IP address."
       }
     },
     {
       "@type": "Question",
-      "name": "Why is Speaker Preset 2 locked?",
+      "name": "Why is my file Blocked for the receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On Free, sends go to Speaker Preset 1 only, and edited curves go to Preset 1 only. Pro unlocks any Speaker Preset for file sends."
+        "text": "It was made for another model or MultEQ version. The receiver refuses a file made for another chassis. Send a file made for this receiver."
       }
     },
     {
       "@type": "Question",
-      "name": "I used all 15 free sends. Can I get more?",
+      "name": "Why can I not restore a preset backup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The count is a lifetime total and survives a reinstall. Pro removes the limit. See Free and Pro."
+        "text": "Every preset backup shows Restore unavailable today, because writing it back would mean inventing values the receiver did not report."
       }
     },
     {
       "@type": "Question",
-      "name": "Where do I get help?",
+      "name": "What does the Dirac Live port error mean?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Settings > About > Support and Community has the Discord Community and a logs zip you can share."
+        "text": "The receiver did not answer on its Dirac Live port. Turn it on, wait until it is fully started, and try again."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are sends paused on Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The free send count could not be read. Tap Check again; the app never treats an unread count as zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get help with a fault?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Export All Relevant Logs from About and email them to support with the exact message."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "How to fix a NexusDeck receiver that is not found",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Check the network",
+      "text": "Put the device on the same Wi-Fi network as the receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Turn on network control",
+      "text": "Set network control or network standby to on in the receiver's network setup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Scan again",
+      "text": "Tap Scan again on the Add receiver sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Add by IP address",
+      "text": "Type the receiver's address and tap Add by IP address."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Check the address",
+      "text": "If nothing answered, compare the address with the receiver's network info screen."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Troubleshooting</div>
     <div class="eyebrow">Settings and help</div>
     <h1>Trouble<span class="g">shooting</span></h1>
-    <p>Find the message you see, then read what it means and what to do. Every line here comes from the app's own wording.</p>
+    <p>Find the message you see, then read its cause and the numbered fix. Every message quoted here is the app's own wording.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Finding the receiver</div><h2>Scan and pairing problems</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>What you see</th><th>What to do</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan</td><td>Add it by IP address. It may be on another network or not advertising itself.</td></tr>
-        <tr><td>Nothing at the address answered as a Denon or Marantz receiver</td><td>Check the address and that this device is on the same network.</td></tr>
-        <tr><td>Scan and IP entry both fail on iOS</td><td>Allow Local Network in iOS Settings > Privacy & Security > Local Network.</td></tr>
-        <tr><td>Only one of the two searches could run</td><td>Android may be blocking multicast replies. Add the receiver by IP address.</td></tr>
-        <tr><td>NexusDeck Free pairs one receiver, plus the demo</td><td>Unlock Pro to pair more.</td></tr>
-        <tr><td>The receiver stopped answering</td><td>Use Refresh receiver details, or Find this receiver in the receiver menu. Check Network Standby is on.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Sends</div><h2>Why nothing was sent</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>What you see</th><th>What to do</th></tr></thead>
-      <tbody>
-        <tr><td>The receiver is in standby. Nothing was sent.</td><td>Power it on and try again. NexusDeck does not wake a receiver.</td></tr>
-        <tr><td>Receiver writes are turned off in Settings, so nothing was sent.</td><td>Writes are on by default. The switch is in the About debug menu.</td></tr>
-        <tr><td>The receiver did not report its MultEQ version</td><td>Refresh the receiver on Connect, then try again.</td></tr>
-        <tr><td>The model was not read, so it is not known whether they match</td><td>Refresh the receiver, then try again.</td></tr>
-        <tr><td>An .oca file is blocked</td><td>The receiver has no known filter layout. Send an .ady file instead.</td></tr>
-        <tr><td>Sending to Speaker Preset 2 is a Pro feature</td><td>Send to Speaker Preset 1, or unlock Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">See <a href="/guide/send-to-receiver/">Send to your receiver</a> for the full flow.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Limits</div><h2>Free sends and the count</h2></div>
-    <p class="lead">Free allows 15 sends in the app's lifetime, to Speaker Preset 1 only. Dirac Live sends count too. The demo receiver never uses one. If the count cannot be read, sending is paused and never assumed to be zero. Tap Check again or Restore Purchases in Settings if your Pro status looks wrong.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Still stuck</div><h2>Get support</h2></div>
-    <p class="lead">Open Settings > About > Support and Community and export <b>All Relevant Logs</b>. Network addresses, MAC addresses, serial numbers and network names are always hidden in the zip. The receiver menu also has a <b>Diagnostic probe</b>. It runs the checks on power and reachability, and you choose where the report goes.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Finding the receiver</div><h2>The scan finds no receiver</h2></div>
+<div><p class="lead"><b>Cause.</b> You see "No receiver answered the scan. It may be on another network or not advertising itself. Add it by IP address below." The scan listens for Denon and Marantz receivers announcing themselves. A receiver on another network, or one with network control off, does not answer. On some phones Android blocks multicast replies, and the app says only one of the two searches could run.</p><ol class="steps"><li><b>Check the network.</b> Put the phone or tablet on the same Wi-Fi network as the receiver, not a guest network.</li><li><b>Turn on network control.</b> On the receiver, set network control or network standby to on in its network setup menu, so it answers while in standby.</li><li><b>Tap Scan again.</b> Wait for the scan to finish.</li><li><b>Add it by IP address.</b> Read the address from the receiver's network info screen, type it in <b>IP address</b> and tap <b>Add by IP address</b>.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> On iPhone or iPad, if you answered Don't Allow to Local Network access, turn NexusDeck on in iOS Settings > Privacy &amp; Security > Local Network. If the scan could not start at all, go straight to step 4. Full steps are on <a href="/guide/connect-a-receiver/">Connect a receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Finding the receiver</div><h2>Nothing answered at the address you typed</h2></div>
+<div class="feat"><div><p class="lead"><b>Cause.</b> You see "Nothing at {address} answered as a Denon or Marantz receiver. Check the address and that this device is on the same network." Before pairing, the app asks the address for its device information. Nothing answered as a Denon or Marantz receiver there: a mistyped address, a receiver that moved to a new address, or another device at that address.</p><ol class="steps"><li><b>Check the address.</b> Compare it digit by digit with the receiver's own network info screen.</li><li><b>Check the network.</b> The device running NexusDeck must be on the same network.</li><li><b>Retype and tap Add by IP address.</b> If you typed a name rather than numbers and see "That is not an IP address or host name.", type the numeric address.</li></ol></div>
+<div class="shots one"><img alt="Add receiver sheet showing a red message that nothing at the typed address answered as a Denon or Marantz receiver" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> An already paired receiver that changed address can be found again with <b>Find this receiver</b> in its menu on Connect. The app moves a stored address only on an exact MAC or serial match.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Power</div><h2>The receiver is in standby, or its power cannot be read</h2></div>
+<div><p class="lead"><b>Cause.</b> A send, a preset read or a backup needs the receiver switched on. You may see "Receiver is in standby", "The receiver is in standby. Nothing was sent. Power it on and try again." or "Could not read whether the receiver is on (telnet, port 23). Nothing was sent. Check it is on the network and try again."</p><ol class="steps"><li><b>Tap Power on</b> when the app offers it, or switch the receiver on with its remote.</li><li><b>Wait for it to start.</b> If you see "The receiver did not report power on within {seconds} seconds. Nothing else was sent.", wait a little longer.</li><li><b>Check the top bar.</b> The power status should read <b>On</b>. <b>Offline</b> or <b>Unknown</b> means the app cannot reach it, so check the network.</li><li><b>Try again.</b> Repeat the send or the read.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> A preset pill that reads "Preset ?" means "The receiver did not answer which speaker preset is active. It may be off the network, or busy." Wait, then use <b>Refresh receiver details</b> on its page on Connect.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sending</div><h2>A file is Blocked for another receiver model</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Cause.</b> On the file list you see a Blocked line such as "Blocked: this file targets Marantz SR8012, but the paired AVR is CINEMA 30 (DEMO). The AVR will refuse the send at the wire-level chassis check." An .ady file is made for one receiver model. The receiver checks this itself and refuses a file made for another chassis.</p><ol class="steps"><li><b>Pick the right file.</b> Send a file made for the receiver you have.</li><li><b>Or make a new one.</b> As the message says, run the calibration app against this receiver and export a new calibration.</li><li><b>Import it.</b> Add the new file on the Curves tab, then send it.</li></ol></div>
+<div class="shots one"><img alt="Send to Preset 1 file list where an .ady made for a Marantz SR8012 shows a Blocked line, above files for the CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> The demo screenshot shows the sample file too, "None, a sample file that cannot be sent". It is never sent to any receiver. See <a href="/guide/send-to-receiver/">Send to a receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sending</div><h2>Blocked for MultEQ version, an .oca, or a value not read</h2></div>
+<div><p class="lead"><b>Cause.</b> The send sheet shows one of: "Blocked: file targets {tier} (interface version {n}); AVR reports {tier} (interface version {n}).", "Blocked: {receiver} did not report its MultEQ version, so whether this file fits it is not known." or "Blocked: the model of the file ({model}) or of the receiver ({model}) was not read, so whether they match is not known." The app never guesses. When it cannot prove the file fits, Upload is off. An .oca goes only to a MultEQ XT32 receiver, because the app knows no other filter layout.</p><ol class="steps"><li><b>Refresh the receiver.</b> On Connect, open the receiver and tap <b>Refresh receiver details</b>. You see "Receiver details read again. Last synced time updated."</li><li><b>Open the send sheet again.</b> If the verdict now reads Compatible, send.</li><li><b>If the tier really differs,</b> use a file made for this receiver's MultEQ version.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> A WARNING verdict, such as a firmware interface version that differs or was not reported, still lets you send after a confirm. Check the result on the receiver afterwards.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sending</div><h2>Free limits: Preset 2, sends used up, a second receiver</h2></div>
+<div><p class="lead"><b>Cause.</b> Free sends to Speaker Preset 1 only, 15 times in the app's lifetime. You may see "Sending to Speaker Preset 2 is a Pro feature.", "You have used all 15 free sends." or "Your free send count could not be read, so sending is paused." Free also pairs one receiver, plus the demo.</p><ol class="steps"><li><b>For an unreadable count,</b> tap <b>Check again</b> after a moment. The app never treats an unread count as zero.</li><li><b>For Preset 2 or a used-up count,</b> send to the demo receiver to practice, which never uses a send, or unlock Pro.</li><li><b>For a second receiver,</b> remove the first from its menu on Connect, then pair the other.</li><li><b>If you already bought Pro,</b> tap <b>Restore Purchases</b> in Settings.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> Store faults name their own reason, such as "The store found no Pro purchase on this account, so Pro was not restored." See <a href="/guide/free-and-pro/">Free and Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sending</div><h2>Receiver writes are turned off</h2></div>
+<div><p class="lead"><b>Cause.</b> You see "Receiver writes are turned off in Settings, so nothing was sent." or "AVR writes are turned off on this device." A switch in the hidden Debug section of About stops every write. It is on by default, so someone turned it off.</p><ol class="steps"><li><b>Open About.</b> Settings > <b>About NexusDeck</b>.</li><li><b>Unlock Debug.</b> Tap the version line seven times.</li><li><b>Turn writes back on.</b> Find the receiver writes switch in Debug and switch it on, then try again.</li></ol></div>
+<div class="note"><b>What can go wrong.</b> While writes are off, the Dirac Live send button is hidden too. More on <a href="/guide/about/">About, legal and crash reports</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sending</div><h2>Send failed, or the receiver is stuck</h2></div>
+<div><p class="lead"><b>Cause.</b> A send runs step by step and can take minutes. It can stop with <b>Send failed</b> if the network drops, the receiver goes to standby, or it gives a reply the app cannot read. A receiver can also be left showing "Audyssey App, use mobile".</p><ol class="steps"><li><b>Read the message.</b> It says what was and was not written. The preset backup taken before the send is in your backup history.</li><li><b>If the receiver is stuck,</b> switch it off and on at the receiver.</li><li><b>Check the file.</b> A send that fails at once with a parse error can come from an older .ady missing fields. Open it in MultEQ Editor and export it again.</li><li><b>Send again.</b> If it fails twice, send <a href="/guide/logs-and-support/">All Relevant Logs</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups</div><h2>Restore unavailable on a preset backup</h2></div>
+<div class="feat"><div><p class="lead"><b>Cause.</b> Every preset backup shows <b>Restore unavailable</b> today. Tap it and the app says "This backup cannot be written back without inventing values. Nothing is sent to the receiver. Not known:" followed by a list, such as channel codes the receiver reports one way and takes another, speaker sizes that are not stored, and Audyssey settings not stored with the backup.</p><ol class="steps"><li><b>Read the list.</b> Each line names a value and why it is not known.</li><li><b>Tap OK.</b> Nothing is sent.</li><li><b>Set the values on the receiver.</b> Use the backup as a record of what the preset held. Change level, distance and crossover with AVR Maestro or the receiver's own menu.</li></ol></div>
+<div class="shots one"><img alt="Restore unavailable dialog listing values the app cannot write back, such as channel codes, speaker sizes, distances and Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> This is not a fault. The app refuses to write values it would have to make up. See <a href="/guide/preset-backups/">Preset backups</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live port did not answer, or the capture failed</h2></div>
+<div><p class="lead"><b>Cause.</b> A Dirac Live send uses the receiver's own Dirac Live port, which the app finds at runtime. You may see "The receiver did not answer on its Dirac Live port. Turn it on and try again." or "The capture failed its checks, so nothing was sent."</p><ol class="steps"><li><b>Turn the receiver on</b> and wait until it is fully started, then try again.</li><li><b>Check the capture.</b> It must be your own recorded Dirac Live send, a pcap or pcapng file. Record it again if it fails the checks.</li><li><b>Do not retry a stopped commit.</b> The app says "Do not retry a send that stopped at the commit step. Wait for the receiver to settle, then read the slot."</li></ol></div>
+<div class="note"><b>What can go wrong.</b> The send result says Kept, Not kept or Not known. Only Kept means saved; after Not kept or Not known, read the slot on the Dirac Live card before sending again. The receiver may also ignore a preset change for up to 2 minutes after a send. See <a href="/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importing</div><h2>A file is refused on import</h2></div>
+<div><p class="lead"><b>Cause.</b> The app reads .ady and .oca curves and .frd, REW .txt, .liveproject and .mqx measurements, up to 100 MB. Anything else is refused with nothing imported.</p><ol class="steps"><li><b>REW .mdat.</b> "NexusDeck does not read REW .mdat projects." In REW, export the measurement as .frd or text, then import that.</li><li><b>Wrong type.</b> "File format not recognized." Check the extension against <a href="/guide/library-and-import/">Library and import</a>.</li><li><b>Too big.</b> The message names the size and the limit. Export a smaller file.</li><li><b>A fourth curve on Free.</b> "NexusDeck Free keeps three curve files, plus the sample." Remove one or unlock Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Still stuck</div><h2>Still stuck</h2></div>
+<div><p class="lead"><b>Cause.</b> The message is not on this page, or a fix did not work.</p><ol class="steps"><li><b>Collect logs.</b> Settings > About NexusDeck > Support and Community > <b>All Relevant Logs</b>.</li><li><b>Send them.</b> Tap <b>Email</b> and describe what you did and the exact message.</li><li><b>Or ask the community</b> with <b>Discord Community</b>. Steps are on <a href="/guide/logs-and-support/">Logs and support</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Why did a send say nothing was sent?</summary><div class="body">The app refuses to send when it cannot be sure it is safe, for example when the receiver is in standby or has not reported its model. Read the message, fix the cause and try again.</div></details>
-    <details><summary>Why is Speaker Preset 2 locked?</summary><div class="body">On Free, sends go to Speaker Preset 1 only, and edited curves go to Preset 1 only. Pro unlocks any Speaker Preset for file sends.</div></details>
-    <details><summary>I used all 15 free sends. Can I get more?</summary><div class="body">The count is a lifetime total and survives a reinstall. Pro removes the limit. See <a href="/guide/free-and-pro/">Free and Pro</a>.</div></details>
-    <details><summary>Where do I get help?</summary><div class="body">Settings > About > Support and Community has the Discord Community and a logs zip you can share.</div></details>
+    <details open><summary>Why does the scan not find my receiver?</summary><div class="body">It may be on another network or not announcing itself. Turn on network control on the receiver, or add it by IP address.</div></details>
+    <details><summary>Why is my file Blocked for the receiver?</summary><div class="body">It was made for another model or MultEQ version. The receiver refuses a file made for another chassis. Send a file made for this receiver.</div></details>
+    <details><summary>Why can I not restore a preset backup?</summary><div class="body">Every preset backup shows Restore unavailable today, because writing it back would mean inventing values the receiver did not report.</div></details>
+    <details><summary>What does the Dirac Live port error mean?</summary><div class="body">The receiver did not answer on its Dirac Live port. Turn it on, wait until it is fully started, and try again.</div></details>
+    <details><summary>Why are sends paused on Free?</summary><div class="body">The free send count could not be read. Tap Check again; the app never treats an unread count as zero.</div></details>
+    <details><summary>How do I get help with a fault?</summary><div class="body">Export All Relevant Logs from About and email them to support with the exact message.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Settings</h3><p>Theme, accent, text size, language, the Pro card, the demo receiver, folders and tags and Delete all data.</p></a>
+      <a class="gcard" href="/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>About, legal and crash reports</h3><p>The About screen: version, supported formats, support links, the trademark notice and crash reporting.</p></a>
+      <a class="gcard" href="/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Logs and support</h3><p>Send All Relevant Logs with Download, Share or Email, see what the zip holds, and reach support.</p></a>
+      <a class="gcard" href="/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Privacy and data</h3><p>No account, no ads. What stays on your device, what can leave it, and how crash reports work.</p></a>
+    </div>
   </div>
 </section>
 

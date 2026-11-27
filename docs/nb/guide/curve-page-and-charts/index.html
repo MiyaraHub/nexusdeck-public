@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kurveside, diagrammer og eksport - NexusDeck</title>
-<meta name="description" content="Åpne en kurve i NexusDeck for å lese frekvensresponsen, bytte kanal, se impulsrespons og gruppeforsinkelse, eksportere PNG eller CSV og dele filen." />
+<title>Kurveside, diagrammer, eksport og Curve Studio | NexusDeck</title>
+<meta name="description" content="Les en kurve i NexusDeck: velg en kanal eller overlegget for alle kanaler, send, sammenlign, rediger forsterkning, eksporter en PNG eller CSV, del filen og bruk Curve Studio." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Kurveside, diagrammer og eksport - NexusDeck" />
-<meta property="og:description" content="Åpne en kurve i NexusDeck for å lese frekvensresponsen, bytte kanal, se impulsrespons og gruppeforsinkelse, eksportere PNG eller CSV og dele filen." />
+<meta property="og:title" content="Kurveside, diagrammer, eksport og Curve Studio | NexusDeck" />
+<meta property="og:description" content="Les en kurve i NexusDeck: velg en kanal eller overlegget for alle kanaler, send, sammenlign, rediger forsterkning, eksporter en PNG eller CSV, del filen og bruk Curve Studio." />
 <meta property="og:url" content="https://nexusdeck.app/nb/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kurveside, diagrammer og eksport - NexusDeck" />
-<meta name="twitter:description" content="Åpne en kurve i NexusDeck for å lese frekvensresponsen, bytte kanal, se impulsrespons og gruppeforsinkelse, eksportere PNG eller CSV og dele filen." />
+<meta name="twitter:title" content="Kurveside, diagrammer, eksport og Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Les en kurve i NexusDeck: velg en kanal eller overlegget for alle kanaler, send, sammenlign, rediger forsterkning, eksporter en PNG eller CSV, del filen og bruk Curve Studio." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Et bibliotek for kalibreringsfiler til Denon- og Marantz-AV-mottakere.",
+      "description": "Et kalibreringsbibliotek for .ady-, .oca-, Dirac Live- og MultEQ-X-filer, for AV-receivere fra Denon og Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "Les en kurve kanal for kanal",
-      "description": "Åpne en kurve i NexusDeck for å lese frekvensresponsen, bytte kanal, se impulsrespons og gruppeforsinkelse, eksportere PNG eller CSV og dele filen.",
+      "description": "Les en kurve i NexusDeck: velg en kanal eller overlegget for alle kanaler, send, sammenlign, rediger forsterkning, eksporter en PNG eller CSV, del filen og bruk Curve Studio.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "nb",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "Endrer utjevning filen min?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nei. Utjevning er bare for visning og lagres aldri i den lagrede filen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Hvor ser jeg impulsrespons og gruppeforsinkelse?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "På Detaljer-siden til en .ady-kurve. De utledes fra den lagrede responsen."
+        "text": "Nei. Utjevning endrer bare tegningen. Filen, og det en knapp Send til preset sender, forblir som lagret."
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "Hva sender Del fil?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Den opprinnelige lagrede filen, uendret."
+        "text": "Den lagrede filen, byte for byte slik du importerte den. Redigeringene dine er ikke i den."
       }
     },
     {
       "@type": "Question",
-      "name": "Kan jeg eksportere diagrammet?",
+      "name": "Hvordan ser jeg hver kanal samtidig?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Eksporter et PNG-bilde av diagrammet, eller en CSV med skilletegnet og punktutvalget du velger."
+        "text": "Trykk på brikken Alle. Bildeteksten blir Overlegg for alle kanaler."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Hva kan jeg eksportere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En PNG av diagrammet, eller en CSV av den tegnede kurven med komma, semikolon eller tabulator som skilletegn og valgfrie kolonner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvorfor står det Preset 2 på sendeknappen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Den følger høyttalerpresetet mottakeren står på. Å sende til Preset 2 er Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvor er impulsrespons og gruppeforsinkelse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "På detaljsiden, ett diagram per kanal. Trykk på raden Detaljer på kurvesiden."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "Slik eksporterer du et kurvediagram som CSV i NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Åpne kurven",
+      "text": "Trykk på kurven på fanen Kurver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Velg hva som skal eksporteres",
+      "text": "Trykk på en kanalbrikke, eller Alle for hver kanal."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Trykk på Eksporter",
+      "text": "Velg Del dataene som CSV."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Sett formatet",
+      "text": "Velg Komma, Semikolon eller Tabulator, og eventuelle valgfrie kolonner."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Kopier eller del",
+      "text": "Sjekk forhåndsvisningen, og kopier deretter CSV-en eller del filen."
     }
   ]
 }
@@ -228,7 +284,8 @@
     <a class="brand" href="/nb/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Søk i guiden..." data-i18n-empty="Ingen treff for" data-i18n-language="Språk">
-      <a href="/nb/guide/">Brukerveiledning</a>
+      <a href="/nb/features/">Funksjoner</a>
+      <a href="/nb/guide/">Brukerguide</a>
       <a href="/nb/guide/free-and-pro/">Gratis og Pro</a>
       <a href="/nb/guide/supported-receivers/">Mottakere</a>
       <a href="/nb/faq/">FAQ</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/nb/">Hjem</a> &rsaquo; <a href="/nb/guide/">Brukerveiledning</a> &rsaquo; Kurveside og diagrammer</div>
-    <div class="eyebrow">Biblioteket</div>
+    <div class="eyebrow">Biblioteket ditt</div>
     <h1>Les en kurve <span class="g">kanal for kanal</span></h1>
-    <p>Trykk på en kurve, så kommer du til siden dens. Diagrammet, kanalbrikkene og knappene er alle der.</p>
+    <p>Trykk på en kurve, så åpnes siden dens: filterdiagrammet, én brikke per kanal og hver handling for den filen.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Kurveside</div>
-      <h2>Diagrammet og knappene</h2>
-    </div>
-<p class="lead">Kurvesiden tegner frekvensresponsen. Hver kanal har sin egen brikke. Trykk på en brikke for å slå den kanalen av eller på.</p><p class="lead">Redigeringer du gjør med <strong>Rediger forsterkning</strong>, lagres ved siden av kurven. Den opprinnelige filen endres ikke.</p><p class="lead">Knappene er <strong>Send</strong>, <strong>Sammenlign</strong>, <strong>Rediger forsterkning</strong> og <strong>Eksporter</strong>. To rader fører videre: <strong>Redigeringer</strong> og <strong>Detaljer</strong>. For sending, se <a href="/nb/guide/send-to-receiver/">Send</a>. For redigeringer, se <a href="/nb/guide/edit-gains/">Rediger</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDeck-kurvesiden med et frekvensresponsdiagram og kanalbrikker" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Kurvesiden</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Detaljer</div>
-      <h2>Hva Detaljer-siden inneholder</h2>
-    </div>
-<ul><li>Navn, kildeverktøy, kanaler, importdato og filinformasjon.</li><li>Din vurdering, notater, mappe og merkelapper. Se <a href="/nb/guide/folders-tags-search/">Mapper, merkelapper og søk</a>.</li><li>Et kort for hver kanal med statistikken dens.</li><li><strong>Del fil</strong> deler den opprinnelige lagrede filen.</li><li>Gi nytt navn og slett. Slett ber deg bekrefte først.</li></ul><p class="lead">For en .ady-kurve tilbyr siden også <strong>Impuls</strong> og <strong>Gruppeforsinkelse</strong>. Begge regnes ut fra den lagrede responsen og er bare for visning.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Studioet</div>
-      <h2>Les diagrammet nøye</h2>
-    </div>
-<p class="lead">Curve Studio åpnes fra raden <strong>Sammenlign og Batch Map</strong> i fanen Kurver. Den har en logaritmisk frekvensakse og en dB-akse. Trykk eller dra over diagrammet for å plassere en markør. Avlesningen viser frekvensen og nivået, eller <strong>ingen data</strong> der kurven ikke har noe punkt.</p><p class="lead">Utjevning tilbyr oktavbrøker fra 1 til 48, boxcar eller gaussisk, pluss en bryter for råkurve. Utjevning endrer bare det du ser på skjermen. Den lagres aldri i filen.</p><p class="lead">Etiketter langs aksen markerer områdene: <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDTTONE</strong>, <strong>PRESENCE</strong> og <strong>BRILLIANCE</strong>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Eksporter</div>
-      <h2>Få diagrammet ut</h2>
-    </div>
-<ul><li><strong>Del diagram som PNG</strong> lager et bilde av diagrammet.</li><li><strong>CSV</strong> spør om et skilletegn (<strong>Komma</strong>, <strong>Semikolon</strong> eller <strong>Tabulator</strong>) og punktene: <strong>Hvert punkt</strong>, <strong>ISO 31-bånd</strong> eller <strong>96 logaritmiske trinn</strong>.</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kurveside</div><h2>Åpne en kurve</h2></div>
+<div class="feat"><div><p class="lead">Trykk på en hvilken som helst kurve på fanen <b>Kurver</b>, så åpnes kurvesiden. Her leser du filteret, sender filen, starter en redigering, eksporterer diagrammet eller deler filen. Alt du trenger for én kurve, er på denne ene skjermen.</p>
+<ol class="steps"><li><b>Trykk på en kurve.</b> Sidetittelen er kurvens navn, her <b>Living Room - Main Seat</b>.</li><li><b>Les diagrammet.</b> Det tegner filteret for én kanal, fra 20 Hz til 20 kHz. Bildeteksten navngir kanalen og gir ytterpunktene, for eksempel <b>FRONT VENSTRE</b>, <b>Som tegnet: høyest -1.1 dB ved 135 Hz, lavest -20.1 dB ved 36.7 Hz</b>.</li><li><b>Bruk knappene under.</b> Sendeknappen, deretter <b>Sammenlign</b>, <b>Rediger forsterkning</b> og <b>Eksporter</b>, deretter radene <b>Redigeringer</b> og <b>Detaljer</b>.</li></ol>
+<p>Skjermbildene på denne siden kommer fra den innebygde demomottakeren, vist som Marantz CINEMA 30 (DEMO).</p></div>
+<div class="shots one"><img alt="Kurvesiden for Living Room - Main Seat med filterdiagrammet for Front venstre, kanalbrikker, Send til Preset 1, Sammenlign, Rediger forsterkning og Eksporter" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis filen ikke kunne leses, sier siden det i stedet for diagrammet, og ingenting tegnes. En eldre .mdat-oppføring fra versjon 0.5.0 viser <b>Formatet støttes ikke</b>; nye importer må være .ady eller .oca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanaler</div><h2>Velg en kanal, eller se dem alle</h2></div>
+<div class="feat rev"><div><p class="lead">Brikkene under diagrammet velger hva som tegnes. Det er én brikke per kanal, i høyttalerrekkefølge med subwooferne sist, og en brikke <b>Alle</b> først.</p>
+<ol class="steps"><li><b>Trykk på en kanalbrikke</b>, for eksempel <b>Senter</b>. Diagrammet og bildeteksten bytter til den kanalen.</li><li><b>Trykk på Alle.</b> Bildeteksten blir <b>OVERLEGG FOR ALLE KANALER</b>, og hver kanal tegnes på ett diagram.</li><li><b>Rull brikkene sidelengs</b> for å nå resten av en fil med 13 kanaler.</li></ol>
+<p>Rekkefølgen på skjermen er bare til lesing. Filen beholder sin egen kanalrekkefølge.</p></div>
+<div class="shots one"><img alt="Kurvesiden med brikken Alle på, som tegner hver kanal i filen sammen under Overlegg for alle kanaler" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Hver serie er en farge og et strekmønster, så to kanaler deler aldri en linje. I overlegget vises ikke den høyeste og laveste linjen, fordi den tilhører én kanal.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Send</div><h2>Sendeknappen</h2></div>
+<div class="feat"><div><p class="lead">Den brede knappen under diagrammet sender denne lagrede filen til mottakeren som er i bruk. Den navngir høyttalerpresetet den vil skrive, for eksempel <b>Send til Preset 1</b>, og følger presetet mottakeren står på. Når det aktive presetet ikke er kjent, tilbyr den Preset 1.</p>
+<ol class="steps"><li><b>Sjekk mottakeren.</b> Topplinjen navngir mottakeren som er i bruk.</li><li><b>Trykk på sendeknappen.</b> Opplastingsarket åpnes og sjekker filen mot mottakeren.</li><li><b>Bekreft.</b> Ingenting skrives før du bekrefter. Hele flyten står under <a href="/nb/guide/send-to-receiver/">Send til en mottaker</a>.</li></ol></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Knappen mangler på eksempelet, som ikke kan sendes. Uten en paret mottaker lyder notatet <b>Ingen mottaker er paret ennå. Par en på fanen Koble til først.</b> (se <a href="/nb/guide/connect-a-receiver/">Koble til en mottaker</a>). På Free åpner en sending til høyttalerpreset 2 Pro-arket; se <a href="/nb/guide/free-and-pro/">Free og Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sammenlign</div><h2>Sammenlign</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Sammenlign</b> åpner Curve Studio i Sammenlign-modus med denne filen som A. Trykk på en fil i listen for å legge den i B. Sammenlign er Pro.</p>
+<p>A- og B-analysen, markøren og båndgjennomsnittene står under <a href="/nb/guide/compare-curves/">Sammenlign kurver</a>.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rediger forsterkning</div><h2>Rediger forsterkning</h2></div>
+<div class="feat"><div><p class="lead"><b>Rediger forsterkning</b> åpner kurveeditoren, der du legger inn forsterkningskutt på et filter filen allerede har. Bare kutt, fra 0 dB til -12 dB. Redigeringen lagres ved siden av kurven, og filen endres aldri.</p>
+<p>Hvordan du legger inn, flytter og lagrer punkter, står under <a href="/nb/guide/edit-gains/">Rediger forsterkning</a>. Å sende en redigering, kun til høyttalerpreset 1, står under <a href="/nb/guide/send-an-edit/">Send en redigering</a>.</p></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> <b>Rediger forsterkning</b> er av på eksempelet. Editoren lager ikke en ny kurve ut fra en måling og legger aldri til et filter filen mangler.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eksporter</div><h2>Eksporter diagrammet eller dataene</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Eksporter</b> gir det som er tegnet videre til en annen app. Bruk det til å legge ut et diagram på et forum eller laste tallene inn i et regneark.</p>
+<ol class="steps"><li><b>Velg kanalen</b> eller <b>Alle</b> først. Eksporten følger det som er på diagrammet.</li><li><b>Trykk på Eksporter.</b> Et ark tilbyr <b>Del diagram som PNG</b> og <b>Del dataene som CSV</b>.</li><li><b>For et bilde</b>, trykk på <b>Del diagram som PNG</b>. Delingsarket ditt åpnes med bildet.</li><li><b>For tall</b>, trykk på <b>Del dataene som CSV</b>. Dialogen <b>Eksporter den tegnede kurven</b> åpnes. Velg <b>SKILLETEGN</b>: <b>Komma</b>, <b>Semikolon</b> eller <b>Tabulator</b>. Slå på eventuelle <b>VALGFRIE KOLONNER</b>. Sjekk forhåndsvisningen, og kopier den eller del filen.</li></ol></div>
+<div class="shots one"><img alt="Eksportarket åpnet fra kurvesiden med Del diagram som PNG og Del dataene som CSV" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Hvis diagrammet ikke er ferdig tegnet, sier appen <b>Diagrammet er ikke klart ennå, prøv igjen.</b> Tall i CSV-en bruker alltid desimalpunktum, uansett skilletegn. Hvis ingenting ligger mellom 20 Hz og 20 kHz, sier dialogen <b>Ingenting å eksportere mellom 20 Hz og 20 kHz</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redigeringer og detaljer</div><h2>Radene Redigeringer og Detaljer</h2></div>
+<div class="feat"><div><ul><li><b>Redigeringer</b> viser hvor mange lagrede redigeringer denne kurven har, for eksempel <b>0</b>. Trykk på den for kortet Redigeringer, der du åpner en redigering eller starter en ny. Kortet sier <b>En redigering er et sett med forsterkningskutt du legger inn på denne kurven. Redigeringer lagres i denne appen. En redigert .ady eller .oca kan kun sendes til høyttalerpreset 1, som et beregnet filter, ikke målt.</b></li><li><b>Detaljer</b>, <b>Mål, notater, kanaler</b>, åpner detaljsiden: filfaktaene, vurderingen, notatene, mappen og taggene, og et diagram per kanal. Se <a href="/nb/guide/curve-details/">Kurvedetaljer</a> og <a href="/nb/guide/folders-tags-search/">Mapper, tagger, vurdering og notater</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Del og meny</div><h2>Del fil, Gi nytt navn og Slett</h2></div>
+<div class="feat rev"><div><p class="lead">Topplinjen på kurvesiden har <b>Del fil</b> og <b>Vis meny</b>.</p>
+<ol class="steps"><li><b>Del filen.</b> Trykk på <b>Del fil</b>. Delingsarket ditt får den lagrede filen, byte for byte slik du importerte den. Redigeringer er ikke i den.</li><li><b>Åpne menyen.</b> Trykk på <b>Vis meny</b>, de tre prikkene. Den har <b>Gi nytt navn</b> og <b>Slett</b>.</li><li><b>Gi nytt navn.</b> Trykk på <b>Gi nytt navn</b>, skriv et nytt navn i <b>Gi kurven nytt navn</b>, og lagre. Bare biblioteksnavnet endres.</li><li><b>Slett.</b> Trykk på <b>Slett</b>. Dialogen <b>Slette kurven?</b> sier at kurven fjernes fra biblioteket ditt og at originalfilen på enheten din ikke røres. Hvis kurven har redigeringer, sier den at de også går.</li></ol></div>
+<div class="shots one"><img alt="Kurvesiden med menyen åpnet fra de tre prikkene, med Gi nytt navn og Slett" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Slett kan ikke angres. For å beholde en kopi, del filen først eller ta en <a href="/nb/guide/library-backup/">bibliotekssikkerhetskopi</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio, Kurve-modus</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio er den større arbeidsbenken. Åpne den fra fanen Kurver: <b>Flere handlinger</b>, <b>Sammenlign og Batch Map</b>. Bryteren lyder <b>Kurve</b>, <b>Sammenlign</b> og <b>Batch Map</b>. Kurve-modus tegner én fil med flere kontroller enn kurvesiden.</p>
+<ol class="steps"><li><b>Les toppteksten.</b> <b>KURVE</b> navngir filen, og <b>SEND TIL MOTTAKER</b> navngir mottakeren som er i bruk, her <b>Marantz CINEMA 30 (DEMO, inne i denne appen, ingen nettverk)</b>.</li><li><b>Velg en kanal</b> med brikkene, eller <b>Alle</b>. Dra på diagrammet for en avlesning; der filen ikke har noe, står det "ingen data".</li><li><b>Utjevn tegningen.</b> Under <b>UTJEVNING, KUN PÅ SKJERMEN</b>, velg <b>Av</b> eller en brøkdel som <b>1/3 okt</b>. Slå på <b>Vis den lagrede kurven også</b> for å tegne den lagrede kurven stiplet bak.</li><li><b>Send.</b> <b>Send til Preset 1</b> og <b>Send til Preset 2</b> står under diagrammet.</li></ol></div>
+<div class="shots one"><img alt="Curve Studio i Kurve-modus med filterdiagrammet, knappene Send til Preset 1 og 2, kanalbrikker og utjevningsvalg" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Utjevning endrer bare tegningen. Filen, og det en knapp Send til preset sender, forblir som lagret. Batch Map står under <a href="/nb/guide/batch-map/">Batch Map</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nettbrett</div><h2>To ruter på et nettbrett</h2></div>
+<div class="feat rev"><div><p class="lead">På et vindu som er 760 dp bredt eller mer, deles fanen Kurver i to. Bibliotekslisten blir stående til venstre, og kurvesiden åpnes til høyre.</p>
+<ol class="steps"><li><b>Trykk på en kurve</b> i venstre rute. Siden dens fyller høyre rute, med samme diagram, brikker og knapper som på en telefon.</li><li><b>Trykk på en annen kurve</b> for å bytte uten å gå tilbake.</li><li><b>Bruk topplinjen</b> i høyre rute for <b>Del fil</b> og menyen.</li></ol></div>
+<div class="shots one"><img alt="Tosidig nettbrettoppsett med kurvelisten til venstre og Living Room - Main Seat åpen til høyre med Send til Preset 2" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Hva kan gå galt.</b> Sendeknappen følger mottakerens aktive preset. På dette bildet står demomottakeren på Høyttalerpreset 2, så knappen lyder <b>Send til Preset 2</b>, som er Pro.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">Vanlige spørsmål</div>
       <h2>Spørsmål og svar</h2>
     </div>
-    <details open><summary>Endrer utjevning filen min?</summary><div class="body">Nei. Utjevning er bare for visning og lagres aldri i den lagrede filen.</div></details>
-    <details><summary>Hvor ser jeg impulsrespons og gruppeforsinkelse?</summary><div class="body">På Detaljer-siden til en .ady-kurve. De utledes fra den lagrede responsen.</div></details>
-    <details><summary>Hva sender Del fil?</summary><div class="body">Den opprinnelige lagrede filen, uendret.</div></details>
-    <details><summary>Kan jeg eksportere diagrammet?</summary><div class="body">Ja. Eksporter et PNG-bilde av diagrammet, eller en CSV med skilletegnet og punktutvalget du velger.</div></details>
+    <details open><summary>Endrer utjevning filen min?</summary><div class="body">Nei. Utjevning endrer bare tegningen. Filen, og det en knapp Send til preset sender, forblir som lagret.</div></details>
+    <details><summary>Hva sender Del fil?</summary><div class="body">Den lagrede filen, byte for byte slik du importerte den. Redigeringene dine er ikke i den.</div></details>
+    <details><summary>Hvordan ser jeg hver kanal samtidig?</summary><div class="body">Trykk på brikken Alle. Bildeteksten blir Overlegg for alle kanaler.</div></details>
+    <details><summary>Hva kan jeg eksportere?</summary><div class="body">En PNG av diagrammet, eller en CSV av den tegnede kurven med komma, semikolon eller tabulator som skilletegn og valgfrie kolonner.</div></details>
+    <details><summary>Hvorfor står det Preset 2 på sendeknappen?</summary><div class="body">Den følger høyttalerpresetet mottakeren står på. Å sende til Preset 2 er Pro.</div></details>
+    <details><summary>Hvor er impulsrespons og gruppeforsinkelse?</summary><div class="body">På detaljsiden, ett diagram per kanal. Trykk på raden Detaljer på kurvesiden.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Les videre</div><h2>Relaterte guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/nb/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Bibliotek og import</h3><p>Fanen Kurver, knappen Importer, hvilke filer som kan importeres, og Free-grensen på tre kurvefiler.</p></a>
+      <a class="gcard" href="/nb/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Bla, søk og sorter</h3><p>Søk, filterbrikker, sorteringsrekkefølge, vurderingsfilter og rutenett- eller listevisning på fanen Kurver.</p></a>
+      <a class="gcard" href="/nb/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Velg flere kurver</h3><p>Trykk og hold for å velge flere kurver, og sammenlign, slett, flytt til en mappe eller tagg dem samtidig.</p></a>
+      <a class="gcard" href="/nb/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Mapper, tagger, vurdering og notater</h3><p>Legg en kurve i en mappe, tagg den, vurder den og skriv notater på detaljsiden.</p></a>
+      <a class="gcard" href="/nb/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Kurvedetaljer</h3><p>Detaljsiden: filfakta, kortene dine og et diagram for filter, impuls og gruppeforsinkelse per kanal.</p></a>
+      <a class="gcard" href="/nb/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Målinger</h3><p>Se .frd-, REW-tekst-, Dirac .liveproject- og MultEQ-X .mqx-målinger, og se og sammenlign kurvene deres.</p></a>
+    </div>
   </div>
 </section>
 
@@ -321,9 +423,9 @@
       <a href="/nb/guide/privacy-and-data/">Personvern og data</a>
       <a href="https://www.miyarahub.com/privacy.html">Personvernerklæring</a>
       <a href="https://www.miyarahub.com/terms.html">Vilkår for bruk</a>
-      <a href="/nb/legal/">Juridisk informasjon og varemerker</a>
+      <a href="/nb/legal/">Juridisk og varemerker</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy laget av uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent av eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy fra uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
   </div>
 </footer>
 

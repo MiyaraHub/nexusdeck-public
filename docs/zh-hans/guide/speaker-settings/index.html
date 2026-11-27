@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>扬声器设置 - NexusDeck</title>
-<meta name="description" content="读取你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频点。NexusDeck 只显示它们，绝不更改。" />
+<title>扬声器设置：距离、微调、分频 | NexusDeck</title>
+<meta name="description" content="查看你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频，在应用中为预设命名，并刷新实时读取。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="扬声器设置 - NexusDeck" />
-<meta property="og:description" content="读取你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频点。NexusDeck 只显示它们，绝不更改。" />
+<meta property="og:title" content="扬声器设置：距离、微调、分频 | NexusDeck" />
+<meta property="og:description" content="查看你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频，在应用中为预设命名，并刷新实时读取。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/speaker-settings/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="扬声器设置 - NexusDeck" />
-<meta name="twitter:description" content="读取你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频点。NexusDeck 只显示它们，绝不更改。" />
+<meta name="twitter:title" content="扬声器设置：距离、微调、分频 | NexusDeck" />
+<meta name="twitter:description" content="查看你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频，在应用中为预设命名，并刷新实时读取。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/speaker-settings/#article",
       "headline": "扬声器设置",
-      "description": "读取你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频点。NexusDeck 只显示它们，绝不更改。",
+      "description": "查看你的 Denon 或 Marantz 接收机为某个预设报告的扬声器距离、微调和分频，在应用中为预设命名，并刷新实时读取。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hans",
-      "image": "https://nexusdeck.app/screenshots/phone-speakers.webp"
+      "image": "https://nexusdeck.app/screenshots/speaker-01-top.webp"
     }
   ]
 }
@@ -171,12 +171,12 @@
       "name": "为什么我只能看到一个预设的实时数值？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "接收机只报告当前活动的预设，因此只能读取该扬声器预设的实时数值。其他预设显示存储的备份数值。"
+        "text": "接收机只报告当前启用的预设，所以只能读取该 Speaker Preset 的实时值。其他预设显示的是上次发送之前所做备份中的值。"
       }
     },
     {
       "@type": "Question",
-      "name": "预设昵称会发送到接收机吗？",
+      "name": "预设名称会发送到接收机吗？",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "不会。该名称只保存在本应用中，接收机仍然用编号称呼该预设。"
@@ -184,11 +184,53 @@
     },
     {
       "@type": "Question",
+      "name": "预设名称最长可以多长？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最多 40 个字符。会提供 Movies、Music 和 Night 作为建议，“移除名称”可将其清除。"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "打开这个界面会改变接收机上的任何内容吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "扬声器数值每次打开时只用读取查询读取一次。只有当你使用同一界面上的 Audyssey 或 Dirac Live 卡片时才会发生写入。"
+        "text": "不会。每次打开只读取一次，且只使用读取查询。只有当你使用同一界面上的 Dirac Live 或 Audyssey 卡片时才会写入。"
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/speaker-settings/#howto",
+  "name": "如何为扬声器预设命名",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "打开扬声器设置",
+      "text": "在预设标签页，选择预设并点按“扬声器设置”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "点按“命名 Speaker Preset”",
+      "text": "该按钮位于预设卡片下方。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "输入或选择名称",
+      "text": "最多 40 个字符，或点按 Movies、Music 或 Night。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "点按保存",
+      "text": "预设在此应用中会以该名称显示。不会向接收机发送任何内容。"
     }
   ]
 }
@@ -228,6 +270,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -241,57 +284,71 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 扬声器设置</div>
-    <div class="eyebrow">接收机</div>
+    <div class="eyebrow">扬声器预设</div>
     <h1>扬声器<span class="g">设置</span></h1>
-    <p>查看接收机为某个扬声器预设报告的距离、微调和分频点。NexusDeck 只读取它们。更改它们是 AVR Maestro 的工作。</p>
+    <p>查看你的接收机为某个 Speaker Preset 报告的距离、微调和分频，并为该预设命名。NexusDeck 只读取这些值。更改它们是 AVR Maestro 的工作。</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">打开它</div><h2>在哪里找到它</h2></div>
-    <ol>
-      <li>打开<b>预设</b>标签页。</li>
-      <li>点按<b>扬声器设置</b>。它会显示有多少个声道。</li>
-    </ol>
-    <p class="lead">界面会把预设标为<b>ACTIVE</b>或<b>NOT ACTIVE</b>，并设有<b>ROOM CORRECTION</b>和<b>SPEAKER SETTINGS</b>部分。一张表列出 SPEAKER CHANNEL、DISTANCE 和 TRIM。另一张列出 SPEAKER GROUP 和 CROSSOVER。</p>
-    <div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px 0 0">
-      <figure><img alt="演示接收机的扬声器设置界面" srcset="/screenshots/phone-speakers-414.webp 414w, /screenshots/phone-speakers.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-speakers.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>扬声器设置界面，显示的是演示接收机。</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">只读</div><h2>它读取什么，以及何时读取</h2></div>
-    <ul>
-      <li>每次打开界面时，它会读取一次接收机。点按<b>刷新</b>可再次读取。</li>
-      <li>只显示当前活动预设的实时数值。</li>
-      <li>对于未激活的预设，它显示存储的备份数值，标注为“上次发送之前”并附时间。</li>
-      <li>未确认已连接的扬声器会被隐藏，并有注释说明原因。</li>
-    </ul>
-    <p class="lead">NexusDeck 绝不写入扬声器电平、距离或分频点。曾在真实接收机上尝试的那一次分频点写入改动了一个设置且无法恢复，因此应用不再这样做。编辑电平、距离和分频点是 AVR Maestro 的工作。</p>
-    <p class="lead">演示接收机从内存中读取这些数值，因此你查看时不会触及你的网络。</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">名称</div><h2>为扬声器预设命名</h2></div>
-    <p class="lead">点按<b>命名</b>为预设起一个昵称。Movies、Music 和 Night 是建议名称。<b>移除名称</b>会清除它，<b>保存</b>会保留它。该名称保留在本应用中，不会向接收机发送任何内容。</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">其他卡片</div><h2>同一界面上确实会作用于接收机的卡片</h2></div>
-    <ul>
-      <li><b>Audyssey 卡片：</b>MultEQ 曲线、Dynamic EQ 开或关，以及 Dynamic EQ 参考电平（0、5、10 或 15 dB）。每次更改都会从接收机读回。</li>
-      <li><b>Dirac Live 卡片：</b>仅在接收机具有 Dirac Live 时显示。请参阅 <a href="/zh-hans/guide/dirac-live/">Dirac Live</a>。</li>
-    </ul>
-    <p class="lead" style="margin-top:18px">要把校准文件发送到预设，请参阅<a href="/zh-hans/guide/send-to-receiver/">发送到你的接收机</a>。关于备份和预设，请参阅<a href="/zh-hans/guide/presets-and-backups/">预设与备份</a>。</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">概览</div><h2>扬声器设置显示什么</h2></div>
+<div class="feat"><div><p class="lead">扬声器设置显示一个扬声器预设：它的名称、是否为当前预设、房间校正、最近一次备份，以及一张扬声器距离、微调和分频点的表。底部是 Dirac Live 和 Audyssey 卡片。</p>
+<ol class="steps"><li><b>打开“预设”。</b>点按<b>预设</b>标签页。请参阅<a href="/zh-hans/guide/presets-and-backups/">“预设”标签页</a>。</li><li><b>选择预设。</b>点按列表中它的行。</li><li><b>点按“扬声器设置”。</b><b>比较预设</b>下方的这一行会为你选择的预设打开该界面。</li><li><b>等待读取。</b>如果该预设处于启用状态，应用会从接收机读取一次它的扬声器设置。</li></ol>
+<p>本页的截图来自内置的演示接收机，所以表格显示“来自内置演示”。</p></div>
+<div class="shots one"><img alt="演示接收机 Speaker Preset 1 的扬声器设置，标为 ACTIVE，含房间校正、上次备份时间和通道表" srcset="/screenshots/speaker-01-top-662.webp 662w, /screenshots/speaker-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出错的地方。</b> 界面上写着“如需更改电平、距离和分频点，请使用 AVR Maestro。”这个界面只读取这些值，无法更改它们；发送时只写入其文件中包含的值。这里特意没有编辑按钮。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">预设卡片</div><h2>顶部的预设卡片</h2></div>
+<div><div><p class="lead">第一张卡片写明预设，显示<b>ACTIVE</b>或<b>NOT ACTIVE</b>、接收机，以及<b>房间校正</b>一行。</p>
+<ol class="steps"><li><b>查看标记。</b><b>ACTIVE</b>表示接收机现在正在使用此预设。</li><li><b>阅读房间校正。</b>例如“Dirac Live 已关闭。接收机引擎为 Audyssey MultEQ XT32。”接收机只报告当前启用预设的这一项。</li><li><b>查看备份行。</b>“发送之前的上次备份：{time}”，或“尚未从此应用向该预设发送任何内容，所以没有它的备份。”</li></ol>
+<p>备份的内容见<a href="/zh-hans/guide/preset-backups/">预设备份</a>。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果接收机没有说明哪个预设处于启用状态，卡片会显示“接收机没有回答哪个扬声器预设处于启用状态。”并且无法读取实时值：“在接收机说明哪个预设处于启用状态之前，无法读取实时值。”</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">为预设命名</div><h2>给 Speaker Preset 起个名字</h2></div>
+<div class="feat"><div><p class="lead">接收机用编号称呼它的预设。你可以在应用中给每个预设起个名字，例如“Movies”，这样在预设标签页就能区分它们。</p>
+<ol class="steps"><li><b>点按“命名 Speaker Preset 1”。</b>该按钮位于预设卡片下方。</li><li><b>输入名称。</b>最多 40 个字符。字段会倒计数，例如“还剩 40 个字符”。</li><li><b>或点按建议。</b><b>Movies</b>、<b>Music</b>或<b>Night</b>。</li><li><b>点按保存。</b>应用会提示“Speaker Preset 1 现在在此应用中显示为“Movies”。”或点按<b>取消</b>。</li></ol></div>
+<div class="gallery"><figure><img alt="“命名 Speaker Preset 1”对话框，显示还剩 40 个字符、Movies、Music 和 Night 建议、“取消”和“保存”" srcset="/screenshots/speaker-03-name-preset-662.webp 662w, /screenshots/speaker-03-name-preset.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-03-name-preset.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>第 2 步：输入名称或选择一个。</figcaption></figure><figure><img alt="命名之后的扬声器设置，卡片标题为 Speaker Preset 1 · Movies，并带有 ACTIVE 标记" srcset="/screenshots/speaker-04-named-662.webp 662w, /screenshots/speaker-04-named.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-04-named.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>第 4 步：卡片显示名称。</figcaption></figure></div></div>
+<div class="note"><b>可能出什么问题。</b>对话框写道：“此名称只保存在此应用中。不会向接收机发送任何内容，接收机仍然用编号称呼它。”要清除名称，请使用<b>移除名称</b>。如果保存失败，应用会提示“名称未保存。没有触及接收机。”</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">通道表</div><h2>距离、微调和分频</h2></div>
+<div class="feat rev"><div><p class="lead">在<b>扬声器设置</b>下有两张表。第一张的列为<b>扬声器通道</b>、<b>距离</b>和<b>微调</b>。第二张的列为<b>扬声器组</b>和<b>分频</b>。</p>
+<ol class="steps"><li><b>阅读通道行。</b>每一行有接收机的代码和名称，例如“FL Front Left 2.43 m 0.0 dB”。</li><li><b>阅读低音炮。</b>它们列在最后，例如 SW 和 SW2，各有自己的距离和微调。</li><li><b>阅读分频。</b>分频按扬声器组设置，例如前置、中置或环绕，如“80 Hz”或“全频段”。</li></ol>
+<p>“接收机报告为没有扬声器的通道和扬声器组不会列出。”所以只会出现接收机报告为存在的扬声器。</p></div>
+<div class="shots one"><img alt="扬声器通道表，含 13 个通道的距离和微调，随后是扬声器组表，分频为 80 Hz" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>如果列表被截断：“接收机没有完成每个列表，所以可能缺少一些行。”“未确认已连接”下的行表示接收机没有说明扬声器是否存在，所以那里的值可能是默认值。“扬声器未识别”标记的是应用不认识的代码。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">信号源</div><h2>这些值来自哪里</h2></div>
+<div><div><p class="lead"><b>扬声器设置</b>下的那一行说明数字从哪里来以及何时读取。在相信某个值之前请先查看它。</p>
+<ol class="steps"><li><b>“来自接收机的实时数据 · {time}”。</b>在你打开界面或点按<b>刷新</b>时从接收机读取。</li><li><b>“来自内置演示 · {time}”。</b>演示接收机。</li><li><b>“上次发送之前 · {time}”。</b>取自上次发送之前保存的备份。界面还会加上“这些是被这次发送替换掉的值，而不是接收机现在的值。”</li><li><b>“尚未从接收机读取”。</b>既没有实时读取，也没有备份。</li></ol>
+<p>为什么只有一个预设能显示实时数据：“接收机只报告当前启用的预设，所以只能读取 Preset {preset} 的实时值。”要查看另一个预设的实时值，请先切换到它。参见<a href="/zh-hans/guide/switch-speaker-preset/">切换扬声器预设</a>。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>“已存储的扬声器设置无法读取”或“备份时未获取扬声器设置”表示该备份没有可用的表。新的<a href="/zh-hans/guide/send-to-receiver/">发送</a>或<b>立即备份</b>会保存一个新的备份。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">刷新</div><h2>刷新和打开时的读取</h2></div>
+<div><div><p class="lead">扬声器设置在你每次打开时读取一次接收机，并且只使用读取查询。界面重绘时不会再次读取。表格底部的<b>刷新</b>会再次读取。</p>
+<ol class="steps"><li><b>打开界面。</b>如果预设处于启用状态，会进行一次读取。</li><li><b>点按刷新。</b>应用会再次读取当前启用的预设。如果接收机处于待机，会在开机之前先询问。</li><li><b>查看时间。</b>来源行会更新为新的读取。</li></ol>
+<p>读取或刷新不会写入任何内容。只有下面的 Dirac Live 和 Audyssey 卡片可以写入，而且只有在你点按它们的控件时才会写入。</p></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果读取失败：“接收机没有响应扬声器设置的读取。”如果你打开的预设未启用，则不会进行实时读取，表格会显示备份值或“尚未从接收机读取”。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">平板</div><h2>平板上的扬声器设置</h2></div>
+<div class="feat"><div><p class="lead">在平板或任何宽度达到 600 dp 或以上的窗口中，标签页会移到侧边栏，表格有更多空间。内容与手机上相同。</p>
+<ol class="steps"><li><b>横过平板。</b>横屏时侧边栏在左边，扬声器设置在它旁边。</li><li><b>向下滚动。</b>Dirac Live 和 Audyssey 卡片位于表格之后。</li></ol></div>
+<div class="shots one"><img alt="平板横屏的扬声器设置视图，含导航侧边栏、标为 ACTIVE 的 Preset 2 和完整的分频表" srcset="/screenshots/tablet-06-speaker-settings-landscape-662.webp 662w, /screenshots/tablet-06-speaker-settings-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-06-speaker-settings-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>这张截图显示的是 Preset 2，提示“尚未从此应用向该预设发送任何内容，所以没有它的备份。”对于你还没有发送过的预设，这是正常的。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">表格下方</div><h2>Dirac Live 和 Audyssey 卡片</h2></div>
+<div class="feat rev"><div><p class="lead">扬声器设置的底部有两张卡片。它们作用于接收机的当前状态，而不是你选择的预设。</p>
+<ol class="steps"><li><b>DIRAC LIVE。</b>显示 Dirac Live 的状态和槽位，并有<b>更改 Dirac Live</b>和<b>发送 Dirac 捕获</b>。参见 <a href="/zh-hans/guide/dirac-live/">Dirac Live</a>。</li><li><b>AUDYSSEY。</b>显示 MultEQ 曲线、Dynamic EQ 和 Dynamic EQ 参考电平，并可更改它们。参见 <a href="/zh-hans/guide/audyssey-settings/">Audyssey 设置</a>。</li></ol></div>
+<div class="shots one"><img alt="扬声器设置底部，DIRAC LIVE 卡片列出三个槽位，AUDYSSEY 卡片带有 Dynamic EQ 控件" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>只有当接收机列出 Dirac Live 时才会显示 Dirac Live 卡片。如果你没有看到它，说明你的接收机没有报告 Dirac。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">限制</div><h2>扬声器设置不做什么</h2></div>
+<div><div><p class="lead">此屏幕显示接收机中保存的电平、距离和分频,目前由 AVR Maestro 负责设置。在 NexusDeck 中设置这些值<a href="/zh-hans/features/#coming-soon">即将推出</a>。</p>
+<ol class="steps"><li><b>不会写入扬声器。</b> 这个界面不发送任何内容。曲线发送会写入其文件中包含的电平、距离和分频点。</li><li><b>没有曲线视图。</b>曲线在“曲线”标签页。参见<a href="/zh-hans/guide/curve-page-and-charts/">曲线页面</a>。</li><li><b>接收机上没有预设名称。</b>名称只保留在应用中。</li><li><b>没有测量。</b>应用不会测量你的房间。导入的测量会在专用查看器中打开，参见<a href="/zh-hans/guide/measurements/">测量</a>。</li></ol></div>
+</div>
+<div class="note"><b>可能出什么问题。</b>如果这些数字与你的房间不符，请在接收机上或用 AVR Maestro 修正，然后点按<b>刷新</b>。如果读取一直失败，参见<a href="/zh-hans/guide/troubleshooting/">故障排除</a>。</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -300,9 +357,22 @@
       <h2>常见问题解答</h2>
     </div>
     <details open><summary>我可以更改扬声器电平、距离或分频点吗？</summary><div class="body">不可以。NexusDeck 只显示它们。界面上写着：“要更改电平、距离和分频点，请使用 AVR Maestro。”</div></details>
-    <details><summary>为什么我只能看到一个预设的实时数值？</summary><div class="body">接收机只报告当前活动的预设，因此只能读取该扬声器预设的实时数值。其他预设显示存储的备份数值。</div></details>
-    <details><summary>预设昵称会发送到接收机吗？</summary><div class="body">不会。该名称只保存在本应用中，接收机仍然用编号称呼该预设。</div></details>
-    <details><summary>打开这个界面会改变接收机上的任何内容吗？</summary><div class="body">扬声器数值每次打开时只用读取查询读取一次。只有当你使用同一界面上的 Audyssey 或 Dirac Live 卡片时才会发生写入。</div></details>
+    <details><summary>为什么我只能看到一个预设的实时数值？</summary><div class="body">接收机只报告当前启用的预设，所以只能读取该 Speaker Preset 的实时值。其他预设显示的是上次发送之前所做备份中的值。</div></details>
+    <details><summary>预设名称会发送到接收机吗？</summary><div class="body">不会。该名称只保存在本应用中，接收机仍然用编号称呼该预设。</div></details>
+    <details><summary>预设名称最长可以多长？</summary><div class="body">最多 40 个字符。会提供 Movies、Music 和 Night 作为建议，“移除名称”可将其清除。</div></details>
+    <details><summary>打开这个界面会改变接收机上的任何内容吗？</summary><div class="body">不会。每次打开只读取一次，且只使用读取查询。只有当你使用同一界面上的 Dirac Live 或 Audyssey 卡片时才会写入。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/presets-and-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>“预设”标签页</h3><p>预设列表、“已启用”徽章、“把曲线发送到 Preset N”，以及通向备份的各行。</p></a>
+      <a class="gcard" href="/zh-hans/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>切换 Speaker Preset</h3><p>把另一个 Speaker Preset 设为启用，确认切换，并查看接收机报告的结果。</p></a>
+      <a class="gcard" href="/zh-hans/guide/preset-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>预设备份</h3><p>手动备份 Speaker Preset，或在每次发送 .ady 或 .oca 之前备份，查看各行，并了解为什么无法恢复。</p></a>
+      <a class="gcard" href="/zh-hans/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>比较预设</h3><p>查看本应用最近发送到 Preset 1 和 Preset 2 的曲线，并用“比较上次发送”进行对比。</p></a>
+    </div>
   </div>
 </section>
 
@@ -330,9 +400,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

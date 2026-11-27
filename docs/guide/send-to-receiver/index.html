@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Send a Curve to a Receiver - NexusDeck</title>
-<meta name="description" content="How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends." />
+<title>Send a Curve to a Receiver Speaker Preset | NexusDeck</title>
+<meta name="description" content="Send a stored .ady or .oca to a Speaker Preset with NexusDeck: choose the file, read the sheet and checks, confirm, follow the steps and see the Free limits." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Send a Curve to a Receiver - NexusDeck" />
-<meta property="og:description" content="How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends." />
+<meta property="og:title" content="Send a Curve to a Receiver Speaker Preset | NexusDeck" />
+<meta property="og:description" content="Send a stored .ady or .oca to a Speaker Preset with NexusDeck: choose the file, read the sheet and checks, confirm, follow the steps and see the Free limits." />
 <meta property="og:url" content="https://nexusdeck.app/guide/send-to-receiver/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Send a Curve to a Receiver - NexusDeck" />
-<meta name="twitter:description" content="How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends." />
+<meta name="twitter:title" content="Send a Curve to a Receiver Speaker Preset | NexusDeck" />
+<meta name="twitter:description" content="Send a stored .ady or .oca to a Speaker Preset with NexusDeck: choose the file, read the sheet and checks, confirm, follow the steps and see the Free limits." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-to-receiver/#article",
       "headline": "Send a curve to your receiver, checked first",
-      "description": "How a send works in NexusDeck: the Send to Preset sheet, compatibility checks, the Replace confirm, progress, failures and the 15 Free sends.",
+      "description": "Send a stored .ady or .oca to a Speaker Preset with NexusDeck: choose the file, read the sheet and checks, confirm, follow the steps and see the Free limits.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/desktop-send.webp"
+      "image": "https://nexusdeck.app/screenshots/send-01-pick-file.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "How many sends does Free give?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fifteen in total, to Speaker Preset 1 only. Dirac sends count toward them and the demo receiver does not."
+        "text": "Fifteen in the app's lifetime, to Speaker Preset 1 only. Dirac Live sends count toward them. Sends to the demo receiver do not count."
       }
     },
     {
@@ -171,7 +171,15 @@
       "name": "Why is my file blocked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The file's tier or model does not match the receiver, or it is an .oca for a receiver other than MultEQ XT32. Make a new calibration for that receiver."
+        "text": "It was made for another model or MultEQ tier, or it is an .oca for a receiver that is not MultEQ XT32. Make a new calibration for this receiver."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the button say without a restorable backup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app saves a copy of the preset first, but it cannot write that copy back to a receiver yet."
       }
     },
     {
@@ -179,7 +187,7 @@
       "name": "Does the app confirm the filters landed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It re-reads the active preset only. The receiver cannot report its filters back, so the check never proves them."
+        "text": "It reads which preset is active after the send. The receiver cannot report its filters back, so the check never proves them."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "How long does a send take?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It can take several minutes. Keep the progress screen open until it finishes."
+        "text": "It can take several minutes. There is no percentage; keep the progress screen open until it finishes."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the target curve part of the file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Flat, Reference or Off (bypass) is a send setting. Share this file shares the file as it is in your library."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-to-receiver/#howto",
+  "name": "How to send a curve to a Speaker Preset",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Start the send",
+      "text": "On a curve, tap Send to Preset 1, or use Send to Preset N on the Presets tab and choose a file."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pick the receiver and preset",
+      "text": "Choose the receiver and the Speaker Preset on the sheet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Pick the target curve",
+      "text": "For an .ady, choose Flat, Reference or Off (bypass)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Check compatibility",
+      "text": "Make sure the sheet says Compatible with your receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Confirm",
+      "text": "Read the Replace dialog and tap Send without a restorable backup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Wait and finish",
+      "text": "Keep the screen open until Send complete, then tap Done."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -243,24 +306,58 @@
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Send to receiver</div>
     <div class="eyebrow">Sending</div>
     <h1>Send a curve to your receiver, <span class="g">checked first</span></h1>
-    <p>The send sheet picks the receiver and speaker preset, checks that the file fits, and asks before it replaces anything. A send can take several minutes.</p>
+    <p>A send writes a stored .ady or .oca into one Speaker Preset. The app checks the file against the receiver and asks before it replaces anything.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Open the sheet</div><h2>Pick a receiver and a preset</h2></div>
-<p class="lead">On a curve, find the <b>Send to receiver</b> card and press <b>Send to Preset</b> with the number you want. If no receiver is paired, the card tells you to pair one on the Connect tab first. The sheet is titled "Send to Preset {n}".</p><table class="t"><thead><tr><th>Field</th><th>What it does</th></tr></thead><tbody><tr><td>Receiver</td><td>Radio tiles, each marked DEMO or LIVE. The demo is listed first</td></tr><tr><td>Speaker Preset</td><td>Choose Preset 1 or 2. The active preset is marked. A lock shows on Preset 2 for Free users</td></tr><tr><td>Target curve</td><td>For .ady files: Flat, Reference or Off (bypass). An .oca file shows "Not stored in this file"</td></tr></tbody></table><p class="lead">The sheet aims at the preset that is not active, unless you change it. A receiver that has not reported how many presets it has is offered Preset 1 only. Refresh it on Connect to read that again.</p><div class="gallery"><figure><img alt="The send sheet on a desktop window showing the demo receiver and a speaker preset choice" srcset="/screenshots/desktop-send-800.webp 800w, /screenshots/desktop-send.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-send.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>The send sheet with the demo receiver.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ways in</div><h2>Start a send</h2></div>
+<p class="lead">A send writes a stored .ady or .oca file into one Speaker Preset of your receiver. It replaces the calibration in that preset. NexusDeck finds your receiver on the network. Before anything is written, it checks the file against what the receiver reports: the MultEQ version, the receiver model the file was made for and, for an .oca, the filter layout. A mismatch is blocked and the sheet says why. The app asks before it replaces a preset, then sends to the Speaker Preset you pick. Use it to load a calibration you made with MultEQ Editor, A1 Evo or another tool.</p>
+<p>NexusDeck sends the file as stored. It does not measure, it does not build curves, and it never sends measurements such as .frd, REW .txt, .liveproject or .mqx. A send writes the file's filters and the speaker levels, distances and crossovers the file holds into that preset. NexusDeck has no way to edit those values; to change them by hand, use AVR Maestro. There are three ways in:</p>
+<ol class="steps"><li><b>From a curve.</b> On the curve page, the <b>Send to receiver</b> card has <b>Send to Preset 1</b> and <b>Send to Preset 2</b>.</li><li><b>From Curve Studio.</b> The send buttons there do the same.</li><li><b>From the Presets tab.</b> <b>Send to Preset N</b> first asks you to choose a file, shown below.</li></ol>
+<div class="note"><b>What can go wrong.</b> If no receiver is paired, the card asks you to pair one first. See <a href="/guide/connect-a-receiver/">Connect a receiver</a>. The shots on this page come from the built-in demo receiver, "Marantz CINEMA 30 (DEMO)", so nothing left the device.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compatibility</div><h2>The app blocks files that do not fit</h2></div>
-<p class="lead">Before anything is written, the file is checked against the receiver. The first problem found blocks the send.</p><table class="t"><thead><tr><th>Verdict</th><th>Meaning</th></tr></thead><tbody><tr><td>Compatible</td><td>"Compatible with {receiver}". The tier and model match</td></tr><tr><td>Blocked, tier</td><td>The file targets one tier and the receiver reports another</td></tr><tr><td>Blocked, model</td><td>The file was made for a different model. Run your calibration tool against this receiver and export a new one</td></tr><tr><td>Blocked, .oca</td><td>An .oca file can be sent only to a MultEQ XT32 receiver</td></tr><tr><td>Blocked, other</td><td>A sample file, or a tier or model the app could not read</td></tr><tr><td>Warning</td><td>Interface version drift. A "Send anyway?" dialog opens</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Choose a file</div><h2>Pick the file to send</h2></div>
+<div class="feat"><div><p class="lead">From the Presets tab, the first sheet lists your curve files. "Choose a file. Nothing is sent until you confirm on the next step."</p>
+<ol class="steps"><li><b>Read each row.</b> It gives the name, the format, the model it was made for and the channel count, for example "Living Room - Main Seat | .ady · Marantz CINEMA 30 · 13 channels".</li><li><b>Skip a Blocked row.</b> A file made for another model is greyed out with the reason. Here: "Blocked: this file targets Marantz SR8012, but the paired AVR is CINEMA 30 (DEMO). The AVR will refuse the send at the wire-level chassis check."</li><li><b>Tap a file</b> that fits. The send sheet opens.</li></ol>
+<p>The sample file reads "None, a sample file that cannot be sent". It is there to show how the app works.</p></div>
+<div class="shots one"><img alt="File chooser for Send to Preset 1 with a Blocked row for a file made for another model and four other curve files" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A blocked file cannot be made to fit. The app's advice for a model mismatch is: "To produce a chassis-matched file, run MultEQ Mobile against this AVR and export a new calibration." See <a href="/guide/supported-receivers/">Supported receivers</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirm and progress</div><h2>It asks, then it keeps you informed</h2></div>
-<p class="lead">The confirm dialog is titled "Replace {preset}?". If the receiver is in standby, the app offers to power it on. Before it writes, the app saves a backup of that preset's settings. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p><p class="lead">Progress shows "Step {step} of {total}" with the phase, the count of filters sent, and elapsed time. Keep the screen open until it finishes. When it ends you see "Send complete" or "Send failed", and the receiver is put back on the preset it was on.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">The sheet</div><h2>Set up the send</h2></div>
+<div class="feat rev"><div><p class="lead">The sheet is titled <b>Send to Preset 1</b> (or the preset you chose). It shows the file, then three choices and a compatibility check.</p>
+<ol class="steps"><li><b>Check the file line</b>, such as "MultEQ XT32 · Calibration format version 00.08 · 13 channels".</li><li><b>Pick the receiver.</b> The demo is listed first. Real receivers are marked LIVE.</li><li><b>Pick the Speaker Preset.</b> The active one is marked, as in <b>Preset 1 · active</b>. Sending to the active preset adds "Speaker Preset 1 is the active one. This send replaces the calibration you are listening to."</li><li><b>Pick the target curve</b> for an .ady: <b>Flat</b>, <b>Reference</b> or <b>Off (bypass)</b>. An .oca is sent as it is, and settings it does not hold show "Not stored in this file".</li><li><b>Read the compatibility line</b>, for example "Compatible with Marantz CINEMA 30 (DEMO)", then tap the send button.</li></ol></div>
+<div class="shots one"><img alt="Send sheet with the demo receiver, Preset 1 marked active, the target curve choices and a compatible line" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> A receiver that has not reported how many presets it has is offered Preset 1 only. Refresh it on the <a href="/guide/connect-a-receiver/">Connect tab</a>. The target curve is a send setting, not part of the file.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verification and failures</div><h2>What the check can and cannot prove</h2></div>
-<p class="lead">After a send the app re-reads which preset is active. It cannot read the filters back, so a verified result never proves the coefficients. If the check flags a problem, the message says why.</p><p class="lead">A failure says whether the preset may have been changed. If the preset holds Dirac Live filters, the app asks before it erases them. See <a href="/guide/dirac-live/">Dirac Live</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compatibility</div><h2>How the file is checked</h2></div>
+<p class="lead">Before anything is written, the file is checked against the receiver. The result is one of three.</p>
+<table class="t"><thead><tr><th>Result</th><th>What it means</th></tr></thead><tbody><tr><td>Compatible</td><td>Everything matches. The send button is on.</td></tr><tr><td>Warning</td><td>The model differs. A dialog asks you before the send goes on.</td></tr><tr><td>Blocked</td><td>A wrong or unknown MultEQ tier, a model the receiver will refuse, or a sample file. The send button is off.</td></tr></tbody></table>
+<p>An .oca has one more rule: "Blocked: an .oca file can be sent only to a MultEQ XT32 receiver." The app knows the filter layout of XT32 receivers only, so on any other it sends nothing.</p>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free sends</div><h2>15 for life, Preset 1</h2></div>
-<p class="lead">Free sends go to Speaker Preset 1 only, 15 times in total, and Dirac sends count. The demo receiver is exempt. The sheet shows "Free: x of 15 sends used". If the count cannot be read, sending pauses rather than assuming zero. Pro lifts the limit and unlocks Preset 2.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirm</div><h2>Confirm the replace</h2></div>
+<div class="feat"><div><p class="lead">The confirm dialog names the preset, here <b>Replace Speaker Preset 1 · Movies?</b>. "Movies" is the name given to that preset in the app.</p>
+<ol class="steps"><li><b>Read the text.</b> It names the file, the preset and the receiver, and says the file replaces the calibration and speaker settings in that preset. For the demo it says the send stays inside the app and reaches no receiver.</li><li><b>Note the backup.</b> A copy of the preset is saved first, under Backups on the Presets tab, but this app cannot write a copy back to a receiver yet.</li><li><b>Tap Send without a restorable backup</b> to go ahead, or <b>Cancel</b>.</li></ol>
+<p>The receiver is switched to that preset for the send, then switched back to the preset it was on. See <a href="/guide/presets-and-backups/">Presets and backups</a>.</p></div>
+<div class="shots one"><img alt="Confirm dialog titled Replace Speaker Preset 1 Movies with Cancel and Send without a restorable backup" srcset="/screenshots/send-03-confirm-662.webp 662w, /screenshots/send-03-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-03-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> If the backup missed some speaker settings, a second dialog offers <b>Cancel</b> or <b>Send anyway</b>. If the preset holds Dirac Live filters, "Erase Dirac Live on Speaker Preset 1?" asks first, with <b>Erase and send</b>. See <a href="/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Standby</div><h2>If the receiver is asleep</h2></div>
+<p class="lead">A send needs the receiver on. If it is in standby, the app asks "Receiver is in standby" with <b>Power on</b>, and says nothing has been sent yet.</p>
+<ul><li>"The receiver did not report power on within" a number of seconds means it did not wake. Nothing else was sent.</li><li>"Could not read whether the receiver is on (telnet, port 23). Nothing was sent." means the app could not reach it.</li></ul>
+<p>More fixes are on <a href="/guide/troubleshooting/">Troubleshooting</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Progress</div><h2>Watch the send and finish</h2></div>
+<div class="feat rev"><div><p class="lead">The progress screen ticks off seven steps. There is no percentage, and a send can take several minutes. Keep the screen open.</p>
+<ol class="steps"><li><b>Wait</b> through <b>Connecting and entering calibration mode</b>, <b>Sending speaker configuration</b>, <b>Sending target curves</b>, <b>Sending filter coefficients</b>, <b>Finalizing</b>, <b>Committing</b> and <b>Releasing calibration lock</b>.</li><li><b>Read Send complete.</b> "Calibration written to Speaker Preset 1 on CINEMA 30 (DEMO). The previous state of that preset is in your backup history."</li><li><b>Check the preset line.</b> "The receiver is on Speaker Preset 1, the preset it was on before the send."</li><li><b>Share, if you want.</b> <b>Share this file</b> "Shares the file as it is in your library. The target curve choice made on the send sheet is not part of the file."</li><li><b>Tap Done.</b></li></ol></div>
+<div class="shots one"><img alt="Send complete screen with seven finished steps, the written line, Share this file and Done" srcset="/screenshots/send-05-done-662.webp 662w, /screenshots/send-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>What can go wrong.</b> "Send failed" gives the reason and says whether the preset may have been changed. After a send the app reads which preset is active.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free</div><h2>Free sends and Speaker Preset 2</h2></div>
+<div class="feat"><div><p class="lead">Free gives 15 sends in the app's lifetime, to Speaker Preset 1 only. Dirac Live sends count toward them. Sends to the demo receiver do not count, and the demo is open on every preset.</p>
+<ol class="steps"><li><b>On the demo</b>, Free can try a send to Preset 2. <b>Send to Preset 2</b> opens the same file chooser.</li><li><b>On the sheet</b>, Preset 2 can be picked on the demo. In this shot the demo was on Preset 2, so it reads <b>Preset 2 · active</b>.</li><li><b>On a real receiver</b>, Preset 2 is Pro: "Sending to Speaker Preset 2 is a Pro feature. Unlock Pro to send to any Speaker Preset."</li></ol>
+<p>A chip on the sheet shows how many free sends are left, for example "12 of 15 free sends left". See <a href="/guide/free-and-pro/">Free and Pro</a>.</p></div>
+<div class="gallery"><figure><img alt="Free user choosing a file for Send to Preset 2 on the demo receiver, with the same Blocked row and file list" srcset="/screenshots/free-02-send-preset2-662.webp 662w, /screenshots/free-02-send-preset2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-02-send-preset2.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Step 1: choose a file for Preset 2.</figcaption></figure><figure><img alt="Send sheet on the demo with Preset 2 marked active and the line that this send replaces the calibration you are listening to" srcset="/screenshots/free-03-sheet-preset2-662.webp 662w, /screenshots/free-03-sheet-preset2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-03-sheet-preset2.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Step 2: the sheet aimed at Preset 2.</figcaption></figure></div></div>
+<div class="note"><b>What can go wrong.</b> "You have used all 15 free sends. Unlock Pro for unlimited sends to any Speaker Preset." If the count cannot be read, sending is paused rather than counted as zero. To send an edit instead of the stored file, see <a href="/guide/send-an-edit/">Send an edit</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +366,24 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>How many sends does Free give?</summary><div class="body">Fifteen in total, to Speaker Preset 1 only. Dirac sends count toward them and the demo receiver does not.</div></details>
-    <details><summary>Why is my file blocked?</summary><div class="body">The file's tier or model does not match the receiver, or it is an .oca for a receiver other than MultEQ XT32. Make a new calibration for that receiver.</div></details>
-    <details><summary>Does the app confirm the filters landed?</summary><div class="body">It re-reads the active preset only. The receiver cannot report its filters back, so the check never proves them.</div></details>
-    <details><summary>How long does a send take?</summary><div class="body">It can take several minutes. Keep the progress screen open until it finishes.</div></details>
+    <details open><summary>How many sends does Free give?</summary><div class="body">Fifteen in the app's lifetime, to Speaker Preset 1 only. Dirac Live sends count toward them. Sends to the demo receiver do not count.</div></details>
+    <details><summary>Why is my file blocked?</summary><div class="body">It was made for another model or MultEQ tier, or it is an .oca for a receiver that is not MultEQ XT32. Make a new calibration for this receiver.</div></details>
+    <details><summary>Why does the button say without a restorable backup?</summary><div class="body">The app saves a copy of the preset first, but it cannot write that copy back to a receiver yet.</div></details>
+    <details><summary>Does the app confirm the filters landed?</summary><div class="body">It reads which preset is active after the send. The receiver cannot report its filters back, so the check never proves them.</div></details>
+    <details><summary>How long does a send take?</summary><div class="body">It can take several minutes. There is no percentage; keep the progress screen open until it finishes.</div></details>
+    <details><summary>Is the target curve part of the file?</summary><div class="body">No. Flat, Reference or Off (bypass) is a send setting. Share this file shares the file as it is in your library.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Edit curve gains</h3><p>Place gain cuts on a stored curve, 0 to -12 dB, saved in the app beside the file.</p></a>
+      <a class="gcard" href="/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Send an edit</h3><p>Send a saved edit to Speaker Preset 1 as a computed filter, then confirm and watch it finish.</p></a>
+      <a class="gcard" href="/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Undo an edited send</h3><p>Undo an edited send by sending the stored file to Preset 1 again. It counts as a send.</p></a>
+      <a class="gcard" href="/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Compare curves</h3><p>Pro: overlay two curves, read the difference bar and the A / B analysis, or write each to a preset.</p></a>
+    </div>
   </div>
 </section>
 

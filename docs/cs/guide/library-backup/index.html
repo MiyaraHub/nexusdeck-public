@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Záloha a obnovení knihovny - NexusDeck</title>
-<meta name="description" content="Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro." />
+<title>Záloha a obnovení knihovny křivek | NexusDeck</title>
+<meta name="description" content="Na kartě Záloha v NexusDeck Zálohovat nyní zapíše soubor .ndbackup, Obnovit ze zálohy sloučí nebo nahradí vaši knihovnu a Uložené zálohy uvádí zálohy předvoleb." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Záloha a obnovení knihovny - NexusDeck" />
-<meta property="og:description" content="Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro." />
+<meta property="og:title" content="Záloha a obnovení knihovny křivek | NexusDeck" />
+<meta property="og:description" content="Na kartě Záloha v NexusDeck Zálohovat nyní zapíše soubor .ndbackup, Obnovit ze zálohy sloučí nebo nahradí vaši knihovnu a Uložené zálohy uvádí zálohy předvoleb." />
 <meta property="og:url" content="https://nexusdeck.app/cs/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Záloha a obnovení knihovny - NexusDeck" />
-<meta name="twitter:description" content="Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro." />
+<meta name="twitter:title" content="Záloha a obnovení knihovny křivek | NexusDeck" />
+<meta name="twitter:description" content="Na kartě Záloha v NexusDeck Zálohovat nyní zapíše soubor .ndbackup, Obnovit ze zálohy sloučí nebo nahradí vaši knihovnu a Uložené zálohy uvádí zálohy předvoleb." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Knihovna kalibračních souborů pro AV přijímače Denon a Marantz.",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Zálohujte knihovnu do jednoho souboru",
-      "description": "Zálohujte knihovnu NexusDeck do jednoho souboru .ndbackup a obnovte ji pomocí Sloučit nebo Nahradit. Záloha a obnovení jsou funkce verze Pro.",
+      "description": "Na kartě Záloha v NexusDeck Zálohovat nyní zapíše soubor .ndbackup, Obnovit ze zálohy sloučí nebo nahradí vaši knihovnu a Uložené zálohy uvádí zálohy předvoleb.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "cs"
+      "inLanguage": "cs",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Jaký soubor záloha vytvoří?",
+      "name": "Jaký soubor vytvoří Zálohovat nyní?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Soubor .ndbackup, který obsahuje vaše soubory, měření, poznámky, složky a štítky."
+        "text": "Soubor .ndbackup s každou importovanou křivkou bajt po bajtu, každým měřením, metadaty knihovny, vašimi složkami a štítky, úpravami křivek, názvy předvoleb a zálohami předvoleb."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Jaký je rozdíl mezi Sloučit a Nahradit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sloučit ponechá vaši knihovnu a přidá, co je nové. Nahradit nejprve knihovnu vymaže a pak ji znovu sestaví ze zálohy."
+        "text": "Sloučit zachová vaši místní knihovnu a přidá vše nové. Nahradit nejprve na tomto zařízení vymaže každou křivku, měření, složku i štítek a pak knihovnu znovu postaví ze zálohy. Nahrazení nelze vrátit zpět."
       }
     },
     {
       "@type": "Question",
-      "name": "Je záloha zdarma?",
+      "name": "Je záloha knihovny zdarma?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ne. Export a obnovení souborů .ndbackup jsou součástí verze Pro."
+        "text": "Ne. Export a obnovení souborů .ndbackup je funkce Pro. Záloha vytvořená před každým odesláním je ve verzi Free i Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Zahrnuje záloha moje měření?",
+      "name": "Mohu zálohu předvolby reproduktorů obnovit do přijímače?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ano, včetně projektů Dirac Live a MultEQ-X."
+        "text": "Dnes ne. Každá záloha předvolby zobrazuje Obnovení není k dispozici se seznamem hodnot, které aplikace nemůže zapsat zpět. Obnovení knihovny vrací záložní záznamy jen do aplikace."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Proč se po obnovení nepoužily názvy mých předvoleb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vyžadují spárovaný přijímač stejného modelu. Spárujte jej v části Připojit a pak obnovte znovu pomocí Sloučit."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Jak zálohovat a obnovit knihovnu NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otevřete Záloha",
+      "text": "Klepněte na Záloha ve spodní liště nebo v boční liště."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Klepněte na Zálohovat nyní",
+      "text": "Na kartě EXPORT KNIHOVNY klepněte na Zálohovat nyní a přečtěte si dialog Exportovat knihovnu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Exportujte soubor",
+      "text": "Přidejte volitelnou poznámku, klepněte na Exportovat .ndbackup a v sdílecím listu zvolte, kam soubor půjde."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Zahajte obnovení",
+      "text": "Klepněte na Obnovit ze zálohy a zvolte Sloučit z .ndbackup nebo Nahradit pomocí .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Vyberte a potvrďte",
+      "text": "Vyberte soubor .ndbackup, zkontrolujte náhled Obnovit tuto zálohu? a klepněte na Obnovit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Přečtěte si hlášení",
+      "text": "Zkontrolujte počty a zda byly použity názvy předvoleb a zálohy předvoleb."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Záloha knihovny",
+      "name": "Karta Záloha",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/">Funkce</a>
       <a href="/cs/guide/">Uživatelská příručka</a>
       <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
       <a href="/cs/guide/supported-receivers/">Přijímače</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Záloha knihovny</div>
+    <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Karta Záloha</div>
     <div class="eyebrow">Záloha</div>
     <h1>Zálohujte knihovnu <span class="g">do jednoho souboru</span></h1>
-    <p>Jeden soubor .ndbackup obsahuje vaše křivky, měření, složky a štítky. Záloha a obnovení jsou součástí verze Pro.</p>
+    <p>Karta Záloha zapisuje vaše křivky, měření, složky, štítky a zálohy předvoleb do jednoho souboru .ndbackup a načítá jej zpět pomocí Sloučit nebo Nahradit. Obojí je součástí Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Zálohování</div>
-      <h2>Zálohovat nyní</h2>
-    </div>
-<p class="lead">Otevřete kartu <strong>Záloha</strong> a klepněte na <strong>Zálohovat nyní</strong>. Můžete také použít <strong>Exportovat knihovnu</strong> a <strong>Exportovat .ndbackup</strong> a soubor pak sdílet na disk, e-mailem nebo do libovolného cloudu.</p><p class="lead">Soubor obsahuje:</p><ul><li>Každý importovaný soubor, bajt po bajtu.</li><li>Každé měření, včetně projektů Dirac Live a MultEQ-X.</li><li>Údaje knihovny, jako je zobrazovaný název, zdrojový nástroj a poznámky.</li><li>Vaše složky a štítky.</li><li>Verzi formátu, aby ji mohla obnovit pozdější aplikace.</li><li>Zálohy předvoleb vašeho přijímače.</li></ul><p class="lead"><strong>Saved backups</strong> uvádí zálohy uložené v zařízení. Když je soubor hotový, aplikace zobrazí <strong>Backup ready at</strong> a za tím místo, kde leží.</p><p class="lead">Pokud se soubor nesdílí, aplikace to oznámí a upozorní, že soubor může být neúplný. Vaše knihovna se v obou případech nemění.</p><p class="lead">Nastavení obsahuje volbu <strong>Delete all data</strong>. Odstraní knihovnu, složky, štítky, měření i soubory záloh, proto si nejdřív uložte kopii souboru .ndbackup na disk nebo do cloudu. Zálohujte také před použitím Replace.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Obnovit</div>
-      <h2>Sloučit nebo Nahradit</h2>
-    </div>
-<p class="lead">Klepněte na <strong>Pick .ndbackup</strong> a vyberte soubor. Obnovení se nejdřív zeptá a ukáže, co se změní. Dotaz <strong>Restore this backup?</strong> ukazuje, kdy byla záloha vytvořena.</p><ul><li><strong>Sloučit z .ndbackup</strong> ponechá vaši místní knihovnu a přidá vše nové.</li><li><strong>Nahradit pomocí .ndbackup</strong> nejprve vše vymaže. Výzva <strong>Nahradit knihovnu?</strong> varuje, že to nelze vrátit zpět.</li></ul><p class="lead">Pokud se obnovení nedokončí, aplikace to uvede. U volby Nahradit mohla být vaše knihovna už vyprázdněna nebo obnovena jen částečně.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Předvolby přijímače</div>
-      <h2>Zálohy předvoleb</h2>
-    </div>
-<p class="lead">Zálohy předvoleb pořízené z přijímače se uchovávají v tomto zařízení a putují uvnitř .ndbackup. Obnovení je vrátí do spárovaného přijímače stejného modelu.</p><p class="lead">Záloha a obnovení jsou funkce verze Pro. Bez Pro se vaše knihovna v zařízení nemění. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Karta Záloha</div><h2>Co karta Záloha obsahuje</h2></div>
+<div class="feat"><div><p class="lead">Záloha je třetí ze čtyř karet. Obsahuje tři věci: kartu <b>EXPORT KNIHOVNY</b>, která zapíše celou knihovnu do jednoho souboru .ndbackup, seznam <b>ULOŽENÉ ZÁLOHY</b> s nejnovější zálohou předvolby reproduktorů používaného přijímače a dva řádky dole, <b>Otevřít zálohy předvoleb</b> a <b>Obnovit ze zálohy</b>. Snímky obrazovky na této stránce pocházejí z vestavěného ukázkového přijímače, zobrazeného jako Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Otevřete kartu.</b> Klepněte na <b>Záloha</b> ve spodní liště v telefonu, nebo v boční liště na tabletu či širokém okně.</li><li><b>Přečtěte si horní kartu.</b> <b>EXPORT KNIHOVNY</b> uvádí „Křivky, měření, složky, štítky a zálohy předvoleb v jednom souboru“ a obsahuje tlačítko <b>Zálohovat nyní</b>.</li><li><b>Zkontrolujte seznam.</b> <b>ULOŽENÉ ZÁLOHY</b> zobrazuje jeden řádek na předvolbu reproduktorů používaného přijímače s časem její poslední zálohy.</li><li><b>Pokračujte dál.</b> Pomocí <b>Otevřít zálohy předvoleb</b> zobrazíte celou historii nebo pomocí <b>Obnovit ze zálohy</b> načtete soubor .ndbackup zpět.</li></ol></div>
+<div class="shots one"><img alt="Karta Záloha s kartou Exportovat knihovnu, tlačítkem Zálohovat nyní, dvěma uloženými řádky předvoleb reproduktorů a řádkem Otevřít zálohy předvoleb" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Systémové zpět na kartě Záloha vás vrátí na Předvolby, ne na obrazovku, ze které jste přišli. Zálohou se zde nazývají dvě různé věci: soubor .ndbackup je kopie vaší knihovny, zatímco záloha předvolby je kopie nastavení předvolby reproduktorů přijímače. Jsou vysvětleny na této stránce a na stránce <a href="/cs/guide/presets-and-backups/">Předvolby a zálohy</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Export</div><h2>Zálohovat nyní: export knihovny</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Zálohovat nyní</b> zapíše jeden soubor .ndbackup a předá jej sdílecímu listu vašeho zařízení, takže jej můžete uložit na disk, do cloudové složky nebo do jiné aplikace. Použijte to před přechodem na nový telefon, před <a href="/cs/guide/settings-and-about/">Smazat všechna data</a> nebo kdykoli, když jste přidali soubory, o které byste nechtěli přijít.</p><ol class="steps"><li><b>Klepněte na Zálohovat nyní.</b> Je na kartě <b>EXPORT KNIHOVNY</b> nahoře na kartě.</li><li><b>Přečtěte si dialog.</b> <b>Exportovat knihovnu</b> uvádí, že „Sbalí každou křivku, měření, složku a štítek do souboru .ndbackup“, a vypisuje, co je zahrnuto.</li><li><b>Přidejte poznámku, chcete-li.</b> Pole <b>Poznámka k této záloze (volitelné)</b> přijme až 280 znaků. Počítadlo pod ním ukazuje, kolik jich zbývá.</li><li><b>Klepněte na Exportovat .ndbackup.</b> Aplikace zobrazí „Záloha připravena v“ s umístěním souboru a pak otevře sdílecí list. <b>Zrušit</b> zavře dialog bez zápisu čehokoli.</li><li><b>Zvolte, kam půjde.</b> Ve sdílecím listu vyberte disk, cloudovou aplikaci, poštovní aplikaci nebo správce souborů.</li></ol></div>
+<div class="shots one"><img alt="Dialog Exportovat knihovnu s výpisem obsahu .ndbackup, poznámkou o zálohách předvoleb, prázdným polem poznámky a tlačítkem Exportovat .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Pokud se sdílení nedokončí, aplikace uvede „Záloha nebyla sdílena a její soubor může být neúplný. Vaše knihovna nebyla změněna.“ Spusťte <b>Zálohovat nyní</b> znovu. Na iPhonu, iPadu a Macu dialog jako místo odeslání souboru uvádí také AirDrop.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Obsah</div><h2>Co soubor .ndbackup obsahuje</h2></div>
+<div><p class="lead">Dialog <b>Exportovat knihovnu</b> uvádí obsah vlastními slovy aplikace. Každá položka je kopie; export vaši knihovnu v zařízení nemění.</p><table class="t" style="margin-top:14px"><thead><tr><th>Řádek dialogu</th><th>Co pokrývá</th></tr></thead><tbody><tr><td>Každý importovaný soubor, bajt po bajtu</td><td>Vaše křivky .ady a .oca přesně tak, jak byly importovány</td></tr><tr><td>Každé měření, včetně projektů Dirac Live a MultEQ-X</td><td>Soubory .frd, REW .txt, .liveproject a .mqx z <a href="/cs/guide/measurements/">Měření</a></td></tr><tr><td>Metadata knihovny (zobrazované jméno, zdrojový nástroj, poznámky)</td><td>Názvy a poznámky, které jste nastavili na <a href="/cs/guide/curve-page-and-charts/">stránce křivky</a></td></tr><tr><td>Vaše složky a štítky</td><td>Vše z <a href="/cs/guide/folders-tags-search/">Složky, štítky a hledání</a></td></tr><tr><td>Verze formátu, aby ji mohla obnovit pozdější aplikace</td><td>Umožňuje novějšímu NexusDeck přečíst starší zálohu</td></tr></tbody></table><p style="margin-top:14px">Úpravy křivek putují s křivkou, ke které patří, takže snížení zisku, která jste uložili v <a href="/cs/guide/edit-gains/">Upravit zisky</a>, se vrátí se souborem. Názvy předvoleb reproduktorů a zálohy předvoleb putují také, podle modelu přijímače. Pod seznamem dialog uvádí: „Tyto údaje jsou uchovávány v tomto zařízení a jsou také uloženy v exportu .ndbackup výše. Obnovení je vrátí do spárovaného přijímače stejného modelu.“ To je znění aplikace. V praxi obnovení knihovny vrátí tyto záložní záznamy do seznamu aplikace pro spárovaný přijímač stejného modelu. Do přijímače nic nezapisuje a zápis zálohy předvolby zpět do přijímače dnes není k dispozici.</p></div>
+<div class="note"><b>Co se může pokazit.</b> Soubor .ndbackup obsahuje soubory, ne váš nákup. Pro je vázáno na váš účet v obchodě a vrací se pomocí <b>Obnovit nákupy</b>, viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>. Počet bezplatných odeslání v souboru také není.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Uložené zálohy</div><h2>Seznam Uložené zálohy</h2></div>
+<div><p class="lead"><b>ULOŽENÉ ZÁLOHY</b> je stručný pohled na používaný přijímač. Každá předvolba reproduktorů má jeden řádek se svou poslední zálohou, například „Předvolba reproduktorů 1“ a časové razítko následované „nastavení reproduktorů uložena“. Aplikace ji vytvoří před každým odesláním souboru .ady nebo .oca a můžete ji vytvořit sami pomocí <b>Zálohovat nyní</b> na obrazovce záloh předvoleb.</p><ol class="steps"><li><b>Vyberte přijímač.</b> Seznam sleduje přijímač uvedený v horní liště. Pokud je spárováno více, klepnutím na název zvolíte jiný.</li><li><b>Přečtěte si řádky.</b> Každý řádek uvádí předvolbu a kdy byla uložena.</li><li><b>Přečtěte si ovládání obnovení.</b> Dnes každá záloha předvolby zobrazuje <b>Obnovení není k dispozici</b>. Klepnutím zobrazíte seznam hodnot, které aplikace nemůže zapsat zpět, aniž by je vymyslela.</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Pokud není spárován žádný přijímač, karta uvádí „Zatím není spárován žádný přijímač. Aplikace před každým odesláním, které provede, uloží zálohu nastavení předvolby reproduktorů.“ S přijímačem a bez odeslání uvádí „Zatím žádné zálohy. Aplikace jednu uloží před každým odesláním do tohoto přijímače.“ Řádek v patičce „Obnovení se nejprve zeptá a ukáže, co se změní.“ popisuje, jak má obnovení fungovat; neznamená, že je obnovení nabízeno. K Obnovení není k dispozici viz <a href="/cs/guide/troubleshooting/">Řešení potíží</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Historie</div><h2>Otevřít zálohy předvoleb</h2></div>
+<div><p class="lead"><b>Otevřít zálohy předvoleb</b> otevře celou historii záloh používaného přijímače. Jeho hodnota ukazuje, kolik jich je uloženo, například „6 uloženo“. Stejná obrazovka se otevře z Předvolby > <b>Zálohy</b> a z nabídky přijímače v Připojit.</p><ol class="steps"><li><b>Klepněte na Otevřít zálohy předvoleb.</b> Řádek se zobrazí jen tehdy, když je spárován přijímač.</li><li><b>Procházejte historii.</b> Každá záloha ukazuje předvolbu, čas a po odeslání i to, který soubor knihovny ji nahradil.</li><li><b>Vytvořte jednu hned.</b> Pomocí <b>Zálohovat nyní</b> na této obrazovce uložíte aktivní předvolbu bez odesílání čehokoli. Uvádí „Uloží nastavení aktivní předvolby reproduktorů. Nic se neodesílá a předvolba se nemění.“</li></ol></div>
+<div class="note"><b>Co se může pokazit.</b> Záloha předvolby se čte z přijímače, takže přijímač musí být zapnutý a připojený. Přijímač v pohotovosti neprobudí. Pokud přijímač z aplikace odeberete, jeho zálohy předvoleb zde již nelze otevřít, ani když jej spárujete znovu. Podrobnosti jsou na stránce <a href="/cs/guide/presets-and-backups/">Předvolby a zálohy</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Obnovit</div><h2>Obnovit ze zálohy: Sloučit nebo Nahradit</h2></div>
+<div class="feat"><div><p class="lead"><b>Obnovit ze zálohy</b> načte soubor .ndbackup do knihovny. Pomocí <b>Sloučit</b> přidáte zálohu k tomu, co máte, a pomocí <b>Nahradit</b> zařídíte, aby toto zařízení přesně odpovídalo záloze, například na novém telefonu.</p><ol class="steps"><li><b>Klepněte na Obnovit ze zálohy.</b> Je to poslední řádek na kartě.</li><li><b>Zvolte režim.</b> Dialog uvádí „Sloučit zachová vaši místní knihovnu a přidá vše nové. Nahradit nejprve vše vymaže.“ Klepněte na <b>Sloučit z .ndbackup</b> nebo <b>Nahradit pomocí .ndbackup</b>.</li><li><b>Potvrďte Nahradit.</b> Nahradit se zeptá „Nahradit knihovnu?“ a upozorní, že „vymaže každou křivku, měření, složku i štítek v tomto zařízení a znovu postaví knihovnu ze zálohy. Toto nelze vrátit zpět.“ Pokračujte klepnutím na <b>Nahradit</b>.</li><li><b>Vyberte soubor.</b> Výběr souborů se otevře s titulkem <b>Vybrat .ndbackup</b>.</li><li><b>Zkontrolujte náhled.</b> <b>Obnovit tuto zálohu?</b> ukazuje, kdy byla vytvořena a kolik křivek, měření, složek a štítků obsahuje. Klepněte na <b>Obnovit</b>, nebo na <b>Zrušit</b> a přestaňte.</li></ol></div>
+<div class="shots one"><img alt="Dialog Obnovit ze zálohy s tlačítkem Sloučit z .ndbackup nad červeným tlačítkem Nahradit pomocí .ndbackup a Zrušit" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Pokud se obnovení zastaví v polovině, aplikace to oznámí. Po Sloučit: „Obnovení se nedokončilo. Část zálohy již mohla být přidána do vaší knihovny.“ Po Nahradit: „Obnovení se nedokončilo. Vaše knihovna mohla být již vyprázdněna nebo obnovena jen částečně.“ Soubor .ndbackup si ponechte, dokud knihovnu nezkontrolujete.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Výsledek</div><h2>Co vám říká hlášení o obnovení</h2></div>
+<div><p class="lead">Když se obnovení dokončí, aplikace zobrazí jednořádkové hlášení. Přečtěte si je dřív, než kartu zavřete; je to jediné shrnutí toho, co se dostalo dovnitř.</p><ul><li><b>Počty.</b> „Importováno {n}, přeskočeno {n}, +{n} složek, +{n} štítků.“</li><li><b>Názvy předvoleb.</b> „Obnovené názvy předvoleb: {n}.“ nebo „Názvy předvoleb nepoužity, žádný spárovaný přijímač tohoto modelu: {models}.“</li><li><b>Zálohy předvoleb.</b> „Obnovené zálohy předvoleb přijímače: {n}.“ nebo „Zálohy předvoleb přijímače nepoužity, žádný spárovaný přijímač tohoto modelu: {models}.“</li></ul></div>
+<div class="note"><b>Co se může pokazit.</b> Názvy a zálohy předvoleb vyžadují spárovaný přijímač stejného modelu. Nejprve jej spárujte v části <a href="/cs/guide/connect-a-receiver/">Připojit</a> a pak obnovte znovu pomocí Sloučit.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zdarma</div><h2>Záloha knihovny ve verzi Free</h2></div>
+<div><p class="lead">V NexusDeck Free vypadá karta Záloha stejně a <b>ULOŽENÉ ZÁLOHY</b> a <b>Otevřít zálohy předvoleb</b> fungují jako výše. <b>Zálohovat nyní</b>, <b>Sloučit z .ndbackup</b> a <b>Nahradit pomocí .ndbackup</b> nesou ikonu zámku, protože soubory .ndbackup jsou funkce Pro.</p><ol class="steps"><li><b>Klepněte na Zálohovat nyní nebo Obnovit ze zálohy.</b> Místo toho se otevře list <b>NexusDeck Pro</b>.</li><li><b>Přečtěte si důvod.</b> Uvádí „Export a obnovení souborů .ndbackup je funkce Pro. Vaše knihovna v tomto zařízení není změněna.“ a zobrazuje tabulku Free a Pro.</li><li><b>Odemkněte, nebo zavřete.</b> Klepněte na <b>Odemknout Pro - $19.99</b>, <b>Obnovit nákupy</b>, pokud jste Pro již koupili, nebo <b>Zavřít</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Karta Záloha ve verzi Free se zamčeným tlačítkem Zálohovat nyní a uloženými zálohami předvoleb pro ukázkový přijímač" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Krok 1: karta Záloha ve verzi Free. Tlačítka nesou zámek.</figcaption></figure><figure><img alt="List NexusDeck Pro s textem, že export a obnovení .ndbackup je Pro, s tabulkou Free a Pro a tlačítkem Odemknout Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Krok 2: list NexusDeck Pro, který se otevře místo toho.</figcaption></figure></div>
+<div class="note"><b>Co se může pokazit.</b> Zámek se týká jen souborů .ndbackup. Záloha, kterou aplikace uloží před každým odesláním, se vytváří ve verzi Free i Pro stejně. Úplnou tabulku viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Omezení</div><h2>Co karta Záloha nedělá</h2></div>
+<div><p class="lead">Několik věcí, které byste mohli očekávat, tu není.</p><ul><li>Nezálohuje podle plánu ani sama do cloudu. Každý .ndbackup je takový, který vytvoříte pomocí <b>Zálohovat nyní</b>.</li><li>Neobnovuje předvolbu reproduktorů do přijímače. Každá záloha předvolby dnes zobrazuje <b>Obnovení není k dispozici</b>.</li><li>Nemění vaše soubory. Export je kopíruje a Sloučit jen přidává.</li><li>Nepřenáší Pro ani počet bezplatných odeslání. Kde počet žije, viz <a href="/cs/guide/privacy-and-data/">Soukromí a data</a>.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Časté dotazy</div>
       <h2>Otázky a odpovědi</h2>
     </div>
-    <details open><summary>Jaký soubor záloha vytvoří?</summary><div class="body">Soubor .ndbackup, který obsahuje vaše soubory, měření, poznámky, složky a štítky.</div></details>
-    <details><summary>Jaký je rozdíl mezi Sloučit a Nahradit?</summary><div class="body">Sloučit ponechá vaši knihovnu a přidá, co je nové. Nahradit nejprve knihovnu vymaže a pak ji znovu sestaví ze zálohy.</div></details>
-    <details><summary>Je záloha zdarma?</summary><div class="body">Ne. Export a obnovení souborů .ndbackup jsou součástí verze Pro.</div></details>
-    <details><summary>Zahrnuje záloha moje měření?</summary><div class="body">Ano, včetně projektů Dirac Live a MultEQ-X.</div></details>
+    <details open><summary>Jaký soubor vytvoří Zálohovat nyní?</summary><div class="body">Soubor .ndbackup s každou importovanou křivkou bajt po bajtu, každým měřením, metadaty knihovny, vašimi složkami a štítky, úpravami křivek, názvy předvoleb a zálohami předvoleb.</div></details>
+    <details><summary>Jaký je rozdíl mezi Sloučit a Nahradit?</summary><div class="body">Sloučit zachová vaši místní knihovnu a přidá vše nové. Nahradit nejprve na tomto zařízení vymaže každou křivku, měření, složku i štítek a pak knihovnu znovu postaví ze zálohy. Nahrazení nelze vrátit zpět.</div></details>
+    <details><summary>Je záloha knihovny zdarma?</summary><div class="body">Ne. Export a obnovení souborů .ndbackup je funkce Pro. Záloha vytvořená před každým odesláním je ve verzi Free i Pro.</div></details>
+    <details><summary>Mohu zálohu předvolby reproduktorů obnovit do přijímače?</summary><div class="body">Dnes ne. Každá záloha předvolby zobrazuje Obnovení není k dispozici se seznamem hodnot, které aplikace nemůže zapsat zpět. Obnovení knihovny vrací záložní záznamy jen do aplikace.</div></details>
+    <details><summary>Proč se po obnovení nepoužily názvy mých předvoleb?</summary><div class="body">Vyžadují spárovaný přijímač stejného modelu. Spárujte jej v části Připojit a pak obnovte znovu pomocí Sloučit.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Čtěte dál</div><h2>Související příručky</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/cs/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Nastavení</h3><p>Motiv, barva zvýraznění, velikost textu, jazyk, karta Pro, ukázkový přijímač, složky a štítky a Odstranit všechna data.</p></a>
+    </div>
   </div>
 </section>
 
@@ -313,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
       <a href="/cs/legal/">Právní informace a ochranné známky</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není spojena se společnostmi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na tomto webu, ani jimi není schválena či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy slouží pouze k označení souborů, které NexusDeck čte, a receiverů a platforem, se kterými funguje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
   </div>
 </footer>
 

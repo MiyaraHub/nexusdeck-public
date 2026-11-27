@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Backup e restauração da biblioteca - NexusDeck</title>
-<meta name="description" content="Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro." />
+<title>Faça backup e restaure sua biblioteca de curvas | NexusDeck</title>
+<meta name="description" content="Na aba Backup do NexusDeck, Fazer backup agora grava um arquivo .ndbackup, Restaurar de um backup mescla ou substitui sua biblioteca, e Backups salvos lista os backups de predefinições." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Backup e restauração da biblioteca - NexusDeck" />
-<meta property="og:description" content="Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro." />
+<meta property="og:title" content="Faça backup e restaure sua biblioteca de curvas | NexusDeck" />
+<meta property="og:description" content="Na aba Backup do NexusDeck, Fazer backup agora grava um arquivo .ndbackup, Restaurar de um backup mescla ou substitui sua biblioteca, e Backups salvos lista os backups de predefinições." />
 <meta property="og:url" content="https://nexusdeck.app/pt-br/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Backup e restauração da biblioteca - NexusDeck" />
-<meta name="twitter:description" content="Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro." />
+<meta name="twitter:title" content="Faça backup e restaure sua biblioteca de curvas | NexusDeck" />
+<meta name="twitter:description" content="Na aba Backup do NexusDeck, Fazer backup agora grava um arquivo .ndbackup, Restaurar de um backup mescla ou substitui sua biblioteca, e Backups salvos lista os backups de predefinições." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Uma biblioteca de arquivos de calibração para receivers AV Denon e Marantz.",
+      "description": "Uma biblioteca de calibração para arquivos .ady, .oca, Dirac Live e MultEQ-X, para receptores AV Denon e Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Faça backup da sua biblioteca em um único arquivo",
-      "description": "Faça backup da biblioteca do NexusDeck em um único arquivo .ndbackup e restaure-o com Mesclar ou Substituir. Backup e restauração são um recurso Pro.",
+      "description": "Na aba Backup do NexusDeck, Fazer backup agora grava um arquivo .ndbackup, Restaurar de um backup mescla ou substitui sua biblioteca, e Backups salvos lista os backups de predefinições.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Que arquivo um backup cria?",
+      "name": "Que arquivo o Fazer backup agora cria?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Um arquivo .ndbackup que contém seus arquivos, medições, anotações, pastas e tags."
+        "text": "Um arquivo .ndbackup com cada curva importada byte a byte, todas as medições, os metadados da biblioteca, suas pastas e tags, as edições de curva, os nomes das predefinições e os backups de predefinições."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Qual é a diferença entre Mesclar e Substituir?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mesclar mantém a sua biblioteca e adiciona o que é novo. Substituir apaga a biblioteca primeiro e a reconstrói a partir do backup."
+        "text": "Mesclar mantém sua biblioteca local e adiciona o que for novo. Substituir apaga primeiro todas as curvas, medições, pastas e tags deste dispositivo e depois reconstrói a biblioteca a partir do backup. Substituir não pode ser desfeito."
       }
     },
     {
       "@type": "Question",
-      "name": "O backup é gratuito?",
+      "name": "O backup da biblioteca é gratuito?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. Exportar e restaurar arquivos .ndbackup faz parte do Pro."
+        "text": "Não. Exportar e restaurar arquivos .ndbackup é um recurso Pro. O backup feito antes de cada envio está disponível no Free e no Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Um backup inclui as minhas medições?",
+      "name": "Posso restaurar o backup de uma predefinição de alto-falantes no meu receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim, incluindo projetos do Dirac Live e do MultEQ-X."
+        "text": "Hoje não. Todo backup de predefinição mostra Restauração indisponível com a lista de valores que o app não consegue gravar de volta. A restauração da biblioteca apenas devolve os registros do backup ao app."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que os nomes das minhas predefinições não foram aplicados após uma restauração?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eles precisam de um receptor pareado do mesmo modelo. Pareie-o em Conectar e restaure de novo com Mesclar."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Como fazer backup e restaurar sua biblioteca do NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abra Backup",
+      "text": "Toque em Backup na barra inferior ou na barra lateral."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Toque em Fazer backup agora",
+      "text": "No cartão EXPORTAR BIBLIOTECA, toque em Fazer backup agora e leia a caixa de diálogo Exportar biblioteca."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Exporte o arquivo",
+      "text": "Adicione uma nota opcional, toque em Exportar .ndbackup e escolha o destino do arquivo na folha de compartilhamento."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Inicie uma restauração",
+      "text": "Toque em Restaurar de um backup e escolha Mesclar de .ndbackup ou Substituir com .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Escolha e confirme",
+      "text": "Escolha o arquivo .ndbackup, confira a prévia Restaurar este backup? e toque em Restaurar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Leia o relatório",
+      "text": "Confira as contagens e se os nomes e os backups das predefinições foram aplicados."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Backup da biblioteca",
+      "name": "A aba Backup",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/pt-br/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Nenhum resultado para" data-i18n-language="Idioma">
+      <a href="/pt-br/features/">Recursos</a>
       <a href="/pt-br/guide/">Guia do Usuário</a>
       <a href="/pt-br/guide/free-and-pro/">Grátis e Pro</a>
       <a href="/pt-br/guide/supported-receivers/">Receptores</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/pt-br/">Início</a> &rsaquo; <a href="/pt-br/guide/">Guia do usuário</a> &rsaquo; Backup da biblioteca</div>
+    <div class="crumb"><a href="/pt-br/">Início</a> &rsaquo; <a href="/pt-br/guide/">Guia do usuário</a> &rsaquo; A aba Backup</div>
     <div class="eyebrow">Backup</div>
     <h1>Faça backup da sua biblioteca <span class="g">em um único arquivo</span></h1>
-    <p>Um arquivo .ndbackup contém suas curvas, medições, pastas e tags. Backup e restauração fazem parte do Pro.</p>
+    <p>A aba Backup grava suas curvas, medições, pastas, tags e backups de predefinições em um único arquivo .ndbackup e o lê de volta com Mesclar ou Substituir. Ambos fazem parte do Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Fazer backup</div>
-      <h2>Fazer backup agora</h2>
-    </div>
-<p class="lead">Abra a aba <strong>Backup</strong> e toque em <strong>Fazer backup agora</strong>. Você também pode usar <strong>Exportar biblioteca</strong> e <strong>Exportar .ndbackup</strong> e depois compartilhar o arquivo com um drive, e-mail ou qualquer nuvem.</p><p class="lead">O arquivo inclui:</p><ul><li>Todos os arquivos importados, byte a byte.</li><li>Todas as medições, incluindo projetos do Dirac Live e do MultEQ-X.</li><li>Detalhes da biblioteca, como nome de exibição, ferramenta de origem e anotações.</li><li>Suas pastas e tags.</li><li>Uma versão de formato, para que um app mais novo possa restaurá-lo.</li><li>Os backups de presets do seu receiver.</li></ul><p class="lead"><strong>Backups salvos</strong> lista os backups mantidos no dispositivo. Quando o arquivo está pronto, o app diz <strong>Backup pronto em</strong> seguido de onde ele está.</p><p class="lead">Se o arquivo não for compartilhado, o app avisa e alerta que o arquivo pode estar incompleto. Sua biblioteca não é alterada em nenhum dos casos.</p><p class="lead">Ajustes tem uma opção <strong>Excluir todos os dados</strong>. Ela remove a biblioteca, as pastas, as tags, as medições e os arquivos de backup, então guarde antes uma cópia do seu .ndbackup em um drive ou na nuvem. Faça backup também antes de usar Substituir.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Restaurar</div>
-      <h2>Mesclar ou Substituir</h2>
-    </div>
-<p class="lead">Toque em <strong>Escolher .ndbackup</strong> e escolha um arquivo. A restauração pergunta antes e mostra o que vai mudar. O aviso <strong>Restaurar este backup?</strong> mostra quando o backup foi feito.</p><ul><li><strong>Mesclar do .ndbackup</strong> mantém a sua biblioteca local e adiciona tudo o que é novo.</li><li><strong>Substituir pelo .ndbackup</strong> apaga tudo primeiro. Um aviso <strong>Substituir a biblioteca?</strong> alerta que isso não pode ser desfeito.</li></ul><p class="lead">Se uma restauração não terminar, o app informa. Com Substituir, sua biblioteca pode já ter sido esvaziada ou restaurada apenas em parte.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Presets do receiver</div>
-      <h2>Backups de presets</h2>
-    </div>
-<p class="lead">Os backups de presets feitos a partir de um receiver ficam neste dispositivo e seguem dentro do .ndbackup. Uma restauração os coloca de volta em um receiver pareado do mesmo modelo.</p><p class="lead">Backup e restauração são um recurso Pro. Sem o Pro, a sua biblioteca no dispositivo não é alterada. Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">A aba Backup</div><h2>O que a aba Backup contém</h2></div>
+<div class="feat"><div><p class="lead">Backup é a terceira das quatro abas. Ela contém três coisas: o cartão <b>EXPORTAR BIBLIOTECA</b>, que grava toda a sua biblioteca em um arquivo .ndbackup, uma lista <b>BACKUPS SALVOS</b> com o backup de predefinição mais recente do receptor em uso, e duas linhas na parte inferior, <b>Abrir backups de predefinições</b> e <b>Restaurar de um backup</b>. As capturas de tela desta página vêm do receptor demo integrado, exibido como Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Abra a aba.</b> Toque em <b>Backup</b> na barra inferior em um celular, ou na barra lateral em um tablet ou em uma janela larga.</li><li><b>Leia o cartão de cima.</b> <b>EXPORTAR BIBLIOTECA</b> diz "Curvas, medições, pastas, tags e backups de predefinições em um único arquivo" e traz o botão <b>Fazer backup agora</b>.</li><li><b>Confira a lista.</b> <b>BACKUPS SALVOS</b> mostra uma linha por Speaker Preset do receptor em uso, com o horário do backup mais recente.</li><li><b>Vá além.</b> Use <b>Abrir backups de predefinições</b> para o histórico completo ou <b>Restaurar de um backup</b> para ler de volta um arquivo .ndbackup.</li></ol></div>
+<div class="shots one"><img alt="Aba Backup com o cartão Exportar biblioteca, o botão Fazer backup agora, duas linhas de Speaker Preset salvas e a linha Abrir backups de predefinições" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> O botão voltar do sistema na aba Backup leva você a Predefinições, não à tela de onde veio. Duas coisas diferentes se chamam backup aqui: o arquivo .ndbackup é uma cópia da sua biblioteca, enquanto um backup de predefinição é uma cópia das configurações de uma Speaker Preset do receptor. Elas são explicadas nesta página e em <a href="/pt-br/guide/presets-and-backups/">Predefinições e backups</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exportar</div><h2>Fazer backup agora: exporte sua biblioteca</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Fazer backup agora</b> grava um arquivo .ndbackup e o entrega à folha de compartilhamento do seu dispositivo, para que você possa salvá-lo em um drive, em uma pasta na nuvem ou em outro app. Use antes de trocar de celular, antes de <a href="/pt-br/guide/settings-and-about/">Excluir todos os dados</a> ou sempre que tiver adicionado arquivos que odiaria perder.</p><ol class="steps"><li><b>Toque em Fazer backup agora.</b> Ele fica no cartão <b>EXPORTAR BIBLIOTECA</b>, no topo da aba.</li><li><b>Leia a caixa de diálogo.</b> <b>Exportar biblioteca</b> diz que vai "Reunir todas as curvas, medições, pastas e tags em um arquivo .ndbackup" e lista o que está incluído.</li><li><b>Adicione uma nota se quiser.</b> O campo <b>Nota para este backup (opcional)</b> aceita até 280 caracteres. O contador abaixo mostra quantos restam.</li><li><b>Toque em Exportar .ndbackup.</b> O app mostra "Backup pronto em" com o local do arquivo e depois abre a folha de compartilhamento. <b>Cancelar</b> fecha a caixa de diálogo sem gravar nada.</li><li><b>Escolha o destino.</b> Escolha um drive, um app de nuvem, um app de e-mail ou um gerenciador de arquivos na folha de compartilhamento.</li></ol></div>
+<div class="shots one"><img alt="Caixa de diálogo Exportar biblioteca listando o que um .ndbackup contém, a nota sobre backups de predefinições, um campo de nota vazio e o botão Exportar .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Se o compartilhamento não terminar, o app diz "O backup não foi compartilhado e o arquivo pode estar incompleto. Sua biblioteca não foi alterada." Execute <b>Fazer backup agora</b> novamente. No iPhone, iPad e Mac, a caixa de diálogo também cita o AirDrop como local para enviar o arquivo.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Conteúdo</div><h2>O que um arquivo .ndbackup inclui</h2></div>
+<div><p class="lead">A caixa de diálogo <b>Exportar biblioteca</b> lista o conteúdo com as palavras do próprio app. Cada item é uma cópia; sua biblioteca no dispositivo não é alterada por uma exportação.</p><table class="t" style="margin-top:14px"><thead><tr><th>Linha da caixa de diálogo</th><th>O que ela cobre</th></tr></thead><tbody><tr><td>Todos os arquivos importados, byte a byte</td><td>Suas curvas .ady e .oca exatamente como importadas</td></tr><tr><td>Todas as medições, incluindo projetos do Dirac Live e do MultEQ-X</td><td>Arquivos .frd, .txt do REW, .liveproject e .mqx de <a href="/pt-br/guide/measurements/">Medições</a></td></tr><tr><td>Metadados da biblioteca (nome de exibição, ferramenta de origem, notas)</td><td>Nomes e notas que você definiu na <a href="/pt-br/guide/curve-page-and-charts/">página da curva</a></td></tr><tr><td>Suas pastas e tags</td><td>Tudo de <a href="/pt-br/guide/folders-tags-search/">Pastas, tags e busca</a></td></tr><tr><td>Uma versão de formato, para que um app mais novo possa restaurá-lo</td><td>Permite que um NexusDeck mais novo leia um backup mais antigo</td></tr></tbody></table><p style="margin-top:14px">As edições de curva viajam com a curva a que pertencem, então os cortes de ganho que você salvou em <a href="/pt-br/guide/edit-gains/">Editar ganhos</a> voltam junto com o arquivo. Os nomes das predefinições de alto-falantes e os backups de predefinições também viajam, associados ao modelo do receptor. Abaixo da lista, a caixa de diálogo diz: "Estes ficam guardados neste dispositivo e também são salvos na exportação .ndbackup acima. Uma restauração os devolve a um receptor pareado do mesmo modelo." Essa é a redação do app. Na prática, a restauração da biblioteca devolve esses registros de backup à lista do app para um receptor pareado do mesmo modelo. Ela não grava nada no receptor, e gravar de volta um backup de predefinição em um receptor não está disponível hoje.</p></div>
+<div class="note"><b>O que pode dar errado.</b> Um .ndbackup guarda arquivos, não a sua compra. O Pro está vinculado à sua conta da loja e volta com <b>Restaurar compras</b>, veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>. A contagem de envios gratuitos também não está no arquivo.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups salvos</div><h2>A lista de Backups salvos</h2></div>
+<div><p class="lead"><b>BACKUPS SALVOS</b> é uma visão resumida do receptor em uso. Cada Speaker Preset recebe uma linha com o backup mais recente, por exemplo "Speaker Preset 1" e um carimbo de data e hora seguido de "configurações dos alto-falantes salvas". O app faz um antes de cada envio de .ady ou .oca, e você pode fazer um manualmente com <b>Fazer backup agora</b> na tela de backups de predefinições.</p><ol class="steps"><li><b>Escolha o receptor.</b> A lista segue o receptor indicado na barra superior. Toque no nome para escolher outro quando houver mais de um pareado.</li><li><b>Leia as linhas.</b> Cada linha indica a predefinição e quando ela foi salva.</li><li><b>Leia o controle de restauração.</b> Hoje todo backup de predefinição mostra <b>Restauração indisponível</b>. Toque nele para ver a lista de valores que o app não consegue gravar de volta sem inventá-los.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Sem receptor pareado, o cartão diz "Nenhum receptor foi pareado ainda. O app salva um backup das configurações de uma Speaker Preset antes de cada envio que faz." Com um receptor e nenhum envio ainda, diz "Nenhum backup ainda. O app salva um antes de cada envio que faz a este receptor." A linha do rodapé "Restaurar pergunta antes e mostra o que vai mudar." descreve como uma restauração deve funcionar; não significa que uma restauração seja oferecida. Veja <a href="/pt-br/guide/troubleshooting/">Solução de problemas</a> para Restauração indisponível.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Histórico</div><h2>Abrir backups de predefinições</h2></div>
+<div><p class="lead"><b>Abrir backups de predefinições</b> abre o histórico completo de backups do receptor em uso. O valor mostra quantos estão guardados, como "6 salvos". A mesma tela abre em Predefinições > <b>Backups</b> e no menu do receptor em Conectar.</p><ol class="steps"><li><b>Toque em Abrir backups de predefinições.</b> A linha só aparece quando há um receptor pareado.</li><li><b>Navegue pelo histórico.</b> Cada backup mostra a predefinição, o horário e, após um envio, qual arquivo da biblioteca a substituiu.</li><li><b>Faça um agora.</b> Use <b>Fazer backup agora</b> nessa tela para salvar a predefinição ativa sem enviar nada. Ela diz "Salva as configurações da Speaker Preset ativa. Nada é enviado e a predefinição não é alterada."</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Um backup de predefinição é lido do receptor, então ele precisa estar ligado e conectado. Ele não acorda um receptor em standby. Remover um receptor do app significa que seus backups de predefinições não podem mais ser abertos aqui, mesmo que você o pareie de novo. Os detalhes estão em <a href="/pt-br/guide/presets-and-backups/">Predefinições e backups</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restaurar</div><h2>Restaurar de um backup: Mesclar ou Substituir</h2></div>
+<div class="feat"><div><p class="lead"><b>Restaurar de um backup</b> lê um arquivo .ndbackup para dentro da biblioteca. Use <b>Mesclar</b> para somar um backup ao que você já tem e <b>Substituir</b> para deixar este dispositivo idêntico ao backup, por exemplo em um celular novo.</p><ol class="steps"><li><b>Toque em Restaurar de um backup.</b> É a última linha da aba.</li><li><b>Escolha um modo.</b> A caixa de diálogo diz "Mesclar mantém sua biblioteca local e adiciona o que for novo. Substituir apaga tudo primeiro." Toque em <b>Mesclar de .ndbackup</b> ou <b>Substituir com .ndbackup</b>.</li><li><b>Confirme Substituir.</b> Substituir pergunta "Substituir a biblioteca?" e avisa que "apaga todas as curvas, medições, pastas e tags deste dispositivo e reconstrói a biblioteca a partir do backup. Isso não pode ser desfeito." Toque em <b>Substituir</b> para continuar.</li><li><b>Escolha o arquivo.</b> O seletor de arquivos abre com o título <b>Escolha .ndbackup</b>.</li><li><b>Confira a prévia.</b> <b>Restaurar este backup?</b> mostra quando ele foi feito e quantas curvas, medições, pastas e tags ele contém. Toque em <b>Restaurar</b> ou em <b>Cancelar</b> para parar.</li></ol></div>
+<div class="shots one"><img alt="Caixa de diálogo Restaurar de um backup com o botão Mesclar de .ndbackup acima do botão vermelho Substituir com .ndbackup e Cancelar" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Se uma restauração parar no meio, o app avisa. Após Mesclar: "A restauração não terminou. Parte do backup pode já ter sido adicionada à sua biblioteca." Após Substituir: "A restauração não terminou. Sua biblioteca pode já ter sido esvaziada ou restaurada só em parte." Guarde o arquivo .ndbackup até conferir a biblioteca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultado</div><h2>O que o relatório da restauração informa</h2></div>
+<div><p class="lead">Quando uma restauração termina, o app mostra um relatório de uma linha. Leia-o antes de fechar a aba; é o único resumo do que entrou.</p><ul><li><b>Contagens.</b> "Importados {n}, ignorados {n}, +{n} pastas, +{n} tags."</li><li><b>Nomes de predefinições.</b> "Nomes de predefinições restaurados: {n}." ou "Nomes de predefinições não aplicados, nenhum receptor pareado deste modelo: {models}."</li><li><b>Backups de predefinições.</b> "Backups de predefinições do receptor restaurados: {n}." ou "Backups de predefinições do receptor não aplicados, nenhum receptor pareado deste modelo: {models}."</li></ul></div>
+<div class="note"><b>O que pode dar errado.</b> Nomes e backups de predefinições exigem um receptor pareado do mesmo modelo. Pareie-o primeiro em <a href="/pt-br/guide/connect-a-receiver/">Conectar</a> e restaure de novo com Mesclar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grátis</div><h2>Backup da biblioteca no Free</h2></div>
+<div><p class="lead">No NexusDeck Free, a aba Backup tem a mesma aparência, e <b>BACKUPS SALVOS</b> e <b>Abrir backups de predefinições</b> funcionam como acima. <b>Fazer backup agora</b>, <b>Mesclar de .ndbackup</b> e <b>Substituir com .ndbackup</b> trazem um ícone de cadeado, porque arquivos .ndbackup são um recurso Pro.</p><ol class="steps"><li><b>Toque em Fazer backup agora ou em Restaurar de um backup.</b> A folha do <b>NexusDeck Pro</b> abre no lugar.</li><li><b>Leia o motivo.</b> Ela diz "Exportar e restaurar arquivos .ndbackup é um recurso Pro. Sua biblioteca neste dispositivo não foi alterada." e mostra a tabela Free e Pro.</li><li><b>Desbloqueie ou feche.</b> Toque em <b>Desbloquear Pro - $19.99</b>, em <b>Restaurar compras</b> se você já comprou o Pro, ou em <b>Fechar</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Aba Backup no Free com o botão Fazer backup agora bloqueado e os backups de predefinições salvos do receptor demo" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Etapa 1: a aba Backup no Free. Os botões trazem um cadeado.</figcaption></figure><figure><img alt="Folha do NexusDeck Pro dizendo que exportar e restaurar .ndbackup é Pro, com a tabela Free e Pro e Desbloquear Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Etapa 2: a folha do NexusDeck Pro que abre no lugar.</figcaption></figure></div>
+<div class="note"><b>O que pode dar errado.</b> O cadeado cobre apenas arquivos .ndbackup. O backup que o app salva antes de cada envio é feito igualmente no Free e no Pro. Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a> para a tabela completa.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limites</div><h2>O que a aba Backup não faz</h2></div>
+<div><p class="lead">Algumas coisas que o leitor poderia esperar não estão aqui.</p><ul><li>Ela não faz backup agendado nem para a nuvem por conta própria. Todo .ndbackup é um que você faz com <b>Fazer backup agora</b>.</li><li>Ela não restaura uma Speaker Preset no receptor. Hoje todo backup de predefinição mostra <b>Restauração indisponível</b>.</li><li>Ela não altera seus arquivos. Uma exportação os copia e Mesclar apenas adiciona.</li><li>Ela não leva o Pro nem a contagem de envios gratuitos. Veja <a href="/pt-br/guide/privacy-and-data/">Privacidade e dados</a> para saber onde a contagem fica.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Perguntas frequentes</div>
       <h2>Perguntas e respostas</h2>
     </div>
-    <details open><summary>Que arquivo um backup cria?</summary><div class="body">Um arquivo .ndbackup que contém seus arquivos, medições, anotações, pastas e tags.</div></details>
-    <details><summary>Qual é a diferença entre Mesclar e Substituir?</summary><div class="body">Mesclar mantém a sua biblioteca e adiciona o que é novo. Substituir apaga a biblioteca primeiro e a reconstrói a partir do backup.</div></details>
-    <details><summary>O backup é gratuito?</summary><div class="body">Não. Exportar e restaurar arquivos .ndbackup faz parte do Pro.</div></details>
-    <details><summary>Um backup inclui as minhas medições?</summary><div class="body">Sim, incluindo projetos do Dirac Live e do MultEQ-X.</div></details>
+    <details open><summary>Que arquivo o Fazer backup agora cria?</summary><div class="body">Um arquivo .ndbackup com cada curva importada byte a byte, todas as medições, os metadados da biblioteca, suas pastas e tags, as edições de curva, os nomes das predefinições e os backups de predefinições.</div></details>
+    <details><summary>Qual é a diferença entre Mesclar e Substituir?</summary><div class="body">Mesclar mantém sua biblioteca local e adiciona o que for novo. Substituir apaga primeiro todas as curvas, medições, pastas e tags deste dispositivo e depois reconstrói a biblioteca a partir do backup. Substituir não pode ser desfeito.</div></details>
+    <details><summary>O backup da biblioteca é gratuito?</summary><div class="body">Não. Exportar e restaurar arquivos .ndbackup é um recurso Pro. O backup feito antes de cada envio está disponível no Free e no Pro.</div></details>
+    <details><summary>Posso restaurar o backup de uma predefinição de alto-falantes no meu receptor?</summary><div class="body">Hoje não. Todo backup de predefinição mostra Restauração indisponível com a lista de valores que o app não consegue gravar de volta. A restauração da biblioteca apenas devolve os registros do backup ao app.</div></details>
+    <details><summary>Por que os nomes das minhas predefinições não foram aplicados após uma restauração?</summary><div class="body">Eles precisam de um receptor pareado do mesmo modelo. Pareie-o em Conectar e restaure de novo com Mesclar.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continue lendo</div><h2>Guias relacionados</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pt-br/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Configurações</h3><p>Tema, cor de destaque, tamanho do texto, idioma, o cartão Pro, o receptor demo, pastas e tags e Apagar todos os dados.</p></a>
+    </div>
   </div>
 </section>
 
@@ -313,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Termos de uso</a>
       <a href="/pt-br/legal/">Aviso legal e marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um aplicativo independente e não é afiliado, endossado nem patrocinado pela Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft nem por qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receivers e plataformas com os quais funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um app independente e não é afiliado, endossado nem patrocinado por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas da Apple Inc. Google Play, Android e Firebase são marcas da Google LLC. Microsoft, Windows e Microsoft Store são marcas do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receptores e plataformas com os quais ele funciona.</div>
   </div>
 </footer>
 

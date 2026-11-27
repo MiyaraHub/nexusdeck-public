@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Skicka en kurva till en mottagare - NexusDeck</title>
-<meta name="description" content="Så fungerar en sändning i NexusDeck: arket Send to Preset, kompatibilitetskontroller, bekräftelsen Replace, förlopp, fel och de 15 gratis sändningarna." />
+<title>Skicka en kurva till en receivers Speaker Preset | NexusDeck</title>
+<meta name="description" content="Skicka en lagrad .ady eller .oca till ett Speaker Preset med NexusDeck: välj filen, läs bladet och kontrollerna, bekräfta, följ stegen och se Free-gränserna." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Skicka en kurva till en mottagare - NexusDeck" />
-<meta property="og:description" content="Så fungerar en sändning i NexusDeck: arket Send to Preset, kompatibilitetskontroller, bekräftelsen Replace, förlopp, fel och de 15 gratis sändningarna." />
+<meta property="og:title" content="Skicka en kurva till en receivers Speaker Preset | NexusDeck" />
+<meta property="og:description" content="Skicka en lagrad .ady eller .oca till ett Speaker Preset med NexusDeck: välj filen, läs bladet och kontrollerna, bekräfta, följ stegen och se Free-gränserna." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/send-to-receiver/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Skicka en kurva till en mottagare - NexusDeck" />
-<meta name="twitter:description" content="Så fungerar en sändning i NexusDeck: arket Send to Preset, kompatibilitetskontroller, bekräftelsen Replace, förlopp, fel och de 15 gratis sändningarna." />
+<meta name="twitter:title" content="Skicka en kurva till en receivers Speaker Preset | NexusDeck" />
+<meta name="twitter:description" content="Skicka en lagrad .ady eller .oca till ett Speaker Preset med NexusDeck: välj filen, läs bladet och kontrollerna, bekräfta, följ stegen och se Free-gränserna." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-to-receiver/#article",
       "headline": "Skicka en kurva till din mottagare, kontrollerad först",
-      "description": "Så fungerar en sändning i NexusDeck: arket Send to Preset, kompatibilitetskontroller, bekräftelsen Replace, förlopp, fel och de 15 gratis sändningarna.",
+      "description": "Skicka en lagrad .ady eller .oca till ett Speaker Preset med NexusDeck: välj filen, läs bladet och kontrollerna, bekräfta, följ stegen och se Free-gränserna.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "sv",
-      "image": "https://nexusdeck.app/screenshots/desktop-send.webp"
+      "image": "https://nexusdeck.app/screenshots/send-01-pick-file.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Hur många sändningar ger Free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Femton totalt, endast till högtalarpreset 1. Dirac-sändningar räknas med, och demomottagaren gör det inte."
+        "text": "Femton under appens livstid, bara till Speaker Preset 1. Dirac Live-sändningar räknas mot dem. Sändningar till demoreceivern räknas inte."
       }
     },
     {
@@ -171,7 +171,15 @@
       "name": "Varför är min fil blockerad?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Filens nivå eller modell stämmer inte med mottagaren, eller så är det en .oca för en annan mottagare än MultEQ XT32. Gör en ny kalibrering för den mottagaren."
+        "text": "Den gjordes för en annan modell eller MultEQ-nivå, eller så är det en .oca för en receiver som inte är MultEQ XT32. Gör en ny kalibrering för den här receivern."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varför säger knappen utan återställbar säkerhetskopia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appen sparar en kopia av presetet först, men kan ännu inte skriva tillbaka den kopian till en receiver."
       }
     },
     {
@@ -179,7 +187,7 @@
       "name": "Bekräftar appen att filtren hamnade rätt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Den läser bara om den aktiva presetten. Mottagaren kan inte rapportera tillbaka sina filter, så kontrollen bevisar dem aldrig."
+        "text": "Den läser vilket preset som är aktivt efter sändningen. Receivern kan inte rapportera sina filter, så kontrollen bevisar dem aldrig."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Hur lång tid tar en sändning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Det kan ta flera minuter. Låt förloppsskärmen vara öppen tills den är klar."
+        "text": "Det kan ta flera minuter. Det finns ingen procentsats; låt förloppsskärmen vara öppen tills den är klar."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Ingår målkurvan i filen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Plan, Referens eller Av (förbikoppling) är en sändningsinställning. Dela den här filen delar filen som den finns i ditt bibliotek."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-to-receiver/#howto",
+  "name": "Så skickar du en kurva till ett Speaker Preset",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Starta sändningen",
+      "text": "På en kurva, tryck på Skicka till Preset 1, eller använd Skicka till Preset N på fliken Presets och välj en fil."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Välj receiver och preset",
+      "text": "Välj receiver och Speaker Preset i bladet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Välj målkurva",
+      "text": "För en .ady, välj Plan, Referens eller Av (förbikoppling)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Kontrollera kompatibilitet",
+      "text": "Se till att bladet säger Kompatibel med din receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Bekräfta",
+      "text": "Läs dialogrutan Ersätt och tryck på Skicka utan återställbar säkerhetskopia."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Vänta och slutför",
+      "text": "Låt skärmen vara öppen tills Sändningen klar, tryck sedan på Klar."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -243,24 +306,58 @@
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Skicka till mottagare</div>
     <div class="eyebrow">Skicka</div>
     <h1>Skicka en kurva till din mottagare, <span class="g">kontrollerad först</span></h1>
-    <p>Sändarket väljer mottagare och högtalarpreset, kontrollerar att filen passar och frågar innan något ersätts. En sändning kan ta flera minuter.</p>
+    <p>En sändning skriver en lagrad .ady eller .oca till ett Speaker Preset. Appen kontrollerar filen mot receivern och frågar innan den ersätter något.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Öppna arket</div><h2>Välj en mottagare och en preset</h2></div>
-<p class="lead">På en kurva hittar du kortet <b>Send to receiver</b> och trycker på <b>Send to Preset</b> med det nummer du vill ha. Om ingen mottagare är parkopplad ber kortet dig först parkoppla en på fliken Connect. Arket har titeln "Send to Preset {n}".</p><table class="t"><thead><tr><th>Fält</th><th>Vad den gör</th></tr></thead><tbody><tr><td>Mottagare</td><td>Radiorutor, var och en märkt DEMO eller LIVE. Demon står först</td></tr><tr><td>Högtalarförinställning</td><td>Välj preset 1 eller 2. Den aktiva presetten är markerad. Ett lås visas på preset 2 för Free-användare</td></tr><tr><td>Målkurva</td><td>För .ady-filer: Flat, Reference eller Off (bypass). En .oca-fil visar "Not stored in this file"</td></tr></tbody></table><p class="lead">Arket siktar på den preset som inte är aktiv, om du inte ändrar det. En mottagare som inte har rapporterat hur många presets den har erbjuds bara preset 1. Uppdatera den på Connect för att läsa det igen.</p><div class="gallery"><figure><img alt="Sändarket i ett datorfönster som visar demomottagaren och ett val av högtalarpreset" srcset="/screenshots/desktop-send-800.webp 800w, /screenshots/desktop-send.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-send.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>Sändarket med demomottagaren.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vägar in</div><h2>Starta en sändning</h2></div>
+<p class="lead">En sändning skriver en sparad .ady- eller .oca-fil till ett högtalarförval i din receiver. Den ersätter kalibreringen i den förinställningen. NexusDeck hittar din receiver i nätverket. Innan något skrivs kontrollerar appen filen mot vad receivern rapporterar: MultEQ-versionen, den receivermodell filen gjordes för och, för en .oca, filterlayouten. En avvikelse blockeras och bladet säger varför. Appen frågar innan den ersätter en förinställning och skickar sedan till det högtalarförval du väljer. Använd det för att läsa in en kalibrering du gjort med MultEQ Editor, A1 Evo eller ett annat verktyg.</p>
+<p>NexusDeck skickar filen som den är sparad. Den mäter inte, den bygger inga kurvor och den skickar aldrig mätningar som .frd, REW .txt, .liveproject eller .mqx. En sändning skriver filens filter och de högtalarnivåer, avstånd och delningsfrekvenser som filen innehåller till den förinställningen. NexusDeck kan inte redigera de värdena; använd AVR Maestro om du vill ändra dem för hand. Det finns tre sätt:</p>
+<ol class="steps"><li><b>Från en kurva.</b> På kurvsidan har kortet <b>Skicka till receiver</b> knapparna <b>Skicka till Preset 1</b> och <b>Skicka till Preset 2</b>.</li><li><b>Från Curve Studio.</b> Sändningsknapparna där gör samma sak.</li><li><b>Från fliken Presets.</b> <b>Skicka till Preset N</b> ber dig först välja en fil, som visas nedan.</li></ol>
+<div class="note"><b>Vad kan gå fel.</b> Om ingen receiver är ihopparad ber kortet dig para ihop en först. Se <a href="/sv/guide/connect-a-receiver/">Anslut en receiver</a>. Bilderna på den här sidan kommer från den inbyggda demoreceivern, "Marantz CINEMA 30 (DEMO)", så ingenting lämnade enheten.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kompatibilitet</div><h2>Appen blockerar filer som inte passar</h2></div>
-<p class="lead">Innan något skrivs kontrolleras filen mot mottagaren. Det första problemet som hittas blockerar sändningen.</p><table class="t"><thead><tr><th>Utlåtande</th><th>Betydelse</th></tr></thead><tbody><tr><td>Kompatibel</td><td>"Compatible with {receiver}". Nivå och modell stämmer</td></tr><tr><td>Blockerad, nivå</td><td>Filen riktar sig mot en nivå och mottagaren rapporterar en annan</td></tr><tr><td>Blockerad, modell</td><td>Filen gjordes för en annan modell. Kör ditt kalibreringsverktyg mot den här mottagaren och exportera en ny</td></tr><tr><td>Blockerad, .oca</td><td>En .oca-fil kan bara skickas till en MultEQ XT32-mottagare</td></tr><tr><td>Blockerad, övrigt</td><td>En exempelfil, eller en nivå eller modell som appen inte kunde läsa</td></tr><tr><td>Varning</td><td>Avvikelse i gränssnittsversion. En dialogruta "Send anyway?" öppnas</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Välj en fil</div><h2>Välj filen att skicka</h2></div>
+<div class="feat"><div><p class="lead">Från fliken Presets listar det första bladet dina kurvfiler. "Välj en fil. Inget skickas förrän du bekräftar i nästa steg."</p>
+<ol class="steps"><li><b>Läs varje rad.</b> Den anger namn, format, vilken modell den gjordes för och antalet kanaler, till exempel "Living Room - Main Seat | .ady · Marantz CINEMA 30 · 13 kanaler".</li><li><b>Hoppa över en Blockerad rad.</b> En fil gjord för en annan modell är nedtonad med orsaken. Här: "Blockerad: den här filen riktar sig mot Marantz SR8012, men den ihopparade AVR:en är CINEMA 30 (DEMO). AVR:en kommer att avvisa sändningen vid chassikontrollen på trådnivå."</li><li><b>Tryck på en fil</b> som passar. Sändningsbladet öppnas.</li></ol>
+<p>Exempelfilen lyder "Ingen, en exempelfil som inte kan skickas". Den finns där för att visa hur appen fungerar.</p></div>
+<div class="shots one"><img alt="Filväljaren för Skicka till Preset 1 med en Blockerad rad för en fil gjord för en annan modell och fyra andra kurvfiler" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> En blockerad fil går inte att få att passa. Appens råd vid modellskillnad är: "För att få fram en chassimatchad fil, kör MultEQ Mobile mot den här AVR:en och exportera en ny kalibrering." Se <a href="/sv/guide/supported-receivers/">Receivrar som stöds</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bekräfta och förlopp</div><h2>Den frågar, och håller dig sedan informerad</h2></div>
-<p class="lead">Bekräftelsedialogen har titeln "Replace {preset}?". Om mottagaren står i standby erbjuder appen att slå på den. Innan den skriver sparar appen en säkerhetskopia av den presetens inställningar. Se <a href="/sv/guide/presets-and-backups/">Presets och säkerhetskopior</a>.</p><p class="lead">Förloppet visar "Step {step} of {total}" med fasen, antalet skickade filter och förfluten tid. Låt skärmen vara öppen tills den är klar. När det är slut ser du "Send complete" eller "Send failed", och mottagaren sätts tillbaka på den preset den stod på.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bladet</div><h2>Ställ in sändningen</h2></div>
+<div class="feat rev"><div><p class="lead">Bladet har rubriken <b>Skicka till Preset 1</b> (eller det preset du valde). Det visar filen, sedan tre val och en kompatibilitetskontroll.</p>
+<ol class="steps"><li><b>Kontrollera filraden</b>, till exempel "MultEQ XT32 · Kalibreringsformatversion 00.08 · 13 kanaler".</li><li><b>Välj receiver.</b> Demon listas först. Riktiga receivrar är märkta LIVE.</li><li><b>Välj Speaker Preset.</b> Det aktiva är markerat, som i <b>Preset 1 · aktivt</b>. Att skicka till det aktiva presetet lägger till "Speaker Preset 1 är det aktiva. Den här sändningen ersätter kalibreringen du lyssnar på."</li><li><b>Välj målkurva</b> för en .ady: <b>Plan</b>, <b>Referens</b> eller <b>Av (förbikoppling)</b>. En .oca skickas som den är, och inställningar den inte innehåller visar "Lagras inte i den här filen".</li><li><b>Läs kompatibilitetsraden</b>, till exempel "Kompatibel med Marantz CINEMA 30 (DEMO)", och tryck sedan på sändningsknappen.</li></ol></div>
+<div class="shots one"><img alt="Sändningsblad med demoreceivern, Preset 1 markerat som aktivt, målkurvvalen och en kompatibel rad" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> En receiver som inte har rapporterat hur många presets den har erbjuds bara Preset 1. Uppdatera den på <a href="/sv/guide/connect-a-receiver/">fliken Anslut</a>. Målkurvan är en sändningsinställning, inte en del av filen.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Verifiering och fel</div><h2>Vad kontrollen kan och inte kan bevisa</h2></div>
-<p class="lead">Efter en sändning läser appen om vilken preset som är aktiv. Den kan inte läsa tillbaka filtren, så ett verifierat resultat bevisar aldrig koefficienterna. Om kontrollen flaggar ett problem anger meddelandet varför.</p><p class="lead">Ett fel anger om presetten kan ha ändrats. Om presetten innehåller Dirac Live-filter frågar appen innan den raderar dem. Se <a href="/sv/guide/dirac-live/">Dirac Live</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kompatibilitet</div><h2>Hur filen kontrolleras</h2></div>
+<p class="lead">Innan något skrivs kontrolleras filen mot receivern. Resultatet är ett av tre.</p>
+<table class="t"><thead><tr><th>Resultat</th><th>Vad det betyder</th></tr></thead><tbody><tr><td>Kompatibel</td><td>Allt stämmer. Sändningsknappen är på.</td></tr><tr><td>Varning</td><td>Modellen skiljer sig. En dialogruta frågar dig innan sändningen går vidare.</td></tr><tr><td>Blockerad</td><td>En fel eller okänd MultEQ-nivå, en modell som receivern avvisar, eller en exempelfil. Sändningsknappen är av.</td></tr></tbody></table>
+<p>En .oca har en regel till: "Blockerad: en .oca-fil kan bara skickas till en MultEQ XT32-receiver." Appen känner bara till filterlayouten för XT32-receivrar, så på alla andra skickar den ingenting.</p>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratis sändningar</div><h2>15 för alltid, preset 1</h2></div>
-<p class="lead">Gratis sändningar går endast till högtalarpreset 1, 15 gånger totalt, och Dirac-sändningar räknas. Demomottagaren är undantagen. Arket visar "Free: x of 15 sends used". Om antalet inte kan läsas pausas sändning i stället för att anta noll. Pro tar bort gränsen och låser upp preset 2.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bekräfta</div><h2>Bekräfta ersättningen</h2></div>
+<div class="feat"><div><p class="lead">Bekräftelsedialogen anger presetet, här <b>Ersätta Speaker Preset 1 · Movies?</b>. "Movies" är namnet som presetet fått i appen.</p>
+<ol class="steps"><li><b>Läs texten.</b> Den anger filen, presetet och receivern, och säger att filen ersätter kalibreringen och högtalarinställningarna i det presetet. För demon säger den att sändningen stannar i appen och inte når någon receiver.</li><li><b>Notera säkerhetskopian.</b> En kopia av presetet sparas först, under Säkerhetskopior på fliken Presets, men den här appen kan ännu inte skriva tillbaka en kopia till en receiver.</li><li><b>Tryck på Skicka utan återställbar säkerhetskopia</b> för att gå vidare, eller <b>Avbryt</b>.</li></ol>
+<p>Receivern växlas till det presetet för sändningen och växlas sedan tillbaka till det preset den stod på. Se <a href="/sv/guide/presets-and-backups/">Presets och säkerhetskopior</a>.</p></div>
+<div class="shots one"><img alt="Bekräftelsedialog med rubriken Ersätta Speaker Preset 1 Movies med Avbryt och Skicka utan återställbar säkerhetskopia" srcset="/screenshots/send-03-confirm-662.webp 662w, /screenshots/send-03-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-03-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om säkerhetskopian missade några högtalarinställningar erbjuder en andra dialogruta <b>Avbryt</b> eller <b>Skicka ändå</b>. Om presetet innehåller Dirac Live-filter frågar "Radera Dirac Live på Speaker Preset 1?" först, med <b>Radera och skicka</b>. Se <a href="/sv/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Standby</div><h2>Om receivern sover</h2></div>
+<p class="lead">En sändning kräver att receivern är på. Om den är i standby frågar appen "Receivern är i standby" med <b>Slå på</b>, och säger att inget har skickats än.</p>
+<ul><li>"Receivern rapporterade inte påslagning inom" ett antal sekunder betyder att den inte vaknade. Inget annat skickades.</li><li>"Kunde inte läsa om receivern är på (Telnet, port 23). Inget skickades." betyder att appen inte kunde nå den.</li></ul>
+<p>Fler åtgärder finns under <a href="/sv/guide/troubleshooting/">Felsökning</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Förlopp</div><h2>Följ sändningen och slutför</h2></div>
+<div class="feat rev"><div><p class="lead">Förloppsskärmen bockar av sju steg. Det finns ingen procentsats, och en sändning kan ta flera minuter. Låt skärmen vara öppen.</p>
+<ol class="steps"><li><b>Vänta</b> genom <b>Ansluter och går in i kalibreringsläge</b>, <b>Skickar högtalarkonfiguration</b>, <b>Skickar målkurvor</b>, <b>Skickar filterkoefficienter</b>, <b>Slutför</b>, <b>Genomför</b> och <b>Släpper kalibreringslåset</b>.</li><li><b>Läs Sändningen klar.</b> "Kalibreringen skrevs till Speaker Preset 1 på CINEMA 30 (DEMO). Presetets tidigare tillstånd finns i din säkerhetskopiehistorik."</li><li><b>Kontrollera presetraden.</b> "Receivern står på Speaker Preset 1, det preset den stod på före sändningen."</li><li><b>Dela, om du vill.</b> <b>Dela den här filen</b> "Delar filen som den finns i ditt bibliotek. Målkurvvalet som gjordes i sändningsbladet ingår inte i filen."</li><li><b>Tryck på Klar.</b></li></ol></div>
+<div class="shots one"><img alt="Skärmen Sändningen klar med sju slutförda steg, raden om vad som skrevs, Dela den här filen och Klar" srcset="/screenshots/send-05-done-662.webp 662w, /screenshots/send-05-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-05-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad som kan gå fel.</b> "Sändningen misslyckades" anger orsaken och om förinställningen kan ha ändrats. Efter en sändning läser appen vilken förinställning som är aktiv.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratis</div><h2>Gratis sändningar och Speaker Preset 2</h2></div>
+<div class="feat"><div><p class="lead">Free ger 15 sändningar under appens livstid, bara till Speaker Preset 1. Dirac Live-sändningar räknas mot dem. Sändningar till demoreceivern räknas inte, och demon är öppen för alla presets.</p>
+<ol class="steps"><li><b>På demon</b> kan Free prova en sändning till Preset 2. <b>Skicka till Preset 2</b> öppnar samma filväljare.</li><li><b>I bladet</b> kan Preset 2 väljas på demon. I den här bilden stod demon på Preset 2, så det står <b>Preset 2 · aktivt</b>.</li><li><b>På en riktig receiver</b> är Preset 2 Pro: "Att skicka till Speaker Preset 2 är en Pro-funktion. Lås upp Pro för att skicka till vilket Speaker Preset som helst."</li></ol>
+<p>Ett chip i bladet visar hur många gratis sändningar som är kvar, till exempel "12 av 15 gratis sändningar kvar". Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p></div>
+<div class="gallery"><figure><img alt="En Free-användare väljer en fil för Skicka till Preset 2 på demoreceivern, med samma Blockerade rad och fillista" srcset="/screenshots/free-02-send-preset2-662.webp 662w, /screenshots/free-02-send-preset2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-02-send-preset2.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Steg 1: välj en fil för Preset 2.</figcaption></figure><figure><img alt="Sändningsblad på demon med Preset 2 markerat som aktivt och raden om att den här sändningen ersätter kalibreringen du lyssnar på" srcset="/screenshots/free-03-sheet-preset2-662.webp 662w, /screenshots/free-03-sheet-preset2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-03-sheet-preset2.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Steg 2: bladet riktat mot Preset 2.</figcaption></figure></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Du har använt alla 15 gratis sändningar. Lås upp Pro för obegränsade sändningar till vilket Speaker Preset som helst." Om antalet inte går att läsa pausas sändningen i stället för att räknas som noll. För att skicka en redigering i stället för den lagrade filen, se <a href="/sv/guide/send-an-edit/">Skicka en redigering</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +366,24 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Hur många sändningar ger Free?</summary><div class="body">Femton totalt, endast till högtalarpreset 1. Dirac-sändningar räknas med, och demomottagaren gör det inte.</div></details>
-    <details><summary>Varför är min fil blockerad?</summary><div class="body">Filens nivå eller modell stämmer inte med mottagaren, eller så är det en .oca för en annan mottagare än MultEQ XT32. Gör en ny kalibrering för den mottagaren.</div></details>
-    <details><summary>Bekräftar appen att filtren hamnade rätt?</summary><div class="body">Den läser bara om den aktiva presetten. Mottagaren kan inte rapportera tillbaka sina filter, så kontrollen bevisar dem aldrig.</div></details>
-    <details><summary>Hur lång tid tar en sändning?</summary><div class="body">Det kan ta flera minuter. Låt förloppsskärmen vara öppen tills den är klar.</div></details>
+    <details open><summary>Hur många sändningar ger Free?</summary><div class="body">Femton under appens livstid, bara till Speaker Preset 1. Dirac Live-sändningar räknas mot dem. Sändningar till demoreceivern räknas inte.</div></details>
+    <details><summary>Varför är min fil blockerad?</summary><div class="body">Den gjordes för en annan modell eller MultEQ-nivå, eller så är det en .oca för en receiver som inte är MultEQ XT32. Gör en ny kalibrering för den här receivern.</div></details>
+    <details><summary>Varför säger knappen utan återställbar säkerhetskopia?</summary><div class="body">Appen sparar en kopia av presetet först, men kan ännu inte skriva tillbaka den kopian till en receiver.</div></details>
+    <details><summary>Bekräftar appen att filtren hamnade rätt?</summary><div class="body">Den läser vilket preset som är aktivt efter sändningen. Receivern kan inte rapportera sina filter, så kontrollen bevisar dem aldrig.</div></details>
+    <details><summary>Hur lång tid tar en sändning?</summary><div class="body">Det kan ta flera minuter. Det finns ingen procentsats; låt förloppsskärmen vara öppen tills den är klar.</div></details>
+    <details><summary>Ingår målkurvan i filen?</summary><div class="body">Nej. Plan, Referens eller Av (förbikoppling) är en sändningsinställning. Dela den här filen delar filen som den finns i ditt bibliotek.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Redigera kurvans förstärkning</h3><p>Placera förstärkningssänkningar på en lagrad kurva, 0 till -12 dB, sparade i appen vid sidan av filen.</p></a>
+      <a class="gcard" href="/sv/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Skicka en redigering</h3><p>Skicka en sparad redigering till Speaker Preset 1 som ett beräknat filter, bekräfta och se den bli klar.</p></a>
+      <a class="gcard" href="/sv/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Ångra en skickad redigering</h3><p>Ångra en skickad redigering genom att skicka den lagrade filen till Preset 1 igen. Det räknas som en sändning.</p></a>
+      <a class="gcard" href="/sv/guide/compare-curves/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Jämför kurvor</h3><p>Pro: lägg två kurvor över varandra, läs skillnadsfältet och A / B-analysen, eller skriv var och en till en förinställning.</p></a>
+    </div>
   </div>
 </section>
 
@@ -300,9 +411,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

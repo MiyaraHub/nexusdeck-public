@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusDeck-funksjoner: bibliotek, editor, sending og sammenligning</title>
+<meta name="description" content="Hver NexusDeck-funksjon med et ekte skjermbilde: kurvebiblioteket, diagrammer, forsterkningseditoren, sending til et preset, sammenligning, Batch Map, Dirac Live og sikkerhetskopi." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/nb/features/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/features/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/features/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/features/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/features/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/features/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/features/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/features/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/features/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/features/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/features/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/features/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/features/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/features/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/features/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/features/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/features/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/features/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/features/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/features/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/features/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/features/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/features/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/features/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/features/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/features/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/features/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/features/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/features/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/features/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/features/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/features/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="nb_NO" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="NexusDeck-funksjoner: bibliotek, editor, sending og sammenligning" />
+<meta property="og:description" content="Hver NexusDeck-funksjon med et ekte skjermbilde: kurvebiblioteket, diagrammer, forsterkningseditoren, sending til et preset, sammenligning, Batch Map, Dirac Live og sikkerhetskopi." />
+<meta property="og:url" content="https://nexusdeck.app/nb/features/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NexusDeck-funksjoner: bibliotek, editor, sending og sammenligning" />
+<meta name="twitter:description" content="Hver NexusDeck-funksjon med et ekte skjermbilde: kurvebiblioteket, diagrammer, forsterkningseditoren, sending til et preset, sammenligning, Batch Map, Dirac Live og sikkerhetskopi." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Et kalibreringsbibliotek for .ady-, .oca-, Dirac Live- og MultEQ-X-filer, for AV-receivere fra Denon og Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "nb"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusdeck.app/features/#page",
+      "url": "https://nexusdeck.app/features/",
+      "name": "Alt NexusDeck gjør, på én side",
+      "description": "Hver NexusDeck-funksjon med et ekte skjermbilde: kurvebiblioteket, diagrammer, forsterkningseditoren, sending til et preset, sammenligning, Batch Map, Dirac Live og sikkerhetskopi.",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "nb"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/features/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Hvilke filer kan NexusDeck sende til en mottaker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En lagret .ady- eller .oca-fil, en redigert .ady- eller .oca-kurve kun til Preset 1, og en Dirac Live-sending du har spilt inn selv. Målinger som .frd, REW .txt, .liveproject og .mqx er bare til visning og blir aldri sendt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Lager kurveeditoren nye filtre?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nei. Editoren legger inn forsterkningskutt fra 0 dB til -12 dB på et filter den lagrede filen allerede har, og beholder resultatet som en redigering ved siden av filen. Den lagrede filen blir aldri erstattet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvilke funksjoner er Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sammenligning av flere kurver, bytte av høyttalerpreset fra Gjør aktiv eller den øvre linjen, Quick / Smart Select, Batch Map og sikkerhetskopifiler for biblioteket (.ndbackup). Pro fjerner også Free-grensene for sendinger, kurvefiler og mottakere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan NexusDeck endre høyttalernivåer, avstander eller delefrekvenser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AVR Maestro er appen for å endre dem. Høyttalerinnstillinger i NexusDeck viser dem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fungerer den på et nettbrett?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. På et nettbrett flyttes de fire fanene til en sidelinje, og biblioteket viser listen og kurven side om side."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hjem",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Funksjoner",
+      "item": "https://nexusdeck.app/features/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Hopp til innhold</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/nb/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Søk i guiden..." data-i18n-empty="Ingen treff for" data-i18n-language="Språk">
+      <a href="/nb/features/" class="active">Funksjoner</a>
+      <a href="/nb/guide/">Brukerguide</a>
+      <a href="/nb/guide/free-and-pro/">Gratis og Pro</a>
+      <a href="/nb/guide/supported-receivers/">Mottakere</a>
+      <a href="/nb/faq/">FAQ</a>
+      <a href="/nb/download/" class="cta">Last ned</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/nb/">Hjem</a> &rsaquo; Funksjoner</div>
+    <div class="eyebrow">Funksjoner</div>
+    <h1>Alt NexusDeck gjør, <span class="g">på én side</span></h1>
+    <p>Seksten funksjoner, hver vist på den innebygde demomottakeren, hver lenket til sin trinn-for-trinn-veiledning. Og en enkel liste over hva appen ikke gjør.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bibliotek</div><h2>Hver kalibreringsfil, i ett bibliotek</h2></div>
+<div class="feat"><div><p class="lead">Importer .ady- og .oca-filene som MultEQ Editor, A1 Evo AcoustiX og ratbuddyssey lager. Hver fil kontrolleres ved import og lagres på enheten din, med kanaler, filtre og høyttalerdata klare til å bla i.</p>
+<ul class="lead"><li>Søket leser navn, notater og tagger</li><li>Filterbrikker for .ady, .oca, Stjernemerket og mappene dine</li><li>Sorter nyeste først, høyest vurdert først eller etter navn</li><li>Liste- eller rutenettvisning, og trykk og hold for å velge flere</li></ul>
+<p><a href="/nb/guide/library-and-import/">Les bibliotekveiledningen</a></p></div>
+<div class="shots one"><img alt="Fanen Kurver med importerte .ady- og .oca-kalibreringsfiler, med søk og filterbrikker øverst" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Organiser</div><h2>Mapper, tagger, vurderinger og notater</h2></div>
+<div class="feat rev"><div><p class="lead">Gi hver kurve en stjernevurdering, et notat om rommet og sitteplassen, en mappe og så mange tagger du vil. Når en kurve er vurdert, kan biblioteket sortere den beste øverst.</p>
+<ul class="lead"><li>Mapper og tagger administreres fra Innstillinger</li><li>Flytt flere kurver til en mappe samtidig</li><li>Notater søkes sammen med navn</li><li>Filtrer biblioteket etter vurdering</li></ul>
+<p><a href="/nb/guide/folders-tags-search/">Les organiseringsveiledningen</a></p></div>
+<div class="shots one"><img alt="Kortet Organiser på en kurves detaljside med en vurdering, notater, en mappe og taggen Filmkveld" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Diagrammer</div><h2>Hver kanal i ett diagram</h2></div>
+<div class="feat"><div><p class="lead">Kurvesiden tegner hver kanals korreksjon fra 20 Hz til 20 kHz. Trykk på en kanalbrikke for å isolere den, eller vis alle kanaler samtidig for å se hvordan de ligger i forhold til hverandre.</p>
+<ul class="lead"><li>Dra på diagrammet for å få en frekvensavlesning</li><li>Utjevning fra 1/1 til 1/48 oktav, bare for tegningen</li><li>Den lagrede kurven vises stiplet bak den utjevnede</li><li>Del diagrammet som PNG eller dataene som CSV</li></ul>
+<p><a href="/nb/guide/curve-page-and-charts/">Les diagramveiledningen</a></p></div>
+<div class="shots one"><img alt="En kurveside med alle kanaler tegnet sammen i ett frekvensresponsdiagram" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Detaljer</div><h2>Filtre, impuls og gruppeforsinkelse</h2></div>
+<div class="feat rev"><div><p class="lead">Detaljsiden viser hva filen inneholder: mottakeren den kom fra, MultEQ-typen, hver kanals avstand, nivå og delefrekvens, og diagrammer for filteret, impulsresponsen og gruppeforsinkelsen.</p>
+<ul class="lead"><li>Filfakta i én tabell</li><li>Avstand, nivå og delefrekvens per kanal, lest fra filen</li><li>Bryter for impuls og gruppeforsinkelse per kanal</li><li>Del den lagrede filen byte for byte</li></ul>
+<p><a href="/nb/guide/curve-details/">Les detaljveiledningen</a></p></div>
+<div class="shots one"><img alt="Kurvens detaljside med et filterdiagram per kanal og en bryter for impuls og gruppeforsinkelse" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sammenlign, Pro</div><h2>Legg to kurver over hverandre</h2></div>
+<div class="feat"><div><p class="lead">Velg kurve A og kurve B og se dem lagt over hverandre eller side om side, med differansen tegnet under. Med nøyaktig to kurver legger A / B-analysen til båndgjennomsnitt og en tabell ved faste frekvenser.</p>
+<ul class="lead"><li>Overlegg eller side om side</li><li>Båndgjennomsnitt fra subbass til diskant</li><li>En tabell ved 12 faste frekvenser</li><li>Skriv A til Preset 1 og B til Preset 2 fra samme skjerm</li></ul>
+<p><a href="/nb/guide/compare-curves/">Les sammenligningsveiledningen</a></p></div>
+<div class="shots one"><img alt="Curve Studio i sammenligningsmodus med to kurver lagt over hverandre og differansen mellom dem tegnet under" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kurveredigering</div><h2>Legg inn forsterkningskutt på en lagret kurve</h2></div>
+<div class="feat rev"><div><p class="lead">Legg til punkter på en hvilken som helst kanal og trekk dem ned, fra 0 dB til -12 dB mellom 20 Hz og 20 kHz. Appen beregner filteret og viser at det følger punktene dine. Redigeringen lagres ved siden av filen, og selve filen endres aldri.</p>
+<ul class="lead"><li>Opptil 16 punkter per kanal</li><li>Juster 0,5 dB om gangen, angre og gjør om</li><li>Kopier én kanals punkter til en gruppe eller til alle kanaler</li><li>Et fullskjermsdiagram i liggende format</li></ul>
+<p><a href="/nb/guide/edit-gains/">Les editorveiledningen</a></p></div>
+<div class="shots one"><img alt="Kurveeditoren med et forsterkningskuttpunkt lagt inn og justert ned på venstre frontkanal" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Send</div><h2>Send en fil til et høyttalerpreset</h2></div>
+<div class="feat"><div><p class="lead">Velg en mottaker og et høyttalerpreset, så skriver NexusDeck filen over hjemmenettverket ditt. Den kontrollerer filen mot mottakeren først og blokkerer en fil som ikke passer.</p>
+<ul class="lead"><li>Målkurve Flat, Referanse eller Av for .ady</li><li>En sikkerhetskopi av presetet lagres før hver .ady- eller .oca-sending</li><li>Sju navngitte trinn mens den skriver, aldri en falsk prosentverdi</li><li>Mottakeren går tilbake til presetet den sto på</li></ul>
+<p><a href="/nb/guide/send-to-receiver/">Les sendeveiledningen</a></p></div>
+<div class="shots one"><img alt="Sendearket med demomottakeren, høyttalerpreset 1 og målkurven Flat valgt" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redigert sending</div><h2>Send redigeringen din, med angring med ett trykk</h2></div>
+<div class="feat rev"><div><p class="lead">En redigert .ady eller .oca går til Preset 1 som et beregnet filter, og appen sier det. Etterpå sender en angreknapp den lagrede filen på nytt, og appen forteller deg tydelig at angringen ikke kan verifiseres.</p>
+<ul class="lead"><li>Kun Preset 1, Preset 2 endres ikke</li><li>Merket som beregnet, ikke målt</li><li>Angre sender den lagrede filen på nytt</li><li>Kalles aldri verifisert, fordi filtre ikke kan leses tilbake</li></ul>
+<p><a href="/nb/guide/send-an-edit/">Les veiledningen for redigert sending</a></p></div>
+<div class="shots one"><img alt="Skjermen for fullført sending for en redigert kurve som tilbyr å angre ved å sende den lagrede filen til Preset 1" srcset="/screenshots/editsend-04-undo-offered-662.webp 662w, /screenshots/editsend-04-undo-offered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-04-undo-offered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Batch Map, Pro</div><h2>Fyll begge preset med én bekreftelse</h2></div>
+<div class="feat"><div><p class="lead">Velg to filer, så skriver Batch Map den ene til høyttalerpreset 1 og den andre til høyttalerpreset 2. Hvert preset sikkerhetskopieres først, og mottakeren går tilbake til presetet den startet på.</p>
+<ul class="lead"><li>Fyll preset i rekkefølge, eller bytt dem</li><li>En målkurve per preset</li><li>Én bekreftelse for begge skrivingene</li><li>En resultatlinje per preset</li></ul>
+<p><a href="/nb/guide/batch-map/">Les Batch Map-veiledningen</a></p></div>
+<div class="shots one"><img alt="Batch Map med én kurvefil tildelt høyttalerpreset 1 og en annen tildelt høyttalerpreset 2" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Presets</div><h2>Se og bytt høyttalerpreset</h2></div>
+<div class="feat rev"><div><p class="lead">Fanen Presets viser hvert høyttalerpreset på mottakeren, hvilket som er aktivt og hva som sist ble sendt til det. Gjør et preset aktivt med tilbakelesing, og gi presetene navn så du husker hvilket som er hvilket.</p>
+<ul class="lead"><li>Aktivt preset er merket på hver skjerm</li><li>Send en kurve rett til Preset 1 eller 2</li><li>Sammenlign sist sendt mellom de to presetene</li><li>Bytt fra Gjør aktiv eller den øvre linjen med Pro</li></ul>
+<p><a href="/nb/guide/presets-and-backups/">Les presetveiledningen</a></p></div>
+<div class="shots one"><img alt="Fanen Presets med høyttalerpreset 1 og høyttalerpreset 2 på demomottakeren, med det aktive merket" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Høyttalerinnstillinger</div><h2>Nivåer, avstander og delefrekvenser, lest</h2></div>
+<div class="feat"><div><p class="lead">Høyttalerinnstillinger leser nivå, avstand og delefrekvens for hver kanal fra mottakeren én gang når du åpner siden. Bruk AVR Maestro for å endre dem.</p>
+<ul class="lead"><li>Én lesing per åpning, bare lesespørringer</li><li>Hvor hver verdi kom fra, er merket</li><li>Gi et preset et navn, lagret i denne appen</li><li>Oppdater det aktive presetet</li></ul>
+<p><a href="/nb/guide/speaker-settings/">Les veiledningen for høyttalerinnstillinger</a></p></div>
+<div class="shots one"><img alt="Høyttalerinnstillinger med hver kanal og dens nivå, avstand og delefrekvens lest fra demomottakeren" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sikkerhetskopier av forhåndsinnstillinger</div><h2>En sikkerhetskopi før hver kurvesending</h2></div>
+<div class="feat rev"><div><p class="lead">Hver .ady- eller .oca-sending lagrer presetets innstillinger først, og Sikkerhetskopier nå lagrer det aktive presetet når som helst uten å sende noe. Listen beholder hver sikkerhetskopi med dato og mottaker.</p>
+<ul class="lead"><li>Automatisk sikkerhetskopi før hver .ady- eller .oca-sending</li><li>Sikkerhetskopier nå, ingenting sendes</li><li>Slett en sikkerhetskopi du ikke trenger lenger</li><li>Gjenoppretting vises som utilgjengelig, med årsakene</li></ul>
+<p><a href="/nb/guide/preset-backups/">Les veiledningen for sikkerhetskopier</a></p></div>
+<div class="shots one"><img alt="Listen over presetsikkerhetskopier med en sikkerhetskopi av høyttalerpreset 1 lagret fra demomottakeren" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live-spor, lest, byttet og sendt</h2></div>
+<div class="feat"><div><p class="lead">På en mottaker som lister Dirac Live leser appen sporene, bytter mellom dem med tilbakelesing, og spiller av en Dirac Live-sending du har spilt inn selv. Den bygger eller endrer aldri et filter.</p>
+<ul class="lead"><li>Sporenavn lest fra mottakeren</li><li>Bytt og bekreft mottakerens svar</li><li>Spill av din egen innspilte sending til et spor</li><li>Beholdt, ikke beholdt eller ukjent, lest tilbake etter sendingen</li></ul>
+<p><a href="/nb/guide/dirac-live/">Les Dirac Live-veiledningen</a></p></div>
+<div class="shots one"><img alt="Arket Endre Dirac Live med sporene demomottakeren rapporterer" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Målinger</div><h2>Målinger ved siden av kurvene dine</h2></div>
+<div class="feat rev"><div><p class="lead">Importer .frd-, REW .txt-, Dirac Live .liveproject- og MultEQ-X .mqx-filer for å se dem ved siden av kurvene de ga. Vis hver høyttaler og mikrofonposisjon i diagram, og sammenlign dem med Pro.</p>
+<ul class="lead"><li>Responser per høyttaler og mikrofonposisjon</li><li>MultEQ-X-målkurver og høyttalerinnstillinger</li><li>Holdt under sin egen overskrift i biblioteket</li><li>Teller ikke med i Free-filgrensen</li></ul>
+<p><a href="/nb/guide/measurements/">Les målingsveiledningen</a></p></div>
+<div class="shots one"><img alt="En MultEQ-X-målingsfil vist som et responsdiagram i målingsvisningen" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bibliotekssikkerhetskopi, Pro</div><h2>Hele biblioteket ditt i én fil</h2></div>
+<div class="feat"><div><p class="lead">Sikkerhetskopier nå skriver kurver, målinger, mapper, tagger og presetsikkerhetskopier inn i én .ndbackup-fil. Gjenopprett fra sikkerhetskopi slår den sammen med biblioteket eller erstatter biblioteket med den.</p>
+<ul class="lead"><li>Én fil for hele biblioteket</li><li>Redigeringer følger kurvene sine</li><li>Slå sammen eller erstatt ved gjenoppretting</li><li>Lagrede sikkerhetskopier listet på fanen Sikkerhetskopi</li></ul>
+<p><a href="/nb/guide/library-backup/">Les veiledningen for bibliotekssikkerhetskopi</a></p></div>
+<div class="shots one"><img alt="Dialogen Eksporter bibliotek med en liste over hva en .ndbackup-fil inneholder" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Prøv den og ta den med overalt</div><h2>En demomottaker, telefon og nettbrett</h2></div>
+<div class="feat rev"><div><p class="lead">Den innebygde demomottakeren lar deg gå gjennom hver flyt før du eier en støttet mottaker, og sendinger til den bruker aldri en gratis sending. På et nettbrett flyttes fanene til en sidelinje, og biblioteket viser listen og kurven side om side.</p>
+<ul class="lead"><li>Demoen kjører inne i appen, ingenting på nettverket</li><li>Fjern demoen fra Innstillinger</li><li>Bibliotek med to ruter på et nettbrett</li><li>Fullskjermseditor i liggende format</li></ul>
+<p><a href="/nb/guide/demo-receiver/">Les demoveiledningen</a></p></div>
+<div class="shots one"><img alt="Biblioteket på et nettbrett med kurvelisten til venstre og den valgte kurvens diagram til høyre" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section id="coming-soon"><div class="wrap"><div class="section-head"><div class="eyebrow">På vei</div><h2>Kommer snart</h2></div>
+<ul class="lead">
+<li><span class="status-tag">Kommer snart</span> <b>Gjenopprett en preset-sikkerhetskopi.</b> Sett en sikkerhetskopiert høyttalerpreset tilbake på mottakeren fra NexusDeck.</li>
+<li><span class="status-tag">Kommer snart</span> <b>Høyttalerinnstillinger fra NexusDeck.</b> Still inn nivå, avstand og delefrekvens for hver høyttaler i appen, med hver verdi lest tilbake fra mottakeren.</li>
+<li><span class="status-tag">Kommer snart</span> <b>Rediger og send en MultEQ-X-fil.</b> Rediger et .mqx-prosjekt i NexusDeck og send det til mottakeren.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ærlige begrensninger</div><h2>Hva NexusDeck ikke gjør</h2></div>
+<ul class="lead">
+<li>Den måler ikke rommet ditt og lager ikke en kurve. Ta med filer fra MultEQ Editor, A1 Evo AcoustiX, ratbuddyssey, REW eller Dirac Live.</li>
+<li>Høyttalerinnstillinger viser nivåene, avstandene og delefrekvensene mottakeren har, og <a href="https://avrmaestro.com">AVR Maestro</a> stiller dem inn inntil videre. Se <a href="#coming-soon">Kommer snart</a>.</li>
+<li>Den sender aldri en måling. .frd-, REW .txt-, .liveproject- og .mqx-filer er til visning.</li>
+<li>Den bygger og redigerer ingen Dirac Live-filtre. Den spiller av en sending du har spilt inn selv.</li>
+<li>Redigeringer kutter bare, fra 0 dB til -12 dB, og en redigert kurve går kun til Preset 1.</li>
+<li>Å gjenopprette en preset-sikkerhetskopi til mottakeren vises som utilgjengelig i dag, med årsakene. Se <a href="#coming-soon">Kommer snart</a>.</li>
+</ul>
+<p><a href="/nb/guide/free-and-pro/">Sammenlign Free og Pro</a> eller <a href="/nb/guide/">åpne hele brukerveiledningen</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Vanlige spørsmål</div>
+      <h2>Spørsmål om funksjoner</h2>
+    </div>
+    <details open><summary>Hvilke filer kan NexusDeck sende til en mottaker?</summary><div class="body">En lagret .ady- eller .oca-fil, en redigert .ady- eller .oca-kurve kun til Preset 1, og en Dirac Live-sending du har spilt inn selv. Målinger som .frd, REW .txt, .liveproject og .mqx er bare til visning og blir aldri sendt.</div></details>
+    <details><summary>Lager kurveeditoren nye filtre?</summary><div class="body">Nei. Editoren legger inn forsterkningskutt fra 0 dB til -12 dB på et filter den lagrede filen allerede har, og beholder resultatet som en redigering ved siden av filen. Den lagrede filen blir aldri erstattet.</div></details>
+    <details><summary>Hvilke funksjoner er Pro?</summary><div class="body">Sammenligning av flere kurver, bytte av høyttalerpreset fra Gjør aktiv eller den øvre linjen, Quick / Smart Select, Batch Map og sikkerhetskopifiler for biblioteket (.ndbackup). Pro fjerner også Free-grensene for sendinger, kurvefiler og mottakere.</div></details>
+    <details><summary>Kan NexusDeck endre høyttalernivåer, avstander eller delefrekvenser?</summary><div class="body">AVR Maestro er appen for å endre dem. Høyttalerinnstillinger i NexusDeck viser dem.</div></details>
+    <details><summary>Fungerer den på et nettbrett?</summary><div class="body">Ja. På et nettbrett flyttes de fire fanene til en sidelinje, og biblioteket viser listen og kurven side om side.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ha alle kalibreringer på ett sted</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommer til Android, iPhone, iPad, Mac og Windows. Se hvor hver butikk står.</p>
+    <div class="badges">
+      <a class="store" href="/nb/download/#google-play" data-store="google-play"><span class="sk">Kommer snart til</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/nb/download/#app-store" data-store="app-store"><span class="sk">Kommer snart til</span><span class="sn">App Store</span></a>
+      <a class="store" href="/nb/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Kommer snart til</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/nb/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Kommer snart til</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/nb/guide/">Brukerveiledning</a>
+      <a href="/nb/faq/">FAQ</a>
+      <a href="/nb/download/">Last ned</a>
+      <a href="/nb/guide/troubleshooting/">Feilsøking</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/nb/guide/privacy-and-data/">Personvern og data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Personvernerklæring</a>
+      <a href="https://www.miyarahub.com/terms.html">Vilkår for bruk</a>
+      <a href="/nb/legal/">Juridisk og varemerker</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uavhengig app og er ikke tilknyttet, godkjent av eller sponset av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller noe annet selskap eller noen annen utvikler som er nevnt på dette nettstedet. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerte varemerker som tilhører Sound United LLC. Dirac og Dirac Live er registrerte varemerker som tilhører Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemerker som tilhører Apple Inc. Google Play, Android og Firebase er varemerker som tilhører Google LLC. Microsoft, Windows og Microsoft Store er varemerker som tilhører Microsoft-konsernet. A1 Evo, AcoustiX og REW er verktøy fra uavhengige utviklere. Alle navn brukes bare for å identifisere filene NexusDeck leser og mottakerne og plattformene den fungerer med.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

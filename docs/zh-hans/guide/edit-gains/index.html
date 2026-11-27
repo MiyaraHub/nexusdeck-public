@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>编辑曲线增益 - NexusDeck</title>
-<meta name="description" content="在 NexusDeck 中衰减已存储 Audyssey 曲线的增益：0 到 -12 dB，每个声道最多 16 个点，保存在文件旁边，原文件不会改变。" />
+<title>在 NexusDeck 中分步编辑曲线增益 | NexusDeck</title>
+<meta name="description" content="在 NexusDeck 中编辑已存储的 .ady 或 .oca 曲线：添加、微调和复制 0 到 -12 dB 的衰减，把编辑保存在文件旁边，重新打开或放弃更改。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="编辑曲线增益 - NexusDeck" />
-<meta property="og:description" content="在 NexusDeck 中衰减已存储 Audyssey 曲线的增益：0 到 -12 dB，每个声道最多 16 个点，保存在文件旁边，原文件不会改变。" />
+<meta property="og:title" content="在 NexusDeck 中分步编辑曲线增益 | NexusDeck" />
+<meta property="og:description" content="在 NexusDeck 中编辑已存储的 .ady 或 .oca 曲线：添加、微调和复制 0 到 -12 dB 的衰减，把编辑保存在文件旁边，重新打开或放弃更改。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="编辑曲线增益 - NexusDeck" />
-<meta name="twitter:description" content="在 NexusDeck 中衰减已存储 Audyssey 曲线的增益：0 到 -12 dB，每个声道最多 16 个点，保存在文件旁边，原文件不会改变。" />
+<meta name="twitter:title" content="在 NexusDeck 中分步编辑曲线增益 | NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck 中编辑已存储的 .ady 或 .oca 曲线：添加、微调和复制 0 到 -12 dB 的衰减，把编辑保存在文件旁边，重新打开或放弃更改。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "衰减已存储曲线的增益，保存在文件旁边",
-      "description": "在 NexusDeck 中衰减已存储 Audyssey 曲线的增益：0 到 -12 dB，每个声道最多 16 个点，保存在文件旁边，原文件不会改变。",
+      "description": "在 NexusDeck 中编辑已存储的 .ady 或 .oca 曲线：添加、微调和复制 0 到 -12 dB 的衰减，把编辑保存在文件旁边，重新打开或放弃更改。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hans",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "编辑会改变我的原始文件吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不会。编辑保存在本应用中该文件的旁边，存储的文件不会被改动。"
+        "text": "不会。编辑保存在本应用中曲线的旁边，已存储的文件绝不会被更改。删除曲线会同时删除它的编辑。"
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "我可以提升某个频率吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不可以。编辑只能衰减，在 20 Hz 到 20 kHz 之间，从 0 dB 到 -12 dB。"
+        "text": "不能。编辑只能是衰减，范围从 0 dB 到 -12 dB，频率在 20 Hz 到 20 kHz 之间。被推到 0 dB 以上的点会停在 0 dB。"
       }
     },
     {
       "@type": "Question",
-      "name": "为什么编辑器提示无法构建滤波器？",
+      "name": "编辑后的滤波器对我的点跟随得有多精确？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "构建出的滤波器必须在 0.5 dB 内跟随你的点。提示信息会说明原因。你仍然可以保存这次编辑。"
+        "text": "每次编辑，状态行都会说明，例如“它在 20 Hz 到 20 kHz 范围内以 0.01 dB 的精度跟随你的点。”如果无法构建滤波器，它会给出原因，编辑仍然可以保存。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一个通道最多能有多少个点？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "每个通道最多 16 个点，间隔至少 1/12 倍频程。"
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "可以编辑低音炮声道吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不可以。应用不发送低音炮滤波器，因此这些声道无法编辑。"
+        "text": "不能。应用不发送低音炮滤波器，所以低音炮通道在编辑器中被锁定。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "如果我不保存就离开会怎样？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "应用会询问“放弃更改？”。“继续编辑”会让你回到编辑器，“放弃”会丢弃自上次保存以来的更改。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "如何编辑已存储曲线的增益",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "打开编辑器",
+      "text": "打开一条曲线并点按“编辑增益”，或打开“编辑”并点按“新建编辑”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "添加一个点",
+      "text": "双击图表或点按“添加点”。新点从 -3 dB 开始。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "调整该点",
+      "text": "选中它并点按“下调 0.5 dB”或“上调 0.5 dB”，或拖动它。“移除点”会删除它。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "编辑其他通道",
+      "text": "点按通道标签，或把当前通道的点复制到一组通道。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "为编辑命名",
+      "text": "在“编辑名称”中输入名称，或保留默认名称。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "保存",
+      "text": "点按“保存”。应用会说明编辑已保存在本应用中，并返回曲线页面。"
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 编辑曲线增益</div>
     <div class="eyebrow">曲线编辑器</div>
     <h1>衰减已存储曲线的增益，<span class="g">保存在文件旁边</span></h1>
-    <p>曲线编辑器可让你把某个声道的响应最多拉低 12 dB。你的编辑保存在文件旁边，文件本身绝不会改变。</p>
+    <p>曲线编辑器在你已存储的文件本来就有的滤波器上设置最多 12 dB 的衰减。编辑保存在本应用中，文件本身绝不会被更改。</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">编辑器能做什么</div><h2>只能衰减，且只能作用于文件已有的滤波器</h2></div>
-<p class="lead">NexusDeck 不生成曲线，也不做任何测量。编辑器只对你存储的文件中已有的滤波器应用增益衰减。它绝不会根据测量构建曲线，绝不会添加文件中没有的滤波器，也绝不会替换存储的文件。</p><table class="t"><thead><tr><th>限制</th><th>数值</th></tr></thead><tbody><tr><td>增益</td><td>0 dB 到 -12 dB。图例显示“允许的编辑：0 dB 到 -12 dB”</td></tr><tr><td>频率</td><td>20 Hz 到 20 kHz</td></tr><tr><td>每个声道的点数</td><td>最多 16 个</td></tr><tr><td>间距</td><td>各点之间至少相隔 1/12 倍频程</td></tr><tr><td>撤销</td><td>50 步</td></tr></tbody></table><p class="lead">尝试提升时，编辑器会提示“不允许提升”，并把该点停在范围顶部。把点拖出范围，它会落在最近的允许值上。</p><div class="gallery"><figure><img alt="手机上的“编辑曲线”界面，显示带有存储响应的图表和编辑控件" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>手机上的曲线编辑器。</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">从这里开始</div><h2>曲线编辑器的作用</h2></div>
+<div class="feat"><div><p class="lead">曲线编辑器在你已存储的 .ady 或 .oca 文件本来就有的滤波器上设置增益衰减。当某个通道有一个你想压下去的峰，又不想重新做校准时，就用它。</p>
+<p>NexusDeck 不做测量，也不生成曲线。编辑器绝不会根据测量数据构建曲线，绝不会添加文件中没有的滤波器，也绝不会更改已存储的文件。你的编辑保存在本应用中，位于文件旁边。</p>
+<ul><li>只能衰减，范围从 0 dB 到 -12 dB。图例显示<b>允许的编辑：0 dB 到 -12 dB</b>。</li><li>范围从 20 Hz 到 20 kHz。</li><li>每个通道最多 16 个点，间隔至少 1/12 倍频程。</li><li>低音炮通道被锁定：“本应用不发送低音炮滤波器，所以无法编辑它们”。</li></ul>
+<ol class="steps"><li><b>打开曲线。</b>在<a href="/zh-hans/guide/library-and-import/">曲线标签页</a>中打开一个 .ady 或 .oca 文件。</li><li><b>开始编辑。</b>点按<b>编辑增益</b>，或打开<b>编辑</b>行并点按<b>新建编辑</b>。</li></ol></div>
+<div class="shots one"><img alt="Front Left 的“新建编辑”画面，还没有任何点，顶部有旋转提示，在出现点之前“保存”处于关闭状态" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>如果没有任何通道可以编辑，编辑器会显示“此文件中没有可编辑的通道”并给出每个原因。应用不认识的滤波器布局会被锁定，并显示“此滤波器的布局应用不认识，因此无法编辑”。本页的截图来自内置演示接收机“Marantz CINEMA 30 (DEMO)”。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">进行编辑</div><h2>放置点并塑造衰减</h2></div>
-<ol><li>从资料库中打开一条曲线并选择编辑。界面标题为“编辑曲线”。</li><li>双击图表添加一个点，或按<b>添加点</b>。新点从最宽的空闲间隙中的 -3 dB 开始。</li><li>拖动一个点，或使用<b>下调 0.5 dB</b> 和<b>上调 0.5 dB</b>。精细步进为 0.1 dB。</li><li>使用<b>移除点</b>删除一个点，或对某个声道使用<b>清除</b>以重新开始该声道。</li><li>在<b>编辑名称</b>中输入名称并保存。默认名称为“{name} 编辑”。</li></ol><p class="lead">图表图例区分“文件中存储的”、“你的增益更改”和“预览：存储的响应加上你的点”。双指缩放，缩放后拖动空白图表可平移。在手机上，横屏可获得全屏图表。</p><p class="lead"><b>复制</b>按钮可把某个声道的点复制到一个组或所有其他声道。<b>参考曲线</b>选择器会绘制第二条曲线，仅用于对比，不会随编辑一起保存。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">新建编辑</div><h2>编辑画面</h2></div>
+<div class="feat rev"><div><p class="lead">新编辑会在第一个通道上打开，标题为<b>新建编辑</b>。图表显示三条线，图表下方的状态行告诉你编辑后的滤波器能否构建。</p>
+<ul><li><b>文件中保存的</b>：文件所含的滤波器原样。</li><li><b>你的增益更改</b>：你设置的衰减。</li><li><b>预览：已存储的响应加上你的点</b>：两者合在一起。</li></ul>
+<p>在手机上，屏幕顶部显示“旋转以查看全图：把手机横过来，图表会填满屏幕。”点按<b>关闭</b>可隐藏提示。在你添加点之前，<b>保存</b>处于关闭状态，屏幕显示“保存前请至少添加一个点”。状态行显示“Front Left 上没有点，因此没有可构建的编辑后滤波器。”</p>
+<ol class="steps"><li><b>阅读提示。</b>“双击图表添加点。拖动点来移动它。只能衰减，最低到 -12 dB。双指缩放。放大后，拖动空白图表可平移。”</li><li><b>检查通道。</b>图表下方的标签行显示你所在的通道。</li></ol></div></div>
+<div class="note"><b>可能出什么问题。</b>“已存储的文件与其资料库记录不一致，因此无法编辑。请重新导入该文件”表示设备上的文件在导入之后发生了变化。请从<a href="/zh-hans/guide/library-and-import/">资料库</a>重新导入。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">保存位置</div><h2>保存在文件旁边，而不是文件里</h2></div>
-<p class="lead">编辑保存在本应用中曲线的旁边，并与那个确切的文件绑定。如果你导入了文件的更改版本，旧的编辑将不再适用，应用会提示它是针对不同版本制作的。删除曲线会同时删除它的编辑。编辑会随资料库备份导出一起保存。</p><p class="lead">保存不会向接收机写入任何内容。普通的发送按钮使用的是曲线的存储版本，不含你的编辑。若要发送编辑，请参阅<a href="/zh-hans/guide/send-an-edit/">发送编辑</a>。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">点</div><h2>添加一个点</h2></div>
+<div class="feat"><div><p class="lead">一个点就是某个频率上的一次衰减。编辑器会构建一个跟随你的点的滤波器，并在你操作时检查它。</p>
+<ol class="steps"><li>在你想设置衰减的位置<b>双击图表</b>，或点按<b>添加点</b>。新点从 -3 dB 开始。</li><li><b>阅读该点。</b><b>FRONT LEFT 上的点 (1)</b> 下的列表会显示它，例如“632 Hz, -3.0 dB”，并标为“已选中”。</li><li><b>阅读状态行。</b>当滤波器可以构建时，它显示“可以构建编辑后的滤波器。它在 20 Hz 到 20 kHz 范围内以 0.01 dB 的精度跟随你的点。它尚未发送到接收机。”</li></ol>
+<p>该行中的数字，是这次编辑所构建的滤波器对你的点的跟随精度。拖动时，该行显示“松开该点后会重新构建滤波器。”</p></div>
+<div class="shots one"><img alt="Front Left，有一个点位于 632 Hz、-3.0 dB，状态行显示滤波器以 0.01 dB 的精度跟随这些点" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>通道已满时显示“一个通道最多 16 个点”。当新点落在你已有的点旁边时显示“离另一个点太近。点之间至少相隔 1/12 倍频程”。“无法构建编辑后的滤波器”会给出原因，编辑仍然可以保存。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">构建检查</div><h2>编辑器会告诉你这次编辑能否发送</h2></div>
-<p class="lead">编辑时，应用会尝试构建编辑后的滤波器并显示结果。如果能构建，它会说明滤波器在多少 dB 以内跟随你的点，并说明尚未发送。如果不能，它会给出原因，你仍然可以保存这次编辑。</p><p class="lead">检查很严格。如果构建出的滤波器在任何位置与你的点相差超过 0.5 dB，或比存储的滤波器响 0.25 dB 以上，就会被拒绝。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">精细调整</div><h2>移动、微调和移除一个点</h2></div>
+<div class="feat rev"><div><p class="lead">选中一个点后，列表下方的按钮会按步进改变它。在小屏幕上拖动太粗略时就用它们。</p>
+<ol class="steps"><li><b>选中该点。</b>在图表或列表中点按它。没有选中任何点时，列表显示“点按图表或列表中的某个点以选中它。然后箭头会以 0.5 dB 的步进移动它。”</li><li><b>微调它。</b>点按<b>下调 0.5 dB</b>或<b>上调 0.5 dB</b>。</li><li><b>或沿图表拖动它</b>，同时改变频率和深度。</li><li><b>移除它。</b>点按<b>移除点</b>，或点按<b>清除 Front Left</b> 重新开始该通道。</li><li><b>后退一步。</b>使用图表上方栏中的<b>撤销</b>和<b>重做</b>。双指缩放之后，<b>显示整条曲线</b>会恢复完整范围。</li></ol></div>
+<div class="shots one"><img alt="Front Left 的点从 -3.0 dB 微调到 -4.0 dB，仍处于选中状态，下方有下调 0.5 dB、上调 0.5 dB 和移除点" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>绝不会放置提升。把某个点推到 0 dB 以上，编辑器会显示“不允许提升。编辑只能衰减，范围从 0 dB 到 -12 dB，因此该点停在 0 dB。”拖过 -12 dB 时，提示会说明该点被放在了最接近的值。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">哪些内容无法编辑</div><h2>你可能遇到的锁定</h2></div>
-<ul><li>低音炮声道。应用不发送低音炮滤波器，因此它们无法编辑。</li><li>布局不被应用识别的滤波器。</li><li>与资料库记录不再一致的文件。请重新导入该文件。</li><li>内置示例可以编辑和保存，但绝不会发送到接收机。</li></ul><p class="lead">带着未保存的更改离开时，会先询问“放弃更改？”。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">声道</div><h2>编辑另一个通道</h2></div>
+<div class="feat"><div><p class="lead">每个通道都有自己的点。图表下方的标签行用来切换通道，标签会显示它的点数，例如 <b>Front Left (1)</b>。</p>
+<ol class="steps"><li><b>点按一个通道标签</b>，例如 <b>Center</b>。</li><li><b>用同样的方式添加点</b>。标题变为 <b>CENTER 滤波器</b>，列表变为 <b>CENTER 上的点</b>。</li><li><b>回到</b>任意标签，继续处理该通道。</li></ol>
+<p><b>参考曲线</b>选择器可以把另一条资料库曲线绘制在这条曲线后面。“参考曲线仅用于比较绘制，不会随编辑一起保存。”要比较两个完整的文件，请使用<a href="/zh-hans/guide/compare-curves/">比较</a>。</p></div>
+<div class="shots one"><img alt="通道标签中选中了 Center，在 632 Hz 有一个点，而 Front Left 标签仍显示它自己的点数" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>被锁定的通道会以一行显示原因，例如低音炮。如果参考文件没有这样的通道，编辑器会说明这一点，并且不在那里绘制参考。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">命名与复制</div><h2>为编辑命名并复制点</h2></div>
+<div class="feat rev"><div><p class="lead">点列表下方是<b>编辑名称</b>栏、复制按钮和发送按钮。向下滚动即可看到。</p>
+<ol class="steps"><li><b>命名。</b>默认名称是曲线名称加上“edit”，这里是“Living Room - Main Seat edit”。直接输入覆盖它，或点按<b>清除名称</b>。计数器显示剩余字符数。</li><li><b>复制点。</b>点按某个复制按钮，把当前通道的点放到其他通道上：<b>把 Front Left 复制到 Front L/R</b>、<b>把 Front Left 复制到 Center</b>、<b>把 Front Left 复制到 Surrounds</b>、<b>把 Front Left 复制到 Heights</b>，或<b>把 Front Left 复制到所有其他通道</b>。</li><li><b>需要时发送。</b><b>把这个编辑发送到 Preset 1</b> 见<a href="/zh-hans/guide/send-an-edit/">发送编辑</a>。</li></ol></div>
+<div class="shots one"><img alt="编辑器下半部分，带有“编辑名称”栏、各组的 Front Left 复制按钮，以及“把这个编辑发送到 Preset 1”" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>名称为空时显示“保存前请为编辑命名”。你要复制的通道没有任何点时显示“此通道上没有可复制的点”。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">保存</div><h2>保存编辑</h2></div>
+<div class="feat"><div><p class="lead">“保存”会把编辑保留在本应用中，位于曲线旁边。它不会向接收机写入任何内容，也不会更改文件。</p>
+<ol class="steps"><li><b>点按右上角的“保存”。</b>它需要一个名称和至少一个点。</li><li><b>阅读提示。</b>应用显示“已在本应用中保存“Living Room - Main Seat edit””并关闭编辑器。</li><li><b>查看曲线页面。</b><b>编辑</b>行现在显示数量 1。</li></ol>
+<p>曲线页面上普通的<b>发送到 Preset 1</b> 按钮仍然按存储的原样发送文件，不含你的编辑。请参阅<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。</p></div>
+<div class="shots one"><img alt="保存之后的曲线页面，“编辑”行显示 1，并带有 Send to Preset 1、Compare、Edit gains 和 Export 按钮" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>“编辑未保存。”或带有原因的“未保存：”表示什么都没有保存。你的点仍留在屏幕上，所以请重试。从资料库删除曲线也会删除它的编辑。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">编辑列表</div><h2>查找、打开或删除编辑</h2></div>
+<div class="feat rev"><div><p class="lead">曲线页面上的<b>编辑</b>行会打开为该曲线保存的编辑列表。每一行显示名称、每个通道的点数以及保存时间。</p>
+<p>列表以这段提示开头：“编辑是你放在这条曲线上的一组增益衰减。编辑保存在本应用中。编辑后的 .ady 或 .oca 只能发送到 Speaker Preset 1，且是计算得出的滤波器，而非实测。”</p>
+<ol class="steps"><li>在曲线页面上<b>点按“编辑”</b>。</li><li><b>阅读一行</b>，例如“2 个点：FL 1, C 1”。</li><li>点按该行<b>打开它</b>，或用<b>新建编辑</b>开始另一个。</li><li>用<b>删除编辑</b><b>删除它</b>。<b>删除编辑？</b>对话框说明该编辑“将从本应用中移除。曲线文件不受影响。”</li></ol></div>
+<div class="shots one"><img alt="“编辑”面板列出一个已保存的编辑，有两个点，FL 1 和 C 1，以及它的保存时间、删除编辑和新建编辑" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>“未能加载编辑。”表示无法读取列表，请关闭后重新打开。列表为空时显示“这条曲线还没有编辑。”</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">重新打开</div><h2>重新打开已保存的编辑</h2></div>
+<div class="feat"><div><p class="lead">已保存的编辑会以<b>编辑曲线</b>为标题打开，每个点都在你离开时的位置。画面显示“自保存此编辑以来没有任何更改”，“保存”无事可做。</p>
+<ol class="steps"><li>从“编辑”列表中<b>打开该编辑</b>。</li><li><b>查看标签。</b>有点的通道会显示数量，这里是 <b>Front Left (1)</b> 和 <b>Center (1)</b>。</li><li><b>修改它</b>并点按<b>保存</b>，如果没有更改，则用“返回”离开。</li></ol></div>
+<div class="shots one"><img alt="已保存的编辑作为“编辑曲线”重新打开，Front Left 和 Center 各有一个点，并提示没有任何更改" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>当曲线以更改后的形式被重新导入时，会显示“此编辑是针对曲线文件的另一个版本制作的，所以它的点不会应用在这里”。编辑与它所制作时的那个确切文件绑定。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">离开</div><h2>放弃更改</h2></div>
+<div class="feat rev"><div><p class="lead">如果你带着未保存的更改离开编辑器，应用会先询问。</p>
+<ol class="steps"><li>有未保存的更改时<b>点按“返回”</b>。</li><li><b>阅读对话框。</b>“放弃更改？”以及“对此编辑的更改尚未保存。”</li><li><b>做出选择。</b><b>继续编辑</b>让你回到编辑器。<b>放弃</b>会离开并丢弃自上次保存以来的更改。</li></ol></div>
+<div class="shots one"><img alt="平板上的“放弃更改”对话框，说明对此编辑的更改尚未保存，并带有“继续编辑”和“放弃”" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>“放弃”无法撤销。如果有该编辑的已保存版本，它保持原样。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">平板</div><h2>平板上的竖屏与横屏</h2></div>
+<div class="feat"><div><p class="lead">在平板上，编辑器使用相同的控件，但空间更大。竖屏时，图表位于点列表和名称栏上方，与手机相同。</p>
+<ol class="steps"><li><b>竖直持握</b>得到堆叠布局。</li><li><b>横过来</b>得到完整视图。图表占满左侧，侧边面板容纳点列表、微调按钮、<b>曲线配置</b>、编辑名称和<b>通道</b>选择器。</li><li><b>阅读侧边面板的提示：</b>“编辑只保存在本应用中。发送使用的是已存储的曲线，不含你的编辑。”</li></ol></div>
+<div class="gallery"><figure><img alt="平板竖屏编辑器，图表位于 Front Left 点列表、微调按钮和编辑名称栏上方" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>第 1 步：竖屏。</figcaption></figure><figure><img alt="平板横屏完整视图，图表在左，侧边面板有点、曲线配置和通道选择器" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>第 2 步：横屏完整视图。</figcaption></figure></div></div>
+<div class="note"><b>可能出什么问题。</b>完整视图需要把设备横过来。下一步请见<a href="/zh-hans/guide/send-an-edit/">发送编辑</a>和<a href="/zh-hans/guide/undo-an-edit/">撤销已编辑的发送</a>。Free 与 Pro 的限制见 <a href="/zh-hans/guide/free-and-pro/">Free 与 Pro</a>。</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">常见问题</div>
       <h2>常见问题解答</h2>
     </div>
-    <details open><summary>编辑会改变我的原始文件吗？</summary><div class="body">不会。编辑保存在本应用中该文件的旁边，存储的文件不会被改动。</div></details>
-    <details><summary>我可以提升某个频率吗？</summary><div class="body">不可以。编辑只能衰减，在 20 Hz 到 20 kHz 之间，从 0 dB 到 -12 dB。</div></details>
-    <details><summary>为什么编辑器提示无法构建滤波器？</summary><div class="body">构建出的滤波器必须在 0.5 dB 内跟随你的点。提示信息会说明原因。你仍然可以保存这次编辑。</div></details>
-    <details><summary>可以编辑低音炮声道吗？</summary><div class="body">不可以。应用不发送低音炮滤波器，因此这些声道无法编辑。</div></details>
+    <details open><summary>编辑会改变我的原始文件吗？</summary><div class="body">不会。编辑保存在本应用中曲线的旁边，已存储的文件绝不会被更改。删除曲线会同时删除它的编辑。</div></details>
+    <details><summary>我可以提升某个频率吗？</summary><div class="body">不能。编辑只能是衰减，范围从 0 dB 到 -12 dB，频率在 20 Hz 到 20 kHz 之间。被推到 0 dB 以上的点会停在 0 dB。</div></details>
+    <details><summary>编辑后的滤波器对我的点跟随得有多精确？</summary><div class="body">每次编辑，状态行都会说明，例如“它在 20 Hz 到 20 kHz 范围内以 0.01 dB 的精度跟随你的点。”如果无法构建滤波器，它会给出原因，编辑仍然可以保存。</div></details>
+    <details><summary>一个通道最多能有多少个点？</summary><div class="body">每个通道最多 16 个点，间隔至少 1/12 倍频程。</div></details>
+    <details><summary>可以编辑低音炮声道吗？</summary><div class="body">不能。应用不发送低音炮滤波器，所以低音炮通道在编辑器中被锁定。</div></details>
+    <details><summary>如果我不保存就离开会怎样？</summary><div class="body">应用会询问“放弃更改？”。“继续编辑”会让你回到编辑器，“放弃”会丢弃自上次保存以来的更改。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>发送编辑</h3><p>把已保存的编辑作为计算得出的滤波器发送到 Speaker Preset 1，然后确认并观察它完成。</p></a>
+      <a class="gcard" href="/zh-hans/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>撤销已编辑的发送</h3><p>通过再次把已存储的文件发送到 Preset 1 来撤销已编辑的发送。它计为一次发送。</p></a>
+      <a class="gcard" href="/zh-hans/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>发送到接收机</h3><p>把已存储的 .ady 或 .oca 发送到某个 Speaker Preset：选择、检查、确认并观察它完成。</p></a>
+    </div>
   </div>
 </section>
 
@@ -300,9 +434,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kurvsida, diagram och export - NexusDeck</title>
-<meta name="description" content="Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen." />
+<title>Kurvsida, diagram, export och Curve Studio | NexusDeck</title>
+<meta name="description" content="Läs en kurva i NexusDeck: välj en kanal eller överlagringen av alla kanaler, skicka, jämför, redigera förstärkning, exportera en PNG eller CSV, dela filen och använd Curve Studio." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Kurvsida, diagram och export - NexusDeck" />
-<meta property="og:description" content="Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen." />
+<meta property="og:title" content="Kurvsida, diagram, export och Curve Studio | NexusDeck" />
+<meta property="og:description" content="Läs en kurva i NexusDeck: välj en kanal eller överlagringen av alla kanaler, skicka, jämför, redigera förstärkning, exportera en PNG eller CSV, dela filen och använd Curve Studio." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kurvsida, diagram och export - NexusDeck" />
-<meta name="twitter:description" content="Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen." />
+<meta name="twitter:title" content="Kurvsida, diagram, export och Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Läs en kurva i NexusDeck: välj en kanal eller överlagringen av alla kanaler, skicka, jämför, redigera förstärkning, exportera en PNG eller CSV, dela filen och använd Curve Studio." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "Läs en kurva kanal för kanal",
-      "description": "Öppna en kurva i NexusDeck för att läsa dess frekvenssvar, växla kanal, se impulssvar och gruppfördröjning, exportera PNG eller CSV och dela filen.",
+      "description": "Läs en kurva i NexusDeck: välj en kanal eller överlagringen av alla kanaler, skicka, jämför, redigera förstärkning, exportera en PNG eller CSV, dela filen och använd Curve Studio.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "sv",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "Ändrar utjämning min fil?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Utjämning påverkar bara visningen och sparas aldrig i den lagrade filen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Var ser jag impulssvar och gruppfördröjning?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "På sidan Details för en .ady-kurva. De härleds från det lagrade svaret."
+        "text": "Nej. Utjämning ändrar bara ritningen. Filen, och det en knapp Skicka till förinställning skickar, förblir som den lagrats."
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "Vad skickar Share file?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Den ursprungliga lagrade filen, oförändrad."
+        "text": "Den lagrade filen, byte för byte som du importerade den. Dina redigeringar finns inte i den."
       }
     },
     {
       "@type": "Question",
-      "name": "Kan jag exportera diagrammet?",
+      "name": "Hur ser jag alla kanaler på en gång?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Exportera en PNG-bild av diagrammet, eller en CSV med det avgränsningstecken och den punktuppsättning du väljer."
+        "text": "Tryck på chipet Alla. Bildtexten blir Överlagring av alla kanaler."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Vad kan jag exportera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En PNG av diagrammet, eller en CSV av den ritade kurvan med kommatecken, semikolon eller tabb som avgränsare och valfria kolumner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varför står det Preset 2 på sändknappen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Den följer den Speaker Preset som receivern står på. Att skicka till Preset 2 är Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Var finns impulssvar och gruppfördröjning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "På detaljsidan, ett diagram per kanal. Tryck på raden Detaljer på kurvsidan."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "Så exporterar du ett kurvdiagram som CSV i NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna kurvan",
+      "text": "Tryck på kurvan på fliken Kurvor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Välj vad som ska exporteras",
+      "text": "Tryck på ett kanalchip, eller Alla för varje kanal."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Tryck på Exportera",
+      "text": "Välj Dela data som CSV."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Ställ in formatet",
+      "text": "Välj Komma, Semikolon eller Tabb, och eventuella valfria kolumner."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Kopiera eller dela",
+      "text": "Kontrollera förhandsvisningen och kopiera sedan CSV eller dela filen."
     }
   ]
 }
@@ -228,6 +284,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Kurvsida och diagram</div>
-    <div class="eyebrow">Biblioteket</div>
+    <div class="eyebrow">Ditt bibliotek</div>
     <h1>Läs en kurva <span class="g">kanal för kanal</span></h1>
-    <p>Tryck på en kurva så hamnar du på dess sida. Diagrammet, kanalchipsen och knapparna finns där.</p>
+    <p>Tryck på en kurva så öppnas dess sida: filterdiagrammet, ett chip per kanal och varje åtgärd för den filen.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Kurvsida</div>
-      <h2>Diagrammet och dess knappar</h2>
-    </div>
-<p class="lead">Kurvsidan ritar frekvenssvaret. Varje kanal har sitt eget chip. Tryck på ett chip för att slå på eller av den kanalen.</p><p class="lead">Redigeringar du gör med <strong>Edit gains</strong> lagras bredvid kurvan. Originalfilen ändras inte.</p><p class="lead">Knapparna är <strong>Send</strong>, <strong>Compare</strong>, <strong>Edit gains</strong> och <strong>Export</strong>. Två rader leder vidare: <strong>Edits</strong> och <strong>Details</strong>. För att skicka, se <a href="/sv/guide/send-to-receiver/">Skicka</a>. För redigeringar, se <a href="/sv/guide/edit-gains/">Redigera</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDecks kurvsida med ett diagram över frekvenssvaret och kanalchips" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Kurvsidan</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Details</div>
-      <h2>Vad sidan Details innehåller</h2>
-    </div>
-<ul><li>Namn, källverktyg, kanaler, importdatum och filinformation.</li><li>Ditt betyg, anteckningar, mapp och taggar. Se <a href="/sv/guide/folders-tags-search/">Mappar, taggar och sökning</a>.</li><li>Ett kort för varje kanal med dess statistik.</li><li><strong>Share file</strong> delar den ursprungliga lagrade filen.</li><li>Byt namn och ta bort. Borttagning ber dig bekräfta först.</li></ul><p class="lead">För en .ady-kurva erbjuder sidan också <strong>Impulse</strong> och <strong>Group delay</strong>. Båda beräknas från det lagrade svaret och är bara till för visning.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Studion</div>
-      <h2>Läs diagrammet noga</h2>
-    </div>
-<p class="lead">Curve Studio öppnas från raden <strong>Compare and Batch Map</strong> på fliken Kurvor. Det har en logaritmisk frekvensaxel och en dB-axel. Tryck eller dra över diagrammet för att placera en markör. Avläsningen visar frekvensen och nivån, eller <strong>no data</strong> där kurvan saknar punkt.</p><p class="lead">Utjämning erbjuder oktavbråk från 1 till 48, boxcar eller gaussisk, plus en omkopplare för råkurva. Utjämning ändrar bara det du ser på skärmen. Den sparas aldrig i filen.</p><p class="lead">Etiketter längs axeln markerar områdena: <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDRANGE</strong>, <strong>PRESENCE</strong> och <strong>BRILLIANCE</strong>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Exportera</div>
-      <h2>Få ut diagrammet</h2>
-    </div>
-<ul><li><strong>Share chart as PNG</strong> skapar en bild av diagrammet.</li><li><strong>CSV</strong> frågar efter ett avgränsningstecken (<strong>Comma</strong>, <strong>Semicolon</strong> eller <strong>Tab</strong>) och punkterna: <strong>Every point</strong>, <strong>ISO 31 bands</strong> eller <strong>96 log steps</strong>.</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kurvsida</div><h2>Öppna en kurva</h2></div>
+<div class="feat"><div><p class="lead">Tryck på vilken kurva som helst på fliken <b>Kurvor</b> så öppnas dess kurvsida. Här läser du filtret, skickar filen, startar en redigering, exporterar diagrammet eller delar filen. Allt du behöver för en kurva finns på den här skärmen.</p>
+<ol class="steps"><li><b>Tryck på en kurva.</b> Sidans rubrik är kurvans namn, här <b>Living Room - Main Seat</b>.</li><li><b>Läs diagrammet.</b> Det ritar filtret för en kanal, från 20 Hz till 20 kHz. Bildtexten anger kanalen och ytterlägena, till exempel <b>FRONT LEFT</b>, <b>Som ritat: högst -1,1 dB vid 135 Hz, lägst -20,1 dB vid 36,7 Hz</b>.</li><li><b>Använd knapparna nedanför.</b> Sändknappen, sedan <b>Jämför</b>, <b>Redigera förstärkning</b> och <b>Exportera</b>, sedan raderna <b>Redigeringar</b> och <b>Detaljer</b>.</li></ol>
+<p>Skärmbilderna på den här sidan kommer från den inbyggda demoreceivern, som visas som Marantz CINEMA 30 (DEMO).</p></div>
+<div class="shots one"><img alt="Kurvsidan för Living Room - Main Seat med filterdiagrammet för Front Left, kanalchips, Skicka till Preset 1, Jämför, Redigera förstärkning och Exportera" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om filen inte kunde läsas säger sidan det i stället för diagrammet och inget ritas. En äldre .mdat-post från version 0.5.0 visar <b>Formatet stöds inte</b>, nya importer måste vara .ady eller .oca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanaler</div><h2>Välj en kanal, eller se alla</h2></div>
+<div class="feat rev"><div><p class="lead">Chipsen under diagrammet väljer vad som ritas. Det finns ett chip per kanal, i högtalarordning med subwoofrarna sist, och ett chip <b>Alla</b> först.</p>
+<ol class="steps"><li><b>Tryck på ett kanalchip</b>, till exempel <b>Center</b>. Diagrammet och dess bildtext byter till den kanalen.</li><li><b>Tryck på Alla.</b> Bildtexten blir <b>ÖVERLAGRING AV ALLA KANALER</b> och varje kanal ritas i ett diagram.</li><li><b>Scrolla chipsen i sidled</b> för att nå resten av en fil med 13 kanaler.</li></ol>
+<p>Ordningen på skärmen är endast för läsning. Filen behåller sin egen kanalordning.</p></div>
+<div class="shots one"><img alt="Kurvsidan med chipet Alla på, som ritar varje kanal i filen tillsammans under Överlagring av alla kanaler" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Varje serie är en färg och ett streckmönster, så två kanaler delar aldrig en linje. I överlagringen visas inte den högsta och lägsta linjen, eftersom den tillhör en kanal.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Skicka</div><h2>Sändknappen</h2></div>
+<div class="feat"><div><p class="lead">Den breda knappen under diagrammet skickar den här lagrade filen till receivern som används. Den anger vilken Speaker Preset den skriver, till exempel <b>Skicka till Preset 1</b>, och följer den förinställning receivern står på. När den aktiva förinställningen inte är känd erbjuder den Preset 1.</p>
+<ol class="steps"><li><b>Kontrollera receivern.</b> Överraden anger receivern som används.</li><li><b>Tryck på sändknappen.</b> Uppladdningsarket öppnas och kontrollerar filen mot receivern.</li><li><b>Bekräfta.</b> Inget skrivs förrän du bekräftar. Hela flödet finns under <a href="/sv/guide/send-to-receiver/">Skicka till en receiver</a>.</li></ol></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Knappen saknas på exemplet, som inte kan skickas. Utan ihopparad receiver lyder noten <b>Ingen receiver är ihopparad än. Para ihop en på fliken Anslut först.</b> (se <a href="/sv/guide/connect-a-receiver/">Anslut en receiver</a>). På Free öppnar en sändning till Speaker Preset 2 Pro-arket, se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Jämför</div><h2>Jämför</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Jämför</b> öppnar Curve Studio i läget Jämför med den här filen som A. Tryck på en fil i listan för att lägga den i B. Jämför är Pro.</p>
+<p>A- och B-analysen, markören och bandmedelvärdena finns under <a href="/sv/guide/compare-curves/">Jämför kurvor</a>.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redigera förstärkning</div><h2>Redigera förstärkning</h2></div>
+<div class="feat"><div><p class="lead"><b>Redigera förstärkning</b> öppnar kurvredigeraren, där du placerar förstärkningssänkningar på ett filter som filen redan innehåller. Bara sänkningar, från 0 dB till -12 dB. Redigeringen sparas vid sidan av kurvan och filen ändras aldrig.</p>
+<p>Hur du placerar, flyttar och sparar punkter finns under <a href="/sv/guide/edit-gains/">Redigera förstärkning</a>. Att skicka en redigering, enbart till Speaker Preset 1, finns under <a href="/sv/guide/send-an-edit/">Skicka en redigering</a>.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> <b>Redigera förstärkning</b> är avstängd på exemplet. Redigeraren skapar ingen ny kurva från en mätning och lägger aldrig till ett filter som filen saknar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exportera</div><h2>Exportera diagrammet eller data</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Exportera</b> lämnar det som ritats till en annan app. Använd det för att lägga ett diagram på ett forum eller för att läsa in siffrorna i ett kalkylblad.</p>
+<ol class="steps"><li><b>Välj kanalen</b> eller <b>Alla</b> först. Exporten följer det som finns i diagrammet.</li><li><b>Tryck på Exportera.</b> Ett ark erbjuder <b>Dela diagram som PNG</b> och <b>Dela data som CSV</b>.</li><li><b>För en bild</b> tryck på <b>Dela diagram som PNG</b>. Ditt delningsark öppnas med bilden.</li><li><b>För siffror</b> tryck på <b>Dela data som CSV</b>. Dialogen <b>Exportera den ritade kurvan</b> öppnas. Välj <b>AVGRÄNSARE</b>: <b>Komma</b>, <b>Semikolon</b> eller <b>Tabb</b>. Slå på eventuella <b>VALFRIA KOLUMNER</b>. Kontrollera förhandsvisningen och kopiera den eller dela filen.</li></ol></div>
+<div class="shots one"><img alt="Exportarket öppet från kurvsidan med Dela diagram som PNG och Dela data som CSV" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om diagrammet inte ritats klart säger appen <b>Diagrammet är inte klart än, försök igen.</b> Siffror i CSV använder alltid decimalpunkt, oavsett avgränsare. Om inget finns mellan 20 Hz och 20 kHz säger dialogen <b>Inget att exportera mellan 20 Hz och 20 kHz</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redigeringar och Detaljer</div><h2>Raderna Redigeringar och Detaljer</h2></div>
+<div class="feat"><div><ul><li><b>Redigeringar</b> visar hur många sparade redigeringar kurvan har, till exempel <b>0</b>. Tryck på den för kortet Redigeringar, där du öppnar en redigering eller startar en ny. Kortet säger <b>En redigering är en uppsättning förstärkningssänkningar som du placerar på den här kurvan. Redigeringar sparas i den här appen. En redigerad .ady eller .oca kan bara skickas till Speaker Preset 1, som ett beräknat filter, inte uppmätt.</b></li><li><b>Detaljer</b>, <b>Mål, anteckningar, kanaler</b>, öppnar detaljsidan: filfakta, betyg, anteckningar, mapp och taggar samt ett diagram per kanal. Se <a href="/sv/guide/curve-details/">Kurvdetaljer</a> och <a href="/sv/guide/folders-tags-search/">Mappar, taggar, betyg och anteckningar</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dela och meny</div><h2>Dela fil, Byt namn och Radera</h2></div>
+<div class="feat rev"><div><p class="lead">Överraden på kurvsidan har <b>Dela fil</b> och <b>Visa meny</b>.</p>
+<ol class="steps"><li><b>Dela filen.</b> Tryck på <b>Dela fil</b>. Ditt delningsark får den lagrade filen, byte för byte som du importerade den. Redigeringar finns inte i den.</li><li><b>Öppna menyn.</b> Tryck på <b>Visa meny</b>, de tre punkterna. Den innehåller <b>Byt namn</b> och <b>Radera</b>.</li><li><b>Byt namn.</b> Tryck på <b>Byt namn</b>, skriv ett nytt namn i <b>Byt namn på kurva</b> och spara. Bara biblioteksnamnet ändras.</li><li><b>Radera.</b> Tryck på <b>Radera</b>. Dialogen <b>Radera kurvan?</b> säger att kurvan tas bort från ditt bibliotek och att originalfilen på din enhet inte berörs. Om kurvan har redigeringar står det att de försvinner också.</li></ol></div>
+<div class="shots one"><img alt="Kurvsidan med menyn öppen från de tre punkterna, med Byt namn och Radera" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Radera kan inte ångras. För att behålla en kopia, dela filen först eller gör en <a href="/sv/guide/library-backup/">bibliotekssäkerhetskopia</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio, läget Kurva</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio är den större arbetsbänken. Öppna den från fliken Kurvor: <b>Fler åtgärder</b>, <b>Jämför och Batch Map</b>. Dess omkopplare lyder <b>Kurva</b>, <b>Jämför</b> och <b>Batch Map</b>. Läget Kurva ritar en fil med fler kontroller än kurvsidan.</p>
+<ol class="steps"><li><b>Läs rubriken.</b> <b>KURVA</b> anger filen och <b>SKICKA TILL RECEIVER</b> anger receivern som används, här <b>Marantz CINEMA 30 (DEMO, i den här appen, inget nätverk)</b>.</li><li><b>Välj en kanal</b> med chipsen, eller <b>Alla</b>. Dra över diagrammet för en avläsning, där filen inte innehåller något står det "inga data".</li><li><b>Jämna ut ritningen.</b> Under <b>UTJÄMNING, ENDAST PÅ SKÄRMEN</b> väljer du <b>Av</b> eller en bråkdel som <b>1/3 okt</b>. Slå på <b>Visa den lagrade kurvan också</b> för att rita den lagrade kurvan streckad bakom.</li><li><b>Skicka.</b> <b>Skicka till Preset 1</b> och <b>Skicka till Preset 2</b> finns under diagrammet.</li></ol></div>
+<div class="shots one"><img alt="Curve Studio i läget Kurva med filterdiagrammet, knapparna Skicka till Preset 1 och 2, kanalchips och utjämningsval" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Utjämning ändrar bara ritningen. Filen, och det en knapp Skicka till Preset skickar, förblir som den lagrats. Batch Map finns på <a href="/sv/guide/batch-map/">Batch Map</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Surfplatta</div><h2>Två paneler på en surfplatta</h2></div>
+<div class="feat rev"><div><p class="lead">På ett fönster som är 760 dp brett eller mer delas fliken Kurvor i två. Bibliotekslistan ligger kvar till vänster och kurvsidan öppnas till höger.</p>
+<ol class="steps"><li><b>Tryck på en kurva</b> i den vänstra panelen. Dess sida fyller den högra panelen, med samma diagram, chips och knappar som på en telefon.</li><li><b>Tryck på en annan kurva</b> för att byta utan att gå tillbaka.</li><li><b>Använd överraden</b> i den högra panelen för <b>Dela fil</b> och menyn.</li></ol></div>
+<div class="shots one"><img alt="Tvåpanelslayout på surfplatta med kurvlistan till vänster och Living Room - Main Seat öppen till höger med Skicka till Preset 2" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Sändknappen följer receiverns aktiva förinställning. På bilden står demoreceivern på Speaker Preset 2, så knappen lyder <b>Skicka till Preset 2</b>, vilket är Pro.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Ändrar utjämning min fil?</summary><div class="body">Nej. Utjämning påverkar bara visningen och sparas aldrig i den lagrade filen.</div></details>
-    <details><summary>Var ser jag impulssvar och gruppfördröjning?</summary><div class="body">På sidan Details för en .ady-kurva. De härleds från det lagrade svaret.</div></details>
-    <details><summary>Vad skickar Share file?</summary><div class="body">Den ursprungliga lagrade filen, oförändrad.</div></details>
-    <details><summary>Kan jag exportera diagrammet?</summary><div class="body">Ja. Exportera en PNG-bild av diagrammet, eller en CSV med det avgränsningstecken och den punktuppsättning du väljer.</div></details>
+    <details open><summary>Ändrar utjämning min fil?</summary><div class="body">Nej. Utjämning ändrar bara ritningen. Filen, och det en knapp Skicka till förinställning skickar, förblir som den lagrats.</div></details>
+    <details><summary>Vad skickar Share file?</summary><div class="body">Den lagrade filen, byte för byte som du importerade den. Dina redigeringar finns inte i den.</div></details>
+    <details><summary>Hur ser jag alla kanaler på en gång?</summary><div class="body">Tryck på chipet Alla. Bildtexten blir Överlagring av alla kanaler.</div></details>
+    <details><summary>Vad kan jag exportera?</summary><div class="body">En PNG av diagrammet, eller en CSV av den ritade kurvan med kommatecken, semikolon eller tabb som avgränsare och valfria kolumner.</div></details>
+    <details><summary>Varför står det Preset 2 på sändknappen?</summary><div class="body">Den följer den Speaker Preset som receivern står på. Att skicka till Preset 2 är Pro.</div></details>
+    <details><summary>Var finns impulssvar och gruppfördröjning?</summary><div class="body">På detaljsidan, ett diagram per kanal. Tryck på raden Detaljer på kurvsidan.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Bibliotek och import</h3><p>Fliken Kurvor, knappen Importera, vilka filer som kan importeras och Free-gränsen på tre kurvfiler.</p></a>
+      <a class="gcard" href="/sv/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Bläddra, sök och sortera</h3><p>Sökning, filterchips, sorteringsordning, betygsfilter samt rutnäts- eller listvy på fliken Kurvor.</p></a>
+      <a class="gcard" href="/sv/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Markera flera kurvor</h3><p>Tryck länge för att markera flera kurvor, och jämför, radera, flytta till en mapp eller tagga dem på en gång.</p></a>
+      <a class="gcard" href="/sv/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Mappar, taggar, betyg och anteckningar</h3><p>Lägg en kurva i en mapp, tagga den, betygsätt den och skriv anteckningar på dess detaljsida.</p></a>
+      <a class="gcard" href="/sv/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Kurvdetaljer</h3><p>Detaljsidan: filfakta, dina kort och ett diagram för filter, impuls och gruppfördröjning per kanal.</p></a>
+      <a class="gcard" href="/sv/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Mätningar</h3><p>Visa .frd-, REW-text-, Dirac .liveproject- och MultEQ-X .mqx-mätningar, och visa och jämför deras kurvor.</p></a>
+    </div>
   </div>
 </section>
 
@@ -321,9 +423,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

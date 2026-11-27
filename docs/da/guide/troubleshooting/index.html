@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fejlfinding - NexusDeck</title>
-<meta name="description" content="Løs almindelige NexusDeck-problemer: en receiver, der ikke findes, en blokeret afsendelse, en receiver i standby, opbrugte gratis afsendelser og receiveroplysninger, der ikke kan læses." />
+<title>Fejlfinding af afsendelser, parring og Dirac Live | NexusDeck</title>
+<meta name="description" content="Ret NexusDeck-problemer ud fra den meddelelse, du ser: receiver ikke fundet, en blokeret fil, standby, låste gratis afsendelser, Gendannelse ikke tilgængelig og Dirac Live-portfejl." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Fejlfinding - NexusDeck" />
-<meta property="og:description" content="Løs almindelige NexusDeck-problemer: en receiver, der ikke findes, en blokeret afsendelse, en receiver i standby, opbrugte gratis afsendelser og receiveroplysninger, der ikke kan læses." />
+<meta property="og:title" content="Fejlfinding af afsendelser, parring og Dirac Live | NexusDeck" />
+<meta property="og:description" content="Ret NexusDeck-problemer ud fra den meddelelse, du ser: receiver ikke fundet, en blokeret fil, standby, låste gratis afsendelser, Gendannelse ikke tilgængelig og Dirac Live-portfejl." />
 <meta property="og:url" content="https://nexusdeck.app/da/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fejlfinding - NexusDeck" />
-<meta name="twitter:description" content="Løs almindelige NexusDeck-problemer: en receiver, der ikke findes, en blokeret afsendelse, en receiver i standby, opbrugte gratis afsendelser og receiveroplysninger, der ikke kan læses." />
+<meta name="twitter:title" content="Fejlfinding af afsendelser, parring og Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Ret NexusDeck-problemer ud fra den meddelelse, du ser: receiver ikke fundet, en blokeret fil, standby, låste gratis afsendelser, Gendannelse ikke tilgængelig og Dirac Live-portfejl." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Et bibliotek til kalibreringsfiler til Denon- og Marantz-AV-receivere.",
+      "description": "Et kalibreringsbibliotek til .ady-, .oca-, Dirac Live- og MultEQ-X-filer, til AV-receivere fra Denon og Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Fejlfinding",
-      "description": "Løs almindelige NexusDeck-problemer: en receiver, der ikke findes, en blokeret afsendelse, en receiver i standby, opbrugte gratis afsendelser og receiveroplysninger, der ikke kan læses.",
+      "description": "Ret NexusDeck-problemer ud fra den meddelelse, du ser: receiver ikke fundet, en blokeret fil, standby, låste gratis afsendelser, Gendannelse ikke tilgængelig og Dirac Live-portfejl.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "da"
+      "inLanguage": "da",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Hvorfor sagde en afsendelse, at intet blev sendt?",
+      "name": "Hvorfor finder scanningen ikke min receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Appen nægter at sende, når den ikke kan være sikker på, at det er sikkert, for eksempel når receiveren er i standby eller ikke har meldt sin model. Læs meddelelsen, ret årsagen, og prøv igen."
+        "text": "Den kan være på et andet netværk eller ikke melde sig. Slå netværkskontrol til på receiveren, eller tilføj den med IP-adresse."
       }
     },
     {
       "@type": "Question",
-      "name": "Hvorfor er højttalerpreset 2 låst?",
+      "name": "Hvorfor er min fil blokeret for receiveren?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "I Free går afsendelser kun til højttalerpreset 1, og redigerede kurver går kun til preset 1. Pro låser alle højttalerpresets op til filafsendelser."
+        "text": "Den blev lavet til en anden model eller MultEQ-version. Receiveren afviser en fil lavet til et andet chassis. Send en fil lavet til denne receiver."
       }
     },
     {
       "@type": "Question",
-      "name": "Jeg har brugt alle 15 gratis afsendelser. Kan jeg få flere?",
+      "name": "Hvorfor kan jeg ikke gendanne en sikkerhedskopi af en forudindstilling?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tallet er en samlet sum for hele levetiden og overlever en ominstallation. Pro fjerner grænsen. Se Free og Pro."
+        "text": "Hver sikkerhedskopi af en forudindstilling viser i dag Gendannelse ikke tilgængelig, fordi at skrive den tilbage ville betyde at opfinde værdier, receiveren ikke rapporterede."
       }
     },
     {
       "@type": "Question",
-      "name": "Hvor får jeg hjælp?",
+      "name": "Hvad betyder Dirac Live-portfejlen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Indstillinger > Om > Support og fællesskab har Discord-fællesskabet og en zip-fil med logs, du kan dele."
+        "text": "Receiveren svarede ikke på sin Dirac Live-port. Tænd den, vent til den er helt startet, og prøv igen."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvorfor er afsendelser sat på pause på Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Antallet af gratis afsendelser kunne ikke læses. Tryk på Tjek igen. Appen behandler aldrig et ulæst antal som nul."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan får jeg hjælp til en fejl?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eksportér Alle relevante logs fra Om, og send dem på mail til support sammen med den præcise meddelelse."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Sådan løser du, at en NexusDeck-receiver ikke findes",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Tjek netværket",
+      "text": "Sæt enheden på det samme Wi-Fi-netværk som receiveren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Slå netværkskontrol til",
+      "text": "Sæt netværkskontrol eller netværksstandby til i receiverens netværksopsætning."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Scan igen",
+      "text": "Tryk på Scan igen på arket Tilføj receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Tilføj med IP-adresse",
+      "text": "Skriv receiverens adresse, og tryk på Tilføj med IP-adresse."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Tjek adressen",
+      "text": "Hvis intet svarede, så sammenlign adressen med receiverens skærm med netværksoplysninger."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/da/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Søg i guiden..." data-i18n-empty="Ingen resultater for" data-i18n-language="Sprog">
+      <a href="/da/features/">Funktioner</a>
       <a href="/da/guide/">Brugervejledning</a>
       <a href="/da/guide/free-and-pro/">Gratis og Pro</a>
       <a href="/da/guide/supported-receivers/">Receivere</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/da/">Forside</a> &rsaquo; <a href="/da/guide/">Brugervejledning</a> &rsaquo; Fejlfinding</div>
     <div class="eyebrow">Indstillinger og hjælp</div>
     <h1>Fejl<span class="g">finding</span></h1>
-    <p>Find den meddelelse, du ser, og læs så, hvad den betyder, og hvad du skal gøre. Hver linje her stammer fra appens egen ordlyd.</p>
+    <p>Find den meddelelse, du ser, og læs derefter dens årsag og den nummererede løsning. Hver meddelelse, der er citeret her, er appens egen ordlyd.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Find receiveren</div><h2>Problemer med scanning og parring</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Hvad du ser</th><th>Hvad du gør</th></tr></thead>
-      <tbody>
-        <tr><td>Ingen receiver svarede på scanningen</td><td>Tilføj den med IP-adresse. Den kan være på et andet netværk eller ikke melde sig selv.</td></tr>
-        <tr><td>Intet på adressen svarede som en Denon- eller Marantz-receiver</td><td>Kontrollér adressen, og at denne enhed er på det samme netværk.</td></tr>
-        <tr><td>Både scanning og IP-indtastning fejler på iOS</td><td>Tillad Lokalt netværk i iOS Indstillinger > Anonymitet og sikkerhed > Lokalt netværk.</td></tr>
-        <tr><td>Kun én af de to søgninger kunne køre</td><td>Android blokerer måske multicast-svar. Tilføj receiveren med IP-adresse.</td></tr>
-        <tr><td>NexusDeck Free parrer én receiver, plus demoen</td><td>Lås Pro op for at parre flere.</td></tr>
-        <tr><td>Receiveren holdt op med at svare</td><td>Brug Opdatér receiveroplysninger eller Find denne receiver i receivermenuen. Kontrollér, at netværksstandby er slået til.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Afsendelser</div><h2>Hvorfor intet blev sendt</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Hvad du ser</th><th>Hvad du gør</th></tr></thead>
-      <tbody>
-        <tr><td>Receiveren er i standby. Intet blev sendt.</td><td>Tænd den, og prøv igen. NexusDeck vækker ikke en receiver.</td></tr>
-        <tr><td>Receiverskrivning er slået fra i Indstillinger, så intet blev sendt.</td><td>Skrivning er slået til som standard. Kontakten findes i fejlsøgningsmenuen under Om.</td></tr>
-        <tr><td>Receiveren meldte ikke sin MultEQ-version</td><td>Opdatér receiveren på Tilslut, og prøv igen.</td></tr>
-        <tr><td>Modellen blev ikke læst, så det vides ikke, om de passer sammen</td><td>Opdatér receiveren, og prøv igen.</td></tr>
-        <tr><td>En .oca-fil er blokeret</td><td>Receiveren har intet kendt filterlayout. Send en .ady-fil i stedet.</td></tr>
-        <tr><td>Afsendelse til højttalerpreset 2 er en Pro-funktion</td><td>Send til højttalerpreset 1, eller lås Pro op.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Se <a href="/da/guide/send-to-receiver/">Send til din receiver</a> for hele forløbet.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Grænser</div><h2>Gratis afsendelser og tælleren</h2></div>
-    <p class="lead">Free tillader 15 afsendelser i appens levetid, kun til højttalerpreset 1. Dirac Live-afsendelser tæller også. Demo-receiveren bruger aldrig en. Kan tallet ikke læses, sættes afsendelse på pause og antages aldrig at være nul. Tryk på Tjek igen eller Gendan køb i Indstillinger, hvis din Pro-status ser forkert ud.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Stadig i vanskeligheder</div><h2>Få support</h2></div>
-    <p class="lead">Åbn Indstillinger > Om > Support og fællesskab, og eksportér <b>Alle relevante logs</b>. Netværksadresser, MAC-adresser, serienumre og netværksnavne skjules altid i zip-filen. Receivermenuen har også en <b>Diagnosesonde</b>. Den kører kontrollerne af strøm og forbindelse, og du vælger, hvor rapporten skal hen.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Find receiveren</div><h2>Scanningen finder ingen receiver</h2></div>
+<div><p class="lead"><b>Årsag.</b> Du ser "Ingen receiver svarede på scanningen. Den kan være på et andet netværk eller ikke melde sig. Tilføj den med IP-adresse nedenfor." Scanningen lytter efter Denon- og Marantz-receivere, der melder sig. En receiver på et andet netværk, eller en med netværkskontrol slået fra, svarer ikke. På nogle telefoner blokerer Android multicast-svar, og appen siger, at kun én af de to søgninger kunne køre.</p><ol class="steps"><li><b>Tjek netværket.</b> Sæt telefonen eller tabletten på det samme Wi-Fi-netværk som receiveren, ikke et gæstenetværk.</li><li><b>Slå netværkskontrol til.</b> På receiveren, sæt netværkskontrol eller netværksstandby til i dens netværksopsætningsmenu, så den svarer, mens den er i standby.</li><li><b>Tryk på Scan igen.</b> Vent, til scanningen er færdig.</li><li><b>Tilføj den med IP-adresse.</b> Læs adressen fra receiverens skærm med netværksoplysninger, skriv den i <b>IP-adresse</b>, og tryk på <b>Tilføj med IP-adresse</b>.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Hvis du på iPhone eller iPad svarede Tillad ikke til adgang til lokalt netværk, så slå NexusDeck til i iOS Indstillinger > Anonymitet &amp; sikkerhed > Lokalt netværk. Hvis scanningen slet ikke kunne starte, så gå direkte til trin 4. De fulde trin står under <a href="/da/guide/connect-a-receiver/">Forbind en receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Find receiveren</div><h2>Intet svarede på den adresse, du skrev</h2></div>
+<div class="feat"><div><p class="lead"><b>Årsag.</b> Du ser "Intet på {address} svarede som en Denon- eller Marantz-receiver. Tjek adressen, og at denne enhed er på det samme netværk." Før parring spørger appen adressen om dens enhedsoplysninger. Intet svarede som en Denon- eller Marantz-receiver dér: en forkert skrevet adresse, en receiver, der har fået en ny adresse, eller en anden enhed på den adresse.</p><ol class="steps"><li><b>Tjek adressen.</b> Sammenlign den ciffer for ciffer med receiverens egen skærm med netværksoplysninger.</li><li><b>Tjek netværket.</b> Enheden, der kører NexusDeck, skal være på det samme netværk.</li><li><b>Skriv igen, og tryk på Tilføj med IP-adresse.</b> Hvis du skrev et navn i stedet for tal og ser "Det er ikke en IP-adresse eller et værtsnavn.", så skriv den numeriske adresse.</li></ol></div>
+<div class="shots one"><img alt="Arket Tilføj receiver med en rød meddelelse om, at intet på den skrevne adresse svarede som en Denon- eller Marantz-receiver" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> En allerede parret receiver, der har skiftet adresse, kan findes igen med <b>Find denne receiver</b> i dens menu under Forbind. Appen flytter kun en gemt adresse ved et nøjagtigt match på MAC-adresse eller serienummer.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Strøm</div><h2>Receiveren er i standby, eller dens strømtilstand kan ikke læses</h2></div>
+<div><p class="lead"><b>Årsag.</b> En afsendelse, en aflæsning af forudindstillinger eller en sikkerhedskopi kræver, at receiveren er tændt. Du kan se "Receiveren er i standby", "Receiveren er i standby. Intet blev sendt. Tænd den, og prøv igen." eller "Kunne ikke læse, om receiveren er tændt (Telnet, port 23). Intet blev sendt. Tjek, at den er på netværket, og prøv igen."</p><ol class="steps"><li><b>Tryk på Tænd</b>, når appen tilbyder det, eller tænd receiveren med dens fjernbetjening.</li><li><b>Vent på, at den starter.</b> Hvis du ser "Receiveren meldte ikke tændt inden for {seconds} sekunder. Intet andet blev sendt.", så vent lidt længere.</li><li><b>Tjek topbjælken.</b> Strømstatussen skal lyde <b>Tændt</b>. <b>Offline</b> eller <b>Ukendt</b> betyder, at appen ikke kan nå den, så tjek netværket.</li><li><b>Prøv igen.</b> Gentag afsendelsen eller aflæsningen.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Et forudindstillingsbadge, der lyder "Forudindstilling ?", betyder "Receiveren svarede ikke på, hvilken højttalerforudindstilling der er aktiv. Den kan være væk fra netværket eller optaget." Vent, og brug derefter <b>Opdater receiveroplysninger</b> på dens side under Forbind.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Afsendelse</div><h2>En fil er blokeret for en anden receivermodel</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Årsag.</b> På fillisten ser du en linje om Blokeret, for eksempel "Blokeret: denne fil er til Marantz SR8012, men den parrede AVR er CINEMA 30 (DEMO). AVR'en afviser afsendelsen ved chassistjekket på ledningsniveau." En .ady-fil er lavet til én receivermodel. Receiveren tjekker det selv og afviser en fil lavet til et andet chassis.</p><ol class="steps"><li><b>Vælg den rigtige fil.</b> Send en fil lavet til den receiver, du har.</li><li><b>Eller lav en ny.</b> Som meddelelsen siger, kør kalibreringsappen mod denne receiver, og eksportér en ny kalibrering.</li><li><b>Importér den.</b> Tilføj den nye fil på fanen Kurver, og send den derefter.</li></ol></div>
+<div class="shots one"><img alt="Filliste for Send til forudindstilling 1, hvor en .ady lavet til en Marantz SR8012 viser en linje om Blokeret, over filer til CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Demo-skærmbilledet viser også eksempelfilen, "Ingen, en eksempelfil, der ikke kan sendes". Den sendes aldrig til nogen receiver. Se <a href="/da/guide/send-to-receiver/">Send til receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Afsendelse</div><h2>Blokeret på grund af MultEQ-version, en .oca eller en værdi, der ikke blev læst</h2></div>
+<div><p class="lead"><b>Årsag.</b> Sendearket viser en af disse: "Blokeret: filen er til {tier} (grænsefladeversion {n}). AVR'en rapporterer {tier} (grænsefladeversion {n}).", "Blokeret: {receiver} rapporterede ikke sin MultEQ-version, så det er ikke kendt, om filen passer til den." eller "Blokeret: filens model ({model}) eller receiverens ({model}) blev ikke læst, så det er ikke kendt, om de matcher." Appen gætter aldrig. Når den ikke kan bevise, at filen passer, er Upload slået fra. En .oca går kun til en MultEQ XT32-receiver, fordi appen ikke kender noget andet filterlayout.</p><ol class="steps"><li><b>Opdater receiveren.</b> Åbn receiveren under Forbind, og tryk på <b>Opdater receiveroplysninger</b>. Du ser "Receiveroplysninger læst igen. Tidspunkt for seneste synkronisering opdateret."</li><li><b>Åbn sendearket igen.</b> Hvis dommen nu lyder Kompatibel, så send.</li><li><b>Hvis niveauet virkelig er et andet,</b> brug en fil lavet til denne receivers MultEQ-version.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> En dom på ADVARSEL, for eksempel en firmwaregrænsefladeversion, der er en anden eller ikke blev rapporteret, lader dig stadig sende efter en bekræftelse. Tjek resultatet på receiveren bagefter.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Afsendelse</div><h2>Grænser i Free: forudindstilling 2, brugte afsendelser, en anden receiver</h2></div>
+<div><p class="lead"><b>Årsag.</b> Free sender kun til højttalerforudindstilling 1, 15 gange i appens levetid. Du kan se "At sende til højttalerforudindstilling 2 er en Pro-funktion.", "Du har brugt alle 15 gratis afsendelser." eller "Dit antal gratis afsendelser kunne ikke læses, så afsendelse er sat på pause." Free parrer også kun én receiver plus demoen.</p><ol class="steps"><li><b>Ved et ulæseligt antal</b>, tryk på <b>Tjek igen</b> efter et øjeblik. Appen behandler aldrig et ulæst antal som nul.</li><li><b>Ved forudindstilling 2 eller et brugt antal</b>, send til demo-receiveren for at øve dig, hvilket aldrig bruger en afsendelse, eller lås Pro op.</li><li><b>Ved en anden receiver</b>, fjern den første fra dens menu under Forbind, og par derefter den anden.</li><li><b>Hvis du allerede har købt Pro</b>, tryk på <b>Gendan køb</b> i Indstillinger.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Butiksfejl nævner selv deres årsag, for eksempel "Butikken fandt intet Pro-køb på denne konto, så Pro blev ikke gendannet." Se <a href="/da/guide/free-and-pro/">Free og Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Afsendelse</div><h2>Skrivning til receiveren er slået fra</h2></div>
+<div><p class="lead"><b>Årsag.</b> Du ser "Skrivning til receiveren er slået fra i Indstillinger, så intet blev sendt." eller "Skrivning til AVR er slået fra på denne enhed." En kontakt i den skjulte Debug-del af Om stopper al skrivning. Den er slået til som standard, så nogen har slået den fra.</p><ol class="steps"><li><b>Åbn Om.</b> Indstillinger > <b>Om NexusDeck</b>.</li><li><b>Lås Debug op.</b> Tryk syv gange på versionslinjen.</li><li><b>Slå skrivning til igen.</b> Find kontakten til skrivning til receiveren i Debug, slå den til, og prøv igen.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Mens skrivning er slået fra, er knappen til at sende Dirac Live også skjult. Mere under <a href="/da/guide/about/">Om, juridisk og nedbrudsrapporter</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Afsendelse</div><h2>Afsendelsen mislykkedes, eller receiveren sidder fast</h2></div>
+<div><p class="lead"><b>Årsag.</b> En afsendelse kører trin for trin og kan tage minutter. Den kan stoppe med <b>Afsendelse mislykkedes</b>, hvis netværket falder ud, receiveren går i standby, eller den giver et svar, appen ikke kan læse. En receiver kan også blive stående og vise "Audyssey App, use mobile".</p><ol class="steps"><li><b>Læs meddelelsen.</b> Den siger, hvad der blev og ikke blev skrevet. Sikkerhedskopien af forudindstillingen, der blev taget før afsendelsen, ligger i din sikkerhedskopihistorik.</li><li><b>Hvis receiveren sidder fast</b>, sluk og tænd den på selve receiveren.</li><li><b>Tjek filen.</b> En afsendelse, der mislykkes med det samme med en parsefejl, kan skyldes en ældre .ady med manglende felter. Åbn den i MultEQ Editor, og eksportér den igen.</li><li><b>Send igen.</b> Hvis det mislykkes to gange, send <a href="/da/guide/logs-and-support/">Alle relevante logs</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sikkerhedskopier</div><h2>Gendannelse ikke tilgængelig på en sikkerhedskopi af en forudindstilling</h2></div>
+<div class="feat"><div><p class="lead"><b>Årsag.</b> Hver sikkerhedskopi af en forudindstilling viser i dag <b>Gendannelse ikke tilgængelig</b>. Tryk på den, og appen siger "Denne sikkerhedskopi kan ikke skrives tilbage uden at opfinde værdier. Intet sendes til receiveren. Ikke kendt:" efterfulgt af en liste, for eksempel kanalkoder, som receiveren rapporterer på én måde og tager imod på en anden, højttalerstørrelser, der ikke er gemt, og Audyssey-indstillinger, der ikke er gemt med sikkerhedskopien.</p><ol class="steps"><li><b>Læs listen.</b> Hver linje nævner en værdi og hvorfor den ikke er kendt.</li><li><b>Tryk på OK.</b> Intet sendes.</li><li><b>Sæt værdierne på receiveren.</b> Brug sikkerhedskopien som en post over, hvad forudindstillingen rummede. Ændr niveau, afstand og delefrekvens med AVR Maestro eller receiverens egen menu.</li></ol></div>
+<div class="shots one"><img alt="Dialogen Gendannelse ikke tilgængelig med de værdier, appen ikke kan skrive tilbage, for eksempel kanalkoder, højttalerstørrelser, afstande og Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Det er ikke en fejl. Appen afviser at skrive værdier, den ville være nødt til at finde på. Se <a href="/da/guide/preset-backups/">Sikkerhedskopier af forudindstillinger</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live-porten svarede ikke, eller optagelsen mislykkedes</h2></div>
+<div><p class="lead"><b>Årsag.</b> En Dirac Live-afsendelse bruger receiverens egen Dirac Live-port, som appen finder under kørsel. Du kan se "Receiveren svarede ikke på sin Dirac Live-port. Tænd den, og prøv igen." eller "Optagelsen bestod ikke sine tjek, så intet blev sendt."</p><ol class="steps"><li><b>Tænd receiveren</b>, og vent, til den er helt startet, og prøv derefter igen.</li><li><b>Tjek optagelsen.</b> Det skal være din egen optagede Dirac Live-afsendelse, en pcap- eller pcapng-fil. Optag den igen, hvis den ikke består tjekkene.</li><li><b>Prøv ikke en stoppet commit igen.</b> Appen siger "Prøv ikke en afsendelse igen, der stoppede ved commit-trinnet. Vent, til receiveren falder til ro, og læs derefter sloten."</li></ol></div>
+<div class="note"><b>Hvad der kan gå galt.</b> Afsendelsesresultatet siger Beholdt, Ikke beholdt eller Ukendt. Kun Beholdt betyder gemt; efter Ikke beholdt eller Ukendt skal du læse pladsen på Dirac Live-kortet, før du sender igen. Receiveren kan også ignorere et skift af forudindstilling i op til 2 minutter efter en afsendelse. Se <a href="/da/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>En fil afvises ved import</h2></div>
+<div><p class="lead"><b>Årsag.</b> Appen læser .ady- og .oca-kurver og .frd-, REW .txt-, .liveproject- og .mqx-målinger, op til 100 MB. Alt andet afvises uden at importere noget.</p><ol class="steps"><li><b>REW .mdat.</b> "NexusDeck læser ikke REW .mdat-projekter." Eksportér målingen som .frd eller tekst i REW, og importér derefter den.</li><li><b>Forkert type.</b> "Filformatet blev ikke genkendt." Tjek filtypen mod <a href="/da/guide/library-and-import/">Bibliotek og import</a>.</li><li><b>For stor.</b> Meddelelsen nævner størrelsen og grænsen. Eksportér en mindre fil.</li><li><b>En fjerde kurve på Free.</b> "NexusDeck Free beholder tre kurvefiler plus eksempelfilen." Fjern en, eller lås Pro op.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Stadig i vanskeligheder</div><h2>Stadig i vanskeligheder</h2></div>
+<div><p class="lead"><b>Årsag.</b> Meddelelsen står ikke på denne side, eller en løsning virkede ikke.</p><ol class="steps"><li><b>Indsaml logs.</b> Indstillinger > Om NexusDeck > Support og fællesskab > <b>Alle relevante logs</b>.</li><li><b>Send dem.</b> Tryk på <b>Mail</b>, og beskriv, hvad du gjorde, og den præcise meddelelse.</li><li><b>Eller spørg fællesskabet</b> med <b>Discord-fællesskab</b>. Trinene står under <a href="/da/guide/logs-and-support/">Logs og support</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Ofte stillede spørgsmål</div>
       <h2>Spørgsmål og svar</h2>
     </div>
-    <details open><summary>Hvorfor sagde en afsendelse, at intet blev sendt?</summary><div class="body">Appen nægter at sende, når den ikke kan være sikker på, at det er sikkert, for eksempel når receiveren er i standby eller ikke har meldt sin model. Læs meddelelsen, ret årsagen, og prøv igen.</div></details>
-    <details><summary>Hvorfor er højttalerpreset 2 låst?</summary><div class="body">I Free går afsendelser kun til højttalerpreset 1, og redigerede kurver går kun til preset 1. Pro låser alle højttalerpresets op til filafsendelser.</div></details>
-    <details><summary>Jeg har brugt alle 15 gratis afsendelser. Kan jeg få flere?</summary><div class="body">Tallet er en samlet sum for hele levetiden og overlever en ominstallation. Pro fjerner grænsen. Se <a href="/da/guide/free-and-pro/">Free og Pro</a>.</div></details>
-    <details><summary>Hvor får jeg hjælp?</summary><div class="body">Indstillinger > Om > Support og fællesskab har Discord-fællesskabet og en zip-fil med logs, du kan dele.</div></details>
+    <details open><summary>Hvorfor finder scanningen ikke min receiver?</summary><div class="body">Den kan være på et andet netværk eller ikke melde sig. Slå netværkskontrol til på receiveren, eller tilføj den med IP-adresse.</div></details>
+    <details><summary>Hvorfor er min fil blokeret for receiveren?</summary><div class="body">Den blev lavet til en anden model eller MultEQ-version. Receiveren afviser en fil lavet til et andet chassis. Send en fil lavet til denne receiver.</div></details>
+    <details><summary>Hvorfor kan jeg ikke gendanne en sikkerhedskopi af en forudindstilling?</summary><div class="body">Hver sikkerhedskopi af en forudindstilling viser i dag Gendannelse ikke tilgængelig, fordi at skrive den tilbage ville betyde at opfinde værdier, receiveren ikke rapporterede.</div></details>
+    <details><summary>Hvad betyder Dirac Live-portfejlen?</summary><div class="body">Receiveren svarede ikke på sin Dirac Live-port. Tænd den, vent til den er helt startet, og prøv igen.</div></details>
+    <details><summary>Hvorfor er afsendelser sat på pause på Free?</summary><div class="body">Antallet af gratis afsendelser kunne ikke læses. Tryk på Tjek igen. Appen behandler aldrig et ulæst antal som nul.</div></details>
+    <details><summary>Hvordan får jeg hjælp til en fejl?</summary><div class="body">Eksportér Alle relevante logs fra Om, og send dem på mail til support sammen med den præcise meddelelse.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Læs videre</div><h2>Relaterede guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/da/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Indstillinger</h3><p>Tema, accentfarve, tekststørrelse, sprog, Pro-kortet, demo-receiveren, mapper og mærker samt Slet alle data.</p></a>
+      <a class="gcard" href="/da/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Om, juridisk og nedbrudsrapporter</h3><p>Skærmen Om: version, understøttede formater, supportlinks, varemærkemeddelelsen og nedbrudsrapportering.</p></a>
+      <a class="gcard" href="/da/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Logfiler og support</h3><p>Send Alle relevante logfiler med Download, Del eller E-mail, se hvad zip-filen indeholder, og kontakt support.</p></a>
+      <a class="gcard" href="/da/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Privatliv og data</h3><p>Ingen konto, ingen reklamer. Hvad der bliver på din enhed, hvad der kan forlade den, og hvordan nedbrudsrapporter fungerer.</p></a>
+    </div>
   </div>
 </section>
 
@@ -332,9 +404,9 @@
       <a href="/da/guide/privacy-and-data/">Privatliv og data</a>
       <a href="https://www.miyarahub.com/privacy.html">Privatlivspolitik</a>
       <a href="https://www.miyarahub.com/terms.html">Brugsvilkår</a>
-      <a href="/da/legal/">Juridisk information og varemærker</a>
+      <a href="/da/legal/">Juridisk og varemærker</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uafhængig app og er ikke tilknyttet, godkendt eller sponsoreret af Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller nogen anden virksomhed eller udvikler, der er nævnt på dette websted. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerede varemærker tilhørende Sound United LLC. Dirac og Dirac Live er registrerede varemærker tilhørende Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemærker tilhørende Apple Inc. Google Play, Android og Firebase er varemærker tilhørende Google LLC. Microsoft, Windows og Microsoft Store er varemærker tilhørende Microsoft-koncernen. A1 Evo, AcoustiX og REW er værktøjer fra uafhængige udviklere. Alle navne bruges kun til at angive de filer, NexusDeck læser, og de receivere og platforme, den fungerer sammen med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uafhængig app og er ikke tilknyttet, godkendt eller sponsoreret af Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller andre virksomheder eller udviklere, der er nævnt på dette websted. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerede varemærker tilhørende Sound United LLC. Dirac og Dirac Live er registrerede varemærker tilhørende Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemærker tilhørende Apple Inc. Google Play, Android og Firebase er varemærker tilhørende Google LLC. Microsoft, Windows og Microsoft Store er varemærker tilhørende Microsoft-koncernen. A1 Evo, AcoustiX og REW er værktøjer fra uafhængige udviklere. Alle navne bruges kun til at angive de filer, NexusDeck læser, og de receivere og platforme, den fungerer sammen med.</div>
   </div>
 </footer>
 

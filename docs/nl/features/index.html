@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusDeck-functies: bibliotheek, editor, verzenden en vergelijken</title>
+<meta name="description" content="Elke NexusDeck-functie met een echte schermafbeelding: de curvebibliotheek, grafieken, de gain-editor, verzenden naar een preset, vergelijken, Batch Map, Dirac Live en back-up." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/nl/features/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/features/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/features/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/features/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/features/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/features/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/features/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/features/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/features/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/features/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/features/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/features/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/features/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/features/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/features/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/features/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/features/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/features/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/features/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/features/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/features/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/features/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/features/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/features/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/features/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/features/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/features/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/features/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/features/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/features/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/features/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/features/" />
+<!--/hreflang-->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="nl_NL" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="NexusDeck-functies: bibliotheek, editor, verzenden en vergelijken" />
+<meta property="og:description" content="Elke NexusDeck-functie met een echte schermafbeelding: de curvebibliotheek, grafieken, de gain-editor, verzenden naar een preset, vergelijken, Batch Map, Dirac Live en back-up." />
+<meta property="og:url" content="https://nexusdeck.app/nl/features/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NexusDeck-functies: bibliotheek, editor, verzenden en vergelijken" />
+<meta name="twitter:description" content="Elke NexusDeck-functie met een echte schermafbeelding: de curvebibliotheek, grafieken, de gain-editor, verzenden naar een preset, vergelijken, Batch Map, Dirac Live en back-up." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Een kalibratiebibliotheek voor .ady-, .oca-, Dirac Live- en MultEQ-X-bestanden, voor Denon- en Marantz-AV-receivers.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "nl"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusdeck.app/features/#page",
+      "url": "https://nexusdeck.app/features/",
+      "name": "Alles wat NexusDeck doet, op één pagina",
+      "description": "Elke NexusDeck-functie met een echte schermafbeelding: de curvebibliotheek, grafieken, de gain-editor, verzenden naar een preset, vergelijken, Batch Map, Dirac Live en back-up.",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "nl"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/features/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Welke bestanden kan NexusDeck naar een receiver sturen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Een opgeslagen .ady- of .oca-bestand, een bewerkte .ady- of .oca-curve naar alleen Speaker Preset 1, en een Dirac Live-verzending die je zelf hebt opgenomen. Metingen zoals .frd, REW .txt, .liveproject en .mqx worden alleen bekeken en nooit verzonden."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Maakt de curve-editor nieuwe filters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nee. De editor plaatst gain-verlagingen van 0 dB tot -12 dB op een filter dat het opgeslagen bestand al bevat en bewaart het resultaat als bewerking naast dat bestand. Het opgeslagen bestand wordt nooit vervangen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welke functies zijn Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vergelijking van meerdere curves, de luidsprekerpreset wisselen via Actief maken of de bovenbalk, Snelkeuze / Slimme keuze, Batch Map en back-upbestanden van de bibliotheek (.ndbackup). Pro heft ook de Free-limieten op verzendingen, curvebestanden en receivers op."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan NexusDeck luidsprekerniveaus, afstanden of crossovers wijzigen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AVR Maestro is de app om ze te wijzigen. Luidsprekerinstellingen in NexusDeck toont ze."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Werkt het op een tablet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Op een tablet verhuizen de vier tabbladen naar een zijbalk en toont de bibliotheek de lijst en de curve naast elkaar."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Functies",
+      "item": "https://nexusdeck.app/features/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/nl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Zoek in de handleiding..." data-i18n-empty="Geen resultaten voor" data-i18n-language="Taal">
+      <a href="/nl/features/" class="active">Functies</a>
+      <a href="/nl/guide/">Handleiding</a>
+      <a href="/nl/guide/free-and-pro/">Gratis en Pro</a>
+      <a href="/nl/guide/supported-receivers/">Receivers</a>
+      <a href="/nl/faq/">FAQ</a>
+      <a href="/nl/download/" class="cta">Downloaden</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/nl/">Home</a> &rsaquo; Functies</div>
+    <div class="eyebrow">Functies</div>
+    <h1>Alles wat NexusDeck doet, <span class="g">op één pagina</span></h1>
+    <p>Zestien mogelijkheden, elk getoond op de ingebouwde demoreceiver en elk gekoppeld aan de stapsgewijze gids. Plus een heldere lijst van wat de app niet doet.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bibliotheek</div><h2>Elk kalibratiebestand, in één bibliotheek</h2></div>
+<div class="feat"><div><p class="lead">Importeer de .ady- en .oca-bestanden die MultEQ Editor, A1 Evo AcoustiX en ratbuddyssey produceren. Elk bestand wordt bij het importeren gecontroleerd en op je apparaat bewaard, met kanalen, filters en luidsprekergegevens klaar om te bekijken.</p>
+<ul class="lead"><li>Zoeken leest namen, notities en tags</li><li>Filterchips voor .ady, .oca, Met ster en je mappen</li><li>Sorteer op nieuwste, hoogst beoordeeld of op naam</li><li>Lijst- of rasterweergave, en lang indrukken om er meerdere te selecteren</li></ul>
+<p><a href="/nl/guide/library-and-import/">Lees de bibliotheekgids</a></p></div>
+<div class="shots one"><img alt="Het tabblad Curves met geïmporteerde .ady- en .oca-kalibratiebestanden met zoek- en filterchips bovenaan" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ordenen</div><h2>Mappen, tags, beoordelingen en notities</h2></div>
+<div class="feat rev"><div><p class="lead">Geef elke curve een sterbeoordeling, een notitie over de ruimte en de luisterplek, een map en zoveel tags als je wilt. Zodra een curve is beoordeeld, kan de bibliotheek de beste bovenaan sorteren.</p>
+<ul class="lead"><li>Mappen en tags beheerd via Instellingen</li><li>Verplaats meerdere curves tegelijk naar een map</li><li>Notities worden samen met namen doorzocht</li><li>Filter de bibliotheek op beoordeling</li></ul>
+<p><a href="/nl/guide/folders-tags-search/">Lees de ordenen-gids</a></p></div>
+<div class="shots one"><img alt="De kaart Ordenen op de detailpagina van een curve met een beoordeling, notities, een map en de tag Filmavond" srcset="/screenshots/detail-09-tagged-662.webp 662w, /screenshots/detail-09-tagged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-09-tagged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grafieken</div><h2>Elk kanaal in één grafiek</h2></div>
+<div class="feat"><div><p class="lead">De curvepagina tekent de correctie van elk kanaal van 20 Hz tot 20 kHz. Tik op een kanaalchip om dat kanaal te isoleren, of toon alle kanalen tegelijk om te zien hoe ze zich verhouden.</p>
+<ul class="lead"><li>Sleep over de grafiek voor een frequentie-uitlezing</li><li>Smoothing van 1/1 tot 1/48 octaaf, alleen voor de weergave</li><li>De opgeslagen curve gestippeld achter de gesmoothe curve</li><li>Deel de grafiek als PNG of de gegevens als CSV</li></ul>
+<p><a href="/nl/guide/curve-page-and-charts/">Lees de grafiekengids</a></p></div>
+<div class="shots one"><img alt="Een curvepagina met elk kanaal samen getekend in één frequentieresponsgrafiek" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Details</div><h2>Filters, impuls en groepsvertraging</h2></div>
+<div class="feat rev"><div><p class="lead">De detailpagina toont wat het bestand bevat: de receiver waarvan het afkomstig is, het MultEQ-type, afstand, niveau en crossover van elk kanaal, en grafieken voor het filter, de impulsrespons en de groepsvertraging.</p>
+<ul class="lead"><li>Bestandsgegevens in één tabel</li><li>Afstand, niveau en crossover per kanaal, uit het bestand gelezen</li><li>Impuls en groepsvertraging per kanaal omschakelbaar</li><li>Deel het opgeslagen bestand byte voor byte</li></ul>
+<p><a href="/nl/guide/curve-details/">Lees de detailgids</a></p></div>
+<div class="shots one"><img alt="De detailpagina van een curve met een filtergrafiek per kanaal en een schakelaar voor impuls en groepsvertraging" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vergelijken, Pro</div><h2>Leg twee curves over elkaar</h2></div>
+<div class="feat"><div><p class="lead">Kies curve A en curve B en zie ze over elkaar of naast elkaar, met het verschil eronder getekend. Bij precies twee curves voegt de A / B-analyse bandgemiddelden en een tabel met vaste frequenties toe.</p>
+<ul class="lead"><li>Over elkaar of naast elkaar</li><li>Bandgemiddelden van sub-bas tot hoge tonen</li><li>Een tabel met 12 vaste frequenties</li><li>Schrijf A naar Preset 1 en B naar Preset 2 vanaf hetzelfde scherm</li></ul>
+<p><a href="/nl/guide/compare-curves/">Lees de vergelijkgids</a></p></div>
+<div class="shots one"><img alt="Curve Studio in de modus Vergelijken met twee curves over elkaar en het verschil ertussen eronder getekend" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve-editor</div><h2>Plaats gain-verlagingen op een opgeslagen curve</h2></div>
+<div class="feat rev"><div><p class="lead">Voeg punten toe op elk kanaal en trek ze omlaag, van 0 dB tot -12 dB tussen 20 Hz en 20 kHz. De app berekent het filter en laat zien dat het je punten volgt. De bewerking wordt naast het bestand opgeslagen en het bestand zelf verandert nooit.</p>
+<ul class="lead"><li>Tot 16 punten per kanaal</li><li>Stap voor stap 0,5 dB bijsturen, ongedaan maken en opnieuw</li><li>Kopieer de punten van één kanaal naar een groep of naar alle kanalen</li><li>Een grafiek op volledig scherm in liggende stand</li></ul>
+<p><a href="/nl/guide/edit-gains/">Lees de editorgids</a></p></div>
+<div class="shots one"><img alt="De curve-editor met een gain-verlagingspunt geplaatst en omlaag bijgestuurd op het linker voorkanaal" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Versturen</div><h2>Een bestand naar een speakerpreset verzenden</h2></div>
+<div class="feat"><div><p class="lead">Kies een receiver en een speakerpreset en NexusDeck schrijft het bestand over je thuisnetwerk. Het controleert het bestand eerst tegen de receiver en blokkeert een bestand dat niet past.</p>
+<ul class="lead"><li>Doelcurve Flat, Reference of Uit voor .ady</li><li>Voor elke .ady- of .oca-verzending wordt een back-up van de preset opgeslagen</li><li>Zeven benoemde stappen tijdens het schrijven, nooit een nepprocent</li><li>De receiver keert terug naar de preset waarop hij stond</li></ul>
+<p><a href="/nl/guide/send-to-receiver/">Lees de verzendgids</a></p></div>
+<div class="shots one"><img alt="Het verzendvenster met de demoreceiver, Speaker Preset 1 en de doelcurve Flat geselecteerd" srcset="/screenshots/send-02-sheet-662.webp 662w, /screenshots/send-02-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-02-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bewerkte verzending</div><h2>Verzend je bewerking, met ongedaan maken met één tik</h2></div>
+<div class="feat rev"><div><p class="lead">Een bewerkte .ady of .oca gaat als berekend filter naar Speaker Preset 1, en de app zegt dat ook. Daarna verzendt een knop Ongedaan maken het opgeslagen bestand opnieuw, en de app vertelt je duidelijk dat het ongedaan maken niet kan worden geverifieerd.</p>
+<ul class="lead"><li>Alleen Speaker Preset 1, Preset 2 wordt niet gewijzigd</li><li>Gemarkeerd als berekend, niet gemeten</li><li>Ongedaan maken verzendt het opgeslagen bestand opnieuw</li><li>Nooit geverifieerd genoemd, omdat filters niet kunnen worden teruggelezen</li></ul>
+<p><a href="/nl/guide/send-an-edit/">Lees de gids voor bewerkt verzenden</a></p></div>
+<div class="shots one"><img alt="Het scherm Verzenden voltooid voor een bewerkte curve met de optie om ongedaan te maken door het opgeslagen bestand naar Preset 1 te verzenden" srcset="/screenshots/editsend-04-undo-offered-662.webp 662w, /screenshots/editsend-04-undo-offered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-04-undo-offered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Batch Map, Pro</div><h2>Vul beide presets met één bevestiging</h2></div>
+<div class="feat"><div><p class="lead">Kies twee bestanden en Batch Map schrijft het ene naar Speaker Preset 1 en het andere naar Speaker Preset 2. Van elke preset wordt eerst een back-up gemaakt en de receiver keert terug naar de preset waarmee hij begon.</p>
+<ul class="lead"><li>Vul de presets op volgorde, of wissel ze om</li><li>Een doelcurve per preset</li><li>Eén bevestiging voor beide schrijfacties</li><li>Een resultaatregel per preset</li></ul>
+<p><a href="/nl/guide/batch-map/">Lees de Batch Map-gids</a></p></div>
+<div class="shots one"><img alt="Batch Map met één curvebestand toegewezen aan Speaker Preset 1 en een ander aan Speaker Preset 2" srcset="/screenshots/batch-03-filled-662.webp 662w, /screenshots/batch-03-filled.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/batch-03-filled.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Presets</div><h2>Speakerpresets bekijken en wisselen</h2></div>
+<div class="feat rev"><div><p class="lead">Het tabblad Presets toont elke speakerpreset op de receiver, welke actief is en wat er het laatst naartoe is verzonden. Maak een preset actief met terugcontrole en geef presets een naam zodat je weet welke welke is.</p>
+<ul class="lead"><li>Actieve preset op elk scherm gemarkeerd</li><li>Verzend een curve rechtstreeks naar Preset 1 of 2</li><li>Vergelijk het laatst verzondene tussen de twee presets</li><li>Wisselen via Actief maken of de bovenbalk met Pro</li></ul>
+<p><a href="/nl/guide/presets-and-backups/">Lees de presetgids</a></p></div>
+<div class="shots one"><img alt="Het tabblad Presets met Speaker Preset 1 en Speaker Preset 2 op de demoreceiver, met de actieve gemarkeerd" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Speakerinstellingen</div><h2>Niveaus, afstanden en crossovers, gelezen</h2></div>
+<div class="feat"><div><p class="lead">Luidsprekerinstellingen leest het niveau, de afstand en het scheidingsfilter van elk kanaal één keer van de receiver wanneer je het scherm opent. Gebruik AVR Maestro om ze te wijzigen.</p>
+<ul class="lead"><li>Eén uitlezing per keer openen, alleen leesopdrachten</li><li>Er staat bij waar elke waarde vandaan komt</li><li>Geef een preset een naam, bewaard in deze app</li><li>De actieve preset vernieuwen</li></ul>
+<p><a href="/nl/guide/speaker-settings/">Lees de gids voor luidsprekerinstellingen</a></p></div>
+<div class="shots one"><img alt="Luidsprekerinstellingen met elk kanaal en zijn niveau, afstand en crossover, gelezen van de demoreceiver" srcset="/screenshots/speaker-02-channels-662.webp 662w, /screenshots/speaker-02-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/speaker-02-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Presetback-ups</div><h2>Een back-up vóór elke curveverzending</h2></div>
+<div class="feat rev"><div><p class="lead">Elke .ady- of .oca-verzending slaat eerst de instellingen van de preset op, en Nu back-uppen slaat de actieve preset op elk moment op zonder iets te verzenden. De lijst bewaart elke back-up met datum en receiver.</p>
+<ul class="lead"><li>Automatische back-up vóór elke .ady- of .oca-verzending</li><li>Nu back-uppen, er wordt niets verzonden</li><li>Verwijder een back-up die je niet meer nodig hebt</li><li>Terugzetten wordt als niet beschikbaar getoond, met de redenen</li></ul>
+<p><a href="/nl/guide/preset-backups/">Lees de back-upgids</a></p></div>
+<div class="shots one"><img alt="De lijst met preset-back-ups met een back-up van Speaker Preset 1 opgeslagen vanaf de demoreceiver" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live-slots, gelezen, gewisseld en verzonden</h2></div>
+<div class="feat"><div><p class="lead">Op een receiver die Dirac Live toont, leest de app de slots, wisselt ertussen met terugcontrole en speelt een Dirac Live-verzending die je zelf hebt opgenomen opnieuw af. Hij bouwt of wijzigt nooit een filter.</p>
+<ul class="lead"><li>Slotnamen gelezen van de receiver</li><li>Wissel en bevestig het antwoord van de receiver</li><li>Speel je eigen opgenomen verzending opnieuw af naar een slot</li><li>Behouden, niet behouden of onbekend, teruggelezen na de verzending</li></ul>
+<p><a href="/nl/guide/dirac-live/">Lees de Dirac Live-gids</a></p></div>
+<div class="shots one"><img alt="Het venster Dirac Live wijzigen met de slots die de demoreceiver meldt" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Metingen</div><h2>Metingen naast je curves</h2></div>
+<div class="feat rev"><div><p class="lead">Importeer .frd-, REW .txt-, Dirac Live .liveproject- en MultEQ-X .mqx-bestanden om ze te bekijken naast de curves die ze hebben opgeleverd. Zet elke luidspreker en microfoonpositie in een grafiek en vergelijk ze met Pro.</p>
+<ul class="lead"><li>Responsies per luidspreker en microfoonpositie</li><li>MultEQ-X-doelen en luidsprekerinstellingen</li><li>Bewaard onder hun eigen kop in de bibliotheek</li><li>Tellen niet mee voor de Free-bestandslimiet</li></ul>
+<p><a href="/nl/guide/measurements/">Lees de metingengids</a></p></div>
+<div class="shots one"><img alt="Een MultEQ-X-meetbestand getoond als responsgrafiek in de meetviewer" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bibliotheekback-up, Pro</div><h2>Je hele bibliotheek in één bestand</h2></div>
+<div class="feat"><div><p class="lead">Nu back-uppen schrijft curves, metingen, mappen, tags en preset-back-ups naar één .ndbackup-bestand. Terugzetten vanuit back-up voegt het samen met de bibliotheek of vervangt de bibliotheek ermee.</p>
+<ul class="lead"><li>Eén bestand voor de hele bibliotheek</li><li>Bewerkingen reizen mee met hun curves</li><li>Samenvoegen of vervangen bij terugzetten</li><li>Opgeslagen back-ups vermeld op het tabblad Back-up</li></ul>
+<p><a href="/nl/guide/library-backup/">Lees de bibliotheekback-upgids</a></p></div>
+<div class="shots one"><img alt="Het dialoogvenster Bibliotheek exporteren met wat een .ndbackup-bestand bevat" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Probeer het en neem het overal mee</div><h2>Een demoreceiver, telefoon en tablet</h2></div>
+<div class="feat rev"><div><p class="lead">Met de ingebouwde demoreceiver doorloop je elke flow voordat je een ondersteunde receiver hebt, en verzendingen ernaartoe gebruiken nooit een gratis verzending. Op een tablet verhuizen de tabbladen naar een zijbalk en toont de bibliotheek de lijst en de curve naast elkaar.</p>
+<ul class="lead"><li>De demo draait in de app, niets op het netwerk</li><li>Verwijder de demo via Instellingen</li><li>Bibliotheek met twee panelen op een tablet</li><li>Editor op volledig scherm in liggende stand</li></ul>
+<p><a href="/nl/guide/demo-receiver/">Lees de demogids</a></p></div>
+<div class="shots one"><img alt="De bibliotheek op een tablet met links de curvelijst en rechts de grafiek van de geselecteerde curve" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div></div>
+</div></section>
+
+<section id="coming-soon"><div class="wrap"><div class="section-head"><div class="eyebrow">Onderweg</div><h2>Binnenkort beschikbaar</h2></div>
+<ul class="lead">
+<li><span class="status-tag">Binnenkort beschikbaar</span> <b>Een preset-back-up herstellen.</b> Zet vanuit NexusDeck een back-up van een luidspreker preset terug op je receiver.</li>
+<li><span class="status-tag">Binnenkort beschikbaar</span> <b>Luidsprekerinstellingen vanuit NexusDeck.</b> Stel in de app het niveau, de afstand en de crossover van elke luidspreker in, met elke waarde teruggelezen van de receiver.</li>
+<li><span class="status-tag">Binnenkort beschikbaar</span> <b>Een MultEQ-X-bestand bewerken en verzenden.</b> Bewerk een .mqx-project in NexusDeck en verstuur het naar je receiver.</li>
+</ul>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eerlijke beperkingen</div><h2>Wat NexusDeck niet doet</h2></div>
+<ul class="lead">
+<li>Het meet je ruimte niet en genereert geen curve. Breng bestanden mee van MultEQ Editor, A1 Evo AcoustiX, ratbuddyssey, REW of Dirac Live.</li>
+<li>Luidsprekerinstellingen toont de niveaus, afstanden en crossovers van de receiver, en <a href="https://avrmaestro.com">AVR Maestro</a> stelt ze voorlopig in. Zie <a href="#coming-soon">Binnenkort beschikbaar</a>.</li>
+<li>Het verzendt nooit een meting. .frd-, REW .txt-, .liveproject- en .mqx-bestanden zijn om te bekijken.</li>
+<li>Het bouwt en bewerkt geen Dirac Live-filter. Het speelt een verzending af die je zelf hebt opgenomen.</li>
+<li>Bewerkingen verlagen alleen, van 0 dB tot -12 dB, en een bewerkte curve gaat alleen naar Speaker Preset 1.</li>
+<li>Een preset-back-up terugzetten op de receiver wordt vandaag als niet beschikbaar getoond, met de redenen. Zie <a href="#coming-soon">Binnenkort beschikbaar</a>.</li>
+</ul>
+<p><a href="/nl/guide/free-and-pro/">Vergelijk Free en Pro</a> of <a href="/nl/guide/">open de volledige gebruikersgids</a>.</p>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Veelgestelde vragen</div>
+      <h2>Vragen over functies</h2>
+    </div>
+    <details open><summary>Welke bestanden kan NexusDeck naar een receiver sturen?</summary><div class="body">Een opgeslagen .ady- of .oca-bestand, een bewerkte .ady- of .oca-curve naar alleen Speaker Preset 1, en een Dirac Live-verzending die je zelf hebt opgenomen. Metingen zoals .frd, REW .txt, .liveproject en .mqx worden alleen bekeken en nooit verzonden.</div></details>
+    <details><summary>Maakt de curve-editor nieuwe filters?</summary><div class="body">Nee. De editor plaatst gain-verlagingen van 0 dB tot -12 dB op een filter dat het opgeslagen bestand al bevat en bewaart het resultaat als bewerking naast dat bestand. Het opgeslagen bestand wordt nooit vervangen.</div></details>
+    <details><summary>Welke functies zijn Pro?</summary><div class="body">Vergelijking van meerdere curves, de luidsprekerpreset wisselen via Actief maken of de bovenbalk, Snelkeuze / Slimme keuze, Batch Map en back-upbestanden van de bibliotheek (.ndbackup). Pro heft ook de Free-limieten op verzendingen, curvebestanden en receivers op.</div></details>
+    <details><summary>Kan NexusDeck luidsprekerniveaus, afstanden of crossovers wijzigen?</summary><div class="body">AVR Maestro is de app om ze te wijzigen. Luidsprekerinstellingen in NexusDeck toont ze.</div></details>
+    <details><summary>Werkt het op een tablet?</summary><div class="body">Ja. Op een tablet verhuizen de vier tabbladen naar een zijbalk en toont de bibliotheek de lijst en de curve naast elkaar.</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Houd elke kalibratie op één plek</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck komt naar Android, iPhone, iPad, Mac en Windows. Bekijk hoe ver elke winkel is.</p>
+    <div class="badges">
+      <a class="store" href="/nl/download/#google-play" data-store="google-play"><span class="sk">Binnenkort op</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/nl/download/#app-store" data-store="app-store"><span class="sk">Binnenkort in de</span><span class="sn">App Store</span></a>
+      <a class="store" href="/nl/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Binnenkort in de</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/nl/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Binnenkort in de</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/nl/guide/">Gebruikershandleiding</a>
+      <a href="/nl/faq/">FAQ</a>
+      <a href="/nl/download/">Downloaden</a>
+      <a href="/nl/guide/troubleshooting/">Problemen oplossen</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/nl/guide/privacy-and-data/">Privacy en gegevens</a>
+      <a href="https://www.miyarahub.com/privacy.html">Privacybeleid</a>
+      <a href="https://www.miyarahub.com/terms.html">Gebruiksvoorwaarden</a>
+      <a href="/nl/legal/">Juridisch en handelsmerken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck is een onafhankelijke app en is niet gelieerd aan, goedgekeurd door of gesponsord door Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft of enig ander bedrijf of enige andere ontwikkelaar die op deze site wordt genoemd. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon en Marantz zijn gedeponeerde handelsmerken van Sound United LLC. Dirac en Dirac Live zijn gedeponeerde handelsmerken van Dirac Research AB. Apple, iPhone, iPad, Mac, macOS en App Store zijn handelsmerken van Apple Inc. Google Play, Android en Firebase zijn handelsmerken van Google LLC. Microsoft, Windows en Microsoft Store zijn handelsmerken van de Microsoft-bedrijvengroep. A1 Evo, AcoustiX en REW zijn tools van onafhankelijke ontwikkelaars. Alle namen worden alleen gebruikt om de bestanden aan te duiden die NexusDeck leest en de receivers en platforms waarmee het werkt.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

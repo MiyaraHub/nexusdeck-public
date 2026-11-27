@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Demo Alıcı: NexusDeck'i AVR Olmadan Deneyin | NexusDeck</title>
+<meta name="description" content="Yerleşik demo alıcıyı, uygulamanın içindeki bir CINEMA 30'u ekleyin. Üzerinde neyin çalıştığını, gönderilerinin neden ücretsiz gönderileri kullanmadığını ve Ayarlar'da nasıl kaldırılacağını görün." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Demo Alıcı: NexusDeck'i AVR Olmadan Deneyin | NexusDeck" />
+<meta property="og:description" content="Yerleşik demo alıcıyı, uygulamanın içindeki bir CINEMA 30'u ekleyin. Üzerinde neyin çalıştığını, gönderilerinin neden ücretsiz gönderileri kullanmadığını ve Ayarlar'da nasıl kaldırılacağını görün." />
+<meta property="og:url" content="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Demo Alıcı: NexusDeck'i AVR Olmadan Deneyin | NexusDeck" />
+<meta name="twitter:description" content="Yerleşik demo alıcıyı, uygulamanın içindeki bir CINEMA 30'u ekleyin. Üzerinde neyin çalıştığını, gönderilerinin neden ücretsiz gönderileri kullanmadığını ve Ayarlar'da nasıl kaldırılacağını görün." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon ve Marantz AV alıcıları için .ady, .oca, Dirac Live ve MultEQ-X dosyalarına yönelik bir kalibrasyon kitaplığı.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "tr"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Demo alıcı",
+      "description": "Yerleşik demo alıcıyı, uygulamanın içindeki bir CINEMA 30'u ekleyin. Üzerinde neyin çalıştığını, gönderilerinin neden ücretsiz gönderileri kullanmadığını ve Ayarlar'da nasıl kaldırılacağını görün.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "tr",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Demo alıcı ağıma bir şey gönderir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Uygulamanın içinde yaşar. Adres satırı \"bu uygulamanın içinde, ağ yok\" yazar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Demoya gönderiler 15 ücretsiz gönderimi kullanır mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Demoya gönderim ücretsiz gönderim sayacını atlar ve her Hoparlör Ön Ayarında açıktır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Demo gönderdiklerimi saklar mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mesafeleri ve trimleri saklar ama filtreleri saklamaz ve uygulama kapanınca her şeyi unutur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Smart Select neden demoda yok?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Demo, gerçek bir CINEMA 30'dan kaydedilmiş yanıtları oynatır ve bu yanıtlar giriş, ses düzeyi veya ses modunu içermez, bu yüzden kaydedilecek veya geri çağrılacak bir şey yoktur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Demo, Free alıcı sınırına sayılır mı?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. NexusDeck Free bir alıcıyı ve ayrıca demoyu eşler."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nasıl kaldırırım?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ayarlar'da \"Demo alıcıyı kaldır\"a veya alıcı sayfasındaki menüde Kaldır'a dokunun."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "NexusDeck demo alıcıyla nasıl denenir",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Bağlan'ı açın",
+      "text": "Bağlan sekmesine dokunun. Hiçbir şey eşlenmemişken Henüz alıcı yok gösterir."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Demoyu ekleyin",
+      "text": "Demo alıcıyı dene'ye dokunun veya Ayarlar'daki Demo alıcı bölümünü kullanın."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Kullanın",
+      "text": "Başka bir alıcı kullanımdaysa onayda Kullan'a dokunun."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Bir gönderim deneyin",
+      "text": "Bir eğri açın ve demonun bir Hoparlör Ön Ayarına gönderin. Ücretsiz gönderim kullanmaz."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Kaldırın",
+      "text": "İşiniz bitince Ayarlar'da Demo alıcıyı kaldır'a dokunun."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kullanım Kılavuzu",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Demo alıcı",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/tr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Kılavuzda ara..." data-i18n-empty="Eşleşme bulunamadı:" data-i18n-language="Dil">
+      <a href="/tr/features/">Özellikler</a>
+      <a href="/tr/guide/">Kullanım Kılavuzu</a>
+      <a href="/tr/guide/free-and-pro/">Ücretsiz ve Pro</a>
+      <a href="/tr/guide/supported-receivers/">Alıcılar</a>
+      <a href="/tr/faq/">SSS</a>
+      <a href="/tr/download/" class="cta">İndir</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/tr/">Ana Sayfa</a> &rsaquo; <a href="/tr/guide/">Kullanım Kılavuzu</a> &rsaquo; Demo alıcı</div>
+    <div class="eyebrow">Başlarken</div>
+    <h1><span class="g">Demo alıcı</span></h1>
+    <p>Gerçek bir alıcının okumalarından uygulamanın içine yerleştirilmiş bir Marantz CINEMA 30. Ağınıza hiçbir şey gönderilmez ve değiştirdikleriniz uygulama kapanınca unutulur.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nedir</div><h2>Uygulamanın içinde bir alıcı</h2></div>
+<div class="feat"><div><p class="lead">Demo alıcı, desteklenen bir alıcıya sahip olmadan veya sizinkine dokunmadan her ekranı denemenizi sağlar. Ayarlar onu şöyle anlatır: "Bu uygulamanın içinde, gerçek bir alıcının okumalarından oluşturulmuş bir Marantz&reg; CINEMA 30. Hiçbir şey bir alıcıya veya ağınıza gönderilmez ve içinde değiştirdikleriniz uygulama kapanınca unutulur." Bu kılavuzdaki ekran görüntüleri ondan gelir.</p><ol class="steps"><li><b>Fark edin.</b> <b>Marantz CINEMA 30 (DEMO)</b> olarak, <b>bu uygulamanın içinde, ağ yok</b> adres satırıyla listelenir.</li><li><b>Rozete bakın.</b> Alıcı sayfası onun için <b>DEMO</b> rozeti, gerçek bir alıcı için <b>CANLI</b> gösterir.</li><li><b>Ön Ayarlar sekmesini kullanın.</b> Demo kullanımdayken sekme iki Hoparlör Ön Ayarı, Yedekler, Ön ayarları karşılaştır ve Hoparlör ayarları gösterir.</li></ol></div><div class="shots one"><img alt="Demo alıcı kullanımda, Ön Ayar 2 etkin, Ön Ayar 1 Etkin yap ile ve Yedekler, Karşılaştır ve Hoparlör ayarları satırlarıyla telefon Ön Ayarlar sekmesi" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Demo, gerçek bir CINEMA 30'un kayıtlı okumalarından yanıt verir. Sizin alıcınız değildir, bu yüzden değerleri odanız hakkında hiçbir şey söylemez. Uygulama kapanınca içinde değiştirdikleriniz gider.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ayırt edin</div><h2>Demo gerçek bir alıcıdan nasıl ayırt edilir</h2></div>
+<div><p class="lead">Uygulama demoyu göründüğü her yerde işaretler, böylece bir gönderimin hiçbir alıcıya gitmediğini her zaman bilirsiniz.</p><ol class="steps"><li><b>Bağlan sekmesi.</b> Satırı <b>bu uygulamanın içinde, ağ yok</b> yazar ve ardından etkin ön ayar gelir.</li><li><b>Alıcı sayfası.</b> <b>DEMO</b> rozetinin ipucu "Bu uygulamaya yerleşik demo alıcı. Ağ üzerinden hiçbir şey gönderilmez." yazar. Gerçek bir alıcı <b>CANLI</b> gösterir.</li><li><b>Alıcı sayfası.</b> Kart <b>Yerleşik demo yanıtladı</b> ile başlar. Bkz. <a href="/tr/guide/receiver-page/">Alıcı ayrıntıları</a>.</li><li><b>Gönderme ve yedekleme hedefleri.</b> Demo "Marantz CINEMA 30 (DEMO, bu uygulamanın içinde, ağ yok)" olarak adlandırılır.</li></ol></div>
+<div class="note"><b>Ne ters gidebilir.</b> Bir sayfa bu işaretlerden birini göstermiyorsa gerçek bir alıcıya bakıyorsunuz. Göndermeden önce <a href="/tr/guide/top-bar/">üst çubuktaki</a> alıcı çipini kontrol edin.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ekleyin</div><h2>Demoyu Bağlan sekmesinden ekleyin</h2></div>
+<div class="feat rev"><div><p class="lead">En hızlı yol boş Bağlan sekmesi veya Ön Ayarlar ile Eğriler'deki Başlangıç kartıdır.</p><ol class="steps"><li><b>Bağlan'ı açın.</b> <b>Bağlan</b> sekmesine dokunun. Hiçbir şey eşlenmemişken <b>Henüz alıcı yok</b> gösterir.</li><li><b>Demo alıcıyı dene'ye dokunun.</b> <b>Alıcımı Bul</b>'un altındadır. Başlangıç kartında aynı düğme vardır.</li><li><b>İletiyi okuyun.</b> "Demo alıcı eklendi. Uygulamanın içinde yaşar; gerçek bir alıcıya hiçbir şey gönderilmez."</li><li><b>Ön Ayarlar'ı açın.</b> Demo artık kullanımda. Başlangıç kartında 2. adım <b>Kendi alıcınızı eşleyin</b> olarak değişir.</li></ol></div><div class="shots one"><img alt="Demo eklendikten hemen sonra Demo alıcı eklendi iletisi ve Kendi alıcınızı eşleyin yazan Başlangıç 2. adımıyla telefon Ön Ayarlar sekmesi" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Demo zaten eşlenmişse "Demo alıcı zaten listenizde." görürsünüz. Başarısız olursa "Demo alıcı eklenemedi." görürsünüz. Ayarlar'daki Demo alıcı bölümünden yeniden deneyin.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ayarlar'dan ekleyin</div><h2>Demoyu Ayarlar'da ekleyin veya kaldırın</h2></div>
+<div class="feat"><div><p class="lead">Ayarlar'da bir <b>Demo alıcı</b> bölümü vardır. Demonun açıklamasını ve bir düğmeyi gösterir. Demo eşlenmemişken düğme <b>Demo alıcıyı dene</b>'dir. Demo eşlenmişken <b>Demo alıcıyı kaldır</b>'dır.</p><ol class="steps"><li><b>Ayarlar'ı açın.</b> Üst çubuğun sağındaki dişliye dokunun.</li><li><b>Demo alıcıya kaydırın.</b> NexusDeck Pro bölümünden sonra gelir.</li><li><b>Düğmeye dokunun.</b> Ekleme, Bağlan'daki iletinin aynısını gösterir. Kaldırma "Demo alıcı kaldırıldı." gösterir.</li></ol></div><div class="shots one"><img alt="NexusDeck Pro tablosunu ve altında Demo alıcıyı kaldır ile Demo alıcı kartını gösteren Free'deki telefon Ayarlar" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Free planı bir alıcıyı ve ayrıca demoyu eşler. Demo bu sayımda asla kendi alıcınızın yerini almaz. Bkz. <a href="/tr/guide/free-and-pro/">Free ve Pro</a> ile <a href="/tr/guide/settings-and-about/">Ayarlar ve Hakkında</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zaten eşlenmiş</div><h2>Kendi alıcınız kullanımdayken</h2></div>
+<div><p class="lead">Başka bir alıcı kullanımdayken demoyu eklerseniz demo devralmaz. Bunu onaylayan ileti bir <b>Kullan</b> düğmesi taşır.</p><ol class="steps"><li><b>Demoyu ekleyin.</b> Ayarlar'ı veya Bağlan sekmesini kullanın.</li><li><b>Kullan'a dokunun.</b> "Demo alıcı artık kullanımdaki alıcı." görürsünüz.</li><li><b>Geri dönün.</b> Üst çubuktaki alıcı çipini açın ve kendi alıcınızı seçin veya Bağlan'daki satırında <b>Bu alıcıyı kullan</b>'ı kullanın. Bkz. <a href="/tr/guide/top-bar/">Üst çubuk ve alıcı sayfası</a>.</li></ol></div>
+<div class="note"><b>Ne ters gidebilir.</b> Bir şey göndermeden önce hangi alıcının kullanımda olduğunu kontrol edin. Gönderme sayfası demoyu "Marantz CINEMA 30 (DEMO, bu uygulamanın içinde, ağ yok)" olarak ilk sırada, gerçek alıcıları CANLI işaretiyle listeler.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Neler çalışır</div><h2>Demoda neler yapabilirsiniz</h2></div>
+<div><p class="lead">Yüklemeler, ön ayar geçişi, Yenile ve Dirac Live kartı demoya karşı gerçek bir alıcıdakiyle aynı kodu çalıştırır. Bir eğri gönderebilir, oluşturduğu yedeğe bakabilir, Ön ayarları karşılaştır'ı açabilir ve Hoparlör ayarlarını okuyabilirsiniz.</p><ol class="steps"><li><b>Bir eğri gönderin.</b> Bir dosya açın ve bir Hoparlör Ön Ayarına gönderin. Onay metni gönderimin uygulamanın içinde kaldığını ve hiçbir alıcıya ulaşmadığını söyler. Bkz. <a href="/tr/guide/send-to-receiver/">Alıcıya eğri gönderme</a>.</li><li><b>Yedeğe bakın.</b> Her .ady veya .oca gönderimi önce bir yedek kaydeder. Ön Ayarlar'da <b>Yedekler</b>'i açın. Bkz. <a href="/tr/guide/presets-and-backups/">Hoparlör ön ayarları ve yedekler</a>.</li><li><b>Hoparlörleri okuyun.</b> <b>Hoparlör ayarları</b> demo değerlerini "Yerleşik demodan" işaretiyle gösterir. Bkz. <a href="/tr/guide/speaker-settings/">Hoparlör ayarları</a>.</li></ol></div>
+<div class="note"><b>Ne ters gidebilir.</b> Demo mesafeleri ve trimleri saklar ama filtreleri saklamaz. Gönderdiğiniz eğri filtre olarak saklanmaz ve uygulama kapanınca her şey unutulur.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ücretsiz gönderimler</div><h2>Demo gönderimleri ücretsiz gönderimlerinizi kullanmaz</h2></div>
+<div><p class="lead">NexusDeck Free ömür boyu yalnızca Hoparlör Ön Ayarı 1'e 15 gönderime izin verir. Demo alıcıya gönderim bu sayacı atlar. Ayrıca Ön Ayar 1 sınırını da atlar, bu yüzden demo her Hoparlör Ön Ayarında açıktır.</p><ol class="steps"><li><b>Özgürce deneyin.</b> Demonun Ön Ayar 1 veya Ön Ayar 2'sine istediğiniz kadar gönderin.</li><li><b>Sayacı kontrol edin.</b> Ayarlar, 15 ücretsiz gönderimden kaçının kullanıldığını gösterir. Demo gönderimi onu değiştirmez.</li><li><b>Kendi alıcınıza gönderin.</b> Gerçek bir alıcıya biten her gönderim Free'de bir kez sayılır.</li></ol></div>
+<div class="note"><b>Ne ters gidebilir.</b> Başlangıç 3. adımı demo gönderimiyle tamamlandı işaretlenmez. Gerçek alıcınız Free sınırlarını korur. Bkz. <a href="/tr/guide/free-and-pro/">Free ve Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Demoda yok</div><h2>Demonun sunmadıkları</h2></div>
+<div class="feat rev"><div><p class="lead">Bazı özellikler gerçek bir alıcı gerektirir ve demo için sunulmaz: Tanılama yoklaması, <b>Bu alıcıyı bul</b> ve Hızlı / Smart Select. Demoda Smart Select'i açmak "Smart Select demo alıcıda yok" gösterir.</p><ol class="steps"><li><b>Nedeni okuyun.</b> "Demo alıcı, gerçek bir CINEMA 30'dan kaydedilmiş yanıtları oynatır. Bu yanıtlar giriş, ses düzeyi veya ses modunu içermez, bu yüzden burada kaydedilecek veya geri çağrılacak bir şey yoktur."</li><li><b>Kendinizinkini eşleyin.</b> Bağlan'a gitmek için <b>Kendi alıcınızı eşleyin</b>'e dokunun. Bkz. <a href="/tr/guide/connect-a-receiver/">Alıcı bağlama</a>.</li></ol></div><div class="shots one"><img alt="Demoda olmadığını açıklayan ve Kendi alıcınızı eşleyin düğmesi bulunan, demo için telefon Smart Select ekranı" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ne ters gidebilir.</b> Üst çubuktan hoparlör ön ayarını değiştirmek, demo kullanımdayken de Pro özelliğidir. Free'de ön ayar rozeti Pro sayfasını açar. Demoyla ilgili hiçbir şey Pro özelliklerinin kilidini açmaz.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kaldırın</div><h2>Demo alıcıyı kaldırın</h2></div>
+<div><p class="lead">Demoyu istediğiniz zaman kaldırabilirsiniz. Kaldırmak hiçbir gerçek alıcıda hiçbir şeyi değiştirmez.</p><ol class="steps"><li><b>Ayarlar'dan.</b> Dişliyi açın ve Demo alıcı bölümünde <b>Demo alıcıyı kaldır</b>'a dokunun.</li><li><b>Veya alıcı sayfasından.</b> Bağlan'da Eşlenen alıcılar altındaki demo satırını açın, menüyü açın ve <b>Kaldır</b>'a dokunun. Bkz. <a href="/tr/guide/receiver-page/">Alıcı ayrıntıları</a>.</li><li><b>İletiyi kontrol edin.</b> "Demo alıcı kaldırıldı." görürsünüz. Eklediğiniz gibi yeniden ekleyin.</li></ol></div>
+<div class="note"><b>Ne ters gidebilir.</b> Demoda yapılan yedekler, demo kaldırıldıktan sonra, yeniden ekleseniz bile açılamaz. Hiçbir zaman gerçek bir alıcıda değildiler.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Sık sorulan sorular</div>
+      <h2>Sorular ve yanıtlar</h2>
+    </div>
+    <details open><summary>Demo alıcı ağıma bir şey gönderir mi?</summary><div class="body">Hayır. Uygulamanın içinde yaşar. Adres satırı "bu uygulamanın içinde, ağ yok" yazar.</div></details>
+    <details><summary>Demoya gönderiler 15 ücretsiz gönderimi kullanır mı?</summary><div class="body">Hayır. Demoya gönderim ücretsiz gönderim sayacını atlar ve her Hoparlör Ön Ayarında açıktır.</div></details>
+    <details><summary>Demo gönderdiklerimi saklar mı?</summary><div class="body">Mesafeleri ve trimleri saklar ama filtreleri saklamaz ve uygulama kapanınca her şeyi unutur.</div></details>
+    <details><summary>Smart Select neden demoda yok?</summary><div class="body">Demo, gerçek bir CINEMA 30'dan kaydedilmiş yanıtları oynatır ve bu yanıtlar giriş, ses düzeyi veya ses modunu içermez, bu yüzden kaydedilecek veya geri çağrılacak bir şey yoktur.</div></details>
+    <details><summary>Demo, Free alıcı sınırına sayılır mı?</summary><div class="body">Hayır. NexusDeck Free bir alıcıyı ve ayrıca demoyu eşler.</div></details>
+    <details><summary>Nasıl kaldırırım?</summary><div class="body">Ayarlar'da "Demo alıcıyı kaldır"a veya alıcı sayfasındaki menüde Kaldır'a dokunun.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Okumaya devam edin</div><h2>İlgili kılavuzlar</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/tr/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Yükleme ve ilk açılış</h3><p>Uygulamayı yükleyin, çökme raporu sorusunu yanıtlayın ve Başlangıç kartını ile Yardım'ı kullanın.</p></a>
+      <a class="gcard" href="/tr/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Dört sekme</h3><p>Ön Ayarlar, Eğriler, Yedekleme ve Bağlan, dişli, üst çubuk ve tablette düzenin nasıl değiştiği.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Tüm kalibrasyonlarınızı tek yerde tutun</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck, Android, iPhone, iPad, Mac ve Windows için geliyor. Her mağazanın hangi aşamada olduğunu görün.</p>
+    <div class="badges">
+      <a class="store" href="/tr/download/#google-play" data-store="google-play"><span class="sk">Yakında</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/tr/download/#app-store" data-store="app-store"><span class="sk">Yakında</span><span class="sn">App Store</span></a>
+      <a class="store" href="/tr/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Yakında</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/tr/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Yakında</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/tr/guide/">Kullanım Kılavuzu</a>
+      <a href="/tr/faq/">SSS</a>
+      <a href="/tr/download/">İndir</a>
+      <a href="/tr/guide/troubleshooting/">Sorun Giderme</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Destek</a>
+      <a href="/tr/guide/privacy-and-data/">Gizlilik ve veriler</a>
+      <a href="https://www.miyarahub.com/privacy.html">Gizlilik politikası</a>
+      <a href="https://www.miyarahub.com/terms.html">Kullanım koşulları</a>
+      <a href="/tr/legal/">Yasal bilgiler ve ticari markalar</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck bağımsız bir uygulamadır; Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft veya bu sitede adı geçen başka herhangi bir şirket ya da geliştirici ile bağlantılı değildir, onlar tarafından onaylanmamıştır ve desteklenmemektedir. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ve Marantz, Sound United LLC'nin tescilli ticari markalarıdır. Dirac ve Dirac Live, Dirac Research AB'nin tescilli ticari markalarıdır. Apple, iPhone, iPad, Mac, macOS ve App Store, Apple Inc.'in ticari markalarıdır. Google Play, Android ve Firebase, Google LLC'nin ticari markalarıdır. Microsoft, Windows ve Microsoft Store, Microsoft şirketler grubunun ticari markalarıdır. A1 Evo, AcoustiX ve REW bağımsız geliştiricilerin araçlarıdır. Tüm adlar yalnızca NexusDeck'in okuduğu dosyaları ve birlikte çalıştığı alıcıları ve platformları belirtmek için kullanılır.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

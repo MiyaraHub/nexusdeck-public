@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dirac-Live-Slots und -Sendungen - NexusDeck</title>
-<meta name="description" content="Was NexusDeck mit Dirac Live macht: Slots lesen, mit Rücklesen umschalten und Ihren eigenen aufgezeichneten Versand wiedergeben. Ein gesendeter Satz ist vorläufig, nicht gespeichert." />
+<title>Dirac Live-Slots, Wechseln und Capture-Sendungen | NexusDeck</title>
+<meta name="description" content="Lesen Sie die Dirac Live Slots Ihres Receivers, schalten Sie mit Dirac Live ändern um und geben Sie Ihren eigenen aufgezeichneten Sendevorgang wieder. Das Ergebnis lautet gespeichert, nicht gespeichert oder unbekannt." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Dirac-Live-Slots und -Sendungen - NexusDeck" />
-<meta property="og:description" content="Was NexusDeck mit Dirac Live macht: Slots lesen, mit Rücklesen umschalten und Ihren eigenen aufgezeichneten Versand wiedergeben. Ein gesendeter Satz ist vorläufig, nicht gespeichert." />
+<meta property="og:title" content="Dirac Live-Slots, Wechseln und Capture-Sendungen | NexusDeck" />
+<meta property="og:description" content="Lesen Sie die Dirac Live Slots Ihres Receivers, schalten Sie mit Dirac Live ändern um und geben Sie Ihren eigenen aufgezeichneten Sendevorgang wieder. Das Ergebnis lautet gespeichert, nicht gespeichert oder unbekannt." />
 <meta property="og:url" content="https://nexusdeck.app/de/guide/dirac-live/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Dirac-Live-Slots und -Sendungen - NexusDeck" />
-<meta name="twitter:description" content="Was NexusDeck mit Dirac Live macht: Slots lesen, mit Rücklesen umschalten und Ihren eigenen aufgezeichneten Versand wiedergeben. Ein gesendeter Satz ist vorläufig, nicht gespeichert." />
+<meta name="twitter:title" content="Dirac Live-Slots, Wechseln und Capture-Sendungen | NexusDeck" />
+<meta name="twitter:description" content="Lesen Sie die Dirac Live Slots Ihres Receivers, schalten Sie mit Dirac Live ändern um und geben Sie Ihren eigenen aufgezeichneten Sendevorgang wieder. Das Ergebnis lautet gespeichert, nicht gespeichert oder unbekannt." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "description": "Eine Kalibrierungsbibliothek für .ady-, .oca-, Dirac Live- und MultEQ-X-Dateien, für AV-Receiver von Denon und Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/dirac-live/#article",
       "headline": "Dirac Live: lesen, umschalten, Ihren eigenen Versand wiedergeben",
-      "description": "Was NexusDeck mit Dirac Live macht: Slots lesen, mit Rücklesen umschalten und Ihren eigenen aufgezeichneten Versand wiedergeben. Ein gesendeter Satz ist vorläufig, nicht gespeichert.",
+      "description": "Lesen Sie die Dirac Live Slots Ihres Receivers, schalten Sie mit Dirac Live ändern um und geben Sie Ihren eigenen aufgezeichneten Sendevorgang wieder. Das Ergebnis lautet gespeichert, nicht gespeichert oder unbekannt.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "de"
+      "inLanguage": "de",
+      "image": "https://nexusdeck.app/screenshots/slots-01-card.webp"
     }
   ]
 }
@@ -162,12 +163,12 @@
       "name": "Kann NexusDeck einen Dirac-Live-Filter erstellen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nein. Dirac-Live-Filter kommen aus dem Programm Dirac Live. Die App liest nur Slots, schaltet zwischen ihnen um und gibt Ihren eigenen aufgezeichneten Versand wieder."
+        "text": "Nein. Dirac Live-Filter werden vom Programm Dirac Live auf einem Computer erstellt. Die App liest Slots, wechselt zwischen ihnen und spielt Ihre eigene aufgezeichnete Sendung ab."
       }
     },
     {
       "@type": "Question",
-      "name": "Was brauche ich für einen Dirac-Versand?",
+      "name": "Was brauche ich für eine Dirac-Capture-Sendung?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Eine pcap- oder pcapng-Aufzeichnung Ihres eigenen Dirac-Live-Versands an den Receiver. Die App prüft sie, bevor sie etwas sendet."
@@ -175,19 +176,81 @@
     },
     {
       "@type": "Question",
-      "name": "Warum verschwindet ein gesendeter Filter?",
+      "name": "Wird ein gesendeter Filtersatz gespeichert?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ein gesendeter Satz ist vorläufig, nicht gespeichert. Der Receiver verwirft ihn, wenn das Speaker-Preset wechselt."
+        "text": "Nur wenn das Ergebnis Gespeichert lautet. Das Senden schreibt den Filtersatz in den gewählten Slot, wählt diesen Slot aus und liest ihn zurück. Das Ergebnis lautet gespeichert, nicht gespeichert oder unbekannt. An einem Cinema 30, Lautsprecher-Preset 1, blieb ein gespeicherter Slot über zwei Preset-Wechsel hin und zurück und 70 Sekunden im Standby erhalten."
       }
     },
     {
       "@type": "Question",
-      "name": "Überschreibt es meine Dirac-Filter, wenn ich eine Kurve sende?",
+      "name": "Soll ich eine Sendung wiederholen, die beim Schritt Übernehmen stehen blieb?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nur, wenn Sie zustimmen. Die App fragt zuerst, und Abbrechen lässt die Filter unberührt."
+        "text": "Nein. Warten Sie, bis der Receiver zur Ruhe kommt, und lesen Sie dann den Slot auf der Karte Dirac Live."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Löscht das Senden einer Audyssey-Kurve meine Dirac-Filter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nur, wenn Sie zustimmen. Die App fragt zuerst Dirac Live auf Speaker Preset löschen, und Abbrechen lässt die Filter in Ruhe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Verbraucht eine Dirac-Sendung eine freie Sendung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. In NexusDeck Free zählt eine Dirac-Capture-Sendung zu den 15 freien Sendungen."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#howto",
+  "name": "So senden Sie eine aufgezeichnete Dirac Live-Capture an einen Slot",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Das Blatt öffnen",
+      "text": "Tippen Sie in den Lautsprechereinstellungen auf der Karte DIRAC LIVE auf Dirac-Capture senden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Die Capture wählen",
+      "text": "Tippen Sie auf Capture-Datei wählen und wählen Sie Ihre pcap- oder pcapng-Aufzeichnung."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Einen Slot wählen",
+      "text": "Tippen Sie unter „An Speicherplatz senden“ auf einen der Speicherplätze, die der Receiver auflistet, zum Beispiel Slot 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Die Hinweise lesen",
+      "text": "Das Blatt nennt das Speaker Preset und sagt, dass der Slot ersetzt wird."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Auf Senden tippen",
+      "text": "Der Fortschritt lautet Sende N von Gesamt. Wiederholen Sie keine Sendung, die beim Schritt Übernehmen stehen blieb."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Das Ergebnis lesen",
+      "text": "Die App zeigt, ob der Satz gespeichert, nicht gespeichert oder unbekannt ist."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/features/">Funktionen</a>
       <a href="/de/guide/">Benutzerhandbuch</a>
       <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
       <a href="/de/guide/supported-receivers/">Receiver</a>
@@ -240,26 +304,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Dirac Live</div>
-    <div class="eyebrow">Dirac Live</div>
+    <div class="eyebrow">Dirac Live und Audyssey</div>
     <h1>Dirac Live: lesen, umschalten, <span class="g">Ihren eigenen Versand wiedergeben</span></h1>
-    <p>NexusDeck liest Dirac-Live-Slots, schaltet zwischen ihnen um und gibt einen Versand wieder, den Sie selbst aufgezeichnet haben. Es baut keinen Dirac-Filter und bearbeitet keinen.</p>
+    <p>Die Karte DIRAC LIVE unter Lautsprechereinstellungen liest die Slots, wechselt zwischen ihnen und spielt eine von Ihnen aufgezeichnete Dirac Live-Sendung ab. NexusDeck baut keinen Dirac-Filter und bearbeitet keinen.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Was die App tut</div><h2>Drei Dinge, kein Filterbau</h2></div>
-<p class="lead">Dirac-Live-Filter werden vom Programm Dirac Live auf einem Computer erstellt. Die App erstellt oder ändert sie nicht.</p><table class="t"><thead><tr><th>Aktion</th><th>Was passiert</th></tr></thead><tbody><tr><td>Lesen</td><td>Zeigt die Slots, die der Receiver auflistet, und ob ein Slot einen Filter enthält</td></tr><tr><td>Umschalten</td><td><b>Dirac Live ändern</b> öffnet "Wählen, was Dirac Live verwendet". Die Antwort des Receivers wird zurückgelesen</td></tr><tr><td>Wiedergeben</td><td><b>Dirac-Aufzeichnung senden</b> gibt einen von Ihnen aufgezeichneten Versand wieder</td></tr></tbody></table><p class="lead">Eine Dirac-.liveproject-Datei ist nur zur Ansicht. Ihre Messungen werden gelesen, ihre Filter nicht.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Überblick</div><h2>Was NexusDeck mit Dirac Live macht</h2></div>
+<div><div><p class="lead">Dirac Live-Filter werden vom Programm Dirac Live auf einem Computer erstellt. NexusDeck macht drei Dinge damit: Es liest die Slots, die der Receiver auflistet, wechselt mit Rücklesen zwischen ihnen und spielt eine Dirac Live-Sendung ab, die Sie selbst aufgezeichnet haben.</p>
+<p>Die Worte der Karte selbst: "Dirac Live-Filter werden vom Programm Dirac Live auf einem Computer erstellt. Diese App kann zwischen den vom Receiver aufgelisteten Slots wechseln und eine von Ihnen aufgezeichnete Dirac Live-Sendung abspielen; sie ändert nie die Filter."</p>
+<ol class="steps"><li><b>Presets öffnen.</b> Tippen Sie auf den Tab <b>Presets</b>. Siehe <a href="/de/guide/presets-and-backups/">Der Tab Presets</a>.</li><li><b>Lautsprechereinstellungen öffnen.</b> Tippen Sie auf die Zeile <b>Lautsprechereinstellungen</b>. Siehe <a href="/de/guide/speaker-settings/">Lautsprechereinstellungen</a>.</li><li><b>Nach unten scrollen.</b> Die Karte <b>DIRAC LIVE</b> sitzt unter der Lautsprechertabelle, über der Karte <a href="/de/guide/audyssey-settings/">AUDYSSEY</a>.</li></ol>
+<p>Die Screenshots auf dieser Seite stammen vom eingebauten Demo-Receiver.</p></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Die Karte erscheint nur, wenn der Receiver Dirac Live auflistet. Sehen Sie sie nicht, hat Ihr Receiver Dirac Live nicht gemeldet. NexusDeck baut keinen Dirac-Filter und bearbeitet keinen.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Umschalten</div><h2>Aus dem wählen, was der Receiver auflistet</h2></div>
-<p class="lead">Das Blatt sagt "Hier wählen Sie eine der Optionen, die der Receiver auflistet. Es wird kein Dirac-Filter gesendet oder geändert." Drücken Sie <b>Verwenden</b>. Die App meldet dann "Dirac Live ist jetzt {state}. Der Receiver hat es bestätigt." Meldet der Receiver etwas anderes, sagt die App das. Ein Slot, dessen Inhalt nicht gelesen werden konnte, wird nicht angeboten.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Die Karte</div><h2>Die Karte DIRAC LIVE</h2></div>
+<div class="feat rev"><div><p class="lead">Die Karte zeigt, was Dirac Live gerade nutzt, dann eine Zeile pro Slot.</p>
+<ol class="steps"><li><b>Den Zustand lesen.</b> Zum Beispiel "Aus" oder der verwendete Slot.</li><li><b>Die Slots lesen.</b> Jeder lautet "Slot {slot}, {name}". Gibt der Receiver keinen Namen an, lautet er "kein Name gemeldet". Konnte der Name nicht gelesen werden, "Name nicht gelesen".</li><li><b>Aktualisieren.</b> Das Aktualisieren-Symbol, "Dirac Live erneut vom Receiver lesen", liest die Karte noch einmal.</li></ol>
+<p>Slots gehören zum verwendeten Speaker Preset. Um die Slots des anderen Presets zu sehen, wechseln Sie zuerst. Siehe <a href="/de/guide/switch-speaker-preset/">Das Speaker Preset wechseln</a>.</p></div>
+<div class="shots one"><img alt="Nahaufnahme der Dirac Live-Slotliste mit drei unbenannten Slots und der Zeile, dass die App nie die Filter ändert" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Name nicht gelesen" heißt, dass der Receiver die Namensabfrage nicht beantwortet hat. Tippen Sie auf Aktualisieren. Bleibt es so, prüfen Sie, ob der Receiver an und erreichbar ist, siehe <a href="/de/guide/troubleshooting/">Fehlerbehebung</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ihren eigenen Versand wiedergeben</div><h2>Was Sie bereitstellen</h2></div>
-<p class="lead">Zeichnen Sie einen Dirac-Live-Versand aus der Dirac-Live-Software an Ihren Receiver auf und speichern Sie ihn als pcap- oder pcapng-Paketmitschnitt. Wählen Sie ihn mit <b>Aufzeichnungsdatei wählen</b>. Die App behält den Mitschnitt auf Ihrem Gerät und prüft ihn zuerst. Er muss einen vollständigen Filterversand enthalten, sonst wird nichts gesendet.</p><p class="lead">Das Blatt trägt den Titel "Dirac-Live-Aufzeichnung senden". Wählen Sie unter <b>An Slot senden</b> einen Slot. Gesendet wird an das Speaker-Preset, auf dem der Receiver steht, und es ersetzt, was dieser Slot enthält. Die App gibt die Aufzeichnung so wieder, wie sie aufgezeichnet wurde, und schreibt nur die Slot-Felder um. Den Dirac-Live-Port des Receivers findet sie zur Laufzeit.</p><p class="lead">Der letzte Bestätigungsschritt wird nie wiederholt. Bricht ein Versand dort ab, warten Sie, bis sich der Receiver beruhigt hat, und lesen Sie den Slot.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Umschalten</div><h2>Dirac Live ändern</h2></div>
+<div class="feat"><div><p class="lead"><b>Dirac Live ändern</b> wählt eine der Optionen, die der Receiver auflistet, wie einen Slot oder Aus. Das Blatt sagt: "Das wählt eine der vom Receiver aufgelisteten Optionen. Es wird kein Dirac-Filter gesendet oder geändert."</p>
+<ol class="steps"><li><b>Auf Dirac Live ändern tippen.</b> Das Blatt "Wählen, was Dirac Live nutzt" öffnet sich.</li><li><b>Eine Option wählen.</b> Es werden nur Optionen aufgelistet, die der Receiver meldet.</li><li><b>Auf Das nutzen tippen.</b> Die App sendet den Wechsel und fragt den Receiver dann erneut, was Dirac Live nutzt.</li><li><b>Das Ergebnis lesen.</b> Eine Meldung sagt, was der Receiver bestätigt hat.</li></ol></div>
+<div class="shots one"><img alt="Das Blatt Wählen, was Dirac Live nutzt, in der Demo mit dem Hinweis, dass kein Slot einen Dirac Live-Filter enthält, und einer Taste Schließen" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Enthält kein Slot einen Filter, gibt es nichts zu wählen: "Der Receiver meldet in keinem Slot des verwendeten Speaker Presets einen Dirac Live-Filter, daher gibt es hier keinen Slot zur Auswahl." Tippen Sie auf <b>Schließen</b>. Die Demo zeigt das, weil sie keine Filter behält.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vorläufig, nicht gespeichert</div><h2>Was das Ergebnis bedeutet</h2></div>
-<p class="lead">Der Receiver hält einen gesendeten Filtersatz vorerst, speichert ihn aber nicht. Er verwirft den Satz, wenn das Speaker-Preset wechselt. Nach dem Versand wählt die App den Slot aus und liest ihn zurück, und sagt Ihnen dann, was davon eingetreten ist.</p><ul><li>"Gesendet und behalten": Der Receiver meldet Dirac Live auf diesem Slot, und der Slot enthält weiterhin Ihren Satz.</li><li>"Nicht behalten": Der Slot wurde nicht ausgewählt oder enthält den Satz nicht mehr.</li><li>"Unbekannt, ob behalten": Der Receiver hat nicht geantwortet.</li></ul><p class="lead">Der Receiver ignoriert danach möglicherweise bis zu 2 Minuten lang einen Wechsel des Speaker-Presets.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ergebnis</div><h2>Was ein Wechsel meldet</h2></div>
+<div><div><p class="lead">Nach einem Wechsel liest die App Dirac Live erneut und zitiert den Receiver.</p>
+<ol class="steps"><li><b>Bestätigt.</b> "Dirac Live ist jetzt {state}. Der Receiver hat es bestätigt."</li><li><b>Keine Änderung nötig.</b> "Dirac Live war schon {state}, daher wurde nichts gesendet."</li><li><b>Andere Antwort.</b> "Dirac Live {requested} angefordert, aber der Receiver meldet {reported}."</li><li><b>Keine Antwort.</b> "Dirac Live {requested} angefordert, aber der Receiver hat bei der erneuten Frage nicht geantwortet, daher ist nicht bekannt, was er jetzt nutzt."</li></ol></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Lautet das Ergebnis "nicht bekannt", tippen Sie auf der Karte auf Aktualisieren, bevor Sie etwas anderes ändern.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Löschschutz und Free</div><h2>Schutz und Grenzen</h2></div>
-<p class="lead">Vor jedem Kurvenversand liest die App die Dirac-Slots des Ziel-Presets. Enthält einer einen Filter, fragt sie "Dirac Live auf Speaker-Preset {preset} löschen?", und Sie wählen <b>Abbrechen</b> oder <b>Löschen und senden</b>. Abbrechen schreibt nichts und zählt nichts. Siehe <a href="/de/guide/send-to-receiver/">An Receiver senden</a>.</p><p class="lead">Ein Dirac-Versand folgt den Free-Regeln: nur Preset 1, mitgezählt unter den 15.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vor dem Senden</div><h2>Was Sie für eine Dirac-Capture-Sendung brauchen</h2></div>
+<div><div><p class="lead"><b>Dirac-Capture senden</b> spielt eine von Ihnen selbst aufgezeichnete Sendung ab. Das Blatt sagt: "Das spielt eine von Ihnen aufgezeichnete Dirac Live-Sendung genau so ab, wie sie aufgezeichnet wurde. Die Filter werden hier weder geändert noch erstellt."</p>
+<ol class="steps"><li><b>Den Filter in Dirac Live erstellen.</b> Nutzen Sie das Programm Dirac Live auf einem Computer, wie gewohnt.</li><li><b>Seine Sendung aufzeichnen.</b> Zeichnen Sie den Netzwerkverkehr dieser Sendung an Ihren Receiver als pcap- oder pcapng-Datei auf.</li><li><b>Die Datei auf dieses Gerät legen.</b> Die App behält die gewählte Capture für spätere Sendungen auf dem Gerät.</li></ol>
+<p>Die App findet den Dirac Live-Port des Receivers selbst. Nur die Slot-Felder der Aufzeichnung werden geändert, damit sie im gewählten Slot landet.</p></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine Capture, die die Prüfungen der App nicht besteht, wird nicht gesendet: "Die Capture hat ihre Prüfungen nicht bestanden, daher wurde nichts gesendet." Kann die Datei nicht behalten werden, sagt die App "Die Capture konnte nicht auf diesem Gerät behalten werden."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Senden</div><h2>Eine Dirac-Capture senden, Schritt für Schritt</h2></div>
+<div class="feat rev"><div><p class="lead">Jede Sendung ersetzt einen Slot des Speaker Presets, auf dem der Receiver ist.</p>
+<ol class="steps"><li><b>Auf Dirac-Capture senden tippen.</b> Das Blatt "Dirac Live-Capture senden" öffnet sich.</li><li><b>Auf Capture-Datei wählen tippen.</b> Wählen Sie die pcap- oder pcapng-Datei. Das Blatt zeigt "{name}: {calls} Schreibaufrufe". <b>Andere Datei wählen</b> tauscht sie aus.</li><li><b>Speicherplatz wählen.</b> Tippen Sie unter <b>An Speicherplatz senden</b> auf einen der Speicherplätze, die der Receiver auflistet, zum Beispiel <b>Slot 1</b>.</li><li><b>Die Hinweise lesen.</b> "Der Receiver ist auf Speaker Preset 1. Die Filter gehen an Slot 1 dieses Presets." und "Das ersetzt, was Slot 1 jetzt enthält."</li><li><b>Auf Senden tippen.</b> Der Fortschritt lautet "Sende {sent} von {total}". Eine Capture enthält Hunderte von Aufrufen.</li></ol></div>
+<div class="shots one"><img alt="Das Blatt Dirac-Capture mit dem Hinweis, dass Slot 1 von Speaker Preset 1 ersetzt wird und das Preset danach Dirac Live nutzt, mit einer Taste Senden" srcset="/screenshots/slots-03-send-sheet-662.webp 662w, /screenshots/slots-03-send-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-03-send-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> "Der Receiver hat auf seinem Dirac Live-Port nicht geantwortet. Schalten Sie ihn ein und versuchen Sie es erneut." Das Blatt warnt außerdem: "Nach dem Senden wählt die App Slot 1 für Dirac Live auf Speaker Preset 1, damit der Receiver ihn behält. Dieses Preset nutzt dann Dirac Live statt Audyssey."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nach dem Senden</div><h2>Gespeichert, nicht gespeichert oder unbekannt</h2></div>
+<div><div><p class="lead">Das Senden schreibt den Filtersatz mit dem eigenen Dirac Live Befehl des Receivers in den gewählten Slot, wählt diesen Slot dann aus und liest die Auswahl zurück. Der Ergebnisbildschirm zeigt, welcher von drei Fällen eingetreten ist. Nur Gespeichert bedeutet gesichert.</p>
+<ol class="steps"><li><b>Behalten.</b> "Gesendet und behalten. Der Receiver liest Dirac Live auf Slot {slot}, und Slot {slot} enthält weiterhin den gesendeten Filtersatz."</li><li><b>Nicht behalten.</b> Zum Beispiel "Nicht behalten. Slot {slot} enthält den gesendeten Filtersatz nicht mehr." oder "Nicht behalten. Der Receiver ist auf Speaker Preset {now}, und der Filtersatz ging an Speaker Preset {sentTo}, daher wurde der Slot nicht gewählt."</li><li><b>Unbekannt.</b> "Nicht bekannt, ob er behalten wurde. Der Receiver hat nicht geantwortet, ob Slot {slot} gewählt ist und weiterhin den gesendeten Filtersatz enthält."</li></ol></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> "Danach ignoriert der Receiver einen Wechsel des Lautsprecher-Presets möglicherweise bis zu 2 Minuten lang." Dieses Lautsprecher-Preset nutzt nun Dirac Live statt Audyssey. An einem Cinema 30, Lautsprecher-Preset 1, gemessen: Ein gespeicherter Slot blieb über zwei Wechsel des Lautsprecher-Presets hin und zurück und 70 Sekunden im Standby erhalten. Nicht gemessen: Netzstecker ziehen, Audio oder welche Korrektur Sie hören.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Schritt Übernehmen</div><h2>Nach dem Schritt Übernehmen nicht wiederholen</h2></div>
+<div><div><p class="lead">Der letzte Schritt einer Dirac-Sendung übernimmt den Filtersatz. Die App wiederholt ihn nie von selbst, und Sie sollten es auch nicht.</p>
+<ol class="steps"><li><b>Blieb eine Sendung beim Schritt Übernehmen stehen,</b> tippen Sie nicht erneut auf Senden.</li><li><b>Warten.</b> Das Blatt sagt: "Wiederholen Sie keine Sendung, die beim Schritt Übernehmen stehen blieb. Warten Sie, bis der Receiver zur Ruhe kommt, und lesen Sie dann den Slot."</li><li><b>Den Slot lesen.</b> Tippen Sie auf der Karte DIRAC LIVE auf Aktualisieren und prüfen Sie, was der Slot enthält.</li></ol></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Die App wiederholt den Übernahmeschritt nie selbst. Ob der Satz gespeichert wurde, steht auf dem Ergebnisbildschirm, siehe den Abschnitt oben.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kurvensendungen</div><h2>Dirac Live und eine Audyssey-Kurvensendung</h2></div>
+<div><div><p class="lead">Das Senden einer .ady- oder .oca-Datei an ein Preset, das Dirac Live nutzt, löscht Dirac Live auf diesem Preset. Die App fragt zuerst: "Dirac Live auf Speaker Preset {preset} löschen?" mit <b>Löschen und senden</b>.</p>
+<ol class="steps"><li><b>Die Warnung lesen.</b> "NexusDeck behält keine Kopie von Dirac Live-Filtern. Um sie zurückzubekommen, senden Sie sie erneut aus dem Programm Dirac Live."</li><li><b>Wählen.</b> <b>Löschen und senden</b> fährt fort, nach dem üblichen <a href="/de/guide/preset-backups/">Preset-Backup</a>. Abbrechen lässt die Filter in Ruhe.</li></ol>
+<p>Die vollständige Sendung steht unter <a href="/de/guide/send-to-receiver/">Eine Kurve senden</a>.</p></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Konnte die App nicht prüfen, sagt sie "Dirac Live auf Speaker Preset {preset} wurde nicht geprüft". Nehmen Sie das als Grund, vor dem Senden nachzusehen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free und Grenzen</div><h2>Free, Pro und was nicht angeboten wird</h2></div>
+<div class="feat rev"><div><p class="lead">Eine Dirac-Capture-Sendung zählt zu den 15 freien Sendungen. Das Wechseln von Slots sendet keine Filter.</p>
+<ol class="steps"><li><b>Kein Filterbau und keine Filterbearbeitung.</b> Nutzen Sie das Programm Dirac Live.</li><li><b>Kein automatischer Preset-Wechsel.</b> Die App wechselt nach einer Dirac-Sendung nie von selbst das Preset.</li><li><b>Kein Senden, solange Schreibzugriffe aus sind.</b> Die Sendetaste ist ausgeblendet.</li><li><b>Projektdateien.</b> Eine .liveproject zeigt nur Messungen, siehe <a href="/de/guide/measurements/">Messungen</a>.</li></ol>
+<p>Siehe <a href="/de/guide/free-and-pro/">Free und Pro</a>.</p></div>
+<div class="shots one"><img alt="Lautsprechereinstellungen der Demo mit der Karte DIRAC LIVE über der Karte AUDYSSEY am unteren Bildschirmrand" srcset="/screenshots/eqcard-01-card-662.webp 662w, /screenshots/eqcard-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/eqcard-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Fehlt die erwartete Taste, prüfen Sie, ob Schreibzugriffe auf den Receiver an sind und der Receiver Dirac Live auflistet.</div>
 </div></section>
 
 <section id="faq">
@@ -268,10 +383,21 @@
       <div class="eyebrow">Häufige Fragen</div>
       <h2>Fragen und Antworten</h2>
     </div>
-    <details open><summary>Kann NexusDeck einen Dirac-Live-Filter erstellen?</summary><div class="body">Nein. Dirac-Live-Filter kommen aus dem Programm Dirac Live. Die App liest nur Slots, schaltet zwischen ihnen um und gibt Ihren eigenen aufgezeichneten Versand wieder.</div></details>
-    <details><summary>Was brauche ich für einen Dirac-Versand?</summary><div class="body">Eine pcap- oder pcapng-Aufzeichnung Ihres eigenen Dirac-Live-Versands an den Receiver. Die App prüft sie, bevor sie etwas sendet.</div></details>
-    <details><summary>Warum verschwindet ein gesendeter Filter?</summary><div class="body">Ein gesendeter Satz ist vorläufig, nicht gespeichert. Der Receiver verwirft ihn, wenn das Speaker-Preset wechselt.</div></details>
-    <details><summary>Überschreibt es meine Dirac-Filter, wenn ich eine Kurve sende?</summary><div class="body">Nur, wenn Sie zustimmen. Die App fragt zuerst, und Abbrechen lässt die Filter unberührt.</div></details>
+    <details open><summary>Kann NexusDeck einen Dirac-Live-Filter erstellen?</summary><div class="body">Nein. Dirac Live-Filter werden vom Programm Dirac Live auf einem Computer erstellt. Die App liest Slots, wechselt zwischen ihnen und spielt Ihre eigene aufgezeichnete Sendung ab.</div></details>
+    <details><summary>Was brauche ich für eine Dirac-Capture-Sendung?</summary><div class="body">Eine pcap- oder pcapng-Aufzeichnung Ihres eigenen Dirac-Live-Versands an den Receiver. Die App prüft sie, bevor sie etwas sendet.</div></details>
+    <details><summary>Wird ein gesendeter Filtersatz gespeichert?</summary><div class="body">Nur wenn das Ergebnis Gespeichert lautet. Das Senden schreibt den Filtersatz in den gewählten Slot, wählt diesen Slot aus und liest ihn zurück. Das Ergebnis lautet gespeichert, nicht gespeichert oder unbekannt. An einem Cinema 30, Lautsprecher-Preset 1, blieb ein gespeicherter Slot über zwei Preset-Wechsel hin und zurück und 70 Sekunden im Standby erhalten.</div></details>
+    <details><summary>Soll ich eine Sendung wiederholen, die beim Schritt Übernehmen stehen blieb?</summary><div class="body">Nein. Warten Sie, bis der Receiver zur Ruhe kommt, und lesen Sie dann den Slot auf der Karte Dirac Live.</div></details>
+    <details><summary>Löscht das Senden einer Audyssey-Kurve meine Dirac-Filter?</summary><div class="body">Nur, wenn Sie zustimmen. Die App fragt zuerst Dirac Live auf Speaker Preset löschen, und Abbrechen lässt die Filter in Ruhe.</div></details>
+    <details><summary>Verbraucht eine Dirac-Sendung eine freie Sendung?</summary><div class="body">Ja. In NexusDeck Free zählt eine Dirac-Capture-Sendung zu den 15 freien Sendungen.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Weiterlesen</div><h2>Verwandte Anleitungen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/de/guide/audyssey-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Audyssey-Einstellungen</h3><p>MultEQ-Kurve, Dynamic EQ und den Referenzpegel von Dynamic EQ ändern, jeweils vom Receiver zurückgelesen.</p></a>
+    </div>
   </div>
 </section>
 
@@ -301,7 +427,7 @@
       <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
       <a href="/de/legal/">Rechtliches und Marken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder anderen auf dieser Website genannten Unternehmen oder Entwicklern und wird weder von ihnen empfohlen noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken von Sound United LLC. Dirac und Dirac Live sind eingetragene Marken von Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken von Apple Inc. Google Play, Android und Firebase sind Marken von Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden nur verwendet, um die Dateien zu bezeichnen, die NexusDeck liest, sowie die Receiver und Plattformen, mit denen es funktioniert.</div>
   </div>
 </footer>
 

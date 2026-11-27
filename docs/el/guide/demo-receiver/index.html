@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Δέκτης επίδειξης: δοκιμάστε το NexusDeck χωρίς AVR | NexusDeck</title>
+<meta name="description" content="Προσθέστε τον ενσωματωμένο δέκτη επίδειξης, έναν CINEMA 30 μέσα στην εφαρμογή. Δείτε τι λειτουργεί σε αυτόν, γιατί οι αποστολές του δεν καταναλώνουν δωρεάν αποστολές και πώς να τον αφαιρέσετε από τις Ρυθμίσεις." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="el_GR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Δέκτης επίδειξης: δοκιμάστε το NexusDeck χωρίς AVR | NexusDeck" />
+<meta property="og:description" content="Προσθέστε τον ενσωματωμένο δέκτη επίδειξης, έναν CINEMA 30 μέσα στην εφαρμογή. Δείτε τι λειτουργεί σε αυτόν, γιατί οι αποστολές του δεν καταναλώνουν δωρεάν αποστολές και πώς να τον αφαιρέσετε από τις Ρυθμίσεις." />
+<meta property="og:url" content="https://nexusdeck.app/el/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Δέκτης επίδειξης: δοκιμάστε το NexusDeck χωρίς AVR | NexusDeck" />
+<meta name="twitter:description" content="Προσθέστε τον ενσωματωμένο δέκτη επίδειξης, έναν CINEMA 30 μέσα στην εφαρμογή. Δείτε τι λειτουργεί σε αυτόν, γιατί οι αποστολές του δεν καταναλώνουν δωρεάν αποστολές και πώς να τον αφαιρέσετε από τις Ρυθμίσεις." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Μια βιβλιοθήκη βαθμονόμησης για αρχεία .ady, .oca, Dirac Live και MultEQ-X, για δέκτες AV Denon και Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "el"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Ο δέκτης επίδειξης",
+      "description": "Προσθέστε τον ενσωματωμένο δέκτη επίδειξης, έναν CINEMA 30 μέσα στην εφαρμογή. Δείτε τι λειτουργεί σε αυτόν, γιατί οι αποστολές του δεν καταναλώνουν δωρεάν αποστολές και πώς να τον αφαιρέσετε από τις Ρυθμίσεις.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "el",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Στέλνει ο δέκτης επίδειξης κάτι στο δίκτυό μου;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Ζει μέσα στην εφαρμογή. Η γραμμή διεύθυνσής του γράφει «μέσα σε αυτή την εφαρμογή, χωρίς δίκτυο»."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Οι αποστολές στον δέκτη επίδειξης χρησιμοποιούν τις 15 δωρεάν αποστολές μου;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Μια αποστολή στον δέκτη επίδειξης παρακάμπτει τον μετρητή δωρεάν αποστολών και είναι ανοιχτή σε κάθε Προεπιλογή ηχείων."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Κρατά ο δέκτης επίδειξης όσα στέλνω;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Κρατά αποστάσεις και ρυθμίσεις στάθμης αλλά όχι φίλτρα, και τα ξεχνά όλα όταν κλείσει η εφαρμογή."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Γιατί το Smart Select δεν υπάρχει στον δέκτη επίδειξης;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ο δέκτης επίδειξης αναπαράγει απαντήσεις που αποθηκεύτηκαν από έναν πραγματικό CINEMA 30, και αυτές οι απαντήσεις δεν περιλαμβάνουν είσοδο, ένταση ή λειτουργία ήχου, οπότε δεν υπάρχει τίποτα να αποθηκευτεί ή να ανακληθεί."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Προσμετράται ο δέκτης επίδειξης στο όριο δεκτών του Free;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Το NexusDeck Free συζεύγνυται με έναν δέκτη, συν τον δέκτη επίδειξης."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Πώς τον αφαιρώ;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Πατήστε «Αφαίρεση του δέκτη επίδειξης» στις Ρυθμίσεις, ή Αφαίρεση στο μενού της σελίδας του δέκτη του."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Πώς να δοκιμάσετε το NexusDeck με τον δέκτη επίδειξης",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ανοίξτε τη Σύνδεση",
+      "text": "Πατήστε την καρτέλα Σύνδεση. Όταν δεν υπάρχει τίποτα συζευγμένο δείχνει Δεν υπάρχουν ακόμη δέκτες."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Προσθέστε τον δέκτη επίδειξης",
+      "text": "Πατήστε Δοκιμή δέκτη επίδειξης, ή χρησιμοποιήστε την ενότητα Δέκτης επίδειξης στις Ρυθμίσεις."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Χρησιμοποιήστε τον",
+      "text": "Αν χρησιμοποιείται άλλος δέκτης, πατήστε Χρήση του στην επιβεβαίωση."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Δοκιμάστε μια αποστολή",
+      "text": "Ανοίξτε μια καμπύλη και στείλτε την σε μια Προεπιλογή ηχείων του δέκτη επίδειξης. Δεν καταναλώνει δωρεάν αποστολή."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Αφαιρέστε τον",
+      "text": "Πατήστε Αφαίρεση του δέκτη επίδειξης στις Ρυθμίσεις όταν τελειώσετε."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Αρχική",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Οδηγός Χρήσης",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Ο δέκτης επίδειξης",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/el/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Μενού" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Αναζήτηση στον οδηγό..." data-i18n-empty="Δεν βρέθηκαν αποτελέσματα για" data-i18n-language="Γλώσσα">
+      <a href="/el/features/">Χαρακτηριστικά</a>
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/guide/free-and-pro/">Δωρεάν και Pro</a>
+      <a href="/el/guide/supported-receivers/">Δέκτες</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/" class="cta">Λήψη</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/el/">Αρχική</a> &rsaquo; <a href="/el/guide/">Οδηγός χρήσης</a> &rsaquo; Ο δέκτης επίδειξης</div>
+    <div class="eyebrow">Πρώτα βήματα</div>
+    <h1>Ο <span class="g">δέκτης επίδειξης</span></h1>
+    <p>Ένας Marantz CINEMA 30 ενσωματωμένος στην εφαρμογή, φτιαγμένος από αναγνώσεις ενός πραγματικού. Δεν στέλνεται τίποτα στο δίκτυό σας, και ό,τι αλλάξετε ξεχνιέται όταν κλείσει η εφαρμογή.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Τι είναι</div><h2>Ένας δέκτης μέσα στην εφαρμογή</h2></div>
+<div class="feat"><div><p class="lead">Ο δέκτης επίδειξης σάς αφήνει να δοκιμάσετε κάθε οθόνη πριν αποκτήσετε υποστηριζόμενο δέκτη, ή χωρίς να αγγίξετε τον δικό σας. Οι Ρυθμίσεις τον περιγράφουν: «Ένας Marantz&reg; CINEMA 30 μέσα σε αυτή την εφαρμογή, φτιαγμένος από αναγνώσεις ενός πραγματικού. Δεν στέλνεται τίποτα σε δέκτη ή στο δίκτυό σας, και ό,τι αλλάξετε σε αυτόν ξεχνιέται όταν κλείσει η εφαρμογή.» Τα στιγμιότυπα αυτού του οδηγού προέρχονται από αυτόν.</p><ol class="steps"><li><b>Αναγνωρίστε τον.</b> Εμφανίζεται ως <b>Marantz CINEMA 30 (DEMO)</b>, με τη γραμμή διεύθυνσης <b>μέσα σε αυτή την εφαρμογή, χωρίς δίκτυο</b>.</li><li><b>Ελέγξτε το σήμα.</b> Το φύλλο δέκτη δείχνει σήμα <b>DEMO</b> για αυτόν, και <b>LIVE</b> για πραγματικό δέκτη.</li><li><b>Χρησιμοποιήστε την καρτέλα Προεπιλογές.</b> Με τον δέκτη επίδειξης σε χρήση, η καρτέλα δείχνει δύο Προεπιλογές ηχείων, Αντίγραφα, Σύγκριση προεπιλογών και Ρυθμίσεις ηχείων.</li></ol></div><div class="shots one"><img alt="Η καρτέλα Προεπιλογές σε τηλέφωνο με τον δέκτη επίδειξης σε χρήση, την Προεπιλογή 2 ενεργή, την Προεπιλογή 1 με Ενεργοποίηση, και τις γραμμές Αντίγραφα, Σύγκριση και Ρυθμίσεις ηχείων" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Ο δέκτης επίδειξης απαντά από αποθηκευμένες αναγνώσεις ενός πραγματικού CINEMA 30. Δεν είναι ο δικός σας δέκτης, οπότε οι τιμές του δεν λένε τίποτα για το δωμάτιό σας. Όταν κλείσει η εφαρμογή, ό,τι αλλάξατε σε αυτόν χάνεται.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ξεχωρίστε τον</div><h2>Πώς να ξεχωρίσετε τον δέκτη επίδειξης από πραγματικό δέκτη</h2></div>
+<div><p class="lead">Η εφαρμογή σημαδεύει τον δέκτη επίδειξης παντού όπου εμφανίζεται, ώστε να ξέρετε πάντα πότε μια αποστολή δεν πηγαίνει σε κανέναν δέκτη.</p><ol class="steps"><li><b>Καρτέλα Σύνδεση.</b> Η γραμμή του γράφει <b>μέσα σε αυτή την εφαρμογή, χωρίς δίκτυο</b>, με την ενεργή προεπιλογή μετά.</li><li><b>Φύλλο δέκτη.</b> Το σήμα <b>DEMO</b> έχει υπόδειξη «Δέκτης επίδειξης ενσωματωμένος σε αυτή την εφαρμογή. Δεν στέλνεται τίποτα μέσω δικτύου.» Ένας πραγματικός δέκτης δείχνει <b>LIVE</b>.</li><li><b>Σελίδα δέκτη.</b> Η κάρτα ξεκινά με <b>Απάντησε ο ενσωματωμένος δέκτης επίδειξης</b>. Δείτε τις <a href="/el/guide/receiver-page/">Λεπτομέρειες δέκτη</a>.</li><li><b>Προορισμοί αποστολής και αντιγράφων.</b> Ο δέκτης επίδειξης ονομάζεται «Marantz CINEMA 30 (DEMO, μέσα σε αυτή την εφαρμογή, χωρίς δίκτυο)».</li></ol></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Αν ένα φύλλο ή μια σελίδα δεν δείχνει κάποιο από αυτά τα σημάδια, κοιτάτε πραγματικό δέκτη. Ελέγξτε το chip του δέκτη στην <a href="/el/guide/top-bar/">επάνω γραμμή</a> πριν στείλετε.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Προσθέστε τον</div><h2>Προσθέστε τον δέκτη επίδειξης από την καρτέλα Σύνδεση</h2></div>
+<div class="feat rev"><div><p class="lead">Ο πιο γρήγορος τρόπος είναι η κενή καρτέλα Σύνδεση, ή η κάρτα Ξεκινήστε στις Προεπιλογές και στις Καμπύλες.</p><ol class="steps"><li><b>Ανοίξτε τη Σύνδεση.</b> Πατήστε την καρτέλα <b>Σύνδεση</b>. Όταν δεν υπάρχει τίποτα συζευγμένο δείχνει <b>Δεν υπάρχουν ακόμη δέκτες</b>.</li><li><b>Πατήστε Δοκιμή δέκτη επίδειξης.</b> Βρίσκεται κάτω από το <b>Εύρεση του δέκτη μου</b>. Η κάρτα Ξεκινήστε έχει το ίδιο κουμπί.</li><li><b>Διαβάστε το μήνυμα.</b> «Ο δέκτης επίδειξης προστέθηκε. Ζει μέσα σε αυτή την εφαρμογή· δεν στέλνεται τίποτα σε πραγματικό δέκτη.»</li><li><b>Ανοίξτε τις Προεπιλογές.</b> Ο δέκτης επίδειξης είναι τώρα σε χρήση. Στην κάρτα Ξεκινήστε, το βήμα 2 αλλάζει σε <b>Συζεύξτε τον δικό σας δέκτη</b>.</li></ol></div><div class="shots one"><img alt="Η καρτέλα Προεπιλογές σε τηλέφωνο αμέσως μετά την προσθήκη του δέκτη επίδειξης, με το μήνυμα Ο δέκτης επίδειξης προστέθηκε και το βήμα 2 της κάρτας Ξεκινήστε να γράφει Συζεύξτε τον δικό σας δέκτη" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Αν ο δέκτης επίδειξης έχει ήδη συζευχθεί βλέπετε «Ο δέκτης επίδειξης βρίσκεται ήδη στη λίστα σας.» Αν αποτύχει βλέπετε «Ο δέκτης επίδειξης δεν μπόρεσε να προστεθεί.» Δοκιμάστε ξανά από την ενότητα Δέκτης επίδειξης στις Ρυθμίσεις.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Προσθέστε τον από τις Ρυθμίσεις</div><h2>Προσθήκη ή αφαίρεση του δέκτη επίδειξης στις Ρυθμίσεις</h2></div>
+<div class="feat"><div><p class="lead">Οι Ρυθμίσεις έχουν ενότητα <b>Δέκτης επίδειξης</b>. Δείχνει την περιγραφή του δέκτη επίδειξης και ένα κουμπί. Όταν δεν υπάρχει συζευγμένος δέκτης επίδειξης το κουμπί είναι <b>Δοκιμή δέκτη επίδειξης</b>. Όταν είναι συζευγμένος είναι <b>Αφαίρεση του δέκτη επίδειξης</b>.</p><ol class="steps"><li><b>Ανοίξτε τις Ρυθμίσεις.</b> Πατήστε το γρανάζι στα δεξιά της επάνω γραμμής.</li><li><b>Κάντε κύλιση στον Δέκτη επίδειξης.</b> Έρχεται μετά την ενότητα NexusDeck Pro.</li><li><b>Πατήστε το κουμπί.</b> Η προσθήκη δείχνει το ίδιο μήνυμα όπως στη Σύνδεση. Η αφαίρεση δείχνει «Ο δέκτης επίδειξης αφαιρέθηκε.»</li></ol></div><div class="shots one"><img alt="Οι Ρυθμίσεις σε τηλέφωνο στο Free με τον πίνακα NexusDeck Pro και από κάτω την κάρτα Δέκτης επίδειξης με το Αφαίρεση του δέκτη επίδειξης" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Το πακέτο Free συζεύγνυται με έναν δέκτη, συν τον δέκτη επίδειξης. Ο δέκτης επίδειξης δεν παίρνει ποτέ τη θέση του δικού σας δέκτη σε αυτή τη μέτρηση. Δείτε <a href="/el/guide/free-and-pro/">Free και Pro</a> και <a href="/el/guide/settings-and-about/">Ρυθμίσεις και Σχετικά</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ήδη συζευγμένος</div><h2>Όταν χρησιμοποιείται ο δικός σας δέκτης</h2></div>
+<div><p class="lead">Αν προσθέσετε τον δέκτη επίδειξης ενώ χρησιμοποιείται άλλος δέκτης, ο δέκτης επίδειξης δεν αναλαμβάνει. Το μήνυμα που το επιβεβαιώνει έχει κουμπί <b>Χρήση του</b>.</p><ol class="steps"><li><b>Προσθέστε τον δέκτη επίδειξης.</b> Χρησιμοποιήστε τις Ρυθμίσεις ή την καρτέλα Σύνδεση.</li><li><b>Πατήστε Χρήση του.</b> Βλέπετε «Ο δέκτης επίδειξης είναι τώρα ο δέκτης σε χρήση.»</li><li><b>Επιστρέψτε.</b> Ανοίξτε το chip του δέκτη στην επάνω γραμμή και διαλέξτε τον δικό σας δέκτη, ή χρησιμοποιήστε το <b>Χρήση αυτού του δέκτη</b> στη γραμμή του στη Σύνδεση. Δείτε <a href="/el/guide/top-bar/">Επάνω γραμμή και φύλλο δέκτη</a>.</li></ol></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Πριν στείλετε οτιδήποτε, ελέγξτε ποιος δέκτης είναι σε χρήση. Το φύλλο αποστολής απαριθμεί πρώτα τον δέκτη επίδειξης ως «Marantz CINEMA 30 (DEMO, μέσα σε αυτή την εφαρμογή, χωρίς δίκτυο)», και τους πραγματικούς δέκτες με την ένδειξη LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Τι λειτουργεί</div><h2>Τι μπορείτε να κάνετε στον δέκτη επίδειξης</h2></div>
+<div><p class="lead">Οι αποστολές, η αλλαγή προεπιλογής, η Ανανέωση και η κάρτα Dirac Live τρέχουν τον ίδιο κώδικα στον δέκτη επίδειξης όπως σε πραγματικό δέκτη. Μπορείτε να στείλετε μια καμπύλη, να δείτε το αντίγραφο που φτιάχνει, να ανοίξετε τη Σύγκριση προεπιλογών και να διαβάσετε τις Ρυθμίσεις ηχείων.</p><ol class="steps"><li><b>Στείλτε μια καμπύλη.</b> Ανοίξτε ένα αρχείο και στείλτε το σε μια Προεπιλογή ηχείων. Το κείμενο επιβεβαίωσης λέει ότι η αποστολή μένει μέσα στην εφαρμογή και δεν φτάνει σε κανέναν δέκτη. Δείτε <a href="/el/guide/send-to-receiver/">Αποστολή καμπύλης σε δέκτη</a>.</li><li><b>Δείτε το αντίγραφο ασφαλείας.</b> Κάθε αποστολή .ady ή .oca αποθηκεύει πρώτα ένα αντίγραφο ασφαλείας. Ανοίξτε τα <b>Αντίγραφα ασφαλείας</b> στις Προεπιλογές. Δείτε <a href="/el/guide/presets-and-backups/">Προεπιλογές ηχείων και αντίγραφα ασφαλείας</a>.</li><li><b>Διαβάστε τα ηχεία.</b> Οι <b>Ρυθμίσεις ηχείων</b> δείχνουν τις τιμές του δέκτη επίδειξης, με την ένδειξη «Από τον ενσωματωμένο δέκτη επίδειξης». Δείτε τις <a href="/el/guide/speaker-settings/">Ρυθμίσεις ηχείων</a>.</li></ol></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Ο δέκτης επίδειξης κρατά αποστάσεις και ρυθμίσεις στάθμης, αλλά όχι φίλτρα. Μια καμπύλη που στέλνετε δεν αποθηκεύεται ως φίλτρο, και όλα ξεχνιούνται όταν κλείσει η εφαρμογή.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Δωρεάν αποστολές</div><h2>Οι αποστολές στον δέκτη επίδειξης δεν χρησιμοποιούν τις δωρεάν αποστολές σας</h2></div>
+<div><p class="lead">Το NexusDeck Free επιτρέπει 15 αποστολές σε όλη τη διάρκεια ζωής του, μόνο στην Προεπιλογή ηχείων 1. Μια αποστολή στον δέκτη επίδειξης παρακάμπτει αυτόν τον μετρητή. Παρακάμπτει και το όριο της Προεπιλογής 1, οπότε ο δέκτης επίδειξης είναι ανοιχτός σε κάθε Προεπιλογή ηχείων.</p><ol class="steps"><li><b>Εξασκηθείτε ελεύθερα.</b> Στείλτε στην Προεπιλογή 1 ή στην Προεπιλογή 2 του δέκτη επίδειξης όσες φορές θέλετε.</li><li><b>Ελέγξτε τον μετρητή.</b> Οι Ρυθμίσεις δείχνουν πόσες από τις 15 δωρεάν αποστολές έχουν χρησιμοποιηθεί. Μια αποστολή στον δέκτη επίδειξης δεν τον αλλάζει.</li><li><b>Στείλτε στον δικό σας δέκτη.</b> Κάθε ολοκληρωμένη αποστολή σε πραγματικό δέκτη μετρά μία φορά στο Free.</li></ol></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Το βήμα 3 της κάρτας Ξεκινήστε δεν σημειώνεται ως ολοκληρωμένο από αποστολή στον δέκτη επίδειξης. Ο πραγματικός δέκτης σας κρατά τα όρια του Free. Δείτε <a href="/el/guide/free-and-pro/">Free και Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Δεν υπάρχει στον δέκτη επίδειξης</div><h2>Τι δεν προσφέρει ο δέκτης επίδειξης</h2></div>
+<div class="feat rev"><div><p class="lead">Ορισμένες λειτουργίες χρειάζονται πραγματικό δέκτη και δεν προσφέρονται για τον δέκτη επίδειξης: ο Διαγνωστικός έλεγχος, το <b>Εύρεση αυτού του δέκτη</b> και το Quick / Smart Select. Το άνοιγμα του Smart Select στον δέκτη επίδειξης δείχνει «Το Smart Select δεν υπάρχει στον δέκτη επίδειξης».</p><ol class="steps"><li><b>Διαβάστε τον λόγο.</b> «Ο δέκτης επίδειξης αναπαράγει απαντήσεις που αποθηκεύτηκαν από έναν πραγματικό CINEMA 30. Αυτές οι απαντήσεις δεν περιλαμβάνουν είσοδο, ένταση ή λειτουργία ήχου, οπότε δεν υπάρχει τίποτα να αποθηκευτεί ή να ανακληθεί εδώ.»</li><li><b>Συζεύξτε τον δικό σας.</b> Πατήστε <b>Συζεύξτε τον δικό σας δέκτη</b> για να πάτε στη Σύνδεση. Δείτε <a href="/el/guide/connect-a-receiver/">Σύνδεση δέκτη</a>.</li></ol></div><div class="shots one"><img alt="Η οθόνη Smart Select σε τηλέφωνο για τον δέκτη επίδειξης, που εξηγεί ότι δεν υπάρχει στον δέκτη επίδειξης, με κουμπί Συζεύξτε τον δικό σας δέκτη" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Η αλλαγή της προεπιλογής ηχείων από την επάνω γραμμή παραμένει λειτουργία Pro με τον δέκτη επίδειξης σε χρήση. Στο Free, το σήμα προεπιλογής ανοίγει το φύλλο Pro. Τίποτα στον δέκτη επίδειξης δεν ξεκλειδώνει λειτουργίες Pro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Αφαιρέστε τον</div><h2>Αφαιρέστε τον δέκτη επίδειξης</h2></div>
+<div><p class="lead">Μπορείτε να αφαιρέσετε τον δέκτη επίδειξης οποτεδήποτε. Η αφαίρεσή του δεν αλλάζει τίποτα σε κανέναν πραγματικό δέκτη.</p><ol class="steps"><li><b>Από τις Ρυθμίσεις.</b> Ανοίξτε το γρανάζι και πατήστε <b>Αφαίρεση του δέκτη επίδειξης</b> στην ενότητα Δέκτης επίδειξης.</li><li><b>Ή από τη σελίδα του δέκτη.</b> Στη Σύνδεση, ανοίξτε τη γραμμή του δέκτη επίδειξης κάτω από τους Συζευγμένους δέκτες, ανοίξτε το μενού και πατήστε <b>Αφαίρεση</b>. Δείτε τις <a href="/el/guide/receiver-page/">Λεπτομέρειες δέκτη</a>.</li><li><b>Ελέγξτε το μήνυμα.</b> Βλέπετε «Ο δέκτης επίδειξης αφαιρέθηκε.» Προσθέστε τον ξανά με τον ίδιο τρόπο που τον προσθέσατε.</li></ol></div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Τα αντίγραφα που έγιναν στον δέκτη επίδειξης δεν μπορούν να ανοιχτούν μόλις αφαιρεθεί, ακόμη κι αν τον προσθέσετε ξανά. Δεν υπήρξαν ποτέ σε πραγματικό δέκτη.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Συχνές ερωτήσεις</div>
+      <h2>Ερωτήσεις και απαντήσεις</h2>
+    </div>
+    <details open><summary>Στέλνει ο δέκτης επίδειξης κάτι στο δίκτυό μου;</summary><div class="body">Όχι. Ζει μέσα στην εφαρμογή. Η γραμμή διεύθυνσής του γράφει «μέσα σε αυτή την εφαρμογή, χωρίς δίκτυο».</div></details>
+    <details><summary>Οι αποστολές στον δέκτη επίδειξης χρησιμοποιούν τις 15 δωρεάν αποστολές μου;</summary><div class="body">Όχι. Μια αποστολή στον δέκτη επίδειξης παρακάμπτει τον μετρητή δωρεάν αποστολών και είναι ανοιχτή σε κάθε Προεπιλογή ηχείων.</div></details>
+    <details><summary>Κρατά ο δέκτης επίδειξης όσα στέλνω;</summary><div class="body">Κρατά αποστάσεις και ρυθμίσεις στάθμης αλλά όχι φίλτρα, και τα ξεχνά όλα όταν κλείσει η εφαρμογή.</div></details>
+    <details><summary>Γιατί το Smart Select δεν υπάρχει στον δέκτη επίδειξης;</summary><div class="body">Ο δέκτης επίδειξης αναπαράγει απαντήσεις που αποθηκεύτηκαν από έναν πραγματικό CINEMA 30, και αυτές οι απαντήσεις δεν περιλαμβάνουν είσοδο, ένταση ή λειτουργία ήχου, οπότε δεν υπάρχει τίποτα να αποθηκευτεί ή να ανακληθεί.</div></details>
+    <details><summary>Προσμετράται ο δέκτης επίδειξης στο όριο δεκτών του Free;</summary><div class="body">Όχι. Το NexusDeck Free συζεύγνυται με έναν δέκτη, συν τον δέκτη επίδειξης.</div></details>
+    <details><summary>Πώς τον αφαιρώ;</summary><div class="body">Πατήστε «Αφαίρεση του δέκτη επίδειξης» στις Ρυθμίσεις, ή Αφαίρεση στο μενού της σελίδας του δέκτη του.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Συνεχίστε την ανάγνωση</div><h2>Σχετικοί οδηγοί</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/el/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Εγκατάσταση και πρώτη εκκίνηση</h3><p>Εγκαταστήστε την εφαρμογή, απαντήστε στην ερώτηση για τις αναφορές καταρρεύσεων και χρησιμοποιήστε την κάρτα Ξεκινήστε και τη Βοήθεια.</p></a>
+      <a class="gcard" href="/el/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Οι τέσσερις καρτέλες</h3><p>Προεπιλογές, Καμπύλες, Αντίγραφα και Σύνδεση, το γρανάζι, η επάνω γραμμή, και πώς αλλάζει η διάταξη σε tablet.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Κρατήστε κάθε βαθμονόμηση σε ένα μέρος</h2>
+    <p class="lead" style="margin:0 auto 26px">Το NexusDeck έρχεται σε Android, iPhone, iPad, Mac και Windows. Δείτε σε ποιο σημείο βρίσκεται κάθε κατάστημα.</p>
+    <div class="badges">
+      <a class="store" href="/el/download/#google-play" data-store="google-play"><span class="sk">Σύντομα στο</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/el/download/#app-store" data-store="app-store"><span class="sk">Σύντομα στο</span><span class="sn">App Store</span></a>
+      <a class="store" href="/el/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Σύντομα στο</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/el/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Σύντομα στο</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/">Λήψη</a>
+      <a href="/el/guide/troubleshooting/">Αντιμετώπιση προβλημάτων</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Υποστήριξη</a>
+      <a href="/el/guide/privacy-and-data/">Απόρρητο και δεδομένα</a>
+      <a href="https://www.miyarahub.com/privacy.html">Πολιτική απορρήτου</a>
+      <a href="https://www.miyarahub.com/terms.html">Όροι χρήσης</a>
+      <a href="/el/legal/">Νομικά και εμπορικά σήματα</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. Το NexusDeck είναι μια ανεξάρτητη εφαρμογή και δεν σχετίζεται με, δεν εγκρίνεται και δεν χορηγείται από τις εταιρείες Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ή οποιαδήποτε άλλη εταιρεία ή προγραμματιστή αναφέρεται σε αυτόν τον ιστότοπο. Τα Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon και Marantz είναι σήματα κατατεθέντα της Sound United LLC. Τα Dirac και Dirac Live είναι σήματα κατατεθέντα της Dirac Research AB. Τα Apple, iPhone, iPad, Mac, macOS και App Store είναι εμπορικά σήματα της Apple Inc. Τα Google Play, Android και Firebase είναι εμπορικά σήματα της Google LLC. Τα Microsoft, Windows και Microsoft Store είναι εμπορικά σήματα του ομίλου εταιρειών Microsoft. Τα A1 Evo, AcoustiX και REW είναι εργαλεία ανεξάρτητων προγραμματιστών. Όλα τα ονόματα χρησιμοποιούνται μόνο για να προσδιορίσουν τα αρχεία που διαβάζει το NexusDeck και τους δέκτες και τις πλατφόρμες με τις οποίες λειτουργεί.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

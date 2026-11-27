@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Importă curbe și răsfoiește biblioteca - NexusDeck</title>
-<meta name="description" content="Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo." />
+<title>Importă curbe și începe-ți biblioteca de curbe | NexusDeck</title>
+<meta name="description" content="Importă curbe .ady și .oca în fila Curbe din NexusDeck, deschide fișiere de măsurători pentru comparare, află de ce .mdat este refuzat și care este limita de trei fișiere din Free." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Importă curbe și răsfoiește biblioteca - NexusDeck" />
-<meta property="og:description" content="Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo." />
+<meta property="og:title" content="Importă curbe și începe-ți biblioteca de curbe | NexusDeck" />
+<meta property="og:description" content="Importă curbe .ady și .oca în fila Curbe din NexusDeck, deschide fișiere de măsurători pentru comparare, află de ce .mdat este refuzat și care este limita de trei fișiere din Free." />
 <meta property="og:url" content="https://nexusdeck.app/ro/guide/library-and-import/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Importă curbe și răsfoiește biblioteca - NexusDeck" />
-<meta name="twitter:description" content="Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo." />
+<meta name="twitter:title" content="Importă curbe și începe-ți biblioteca de curbe | NexusDeck" />
+<meta name="twitter:description" content="Importă curbe .ady și .oca în fila Curbe din NexusDeck, deschide fișiere de măsurători pentru comparare, află de ce .mdat este refuzat și care este limita de trei fișiere din Free." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "O bibliotecă de fișiere de calibrare pentru receivere AV Denon și Marantz.",
+      "description": "O bibliotecă de calibrare pentru fișiere .ady, .oca, Dirac Live și MultEQ-X, pentru receivere AV Denon și Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-and-import/#article",
-      "headline": "Importă fișiere și răsfoiește-ți curbele",
-      "description": "Importă fișiere de calibrare .ady și .oca în fila Curves din NexusDeck, vezi ce fișiere sunt acceptate și încearcă mai întâi curba exemplu și receiverul demo.",
+      "headline": "Importă fișiere și începe-ți biblioteca",
+      "description": "Importă curbe .ady și .oca în fila Curbe din NexusDeck, deschide fișiere de măsurători pentru comparare, află de ce .mdat este refuzat și care este limita de trei fișiere din Free.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "ro",
-      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+      "image": "https://nexusdeck.app/screenshots/library-01-first-start.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Ce fișiere pot importa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Curbe în .ady și .oca și măsurători doar pentru vizualizare în .frd, REW .txt, Dirac .liveproject și MultEQ-X .mqx. Un fișier .mdat este refuzat."
+        "text": "Curbe în .ady și .oca, și măsurători de deschis și comparat în .frd, REW .txt, Dirac Live .liveproject și MultEQ-X .mqx. Un proiect REW .mdat este refuzat."
       }
     },
     {
@@ -179,16 +179,66 @@
       "name": "Ce se întâmplă dacă import un fișier de două ori?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck compară conținutul fișierelor și spune \"This curve is already in your library.\" Nu adaugă o a doua copie."
+        "text": "Aplicația spune Deja în bibliotecă și nu adaugă o a doua copie. O măsurătoare repetată întreabă dacă să Omită sau să Importe o copie."
       }
     },
     {
       "@type": "Question",
-      "name": "Pot încerca fără receiver?",
+      "name": "Câte curbe pot păstra pe Free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Da. Try a demo receiver adaugă un Marantz CINEMA 30 simulat care nu atinge rețeaua."
+        "text": "Trei fișiere de curbe, plus proba. Măsurătorile nu se numără. Pro păstrează un număr nelimitat."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Pot importa din e-mail?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nu. Salvează mai întâi atașamentul pe dispozitiv, apoi folosește Importă. Nu există import din e-mail sau de pe web."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Există o limită de dimensiune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Da. Fișierele de peste 100 MB nu sunt citite și nu se importă nimic."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#howto",
+  "name": "Cum imporți un fișier de calibrare în NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Pune fișierul pe dispozitiv",
+      "text": "Salvează fișierul .ady sau .oca într-un dosar accesibil, de exemplu Descărcări."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Atinge Importă",
+      "text": "Deschide fila Curbe și atinge butonul rotund Importă din dreapta jos."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Alege fișierul",
+      "text": "Navighează la dosar în selectorul de fișiere al sistemului și atinge fișierul."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Așteaptă notificarea",
+      "text": "O linie spune Importat urmat de nume, iar noul rând apare în listă."
     }
   ]
 }
@@ -228,7 +278,8 @@
     <a class="brand" href="/ro/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meniu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Căutați în ghid..." data-i18n-empty="Niciun rezultat pentru" data-i18n-language="Limbă">
-      <a href="/ro/guide/">Ghidul utilizatorului</a>
+      <a href="/ro/features/">Funcții</a>
+      <a href="/ro/guide/">Ghid de utilizare</a>
       <a href="/ro/guide/free-and-pro/">Gratuit și Pro</a>
       <a href="/ro/guide/supported-receivers/">Receivere</a>
       <a href="/ro/faq/">Întrebări frecvente</a>
@@ -241,39 +292,82 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Biblioteca și importul</div>
-    <div class="eyebrow">Biblioteca</div>
-    <h1>Importă fișiere și <span class="g">răsfoiește-ți curbele</span></h1>
-    <p>Fila Curves este biblioteca ta. Aduci fișiere create de alte instrumente, iar NexusDeck le păstrează într-o singură listă.</p>
+    <div class="eyebrow">Biblioteca ta</div>
+    <h1>Importă fișiere și <span class="g">începe-ți biblioteca</span></h1>
+    <p>Fila Curbe păstrează fișierele de calibrare create de alte instrumente. Atinge Importă, alege un fișier și el se alătură listei.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Fila Curves</div>
-      <h2>Lista ta de curbe</h2>
-    </div>
-<p class="lead">Deschide fila <strong>Curves</strong>. Fiecare rând arată numele curbei, apoi instrumentul sursă, numărul de canale și data importului. Pe rând apare o stea când ai evaluat curba. Atinge un rând ca să îi deschizi <a href="/ro/guide/curve-page-and-charts/">pagina curbei</a>.</p><p class="lead">Ține apăsat pe un rând ca să selectezi mai multe curbe și să acționezi asupra lor împreună.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Fila Curves din NexusDeck cu lista bibliotecii" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Fila Curves</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Import</div>
-      <h2>Adu un fișier</h2>
-    </div>
-<p class="lead">Atinge <strong>Import</strong> și alege un fișier. NexusDeck îl sortează după extensie și după ce conține fișierul.</p><table class="t" style="margin-top:14px"><thead><tr><th>Fișier</th><th>Ce este</th><th>Ce face NexusDeck</th></tr></thead><tbody><tr><td>.ady</td><td>Curbă Audyssey</td><td>O stochează ca pe o curbă</td></tr><tr><td>.oca</td><td>Curbă A1 Evo sau AcoustiX</td><td>O stochează ca pe o curbă</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Măsurători</td><td>Le păstrează doar pentru vizualizare. Vezi <a href="/ro/guide/measurements/">Măsurători</a></td></tr><tr><td>.mdat</td><td>Neacceptat</td><td>Refuzat la import</td></tr></tbody></table><ul><li>Limita este de 100 MB pe fișier. Un fișier mai mare este refuzat, cu un mesaj care spune asta.</li><li>Importă același fișier de două ori și NexusDeck îți spune că este deja acolo. Verifică octeții fișierului, nu numele.</li><li>NexusDeck arată ce instrument a creat fișierul: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica sau REW.</li><li>Pe Android poți partaja un fișier .ady, .oca, .liveproject sau .mqx către aplicație. Pe Windows poți deschide un fișier cu NexusDeck sau îl poți trage pe fereastră.</li></ul><p class="lead">Un fișier refuzat spune de ce, și nu se adaugă nimic în biblioteca ta.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Prima pornire</div>
-      <h2>Curba exemplu și receiverul demo</h2>
-    </div>
-<p class="lead">La prima pornire biblioteca conține o curbă marcată <strong>Sample</strong>. Este inventată ca să arate cum funcționează aplicația, nu este o măsurătoare. Nu poate fi trimisă, o poți șterge și nu se numără în limita Free de trei fișiere de curbe.</p><p class="lead">Cardul <strong>Get started</strong> te ghidează prin trei pași: <strong>Add a curve</strong>, <strong>Connect your receiver</strong> și <strong>Send it to a Speaker Preset</strong>. Atinge <strong>Got it</strong> ca să îl ascunzi.</p><p class="lead">Nu ai un receiver la îndemână? Alege <strong>Try a demo receiver</strong>. Este un Marantz CINEMA 30 simulat care trăiește în interiorul aplicației. Nu folosește rețeaua, nimic nu ajunge la un receiver real, iar modificările lui se uită când aplicația se închide. Nu folosește locul tău de receiver din Free. Vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fila Curves</div><h2>Ce vezi la prima pornire</h2></div>
+<div class="feat"><div><p class="lead">Fila <b>Curbe</b> este biblioteca ta. Este a doua filă din partea de jos a unui telefon sau din bara laterală pe o tabletă. Deschide-o când vrei să aduci un fișier de calibrare, să găsești unul pe care îl ai deja sau să deschizi o curbă pentru a o citi sau a o trimite.</p>
+<p>Pe o instalare nouă, fila conține un fișier, caseta de căutare spune <b>Caută 1 curbă</b>, iar sub ea sunt chipurile de filtrare <b>Toate</b>, <b>.ady</b>, <b>.oca</b> și <b>Cu stea</b>, urmate de chipurile dosarelor tale. Sub listă sunt cardul <b>Primii pași</b> și titlul <b>Măsurători</b>. Butonul rotund <b>Importă</b> plutește în dreapta jos.</p>
+<ol class="steps"><li><b>Deschide fila.</b> Atinge <b>Curbe</b> în bara de file.</li><li><b>Citește cardul Primii pași.</b> Enumeră trei pași: <b>Adaugă o curbă</b>, <b>Conectează receiverul</b> și <b>Trimite-o într-un Speaker Preset</b>. Atinge <b>Am înțeles</b> pentru a-l ascunde.</li><li><b>Uită-te la probă.</b> Rândul <b>Probă NexusDeck (inventată)</b> poartă insigna <b>Probă</b>. Atinge-l pentru a vedea cum arată pagina unei curbe înainte de a importa ceva.</li></ol>
+<p>Capturile de ecran de pe această pagină provin de la receiverul demo integrat, afișat ca Marantz CINEMA 30 (DEMO). Vezi <a href="/ro/guide/connect-a-receiver/">Conectează un receiver</a> pentru a adăuga demo-ul sau propriul receiver.</p></div>
+<div class="shots one"><img alt="Fila Curbe la prima pornire, cu doar fișierul de probă NexusDeck, cardul Primii pași cu trei pași și butonul Importă" srcset="/screenshots/library-01-first-start-662.webp 662w, /screenshots/library-01-first-start.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-01-first-start.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Dacă cardul Primii pași a dispărut, l-ai închis. Readu-l din Setări, Ajutor. Cardul rămâne până la prima ta trimitere finalizată către un receiver real; o trimitere către demo nu finalizează pasul 3.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fișier de probă</div><h2>Curba de probă</h2></div>
+<div class="feat rev"><div><p class="lead">Proba există pentru a încerca fiecare ecran înainte de a avea un fișier propriu. Subtitlul ei spune <b>Inventat pentru a arăta cum funcționează aplicația, nu o măsurătoare</b>.</p>
+<ul><li>Nu poate fi trimisă la un receiver. Linia ei de receiver țintă spune <b>Niciunul, un fișier de probă care nu poate fi trimis</b>.</li><li>O poți șterge ca pe orice altă curbă, din meniul paginii curbei sau cu <a href="/ro/guide/select-many/">selectarea mai multor curbe</a>.</li><li>Nu se numără în limita Free de trei fișiere de curbe.</li><li>Numele ei urmează limba aplicației până o redenumești.</li></ul></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Proba este inventată. Nu-ți judeca camera după ea și nu te aștepta ca un buton Trimite să funcționeze pe ea.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Importă un fișier de curbă</h2></div>
+<div class="feat"><div><p class="lead">Importul copiază un fișier în bibliotecă. Folosește-l pentru un fișier .ady din MultEQ Editor sau un fișier .oca din A1 Evo sau AcoustiX. NexusDeck nu creează curbe; păstrează fișierele create de alte instrumente.</p>
+<ol class="steps"><li><b>Pune fișierul pe dispozitiv.</b> Salvează-l într-un dosar accesibil, de exemplu Descărcări.</li><li><b>Atinge Importă.</b> Este butonul rotund din dreapta jos. Dacă ai șters toate curbele, ecranul spune <b>Încă nicio curbă</b> și oferă <b>Adaugă curbă</b>, care face același lucru.</li><li><b>Alege fișierul.</b> Se deschide selectorul de fișiere al sistemului. Navighează la dosar și atinge fișierul. Selectorul listează toate fișierele, așa că verifică extensia.</li><li><b>Așteaptă notificarea.</b> O linie scurtă spune <b>Importat „nume”</b>, iar noul rând apare în listă.</li></ol>
+<p>Același buton <b>Importă</b> acceptă și fișiere de măsurare. NexusDeck se uită la numele fișierului și, pentru un proiect MultEQ-X, la conținutul lui, și îl clasează singur ca curbă sau ca măsurătoare.</p></div>
+<div class="shots one"><img alt="Selectorul de fișiere al sistemului deschis în Descărcări, dosarul NexusDeck, cu fișiere .ady, .oca și .mqx, dimensiuni și ore" srcset="/screenshots/import-01-picker-662.webp 662w, /screenshots/import-01-picker.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-01-picker.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Dacă închizi selectorul fără să alegi, aplicația spune <b>Import anulat.</b> și nimic nu se schimbă. Dacă selectorul nu oferă o locație pentru un fișier, aplicația spune că nu a putut fi citit. Copiază fișierul într-un dosar de pe dispozitiv și alege-l din nou.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Primul fișier</div><h2>După primul import</h2></div>
+<div class="feat rev"><div><p class="lead">Odată ce o curbă este înăuntru, se schimbă și biblioteca, și cardul Primii pași.</p>
+<ol class="steps"><li><b>Găsește noul rând.</b> Arată o insignă de format (<b>ADY</b> sau <b>OCA</b>), numele, apoi instrumentul sursă, numărul de canale și data importului, de exemplu <b>Audyssey MultEQ Editor - 13 canale - 26 nov.</b>.</li><li><b>Verifică cardul.</b> Pasul 1, <b>Adaugă o curbă</b>, spune acum <b>Gata</b>.</li><li><b>Alege un pas următor.</b> Atinge rândul pentru a deschide <a href="/ro/guide/curve-page-and-charts/">pagina curbei</a> sau atinge <b>Deschide Conectare</b> pentru a asocia un receiver.</li></ol>
+<p>Caseta de căutare numără acum două curbe. Numele provine din fișier; redenumește-l din meniul paginii curbei dacă vrei unul mai clar.</p></div>
+<div class="shots one"><img alt="Fila Curbe după primul import, rândul Living Room - Main Seat deasupra probei și Adaugă o curbă marcat Gata" srcset="/screenshots/import-02-first-file-662.webp 662w, /screenshots/import-02-first-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-02-first-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Dacă imporți aceeași curbă de două ori, notificarea spune <b>Deja în bibliotecă: „nume”</b>. Nu se face o a doua copie. NexusDeck compară fișierul, nu numele lui, așa că redenumirea unei copii nu ajută.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tipuri de fișiere</div><h2>Ce tipuri de fișiere se importă</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck sortează fiecare fișier într-unul din două grupuri: curbe, pe care un receiver le poate primi, și măsurători, pe care le poți doar vizualiza.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Fișier</th><th>Creat de</th><th>Clasat ca</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey MultEQ Editor</td><td>Curbă, poate fi trimisă</td></tr><tr><td>.oca</td><td>A1 Evo sau AcoustiX</td><td>Curbă, poate fi trimisă la un receiver XT32</td></tr><tr><td>.frd</td><td>Instrumente de măsurare</td><td>Măsurătoare, deschidere și comparare</td></tr><tr><td>.txt</td><td>Export REW</td><td>Măsurătoare, deschidere și comparare</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Măsurătoare, deschidere și comparare</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Măsurătoare, deschidere și comparare</td></tr><tr><td>.mdat</td><td>Proiect REW</td><td>Refuzat</td></tr></tbody></table>
+<p>Citește mai mult în <a href="/ro/guide/measurements/">Măsurători</a> și <a href="/ro/guide/supported-receivers/">Receivere acceptate</a>.</p></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Un fișier cu o extensie pe care NexusDeck nu o cunoaște este refuzat cu <b>Format de fișier nerecunoscut. Acceptate: .ady, .oca</b>. O măsurătoare cu un format greșit este refuzată cu un motiv, de exemplu o linie care nu a putut fi citită ca numere.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Refuzat</div><h2>Când un import este refuzat</h2></div>
+<div class="feat rev"><div><p class="lead">Un fișier refuzat nu este niciodată importat pe jumătate. Mesajul spune de ce, iar biblioteca rămâne așa cum era.</p>
+<ul><li><b>REW .mdat.</b> <b>NexusDeck nu citește proiecte REW .mdat. În REW, exportă măsurătoarea ca .frd sau ca text, apoi importă acel fișier.</b></li><li><b>Prea mare.</b> Fișierele de peste 100 MB nu sunt citite. Mesajul numește fișierul și dimensiunea lui.</li><li><b>Nu este un proiect.</b> Un fișier numit .liveproject sau .mqx care nu se citește ca atare este refuzat și nu se importă nimic.</li><li><b>Aceeași măsurătoare din nou.</b> Aplicația întreabă <b>Deja importat</b> și oferă <b>Omite</b> sau <b>Importă o copie</b>.</li><li><b>Orice altceva.</b> Mesajul începe cu <b>Importul a eșuat:</b> și dă motivul.</li></ul></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Dacă un fișier continuă să eșueze, deschide-l din nou în instrumentul care l-a creat, salvează-l sau exportă-l din nou și importă noua copie. Tot nu merge? Vezi <a href="/ro/guide/troubleshooting/">Depanare</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lista</div><h2>Citirea listei bibliotecii</h2></div>
+<div class="feat"><div><p class="lead">Cu câteva fișiere înăuntru, lista arată un rând pentru fiecare curbă, cele mai noi primele până evaluezi o curbă. Curbele evaluate arată numărul de stele în dreapta rândului.</p>
+<ol class="steps"><li><b>Parcurge rândurile.</b> Insigna îți arată dintr-o privire .ady față de .oca.</li><li><b>Deschide o curbă.</b> Atinge un rând pentru a deschide <a href="/ro/guide/curve-page-and-charts/">pagina curbei</a>.</li><li><b>Acționează asupra mai multora.</b> Apasă lung un rând pentru a începe o selecție. Vezi <a href="/ro/guide/select-many/">Selectează mai multe curbe</a>.</li><li><b>Găsește una rapid.</b> Scrie în caseta de căutare sau atinge un chip. Vezi <a href="/ro/guide/browse-and-search/">Parcurge, caută și sortează</a>.</li></ol>
+<p>Titlul <b>Măsurători</b> se află sub curbe. Spune <b>Păstrate aici pentru vizualizare. O măsurătoare nu este o curbă și nu se trimite niciodată la un receiver.</b></p></div>
+<div class="shots one"><img alt="Lista bibliotecii cu patru curbe și proba, insigne ADY și OCA, instrument sursă, număr de canale, dată și o evaluare de 4 stele" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Lista arată numele pe care îl stochează NexusDeck, nu numele fișierului de pe disc. Dacă două rânduri arată la fel, deschide fiecare și verifică instrumentul sursă și data importului pe <a href="/ro/guide/curve-details/">pagina Detalii</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limita Free</div><h2>Trei fișiere de curbe pe Free</h2></div>
+<div class="feat rev"><div><p class="lead">NexusDeck Free păstrează trei fișiere de curbe, plus proba. Măsurătorile nu se numără.</p>
+<ol class="steps"><li><b>Importă o a patra curbă.</b> În loc să o adauge, aplicația deschide foaia <b>NexusDeck Pro</b>.</li><li><b>Citește prima linie.</b> Spune <b>NexusDeck Free păstrează trei fișiere de curbe, plus proba. Elimină unul sau deblochează Pro pentru a păstra mai multe.</b></li><li><b>Alege.</b> Atinge <b>Închide</b> și șterge o curbă de care nu mai ai nevoie sau atinge <b>Deblochează Pro</b>. Dacă ai cumpărat Pro înainte, atinge <b>Restaurează achizițiile</b>.</li></ol>
+<p>Foaia listează și ce mai adaugă Pro. Tabelul complet este la <a href="/ro/guide/free-and-pro/">Free și Pro</a>.</p></div>
+<div class="shots one"><img alt="Foaia NexusDeck Pro care spune că Free păstrează trei fișiere de curbe plus proba, cu tabelul Free și Pro și butonul Deblochează Pro" srcset="/screenshots/free-10-import-limit-662.webp 662w, /screenshots/free-10-import-limit.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-10-import-limit.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Fișierul pe care l-ai încercat nu este adăugat cât timp limita este atinsă. Ștergerea probei nu eliberează un loc, deoarece proba nu a ocupat niciodată unul. Fă mai întâi o copie de rezervă a curbelor dacă plănuiești să ștergi unele; vezi <a href="/ro/guide/library-backup/">Copia de rezervă a bibliotecii</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Alte căi de intrare</div><h2>Deschiderea unui fișier din altă aplicație</h2></div>
+<div class="feat"><div><p class="lead">Butonul Importă funcționează pe orice platformă. Unele platforme permit și ca o altă aplicație să predea un fișier către NexusDeck.</p>
+<ul><li><b>Android.</b> Distribuie un fișier .ady, .oca, .liveproject sau .mqx către NexusDeck sau deschide-l cu NexusDeck.</li><li><b>Windows.</b> Deschide un fișier cu NexusDeck sau trage-l pe fereastră.</li><li><b>iPhone și iPad.</b> Folosește <b>Importă</b>. Deschiderea unui fișier în NexusDeck din altă aplicație nu este dovedită pe iOS și poate să nu importe nimic.</li></ul></div>
+</div>
+<div class="note"><b>Ce poate merge prost.</b> Nu există import din e-mail și nici de pe web. Salvează mai întâi atașamentul sau descărcarea pe dispozitiv, apoi folosește <b>Importă</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limite</div><h2>Ce nu face biblioteca</h2></div>
+<div class="feat rev"><div><ul><li>Nu creează, nu măsoară și nu recalculează o curbă. Păstrează fișierele create de alte instrumente.</li><li>Nu trimite niciodată o măsurătoare. Doar curbele .ady și .oca pot merge la un receiver; vezi <a href="/ro/guide/send-to-receiver/">Trimite la un receiver</a>.</li><li>Nu modifică fișierul pe care l-ai importat. Notele, evaluările, dosarele, etichetele și editările sunt stocate alături de el.</li><li>Ștergerea unei curbe o elimină doar din bibliotecă. Fișierul original de pe dispozitiv nu este atins.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +375,26 @@
       <div class="eyebrow">Întrebări frecvente</div>
       <h2>Întrebări și răspunsuri</h2>
     </div>
-    <details open><summary>Ce fișiere pot importa?</summary><div class="body">Curbe în .ady și .oca și măsurători doar pentru vizualizare în .frd, REW .txt, Dirac .liveproject și MultEQ-X .mqx. Un fișier .mdat este refuzat.</div></details>
+    <details open><summary>Ce fișiere pot importa?</summary><div class="body">Curbe în .ady și .oca, și măsurători de deschis și comparat în .frd, REW .txt, Dirac Live .liveproject și MultEQ-X .mqx. Un proiect REW .mdat este refuzat.</div></details>
     <details><summary>Creează NexusDeck curbe?</summary><div class="body">Nu. Stochează, vizualizează, compară și trimite fișiere create de alte instrumente, precum MultEQ Editor, A1 Evo și AcoustiX.</div></details>
-    <details><summary>Ce se întâmplă dacă import un fișier de două ori?</summary><div class="body">NexusDeck compară conținutul fișierelor și spune "This curve is already in your library." Nu adaugă o a doua copie.</div></details>
-    <details><summary>Pot încerca fără receiver?</summary><div class="body">Da. <strong>Try a demo receiver</strong> adaugă un Marantz CINEMA 30 simulat care nu atinge rețeaua.</div></details>
+    <details><summary>Ce se întâmplă dacă import un fișier de două ori?</summary><div class="body">Aplicația spune Deja în bibliotecă și nu adaugă o a doua copie. O măsurătoare repetată întreabă dacă să Omită sau să Importe o copie.</div></details>
+    <details><summary>Câte curbe pot păstra pe Free?</summary><div class="body">Trei fișiere de curbe, plus proba. Măsurătorile nu se numără. Pro păstrează un număr nelimitat.</div></details>
+    <details><summary>Pot importa din e-mail?</summary><div class="body">Nu. Salvează mai întâi atașamentul pe dispozitiv, apoi folosește Importă. Nu există import din e-mail sau de pe web.</div></details>
+    <details><summary>Există o limită de dimensiune?</summary><div class="body">Da. Fișierele de peste 100 MB nu sunt citite și nu se importă nimic.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continuă lectura</div><h2>Ghiduri conexe</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ro/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Răsfoiește, caută și sortează</h3><p>Căutare, etichete de filtrare, ordine de sortare, filtru de evaluare și vizualizare grilă sau listă în fila Curbe.</p></a>
+      <a class="gcard" href="/ro/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Selectarea mai multor curbe</h3><p>Apasă lung pentru a selecta mai multe curbe, apoi compară-le, șterge-le, mută-le într-un dosar sau etichetează-le deodată.</p></a>
+      <a class="gcard" href="/ro/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Dosare, etichete, evaluare și note</h3><p>Pune o curbă într-un dosar, etichetează-o, evaluează-o și scrie note pe pagina ei Detalii.</p></a>
+      <a class="gcard" href="/ro/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Pagina curbei și graficele</h3><p>Pagina curbei: grafic, etichete de canal, trimitere, comparare, editarea nivelurilor, export, distribuire și Curve Studio.</p></a>
+      <a class="gcard" href="/ro/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Detaliile curbei</h3><p>Pagina Detalii: datele fișierului, cardurile tale și un grafic de filtru, impuls și întârziere de grup pe canal.</p></a>
+      <a class="gcard" href="/ro/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Măsurători</h3><p>Vezi măsurători .frd, text REW, Dirac .liveproject și MultEQ-X .mqx, și vezi și compară curbele lor.</p></a>
+    </div>
   </div>
 </section>
 
@@ -312,9 +422,9 @@
       <a href="/ro/guide/privacy-and-data/">Confidențialitate și date</a>
       <a href="https://www.miyarahub.com/privacy.html">Politica de confidențialitate</a>
       <a href="https://www.miyarahub.com/terms.html">Termenii de utilizare</a>
-      <a href="/ro/legal/">Informații juridice și mărci comerciale</a>
+      <a href="/ro/legal/">Informații legale și mărci comerciale</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată, aprobată sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau de orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate denumirile sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck și receiverele și platformele cu care funcționează.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată cu, aprobată de sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci comerciale înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci comerciale înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate numele sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck, precum și receiverele și platformele cu care funcționează.</div>
   </div>
 </footer>
 

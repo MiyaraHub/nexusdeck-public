@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Podłączanie amplitunera - NexusDeck</title>
-<meta name="description" content="Sparuj amplituner Denon lub Marantz z NexusDeck: przeszukaj sieć albo dodaj go po adresie, włącz gotowość sieciową lub najpierw wypróbuj amplituner demo." />
+<title>Połącz odbiornik Denon lub Marantz z NexusDeck | NexusDeck</title>
+<meta name="description" content="Sparuj odbiornik Denon lub Marantz z NexusDeck: przeskanuj sieć, dodaj go przez adres IP, przeczytaj komunikaty skanowania i napraw odbiornik, który nie odpowiada." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Podłączanie amplitunera - NexusDeck" />
-<meta property="og:description" content="Sparuj amplituner Denon lub Marantz z NexusDeck: przeszukaj sieć albo dodaj go po adresie, włącz gotowość sieciową lub najpierw wypróbuj amplituner demo." />
+<meta property="og:title" content="Połącz odbiornik Denon lub Marantz z NexusDeck | NexusDeck" />
+<meta property="og:description" content="Sparuj odbiornik Denon lub Marantz z NexusDeck: przeskanuj sieć, dodaj go przez adres IP, przeczytaj komunikaty skanowania i napraw odbiornik, który nie odpowiada." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/connect-a-receiver/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Podłączanie amplitunera - NexusDeck" />
-<meta name="twitter:description" content="Sparuj amplituner Denon lub Marantz z NexusDeck: przeszukaj sieć albo dodaj go po adresie, włącz gotowość sieciową lub najpierw wypróbuj amplituner demo." />
+<meta name="twitter:title" content="Połącz odbiornik Denon lub Marantz z NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Sparuj odbiornik Denon lub Marantz z NexusDeck: przeskanuj sieć, dodaj go przez adres IP, przeczytaj komunikaty skanowania i napraw odbiornik, który nie odpowiada." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/connect-a-receiver/#article",
       "headline": "Podłącz amplituner",
-      "description": "Sparuj amplituner Denon lub Marantz z NexusDeck: przeszukaj sieć albo dodaj go po adresie, włącz gotowość sieciową lub najpierw wypróbuj amplituner demo.",
+      "description": "Sparuj odbiornik Denon lub Marantz z NexusDeck: przeskanuj sieć, dodaj go przez adres IP, przeczytaj komunikaty skanowania i napraw odbiornik, który nie odpowiada.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pl"
+      "inLanguage": "pl",
+      "image": "https://nexusdeck.app/screenshots/connect-01-empty.webp"
     }
   ]
 }
@@ -163,6 +164,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Dodaj amplituner po adresie. W arkuszu Add receiver wpisz go w polu \"IP address\" i dotknij \"Add by IP address\". Skanowanie może pominąć amplituner, który jest w innej sieci lub się nie ogłasza."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę wpisać nazwę hosta zamiast adresu IP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Pole adresu IP przyjmuje adres IP lub nazwę hosta. Cokolwiek innego pokazuje \"To nie jest adres IP ani nazwa hosta.\""
       }
     },
     {
@@ -188,6 +197,52 @@
         "@type": "Answer",
         "text": "Nie. Usunięcie amplitunera usuwa go tylko z aplikacji i nic się do niego nie wysyła. Jego kopii zapasowych presetów nie da się już otworzyć w aplikacji, nawet po ponownym sparowaniu."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/connect-a-receiver/#howto",
+  "name": "Jak połączyć odbiornik z NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Przygotuj odbiornik",
+      "text": "Włącz Network Control w odbiorniku i podłącz swoje urządzenie do tej samej sieci."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Otwórz Połącz",
+      "text": "Dotknij zakładki Połącz, a potem Znajdź mój odbiornik."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Skanuj",
+      "text": "Poczekaj, aż arkusz Dodaj odbiornik poszuka odbiorników Denon i Marantz."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Wybierz swój odbiornik",
+      "text": "Dotknij swojego odbiornika na liście. Zobaczysz, że został dodany."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Albo dodaj przez adres",
+      "text": "Wpisz jego adres IP lub nazwę hosta w polu adresu IP i dotknij Dodaj przez adres IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Sprawdź",
+      "text": "Otwórz Presety, aby zobaczyć jego Speaker Presety."
     }
   ]
 }
@@ -227,6 +282,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -246,68 +302,50 @@
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Zanim zaczniesz</div><h2>Czego potrzebują amplituner i telefon</h2></div>
-    <p class="lead">Amplituner i telefon lub komputer muszą być w tej samej sieci lokalnej. Na amplitunerze musi być włączona gotowość sieciowa.</p>
-    <ul>
-      <li>Na amplitunerze otwórz Setup > General > Network > Network Control i wybierz On.</li>
-      <li>Na iOS pierwsze skanowanie prosi o dostęp do sieci lokalnej. Jeśli odmówisz, nie powiedzie się ani skanowanie, ani dodawanie po adresie. Włącz go ponownie w iOS Settings > Privacy & Security > Local Network.</li>
-      <li>NexusDeck Free paruje jeden amplituner oraz demo. Limit jest sprawdzany, zanim cokolwiek zostanie sprawdzone lub zapisane.</li>
-    </ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zanim zaczniesz</div><h2>Czego potrzebują odbiornik i Twoje urządzenie</h2></div>
+<div><p class="lead">Odbiornik i Twój telefon, tablet lub komputer muszą być w tej samej sieci lokalnej. Odbiornik musi być sieciowym Denon lub Marantz z Audyssey MultEQ XT32 lub MultEQ XT.</p><ol class="steps"><li><b>Włącz sterowanie sieciowe.</b> W odbiorniku otwórz Setup &gt; General &gt; Network &gt; Network Control i wybierz On.</li><li><b>Zezwól na dostęp do sieci lokalnej na iOS.</b> Pierwsze skanowanie o to prosi. Odpowiedz <b>Zezwól</b>. Jeśli odmówiłeś, włącz to ponownie w Ustawieniach iOS &gt; Prywatność i bezpieczeństwo &gt; Sieć lokalna.</li><li><b>Sprawdź swój plan.</b> NexusDeck Free paruje jeden odbiornik oraz demo. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli dostęp iOS do sieci lokalnej jest wyłączony, zawodzi zarówno skanowanie, jak i dodawanie przez adres. Najpierw sprawdź model na stronie <a href="/pl/guide/supported-receivers/">obsługiwanych odbiorników</a>.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Parowanie</div><h2>Znajdź i dodaj amplituner</h2></div>
-    <ol>
-      <li>Otwórz kartę <b>Connect</b>.</li>
-      <li>Dotknij <b>Find my receiver</b>. Gdy masz już amplituner, użyj <b>Scan network</b> na karcie "Found on your network".</li>
-      <li>Poczekaj na listę. Dotknij swojego amplitunera, aby go dodać.</li>
-      <li>Jeśli się nie pojawi, wpisz jego adres IPv4 lub nazwę hosta w polu <b>IP address</b> i dotknij <b>Add by IP address</b>.</li>
-      <li>NexusDeck odczytuje stronę informacji o urządzeniu, aby potwierdzić markę i model, a potem go paruje. Zobaczysz "{name} added."</li>
-    </ol>
-    <p class="lead" style="margin-top:18px">Skanowanie uruchamia jednocześnie Bonjour (mDNS) i SSDP. Niektóre telefony z Androidem blokują odpowiedzi multicast, a aplikacja informuje, gdy mogło zadziałać tylko jedno z dwóch wyszukiwań, więc skanowanie mogło pominąć amplituner.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pusta zakładka Połącz</div><h2>Zacznij od zakładki Połącz</h2></div>
+<div class="feat"><div><p class="lead">Gdy nic nie jest sparowane, zakładka Połącz pokazuje <b>Brak odbiorników</b>: "Przeskanuj sieć w poszukiwaniu AVR Denon&reg; lub Marantz&reg; albo dodaj go przez jego adres IP." Pod spodem są dwa przyciski.</p><ol class="steps"><li><b>Otwórz Połącz.</b> Dotknij zakładki <b>Połącz</b> albo <b>Otwórz Połącz</b> na karcie Pierwsze kroki.</li><li><b>Dotknij Znajdź mój odbiornik.</b> Otwiera się arkusz <b>Dodaj odbiornik</b> i zaczyna skanowanie.</li><li><b>Albo dotknij Wypróbuj odbiornik demo.</b> Zobacz <a href="/pl/guide/demo-receiver/">Odbiornik demo</a>.</li></ol></div><div class="shots one"><img alt="Zakładka Połącz w telefonie bez odbiorników, oferująca Znajdź mój odbiornik i Wypróbuj odbiornik demo" srcset="/screenshots/connect-01-empty-662.webp 662w, /screenshots/connect-01-empty.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-01-empty.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Z tego ekranu nic nie jest wysyłane do odbiornika. Znajdowanie i parowanie tylko z niego czytają.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Gdy się nie uda</div><h2>Co znaczą komunikaty</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Komunikat</th><th>Co robić</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan...</td><td>Amplituner może być w innej sieci lub się nie ogłaszać. Dodaj go po adresie IP.</td></tr>
-        <tr><td>Nic pod tym adresem nie odpowiedziało jako amplituner Denon lub Marantz.</td><td>Sprawdź adres oraz to, czy to urządzenie jest w tej samej sieci.</td></tr>
-        <tr><td>To nie jest adres IP ani nazwa hosta.</td><td>Popraw wpis i spróbuj ponownie.</td></tr>
-        <tr><td>Amplituner jest już na liście.</td><td>Jego dane odczytano ponownie. Nic innego się nie zmieniło.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Więcej rozwiązań znajdziesz na stronie <a href="/pl/guide/troubleshooting/">rozwiązywania problemów</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Skanuj</div><h2>Skanowanie sieci</h2></div>
+<div class="feat rev"><div><p class="lead">Arkusz <b>Dodaj odbiornik</b> szuka odbiorników zaraz po otwarciu. W trakcie wyszukiwania pokazuje "Szukanie odbiorników Denon i Marantz w tej sieci...". Prowadzi dwa wyszukiwania naraz, Bonjour (mDNS) i SSDP.</p><ol class="steps"><li><b>Poczekaj na listę.</b> Każdy odbiornik, który odpowie, jest wymieniony z marką i modelem oraz adresem.</li><li><b>Zostaw arkusz otwarty.</b> Odbiorniki pojawiają się w miarę odpowiedzi.</li><li><b>Zamknij, aby anulować.</b> Dotknij poza arkuszem, aby go zamknąć. Nic nie jest sparowane.</li></ol></div><div class="shots one"><img alt="Arkusz Dodaj odbiornik w telefonie podczas skanowania, z napisem Szukanie odbiorników Denon i Marantz w tej sieci i jednym wymienionym Marantz CINEMA 30" srcset="/screenshots/connect-02-scanning-662.webp 662w, /screenshots/connect-02-scanning.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-02-scanning.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Niektóre telefony z Androidem blokują odpowiedzi multicast, a niektóre urządzenia potrafią uruchomić tylko jedno z dwóch wyszukiwań. Aplikacja o tym mówi, bo skanowanie mogło ominąć odbiornik.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Po sparowaniu</div><h2>Karta Connect i strona amplitunera</h2></div>
-    <p class="lead">Każdy sparowany amplituner jest widoczny na karcie <b>Paired receivers</b> z przyciskiem <b>Connect</b> albo <b>In use</b> dla tego, którego używasz. Strzałka otwiera jego stronę amplitunera. Menu na niej zawiera:</p>
-    <ul>
-      <li><b>Rename</b>: ustaw przyjazną nazwę. Zapis pustej nazwy przywraca markę i model.</li>
-      <li><b>Refresh receiver details</b>: odczytuje amplituner ponownie. Jeśli nie odpowiada, aplikacja szuka w sieci nowego adresu.</li>
-      <li><b>Find this receiver</b>: przeszukuje sieć i proponuje <b>Use this address</b>. Nic nie zmienia, gdy nie może potwierdzić, że to ten sam amplituner.</li>
-      <li><b>Diagnostic probe</b>, <b>Preset backups</b> i <b>Power off</b>, które wyłącza tylko strefę główną.</li>
-      <li><b>Remove</b>: usuwa amplituner tylko z tej aplikacji.</li>
-    </ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wyniki</div><h2>Wybierz odbiornik z wyników</h2></div>
+<div class="feat"><div><p class="lead">Gdy skanowanie się kończy, arkusz brzmi "Dotknij odbiornika, aby go dodać." Odbiornik, który jest już sparowany, jest oznaczony <b>Już dodano</b>. <b>Skanuj ponownie</b> uruchamia nowe wyszukiwanie.</p><ol class="steps"><li><b>Dotknij swojego odbiornika.</b> NexusDeck czyta jego stronę z informacjami o urządzeniu, aby potwierdzić markę i model.</li><li><b>Przeczytaj komunikat.</b> Zobaczysz "Dodano {name}." z nazwą odbiornika.</li><li><b>Sprawdź Presety.</b> Gdy nowy odbiornik jest w użyciu, jego Speaker Presety pokazują się na <a href="/pl/guide/presets-and-backups/">zakładce Presety</a>.</li></ol></div><div class="shots one"><img alt="Arkusz Dodaj odbiornik w telefonie po skanowaniu, z napisem Dotknij odbiornika, aby go dodać, Skanuj ponownie i znalezionym Marantz CINEMA 30" srcset="/screenshots/connect-03-scan-result-662.webp 662w, /screenshots/connect-03-scan-result.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-03-scan-result.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Dotknięcie odbiornika, który jest już sparowany, pokazuje "{name} jest już na Twojej liście. Jego szczegóły zostały odczytane ponownie." We Free drugi prawdziwy odbiornik jest odrzucany komunikatem "NexusDeck Free paruje jeden odbiornik oraz demo. Odblokuj Pro, aby sparować więcej odbiorników." Nic nie jest sondowane ani zapisywane.</div>
+</div></section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Nie ma jeszcze amplitunera</div><h2>Wypróbuj amplituner demo</h2></div>
-    <p class="lead">Dotknij <b>Try a demo receiver</b> albo znajdź go w Ustawieniach. To symulowany Marantz CINEMA 30 wewnątrz aplikacji. Nic nie trafia do Twojej sieci, zmiany są zapominane po zamknięciu aplikacji i nigdy nie zużywa on Twoich darmowych wysyłek. Górny pasek pokazuje plakietkę DEMO.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dodaj przez adres</div><h2>Dodaj odbiornik przez adres IP</h2></div>
+<div class="feat rev"><div><p class="lead">Użyj tego, gdy skanowanie nie wymienia Twojego odbiornika. Pole <b>adresu IP</b> przyjmuje adres IP lub nazwę hosta.</p><ol class="steps"><li><b>Znajdź adres.</b> Odbiornik pokazuje go w menu konfiguracji sieci, a większość routerów też go wymienia.</li><li><b>Wpisz go.</b> Wprowadź go w polu <b>adresu IP</b> arkusza Dodaj odbiornik.</li><li><b>Dotknij Dodaj przez adres IP.</b> NexusDeck sprawdza, czy odbiornik odpowiada jako Denon lub Marantz, zanim go sparuje.</li></ol></div><div class="shots one"><img alt="Arkusz Dodaj odbiornik w telefonie z nazwą hosta wpisaną w polu adresu IP nad przyciskiem Dodaj przez adres IP" srcset="/screenshots/connect-04-ip-typed-662.webp 662w, /screenshots/connect-04-ip-typed.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-04-ip-typed.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Wpis, który nie jest adresem, pokazuje "To nie jest adres IP ani nazwa hosta." Popraw go i dotknij przycisku ponownie. Jeśli odbiornik później dostanie nowy adres, zobacz <a href="/pl/guide/receiver-page/">Szczegóły odbiornika</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nic nie odpowiedziało</div><h2>Gdy nic nie odpowiada pod tym adresem</h2></div>
+<div class="feat"><div><p class="lead">Jeśli adres nie prowadzi do odbiornika Denon lub Marantz, arkusz mówi: "Nic pod adresem {host} nie odpowiedziało jako odbiornik Denon lub Marantz. Sprawdź adres i czy to urządzenie jest w tej samej sieci."</p><ol class="steps"><li><b>Sprawdź adres.</b> Porównaj go z menu sieci odbiornika.</li><li><b>Sprawdź sieć.</b> Twoje urządzenie musi być w tej samej sieci co odbiornik, a nie w sieci gościnnej.</li><li><b>Sprawdź odbiornik.</b> Musi być włączony albo w czuwaniu z włączonym Network Control.</li><li><b>Spróbuj ponownie.</b> Dotknij <b>Dodaj przez adres IP</b> jeszcze raz.</li></ol></div><div class="shots one"><img alt="Arkusz Dodaj odbiornik w telefonie pokazujący błąd, że nic pod wpisanym adresem nie odpowiedziało jako odbiornik Denon lub Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Więcej rozwiązań jest na stronie <a href="/pl/guide/troubleshooting/">rozwiązywania problemów</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Już sparowany</div><h2>Sparuj ten sam odbiornik ponownie albo drugi</h2></div>
+<div><p class="lead">Parowanie można bezpiecznie powtarzać. Odbiornik, który już jest na liście, nie jest dodawany dwa razy.</p><ol class="steps"><li><b>Ten sam odbiornik.</b> Dotknij go ponownie na liście skanowania albo dodaj jego adres jeszcze raz. Zobaczysz "{name} jest już na Twojej liście. Jego szczegóły zostały odczytane ponownie."</li><li><b>Drugi odbiornik we Free.</b> NexusDeck Free paruje jeden odbiornik oraz demo. Drugi prawdziwy odbiornik jest odrzucany, zanim cokolwiek zostanie sondowane lub zapisane.</li><li><b>Drugi odbiornik w Pro.</b> Jest dodawany tak jak pierwszy. Przełączaj się między nimi w arkuszu <a href="/pl/guide/top-bar/">górnego paska</a>.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Odbiornik demo nigdy nie liczy się do limitu Free. Jeśli chcesz mieć własny odbiornik zamiast innego, najpierw usuń stary na jego <a href="/pl/guide/receiver-page/">stronie odbiornika</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Komunikaty skanowania</div><h2>Co znaczą komunikaty skanowania</h2></div>
+<div><p class="lead">Skanowanie zgłasza, co udało mu się zrobić. Każdy komunikat, gdy nic nie znaleziono, kończy się odesłaniem do Dodaj przez adres IP.</p><table class="t" style="margin-top:14px"><thead><tr><th>Komunikat</th><th>Co robić</th></tr></thead><tbody><tr><td>Żaden odbiornik nie odpowiedział na skanowanie. Może być w innej sieci albo się nie ogłasza.</td><td>Dodaj go przez adres IP.</td></tr><tr><td>Żaden odbiornik nie odpowiedział, ale Android nie pozwolił aplikacji nasłuchiwać odpowiedzi multicast...</td><td>Skanowanie mogło go pominąć. Dodaj go przez adres IP.</td></tr><tr><td>Żaden odbiornik nie odpowiedział, ale na tym urządzeniu mogło działać tylko jedno z dwóch wyszukiwań sieciowych...</td><td>Skanowanie mogło go pominąć. Dodaj go przez adres IP.</td></tr><tr><td>Skanowanie sieci nie mogło się rozpocząć na tym urządzeniu.</td><td>Dodaj odbiornik przez adres IP.</td></tr></tbody></table></div>
+<div class="note"><b>Co może pójść nie tak.</b> Skanowanie, które nic nie znajduje, nie oznacza, że odbiornik nie jest obsługiwany. Oznacza tylko, że żadna odpowiedź nie dotarła do Twojego urządzenia.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Po sparowaniu</div><h2>Zakładka Połącz z sparowanym odbiornikiem</h2></div>
+<div class="feat rev"><div><p class="lead">Gdy odbiornik jest sparowany, Połącz się zmienia. Używany odbiornik jest na górze, oznaczony <b>AKTYWNY</b>. <b>Znaleziono w Twojej sieci</b> skanuje w miejscu, z przyciskiem <b>Połącz</b> przy każdym odbiorniku i <b>Skanuj sieć</b>. Potem są wiersze <b>Dodaj przez adres IP</b> i <b>Sparowane odbiorniki</b>.</p><ol class="steps"><li><b>Otwórz odbiornik.</b> Dotknij jego wiersza w Sparowanych odbiornikach, aby otworzyć jego stronę. Zobacz <a href="/pl/guide/receiver-page/">Szczegóły odbiornika</a>.</li><li><b>Przełączaj odbiorniki.</b> Użyj <b>Użyj tego odbiornika</b>. Używany jest oznaczony <b>W użyciu</b>.</li><li><b>Przełączaj z dowolnej zakładki.</b> Dotknij chipa odbiornika na górnym pasku. Zobacz <a href="/pl/guide/top-bar/">Górny pasek i arkusz odbiornika</a>.</li></ol></div><div class="shots one"><img alt="Zakładka Połącz w telefonie po sparowaniu, z odbiornikiem demo aktywnym i w użyciu oraz CINEMA 30 znalezionym w sieci" srcset="/screenshots/connect-06-paired-662.webp 662w, /screenshots/connect-06-paired.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-06-paired.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Usunięcie odbiornika usuwa go tylko z tej aplikacji i nic do niego nie jest wysyłane. Jego kopii zapasowych presetów nie da się potem otworzyć w aplikacji, nawet jeśli sparujesz go ponownie.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -316,9 +354,21 @@
       <h2>Pytania i odpowiedzi</h2>
     </div>
     <details open><summary>Skanowanie nic nie znalazło. Co dalej?</summary><div class="body">Dodaj amplituner po adresie. W arkuszu Add receiver wpisz go w polu "IP address" i dotknij "Add by IP address". Skanowanie może pominąć amplituner, który jest w innej sieci lub się nie ogłasza.</div></details>
+    <details><summary>Czy mogę wpisać nazwę hosta zamiast adresu IP?</summary><div class="body">Tak. Pole adresu IP przyjmuje adres IP lub nazwę hosta. Cokolwiek innego pokazuje "To nie jest adres IP ani nazwa hosta."</div></details>
     <details><summary>Czy NexusDeck wybudza amplituner w trybie gotowości?</summary><div class="body">Nie. Amplituner w trybie gotowości nie jest wybudzany przez przełączenie ani wysyłkę. Zobaczysz komunikat "The receiver is in standby. Nothing was sent. Power it on and try again."</div></details>
     <details><summary>Ile amplitunerów mogę sparować?</summary><div class="body">NexusDeck Free paruje jeden amplituner oraz demo. Pro paruje więcej. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</div></details>
     <details><summary>Czy usunięcie amplitunera cokolwiek w nim zmienia?</summary><div class="body">Nie. Usunięcie amplitunera usuwa go tylko z aplikacji i nic się do niego nie wysyła. Jego kopii zapasowych presetów nie da się już otworzyć w aplikacji, nawet po ponownym sparowaniu.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/receiver-page/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Szczegóły odbiornika</h3><p>Strona odbiornika i jej menu: zmiana nazwy, odświeżenie, kopie zapasowe presetów, wyłączenie i usunięcie.</p></a>
+      <a class="gcard" href="/pl/guide/top-bar/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Górny pasek i arkusz odbiornika</h3><p>Chip odbiornika, arkusz z zasilaniem i aktywnym presetem oraz dlaczego przełączanie presetów jest w Pro.</p></a>
+      <a class="gcard" href="/pl/guide/supported-receivers/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></svg></div><h3>Obsługiwane amplitunery</h3><p>Jakie amplitunery Denon i Marantz, platformy i języki obsługuje NexusDeck.</p></a>
+    </div>
   </div>
 </section>
 
@@ -348,7 +398,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

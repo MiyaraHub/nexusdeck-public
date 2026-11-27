@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>傳送編輯後的曲線 - NexusDeck</title>
-<meta name="description" content="從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。" />
+<title>將編輯後的曲線傳送到喇叭預設 1 | NexusDeck</title>
+<meta name="description" content="只將已儲存的 NexusDeck 編輯傳送到喇叭預設 1：傳送面板、計算所得濾波器的說明、確認、七個進度步驟和結果。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
-<meta property="og:title" content="傳送編輯後的曲線 - NexusDeck" />
-<meta property="og:description" content="從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。" />
+<meta property="og:title" content="將編輯後的曲線傳送到喇叭預設 1 | NexusDeck" />
+<meta property="og:description" content="只將已儲存的 NexusDeck 編輯傳送到喇叭預設 1：傳送面板、計算所得濾波器的說明、確認、七個進度步驟和結果。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/send-an-edit/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="傳送編輯後的曲線 - NexusDeck" />
-<meta name="twitter:description" content="從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。" />
+<meta name="twitter:title" content="將編輯後的曲線傳送到喇叭預設 1 | NexusDeck" />
+<meta name="twitter:description" content="只將已儲存的 NexusDeck 編輯傳送到喇叭預設 1：傳送面板、計算所得濾波器的說明、確認、七個進度步驟和結果。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "專為 Denon 和 Marantz AV 接收器打造的校正檔案庫。",
+      "description": "適用於 Denon 與 Marantz AV 接收器的校正媒體櫃，支援 .ady、.oca、Dirac Live 和 MultEQ-X 檔案。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
       "headline": "將編輯傳送到揚聲器預設組 1",
-      "description": "從 NexusDeck 傳送編輯後的 .ady 或 .oca 曲線：僅限揚聲器預設組 1、為什麼預設組 2 會被拒絕，以及如何透過再次傳送儲存的檔案來復原。",
+      "description": "只將已儲存的 NexusDeck 編輯傳送到喇叭預設 1：傳送面板、計算所得濾波器的說明、確認、七個進度步驟和結果。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hant",
-      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+      "image": "https://nexusdeck.app/screenshots/editsend-01-sheet.webp"
     }
   ]
 }
@@ -163,23 +163,15 @@
       "name": "為什麼我只能將編輯傳送到預設組 1？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "預設組 2 的內容是運算得出的濾波器，而非實測的。應用程式會在接觸接收器之前就拒絕將編輯傳送到預設組 2。"
+        "text": "編輯後的曲線是計算所得的濾波器，不是量測的，應用程式只會將它傳送到喇叭預設 1。對預設 2 的請求會在任何指令送到接收器之前被拒絕。"
       }
     },
     {
       "@type": "Question",
-      "name": "如何復原編輯的傳送？",
+      "name": "傳送編輯會改變我儲存的檔案嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "使用復原按鈕將儲存的檔案再次傳送到預設組 1。這會算作一次傳送，且因為無法讀回濾波器，所以無法驗證。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "我可以傳送編輯後的 .oca 檔案嗎？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "可以，傳送到 MultEQ XT32 接收器的預設組 1。含有聲道代碼 3 或 15 的檔案會被拒絕。"
+        "text": "不會。檔案維持匯入時的樣子。傳送的是根據檔案加上你的點所建立的濾波器。"
       }
     },
     {
@@ -187,8 +179,64 @@
       "name": "傳送編輯會用掉一次免費傳送嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "會。它算作 15 次免費傳送中的一次。"
+        "text": "會。它算作 15 次終身 Free 傳送的其中一次。傳送到示範接收器則不計入。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以傳送編輯後的 .oca 檔案嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，傳送到 MultEQ XT32 接收器上的喇叭預設 1。含聲道代碼 3 或 15 的檔案會在建立任何內容之前被拒絕。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "編輯傳送之後，我要如何回復？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "使用復原：在面板上將已儲存的檔案傳送到預設 1。它會再次傳送已儲存的檔案，並算作一次傳送。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#howto",
+  "name": "如何將編輯後的曲線傳送到喇叭預設 1",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "開啟編輯",
+      "text": "從曲線頁面上的編輯清單開啟已儲存的編輯。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "開啟面板",
+      "text": "向下捲動並點選傳送此編輯到預設 1。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "檢查面板",
+      "text": "檢查接收器、預設 1、目標曲線和相容性那一行。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "確認",
+      "text": "閱讀取代對話框並點選在沒有可還原備份的情況下傳送。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "等待傳送",
+      "text": "在七個步驟期間保持螢幕開啟，直到顯示傳送完成，然後點選完成。"
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/features/">功能</a>
       <a href="/zh-hant/guide/">使用指南</a>
       <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
       <a href="/zh-hant/guide/supported-receivers/">接收器</a>
@@ -243,21 +292,52 @@
     <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 傳送編輯</div>
     <div class="eyebrow">傳送編輯</div>
     <h1>將編輯傳送到<span class="g">揚聲器預設組 1</span></h1>
-    <p>編輯後的 .ady 或 .oca 曲線只能傳送到揚聲器預設組 1，不能傳到其他地方。若要還原，請再次傳送儲存的檔案。</p>
+    <p>編輯後的 .ady 或 .oca 曲線只會傳送到喇叭預設 1，不會去其他地方，並且是應用程式根據你的點計算出的濾波器。預設 2 不會改變。</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">規則</div><h2>僅限預設組 1</h2></div>
-<p class="lead">在編輯器中，<b>將此編輯傳送到預設組 1</b>會傳送你編輯後的濾波器。應用程式會顯示「編輯後的曲線僅傳送到揚聲器預設組 1。預設組 2 不會變更。」</p><p class="lead">要求傳送到預設組 2 時，會在傳送閘門之前、在任何指令送到接收器之前就被明確拒絕。原因是預設組 2 的內容是運算得出的濾波器，而非實測的，應用程式將它標示為「編輯是從運算得出的濾波器套用，非實測。」</p><p class="lead">傳送編輯算作一次傳送。在免費版中，它會用掉你 15 次中的一次。免費版和 Pro 版都可以傳送編輯。</p><div class="gallery"><figure><img alt="手機上的傳送面板，顯示示範接收器和揚聲器預設組選項" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>手機上的傳送面板。</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">規則</div><h2>編輯只會傳送到喇叭預設 1</h2></div>
+<div class="feat"><div><p class="lead">已儲存的編輯可以作為新的濾波器傳送到你的接收器。它只會傳送到喇叭預設 1，不會去其他地方，預設 2 也不會改變。當你想聽聽在<a href="/zh-hant/guide/edit-gains/">曲線編輯器</a>中所做編輯的效果時使用。</p>
+<ul><li>濾波器是由應用程式根據你的點計算出來的。面板上寫著「編輯是由計算所得的濾波器套用，並非量測。」</li><li>和其他傳送一樣，傳送會取代喇叭預設 1 中的校正。</li><li>它算作一次傳送。在 Free 上，它會用掉你 15 次終身傳送的其中一次。傳送到示範接收器則不計入。</li><li>無論傳送之前或之後，你儲存的檔案都不會改變。</li></ul>
+<ol class="steps"><li><b>開啟編輯。</b>在曲線頁面點選<b>編輯</b>並開啟該編輯，或繼續在新的編輯中操作。</li><li><b>向下捲動</b>，越過點清單和複製按鈕。</li><li><b>點選傳送此編輯到預設 1。</b>傳送面板會開啟。</li></ol></div>
+<div class="shots one"><img alt="編輯的傳送到預設 1 面板，含示範接收器、預設 1 作為唯一的預設，以及計算所得濾波器的說明" srcset="/screenshots/editsend-01-sheet-662.webp 662w, /screenshots/editsend-01-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-01-sheet.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b><b>傳送此編輯到預設 1</b>在編輯至少有一個點之前會維持停用。它也需要有喇叭預設 1 的接收器。本頁的截圖來自內建的示範接收器「Marantz CINEMA 30 (DEMO)」，所以沒有任何內容離開裝置。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">兩個按鈕</div><h2>儲存的檔案或你的編輯</h2></div>
-<table class="t"><thead><tr><th>按鈕</th><th>傳送的內容</th></tr></thead><tbody><tr><td>將儲存的檔案傳送到預設組 {preset}</td><td>儲存時的檔案，不含你的編輯</td></tr><tr><td>傳送儲存的檔案，不含你的編輯</td><td>相同，從編輯器操作</td></tr><tr><td>將此編輯傳送到預設組 1</td><td>你編輯後的濾波器，僅限預設組 1</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">面板</div><h2>閱讀傳送面板</h2></div>
+<div class="feat rev"><div><p class="lead">面板標題為<b>傳送到預設 1</b>。它會列出檔案、接收器和預設，並在寫入任何內容之前檢查檔案是否適用。</p>
+<ol class="steps"><li><b>查看檔案那一行。</b>這裡是「Living Room - Main Seat」、「MultEQ XT32 · 校正格式版本 00.08 · 13 個聲道」。</li><li><b>選擇接收器。</b>示範接收器列在最前面，真實接收器標示為即時。</li><li><b>查看預設。</b>在<b>喇叭預設</b>下只提供<b>預設 1</b>，並附有「編輯後的曲線只會傳送到喇叭預設 1。預設 2 不會改變。」</li><li>針對 .ady，<b>選擇目標曲線</b>：<b>平坦</b>、<b>參考</b>或<b>關閉（旁通）</b>。.oca 則依原樣傳送。</li><li><b>閱讀相容性那一行</b>，例如「與 Marantz CINEMA 30 (DEMO) 相容」。</li></ol></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果相容性那一行寫著已封鎖，傳送按鈕會停用。原因與已儲存檔案相同，請見<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>。支援的機型請見<a href="/zh-hant/guide/supported-receivers/">支援的接收器</a>。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">復原</div><h2>再次傳送儲存的檔案</h2></div>
-<p class="lead">編輯傳送之後，面板會提供「復原：將儲存的檔案傳送到預設組 1」。它會再次傳送原始檔案，並算作一次傳送。</p><p class="lead">接收器無法讀回它的濾波器，因此應用程式絕不會稱復原為已驗證。應用程式也會在每次傳送前儲存預設組設定的備份，但該備份不包含校正濾波器。請參閱<a href="/zh-hant/guide/presets-and-backups/">預設組與備份</a>。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">確認</div><h2>確認取代</h2></div>
+<div class="feat"><div><p class="lead">寫入之前，應用程式會要求你確認。對話框會列出預設，這裡是<b>要取代喇叭預設 1 · 電影嗎？</b>，其中「電影」是在應用程式中給該預設的名稱。</p>
+<ol class="steps"><li><b>閱讀對話框。</b>它說明檔案會取代該預設中的校正和喇叭設定，並且會先在預設分頁的備份下儲存一份預設副本。</li><li><b>點選在沒有可還原備份的情況下傳送</b>即可繼續，或點選<b>取消</b>停止，不傳送任何內容。</li></ol>
+<p>按鈕寫著「在沒有可還原備份的情況下」，是因為應用程式會儲存預設的副本，但目前還無法將該副本寫回接收器。預設備份會顯示「無法還原」及原因。請見<a href="/zh-hant/guide/presets-and-backups/">預設與備份</a>。</p></div>
+<div class="shots one"><img alt="確認對話框，詢問是否取代名為電影的喇叭預設 1，有取消和在沒有可還原備份的情況下傳送" srcset="/screenshots/editsend-02-confirm-662.webp 662w, /screenshots/editsend-02-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-02-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果接收器在待機中，應用程式會先詢問「要開機嗎？」如果預設中有 Dirac Live，應用程式在繼續之前會詢問「要清除喇叭預設 1 上的 Dirac Live 嗎？」請見 <a href="/zh-hant/guide/dirac-live/">Dirac Live</a>。</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 檔案</div><h2>額外檢查</h2></div>
-<p class="lead">只有 MultEQ XT32 接收器具有應用程式認得的 .oca 濾波器配置。在任何其他接收器上，.oca 編輯會在建立任何內容之前就被拒絕。揚聲器聲道也會被檢查。</p><ul><li>含有聲道代碼 3 或 15 的檔案會被整個拒絕，無論你編輯的是哪個揚聲器。</li><li>重低音聲道無法傳送。</li><li>檔案必須為編輯涵蓋的每個取樣率提供一個濾波器。</li><li>檔案中出現兩次的同名揚聲器會被拒絕。</li></ul><p class="lead">你在<a href="/zh-hant/guide/edit-gains/">曲線編輯器</a>中進行編輯，一般的傳送步驟則在<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>中說明。</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">進度</div><h2>觀看傳送</h2></div>
+<div class="feat rev"><div><p class="lead">進度畫面會列出傳送的各個步驟，並逐一打勾。一次傳送可能需要數分鐘。請保持螢幕開啟，直到完成。</p>
+<ol class="steps"><li><b>正在連線並進入校正模式</b></li><li><b>正在傳送喇叭配置</b></li><li><b>正在傳送目標曲線</b></li><li><b>正在傳送濾波器係數</b></li><li><b>正在完成</b></li><li><b>正在提交</b></li><li><b>正在解除校正鎖定</b></li></ol>
+<p>結束時，畫面會顯示<b>傳送完成</b>和「校正已寫入 CINEMA 30 (DEMO) 上的喇叭預設 1。該預設先前的狀態在你的備份歷史中。」第二行會說明接收器現在位於哪個預設。點選<b>完成</b>。</p></div>
+<div class="shots one"><img alt="喇叭預設 1 的傳送完成，七個步驟全部打勾，並有一行說明接收器已回到它的預設" srcset="/screenshots/editsend-03-done-662.webp 662w, /screenshots/editsend-03-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-03-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出錯的地方。</b>如果某個步驟失敗，畫面會顯示「傳送失敗」及原因。失敗訊息會說明預設是否可能已被變更。與已儲存檔案的傳送不同，編輯後的傳送不提供<b>分享此檔案</b>，因為傳送的內容並不是你媒體櫃中的檔案。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">之後</div><h2>傳送之後應用程式會檢查什麼</h2></div>
+<p class="lead">傳送之後，面板會顯示應用程式讀回的內容：「傳送完成。傳送後的檢查讀到喇叭預設 1 為使用中；此機型不會回報校正是否已完成。」</p>
+<p>該檢查會讀取目前是哪個預設。檢查確認的是預設，而不是濾波器本身，所以請聽一聽結果，並與傳送前聽到的對比。你的編輯仍儲存在 App 中，你可以修改一個點再次傳送。每次新的傳送都會再次取代 Preset 1，並計為一次傳送。如果想要回原檔，面板現在提供<b>復原：把已儲存的檔案傳送到 Preset 1</b>，詳見<a href="/zh-hant/guide/undo-an-edit/">復原已傳送的編輯</a>。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">預設 2</div><h2>為什麼預設 2 會被拒絕</h2></div>
+<p class="lead">編輯後的曲線是計算所得的濾波器，不是量測的，應用程式只會將它傳送到喇叭預設 1。對預設 2 的請求會在任何指令送到接收器之前被拒絕。</p>
+<p>拒絕訊息寫著「未寫入任何內容到接收器，因為無法傳送該編輯：編輯後的曲線只會傳送到喇叭預設 1。」這對 Free 和 Pro 都適用。Pro 仍可從<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>或<a href="/zh-hant/guide/batch-map/">批次對應</a>將未編輯的已儲存檔案傳送到預設 2。</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">.oca 檔案</div><h2>編輯後 .oca 的額外檢查</h2></div>
+<p class="lead">.oca 檔案只能傳送到 MultEQ XT32 接收器，因為那是應用程式唯一知道的濾波器配置。在任何其他接收器上，.oca 編輯會在建立任何內容之前被拒絕。</p>
+<ul><li>含聲道代碼 3 或 15 的檔案會被拒絕。</li><li>重低音聲道無法編輯或傳送。</li><li>.oca 中沒有的設定會在面板上列出，並從傳送中排除。</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">兩種傳送</div><h2>你的編輯或已儲存的檔案</h2></div>
+<p class="lead">應用程式將這兩種傳送分開，所以你永遠知道自己點選的是哪一種。</p>
+<table class="t"><thead><tr><th>按鈕</th><th>傳送的內容</th></tr></thead><tbody><tr><td><b>將此編輯傳送到預設組 1</b></td><td>你編輯後的濾波器，僅限喇叭預設 1</td></tr><tr><td>曲線頁面上的<b>傳送到預設 1</b></td><td>儲存時的檔案，不含你的編輯</td></tr><tr><td><b>傳送儲存的檔案，不含你的編輯</b></td><td>相同，從編輯器操作</td></tr><tr><td><b>復原：將已儲存的檔案傳送到預設 1</b></td><td>編輯後的傳送之後，再次傳送已儲存的檔案</td></tr></tbody></table>
+<div class="note"><b>可能出錯的地方。</b>在 Free 上，當 15 次傳送用完時，應用程式會顯示「你已用完 15 次免費傳送。解鎖 Pro 即可無限次傳送到任何喇叭預設。」請見 <a href="/zh-hant/guide/free-and-pro/">Free 與 Pro</a> 和<a href="/zh-hant/guide/troubleshooting/">疑難排解</a>。</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +346,22 @@
       <div class="eyebrow">常見問題</div>
       <h2>常見問題解答</h2>
     </div>
-    <details open><summary>為什麼我只能將編輯傳送到預設組 1？</summary><div class="body">預設組 2 的內容是運算得出的濾波器，而非實測的。應用程式會在接觸接收器之前就拒絕將編輯傳送到預設組 2。</div></details>
-    <details><summary>如何復原編輯的傳送？</summary><div class="body">使用復原按鈕將儲存的檔案再次傳送到預設組 1。這會算作一次傳送，且因為無法讀回濾波器，所以無法驗證。</div></details>
-    <details><summary>我可以傳送編輯後的 .oca 檔案嗎？</summary><div class="body">可以，傳送到 MultEQ XT32 接收器的預設組 1。含有聲道代碼 3 或 15 的檔案會被拒絕。</div></details>
-    <details><summary>傳送編輯會用掉一次免費傳送嗎？</summary><div class="body">會。它算作 15 次免費傳送中的一次。</div></details>
+    <details open><summary>為什麼我只能將編輯傳送到預設組 1？</summary><div class="body">編輯後的曲線是計算所得的濾波器，不是量測的，應用程式只會將它傳送到喇叭預設 1。對預設 2 的請求會在任何指令送到接收器之前被拒絕。</div></details>
+    <details><summary>傳送編輯會改變我儲存的檔案嗎？</summary><div class="body">不會。檔案維持匯入時的樣子。傳送的是根據檔案加上你的點所建立的濾波器。</div></details>
+    <details><summary>傳送編輯會用掉一次免費傳送嗎？</summary><div class="body">會。它算作 15 次終身 Free 傳送的其中一次。傳送到示範接收器則不計入。</div></details>
+    <details><summary>我可以傳送編輯後的 .oca 檔案嗎？</summary><div class="body">可以，傳送到 MultEQ XT32 接收器上的喇叭預設 1。含聲道代碼 3 或 15 的檔案會在建立任何內容之前被拒絕。</div></details>
+    <details><summary>編輯傳送之後，我要如何回復？</summary><div class="body">使用復原：在面板上將已儲存的檔案傳送到預設 1。它會再次傳送已儲存的檔案，並算作一次傳送。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">繼續閱讀</div><h2>相關指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hant/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>編輯曲線增益</h3><p>在已儲存的曲線上放置 0 到 -12 dB 的增益衰減，儲存在應用程式中檔案的旁邊。</p></a>
+      <a class="gcard" href="/zh-hant/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>復原已編輯的傳送</h3><p>把已儲存的檔案再次傳送到預設 1，即可復原已編輯的傳送。這會算一次傳送。</p></a>
+      <a class="gcard" href="/zh-hant/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>傳送到接收器</h3><p>把已儲存的 .ady 或 .oca 傳送到喇叭預設：選擇、檢查、確認，並看著它完成。</p></a>
+    </div>
   </div>
 </section>
 
@@ -297,9 +389,9 @@
       <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
       <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用條款</a>
-      <a href="/zh-hant/legal/">法律與商標</a>
+      <a href="/zh-hant/legal/">法律資訊與商標</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立應用程式，與 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本網站提及的任何其他公司或開發者均無關聯，也未獲得其認可或贊助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集團的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者製作的工具。所有名稱僅用於說明 NexusDeck 讀取哪些檔案，以及適用於哪些接收器和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立的應用程式，與本網站提到的 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或任何其他公司或開發者均無隸屬、背書或贊助關係。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 集團旗下公司的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者的工具。所有名稱僅用於說明 NexusDeck 讀取的檔案，以及它支援的接收器和平台。</div>
   </div>
 </footer>
 

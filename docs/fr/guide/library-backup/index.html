@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sauvegarde et restauration de la bibliothèque - NexusDeck</title>
-<meta name="description" content="Sauvegardez votre bibliothèque NexusDeck dans un seul fichier .ndbackup et restaurez-la avec Fusionner ou Remplacer. La sauvegarde et la restauration sont une fonction Pro." />
+<title>Sauvegarder et restaurer votre bibliothèque de courbes | NexusDeck</title>
+<meta name="description" content="Dans l'onglet Sauvegarde de NexusDeck, Sauvegarder maintenant écrit un fichier .ndbackup, Restaurer depuis une sauvegarde fusionne ou remplace votre bibliothèque, et Sauvegardes enregistrées liste les sauvegardes de presets." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Sauvegarde et restauration de la bibliothèque - NexusDeck" />
-<meta property="og:description" content="Sauvegardez votre bibliothèque NexusDeck dans un seul fichier .ndbackup et restaurez-la avec Fusionner ou Remplacer. La sauvegarde et la restauration sont une fonction Pro." />
+<meta property="og:title" content="Sauvegarder et restaurer votre bibliothèque de courbes | NexusDeck" />
+<meta property="og:description" content="Dans l'onglet Sauvegarde de NexusDeck, Sauvegarder maintenant écrit un fichier .ndbackup, Restaurer depuis une sauvegarde fusionne ou remplace votre bibliothèque, et Sauvegardes enregistrées liste les sauvegardes de presets." />
 <meta property="og:url" content="https://nexusdeck.app/fr/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sauvegarde et restauration de la bibliothèque - NexusDeck" />
-<meta name="twitter:description" content="Sauvegardez votre bibliothèque NexusDeck dans un seul fichier .ndbackup et restaurez-la avec Fusionner ou Remplacer. La sauvegarde et la restauration sont une fonction Pro." />
+<meta name="twitter:title" content="Sauvegarder et restaurer votre bibliothèque de courbes | NexusDeck" />
+<meta name="twitter:description" content="Dans l'onglet Sauvegarde de NexusDeck, Sauvegarder maintenant écrit un fichier .ndbackup, Restaurer depuis une sauvegarde fusionne ou remplace votre bibliothèque, et Sauvegardes enregistrées liste les sauvegardes de presets." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Une bibliothèque de fichiers de calibrage pour les récepteurs AV Denon et Marantz.",
+      "description": "Une bibliothèque de calibration pour les fichiers .ady, .oca, Dirac Live et MultEQ-X, pour les récepteurs AV Denon et Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Sauvegardez votre bibliothèque dans un seul fichier",
-      "description": "Sauvegardez votre bibliothèque NexusDeck dans un seul fichier .ndbackup et restaurez-la avec Fusionner ou Remplacer. La sauvegarde et la restauration sont une fonction Pro.",
+      "description": "Dans l'onglet Sauvegarde de NexusDeck, Sauvegarder maintenant écrit un fichier .ndbackup, Restaurer depuis une sauvegarde fusionne ou remplace votre bibliothèque, et Sauvegardes enregistrées liste les sauvegardes de presets.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "fr"
+      "inLanguage": "fr",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Quel fichier une sauvegarde crée-t-elle ?",
+      "name": "Quel fichier Sauvegarder maintenant produit-il ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Un fichier .ndbackup qui contient vos fichiers, mesures, remarques, dossiers et étiquettes."
+        "text": "Un fichier .ndbackup contenant chaque courbe importée octet pour octet, chaque mesure, les métadonnées de la bibliothèque, vos dossiers et étiquettes, les modifications de courbes, les noms de presets et les sauvegardes de presets."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Quelle est la différence entre Fusionner et Remplacer ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fusionner garde votre bibliothèque et ajoute ce qui est nouveau. Remplacer efface d'abord la bibliothèque, puis la reconstruit à partir de la sauvegarde."
+        "text": "Fusionner garde votre bibliothèque locale et ajoute tout ce qui est nouveau. Remplacer efface d'abord toutes les courbes, mesures, dossiers et étiquettes de cet appareil, puis reconstruit la bibliothèque à partir de la sauvegarde. Remplacer ne peut pas être annulé."
       }
     },
     {
       "@type": "Question",
-      "name": "La sauvegarde est-elle gratuite ?",
+      "name": "La sauvegarde de la bibliothèque est-elle gratuite ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. L'export et la restauration de fichiers .ndbackup font partie de Pro."
+        "text": "Non. Exporter et restaurer des fichiers .ndbackup est une fonction Pro. La sauvegarde faite avant chaque envoi est incluse dans Free et Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Une sauvegarde inclut-elle mes mesures ?",
+      "name": "Puis-je restaurer une sauvegarde de preset d'enceintes vers mon récepteur ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, y compris les projets Dirac Live et MultEQ-X."
+        "text": "Pas aujourd'hui. Chaque sauvegarde de preset affiche Restauration indisponible avec la liste des valeurs que l'app ne peut pas réécrire. Une restauration de bibliothèque ne fait que remettre les enregistrements de sauvegarde dans l'app."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi mes noms de presets n'ont-ils pas été appliqués après une restauration ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ils exigent un récepteur associé du même modèle. Associez-le dans Connexion, puis restaurez à nouveau avec Fusionner."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Comment sauvegarder et restaurer votre bibliothèque NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ouvrez Sauvegarde",
+      "text": "Touchez Sauvegarde dans la barre du bas ou le rail latéral."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Touchez Sauvegarder maintenant",
+      "text": "Sur la carte EXPORTER LA BIBLIOTHÈQUE, touchez Sauvegarder maintenant et lisez la boîte de dialogue Exporter la bibliothèque."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Exportez le fichier",
+      "text": "Ajoutez une note facultative, touchez Exporter .ndbackup et choisissez la destination du fichier dans la feuille de partage."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Lancez une restauration",
+      "text": "Touchez Restaurer depuis une sauvegarde et choisissez Fusionner depuis .ndbackup ou Remplacer par .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Choisissez et confirmez",
+      "text": "Choisissez le fichier .ndbackup, vérifiez l'aperçu Restaurer cette sauvegarde ? et touchez Restaurer."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Lisez le rapport",
+      "text": "Vérifiez les totaux et si les noms de presets et les sauvegardes de presets ont été appliqués."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Sauvegarde de la bibliothèque",
+      "name": "L'onglet Backup",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,7 +282,8 @@
     <a class="brand" href="/fr/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Rechercher dans le guide..." data-i18n-empty="Aucun résultat pour" data-i18n-language="Langue">
-      <a href="/fr/guide/">Guide d'utilisation</a>
+      <a href="/fr/features/">Fonctionnalités</a>
+      <a href="/fr/guide/">Guide de l'utilisateur</a>
       <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>
       <a href="/fr/guide/supported-receivers/">Récepteurs</a>
       <a href="/fr/faq/">FAQ</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; Sauvegarde de la bibliothèque</div>
+    <div class="crumb"><a href="/fr/">Accueil</a> &rsaquo; <a href="/fr/guide/">Guide d'utilisation</a> &rsaquo; L'onglet Sauvegarde</div>
     <div class="eyebrow">Sauvegarde</div>
     <h1>Sauvegardez votre bibliothèque <span class="g">dans un seul fichier</span></h1>
-    <p>Un seul fichier .ndbackup contient vos courbes, mesures, dossiers et étiquettes. La sauvegarde et la restauration font partie de Pro.</p>
+    <p>L'onglet Sauvegarde écrit vos courbes, mesures, dossiers, étiquettes et sauvegardes de presets dans un seul fichier .ndbackup, et le relit avec Fusionner ou Remplacer. Les deux font partie de Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Sauvegarder</div>
-      <h2>Sauvegarder maintenant</h2>
-    </div>
-<p class="lead">Ouvrez l'onglet <strong>Sauvegarde</strong> et touchez <strong>Sauvegarder maintenant</strong>. Vous pouvez aussi utiliser <strong>Exporter la bibliothèque</strong> et <strong>Exporter .ndbackup</strong>, puis partager le fichier vers un disque, un e-mail ou n'importe quel cloud.</p><p class="lead">Le fichier comprend :</p><ul><li>Chaque fichier importé, octet pour octet.</li><li>Chaque mesure, y compris les projets Dirac Live et MultEQ-X.</li><li>Les détails de la bibliothèque comme le nom affiché, l'outil source et les remarques.</li><li>Vos dossiers et étiquettes.</li><li>Une version du format, pour qu'une application plus récente puisse la restaurer.</li><li>Les sauvegardes de préréglages de votre récepteur.</li></ul><p class="lead"><strong>Saved backups</strong> liste les sauvegardes conservées sur l'appareil. Lorsque le fichier est prêt, l'app affiche <strong>Backup ready at</strong> suivi de son emplacement.</p><p class="lead">Si le fichier n'est pas partagé, l'app le signale et avertit qu'il peut être incomplet. Votre bibliothèque n'est pas modifiée dans les deux cas.</p><p class="lead">Les réglages comportent une option <strong>Delete all data</strong>. Elle supprime la bibliothèque, les dossiers, les étiquettes, les mesures et les fichiers de sauvegarde ; conservez donc d'abord une copie de votre .ndbackup sur un disque ou dans le cloud. Sauvegardez aussi avant d'utiliser Replace.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Restaurer</div>
-      <h2>Fusionner ou Remplacer</h2>
-    </div>
-<p class="lead">Touchez <strong>Pick .ndbackup</strong> et choisissez un fichier. La restauration demande confirmation et montre ce qui va changer. L'invite <strong>Restore this backup?</strong> indique quand la sauvegarde a été faite.</p><ul><li><strong>Fusionner depuis .ndbackup</strong> garde votre bibliothèque locale et ajoute tout ce qui est nouveau.</li><li><strong>Remplacer par .ndbackup</strong> efface tout d'abord. Une invite <strong>Remplacer la bibliothèque ?</strong> avertit que c'est irréversible.</li></ul><p class="lead">Si une restauration ne se termine pas, l'application le dit. Avec Remplacer, votre bibliothèque a peut-être déjà été vidée ou seulement en partie restaurée.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Préréglages du récepteur</div>
-      <h2>Sauvegardes de préréglages</h2>
-    </div>
-<p class="lead">Les sauvegardes de préréglages prises depuis un récepteur sont conservées sur cet appareil et voyagent dans le .ndbackup. Une restauration les remet sur un récepteur appairé du même modèle.</p><p class="lead">La sauvegarde et la restauration sont une fonction Pro. Sans Pro, votre bibliothèque sur l'appareil n'est pas modifiée. Voir <a href="/fr/guide/free-and-pro/">Gratuit et Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">L'onglet Backup</div><h2>Ce que contient l'onglet Sauvegarde</h2></div>
+<div class="feat"><div><p class="lead">Sauvegarde est le troisième des quatre onglets. Il contient trois choses : la carte <b>EXPORTER LA BIBLIOTHÈQUE</b> qui écrit toute votre bibliothèque dans un seul fichier .ndbackup, une liste <b>SAUVEGARDES ENREGISTRÉES</b> avec la dernière sauvegarde de preset d'enceintes du récepteur en cours, et deux lignes en bas, <b>Ouvrir les sauvegardes de presets</b> et <b>Restaurer depuis une sauvegarde</b>. Les captures d'écran de cette page proviennent du récepteur de démonstration intégré, affiché comme Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Ouvrez l'onglet.</b> Touchez <b>Sauvegarde</b> dans la barre du bas sur un téléphone, ou dans le rail latéral sur une tablette ou une fenêtre large.</li><li><b>Lisez la carte du haut.</b> <b>EXPORTER LA BIBLIOTHÈQUE</b> indique « Courbes, mesures, dossiers, étiquettes et sauvegardes de presets dans un seul fichier » et porte le bouton <b>Sauvegarder maintenant</b>.</li><li><b>Consultez la liste.</b> <b>SAUVEGARDES ENREGISTRÉES</b> affiche une ligne par Speaker Preset du récepteur en cours, avec l'heure de sa dernière sauvegarde.</li><li><b>Allez plus loin.</b> Utilisez <b>Ouvrir les sauvegardes de presets</b> pour l'historique complet, ou <b>Restaurer depuis une sauvegarde</b> pour relire un fichier .ndbackup.</li></ol></div>
+<div class="shots one"><img alt="Onglet Sauvegarde avec la carte Exporter la bibliothèque, le bouton Sauvegarder maintenant, deux lignes de Speaker Preset enregistrés et la ligne Ouvrir les sauvegardes de presets" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Le retour système sur l'onglet Sauvegarde vous ramène à Presets, pas à l'écran d'où vous veniez. Deux choses différentes s'appellent sauvegarde ici : le fichier .ndbackup est une copie de votre bibliothèque, tandis qu'une sauvegarde de preset est une copie des réglages d'un Speaker Preset du récepteur. Elles sont expliquées sur cette page et sur <a href="/fr/guide/presets-and-backups/">Presets et sauvegardes</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exporter</div><h2>Sauvegarder maintenant : exporter votre bibliothèque</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Sauvegarder maintenant</b> écrit un fichier .ndbackup et le remet à la feuille de partage de votre appareil, pour que vous puissiez l'enregistrer sur un disque, un dossier cloud ou une autre app. Utilisez-le avant de changer de téléphone, avant <a href="/fr/guide/settings-and-about/">Supprimer toutes les données</a>, ou chaque fois que vous avez ajouté des fichiers que vous détesteriez perdre.</p><ol class="steps"><li><b>Touchez Sauvegarder maintenant.</b> Le bouton se trouve sur la carte <b>EXPORTER LA BIBLIOTHÈQUE</b> en haut de l'onglet.</li><li><b>Lisez la boîte de dialogue.</b> <b>Exporter la bibliothèque</b> indique qu'elle va « Regrouper chaque courbe, mesure, dossier et étiquette dans un fichier .ndbackup » et liste ce qui est inclus.</li><li><b>Ajoutez une note si vous le souhaitez.</b> Le champ <b>Note pour cette sauvegarde (facultatif)</b> accepte jusqu'à 280 caractères. Le compteur dessous indique combien il en reste.</li><li><b>Touchez Exporter .ndbackup.</b> L'app affiche « Sauvegarde prête à » suivi de l'emplacement du fichier, puis ouvre la feuille de partage. <b>Annuler</b> ferme la boîte de dialogue sans rien écrire.</li><li><b>Choisissez la destination.</b> Choisissez un disque, une app cloud, une app de messagerie ou un gestionnaire de fichiers dans la feuille de partage.</li></ol></div>
+<div class="shots one"><img alt="Boîte de dialogue Exporter la bibliothèque listant le contenu d'un .ndbackup, la note sur les sauvegardes de presets, un champ de note vide et le bouton Exporter .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si le partage ne se termine pas, l'app indique « La sauvegarde n'a pas été partagée, et son fichier peut être incomplet. Votre bibliothèque n'a pas été modifiée. » Relancez <b>Sauvegarder maintenant</b>. Sur iPhone, iPad et Mac, la boîte de dialogue nomme aussi AirDrop comme destination possible du fichier.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Contenu</div><h2>Ce que contient un fichier .ndbackup</h2></div>
+<div><p class="lead">La boîte de dialogue <b>Exporter la bibliothèque</b> liste le contenu avec les mots de l'app. Chaque élément est une copie ; votre bibliothèque sur l'appareil n'est pas modifiée par un export.</p><table class="t" style="margin-top:14px"><thead><tr><th>Ligne de la boîte de dialogue</th><th>Ce qu'elle couvre</th></tr></thead><tbody><tr><td>Chaque fichier importé, octet pour octet</td><td>Vos courbes .ady et .oca exactement telles qu'importées</td></tr><tr><td>Chaque mesure, y compris les projets Dirac Live et MultEQ-X</td><td>Fichiers .frd, REW .txt, .liveproject et .mqx de <a href="/fr/guide/measurements/">Mesures</a></td></tr><tr><td>Métadonnées de la bibliothèque (nom affiché, outil source, notes)</td><td>Noms et notes que vous définissez sur la <a href="/fr/guide/curve-page-and-charts/">page de courbe</a></td></tr><tr><td>Vos dossiers et étiquettes</td><td>Tout ce qui vient de <a href="/fr/guide/folders-tags-search/">Dossiers, étiquettes et recherche</a></td></tr><tr><td>Une version de format, pour qu'une app plus récente puisse la restaurer</td><td>Permet à un NexusDeck plus récent de lire une sauvegarde plus ancienne</td></tr></tbody></table><p style="margin-top:14px">Les modifications de courbe voyagent avec la courbe à laquelle elles appartiennent, de sorte que les réductions de gain enregistrées dans <a href="/fr/guide/edit-gains/">Modifier les gains</a> reviennent avec le fichier. Les noms de presets d'enceintes et les sauvegardes de presets voyagent aussi, classés par modèle de récepteur. Sous la liste, la boîte de dialogue indique : « Ces éléments sont conservés sur cet appareil et sont aussi enregistrés dans l'export .ndbackup ci-dessus. Une restauration les remet sur un récepteur associé du même modèle. » C'est la formulation de l'app. En pratique, une restauration de bibliothèque remet ces enregistrements de sauvegarde dans la liste de l'app pour un récepteur associé du même modèle. Elle n'écrit rien sur le récepteur, et réécrire une sauvegarde de preset vers un récepteur n'est pas disponible aujourd'hui.</p></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Un .ndbackup contient des fichiers, pas votre achat. Pro est lié à votre compte de la boutique et revient avec <b>Restaurer les achats</b>, voir <a href="/fr/guide/free-and-pro/">Free et Pro</a>. Le compteur d'envois gratuits n'est pas non plus dans le fichier.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sauvegardes enregistrées</div><h2>La liste des sauvegardes enregistrées</h2></div>
+<div><p class="lead"><b>SAUVEGARDES ENREGISTRÉES</b> est une courte vue du récepteur en cours. Chaque Speaker Preset a une ligne avec sa dernière sauvegarde, par exemple « Speaker Preset 1 » et un horodatage suivi de « réglages des enceintes enregistrés ». L'app en fait une avant chaque envoi .ady ou .oca, et vous pouvez en faire une vous-même avec <b>Sauvegarder maintenant</b> sur l'écran des sauvegardes de presets.</p><ol class="steps"><li><b>Choisissez le récepteur.</b> La liste suit le récepteur nommé dans la barre du haut. Touchez le nom pour en choisir un autre quand plusieurs sont associés.</li><li><b>Lisez les lignes.</b> Chaque ligne nomme le preset et indique quand il a été enregistré.</li><li><b>Lisez le contrôle de restauration.</b> Aujourd'hui, chaque sauvegarde de preset affiche <b>Restauration indisponible</b>. Touchez-le pour voir la liste des valeurs que l'app ne peut pas réécrire sans les inventer.</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Sans récepteur associé, la carte indique « Aucun récepteur n'est encore associé. L'app enregistre une sauvegarde des réglages d'un preset d'enceintes avant chaque envoi qu'elle effectue. » Avec un récepteur et aucun envoi pour l'instant, elle indique « Aucune sauvegarde pour l'instant. L'app en enregistre une avant chaque envoi vers ce récepteur. » La ligne de pied de page « Restaurer demande d'abord confirmation et montre ce qui va changer. » décrit comment une restauration est censée fonctionner ; cela ne veut pas dire qu'une restauration est proposée. Voir <a href="/fr/guide/troubleshooting/">Dépannage</a> pour Restauration indisponible.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Historique</div><h2>Ouvrir les sauvegardes de presets</h2></div>
+<div><p class="lead"><b>Ouvrir les sauvegardes de presets</b> ouvre l'historique complet des sauvegardes du récepteur en cours. Sa valeur indique combien sont stockées, comme « 6 enregistrées ». Le même écran s'ouvre depuis Presets > <b>Sauvegardes</b> et depuis le menu du récepteur dans Connexion.</p><ol class="steps"><li><b>Touchez Ouvrir les sauvegardes de presets.</b> La ligne n'apparaît que lorsqu'un récepteur est associé.</li><li><b>Parcourez l'historique.</b> Chaque sauvegarde indique le preset, l'heure et, après un envoi, quel fichier de la bibliothèque l'a remplacé.</li><li><b>Faites-en une maintenant.</b> Utilisez <b>Sauvegarder maintenant</b> sur cet écran pour enregistrer le preset actif sans rien envoyer. On y lit « Enregistre les réglages du Speaker Preset actif. Rien n'est envoyé et le preset n'est pas modifié. »</li></ol></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Une sauvegarde de preset est lue depuis le récepteur, il faut donc que celui-ci soit allumé et connecté. Elle ne réveille pas un récepteur en veille. Retirer un récepteur de l'app signifie que ses sauvegardes de presets ne peuvent plus être ouvertes ici, même si vous l'associez de nouveau. Les détails sont sur <a href="/fr/guide/presets-and-backups/">Presets et sauvegardes</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restaurer</div><h2>Restaurer depuis une sauvegarde : Fusionner ou Remplacer</h2></div>
+<div class="feat"><div><p class="lead"><b>Restaurer depuis une sauvegarde</b> lit un fichier .ndbackup dans la bibliothèque. Utilisez <b>Fusionner</b> pour ajouter une sauvegarde à ce que vous avez, et <b>Remplacer</b> pour que cet appareil corresponde exactement à la sauvegarde, par exemple sur un nouveau téléphone.</p><ol class="steps"><li><b>Touchez Restaurer depuis une sauvegarde.</b> C'est la dernière ligne de l'onglet.</li><li><b>Choisissez un mode.</b> La boîte de dialogue indique « Fusionner garde votre bibliothèque locale et ajoute tout ce qui est nouveau. Remplacer efface tout d'abord. » Touchez <b>Fusionner depuis .ndbackup</b> ou <b>Remplacer par .ndbackup</b>.</li><li><b>Confirmez Remplacer.</b> Remplacer demande « Remplacer la bibliothèque ? » et prévient qu'il « efface chaque courbe, mesure, dossier et étiquette de cet appareil et reconstruit la bibliothèque à partir de la sauvegarde. Cette action est irréversible. » Touchez <b>Remplacer</b> pour continuer.</li><li><b>Choisissez le fichier.</b> Le sélecteur de fichiers s'ouvre avec le titre <b>Choisir .ndbackup</b>.</li><li><b>Vérifiez l'aperçu.</b> <b>Restaurer cette sauvegarde ?</b> indique quand elle a été faite et combien de courbes, mesures, dossiers et étiquettes elle contient. Touchez <b>Restaurer</b>, ou <b>Annuler</b> pour arrêter.</li></ol></div>
+<div class="shots one"><img alt="Boîte de dialogue Restaurer depuis une sauvegarde avec le bouton Fusionner depuis .ndbackup au-dessus du bouton rouge Remplacer par .ndbackup et Annuler" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Si une restauration s'arrête en cours de route, l'app le dit. Après Fusionner : « La restauration ne s'est pas terminée. Une partie de la sauvegarde a peut-être déjà été ajoutée à votre bibliothèque. » Après Remplacer : « La restauration ne s'est pas terminée. Votre bibliothèque a peut-être déjà été vidée ou seulement partiellement restaurée. » Gardez le fichier .ndbackup jusqu'à avoir vérifié la bibliothèque.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Résultat</div><h2>Ce que vous dit le rapport de restauration</h2></div>
+<div><p class="lead">Quand une restauration se termine, l'app affiche un rapport d'une ligne. Lisez-le avant de fermer l'onglet ; c'est le seul résumé de ce qui est entré.</p><ul><li><b>Totaux.</b> « {n} importés, {n} ignorés, +{n} dossiers, +{n} étiquettes. »</li><li><b>Noms de presets.</b> « Noms de presets restaurés : {n}. » ou « Noms de presets non appliqués, aucun récepteur associé de ce modèle : {models}. »</li><li><b>Sauvegardes de presets.</b> « Sauvegardes de presets du récepteur restaurées : {n}. » ou « Sauvegardes de presets du récepteur non appliquées, aucun récepteur associé de ce modèle : {models}. »</li></ul></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Les noms et les sauvegardes de presets exigent un récepteur associé du même modèle. Associez-le d'abord dans <a href="/fr/guide/connect-a-receiver/">Connexion</a>, puis restaurez à nouveau avec Fusionner.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratuit</div><h2>Sauvegarde de la bibliothèque avec Free</h2></div>
+<div><p class="lead">Avec NexusDeck Free, l'onglet Sauvegarde a le même aspect, et <b>SAUVEGARDES ENREGISTRÉES</b> et <b>Ouvrir les sauvegardes de presets</b> fonctionnent comme ci-dessus. <b>Sauvegarder maintenant</b>, <b>Fusionner depuis .ndbackup</b> et <b>Remplacer par .ndbackup</b> portent une icône de cadenas, car les fichiers .ndbackup sont une fonction Pro.</p><ol class="steps"><li><b>Touchez Sauvegarder maintenant ou Restaurer depuis une sauvegarde.</b> La fiche <b>NexusDeck Pro</b> s'ouvre à la place.</li><li><b>Lisez la raison.</b> Elle indique « Exporter et restaurer des fichiers .ndbackup est une fonction Pro. Votre bibliothèque sur cet appareil n'est pas modifiée. » et affiche le tableau Free et Pro.</li><li><b>Débloquez ou fermez.</b> Touchez <b>Débloquer Pro - $19.99</b>, <b>Restaurer les achats</b> si vous avez déjà acheté Pro, ou <b>Fermer</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Onglet Sauvegarde avec Free, le bouton Sauvegarder maintenant verrouillé et les sauvegardes de presets enregistrées pour le récepteur de démo" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Étape 1 : l'onglet Sauvegarde avec Free. Les boutons portent un cadenas.</figcaption></figure><figure><img alt="Fiche NexusDeck Pro indiquant que l'export et la restauration .ndbackup sont Pro, avec le tableau Free et Pro et Débloquer Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Étape 2 : la fiche NexusDeck Pro qui s'ouvre à la place.</figcaption></figure></div>
+<div class="note"><b>Ce qui peut mal tourner.</b> Le verrou ne concerne que les fichiers .ndbackup. La sauvegarde que l'app enregistre avant chaque envoi est faite aussi bien avec Free qu'avec Pro. Voir <a href="/fr/guide/free-and-pro/">Free et Pro</a> pour le tableau complet.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limites</div><h2>Ce que l'onglet Sauvegarde ne fait pas</h2></div>
+<div><p class="lead">Quelques choses qu'un lecteur pourrait attendre ne s'y trouvent pas.</p><ul><li>Il ne sauvegarde ni selon un calendrier ni vers un cloud tout seul. Chaque .ndbackup est un fichier que vous créez avec <b>Sauvegarder maintenant</b>.</li><li>Il ne restaure pas un preset d'enceintes vers le récepteur. Chaque sauvegarde de preset affiche <b>Restauration indisponible</b> aujourd'hui.</li><li>Il ne modifie pas vos fichiers. Un export les copie, et Fusionner ne fait qu'ajouter.</li><li>Il ne transporte ni Pro ni le compteur d'envois gratuits. Voir <a href="/fr/guide/privacy-and-data/">Confidentialité et données</a> pour savoir où se trouve le compteur.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Questions fréquentes</div>
       <h2>Vos questions, nos réponses</h2>
     </div>
-    <details open><summary>Quel fichier une sauvegarde crée-t-elle ?</summary><div class="body">Un fichier .ndbackup qui contient vos fichiers, mesures, remarques, dossiers et étiquettes.</div></details>
-    <details><summary>Quelle est la différence entre Fusionner et Remplacer ?</summary><div class="body">Fusionner garde votre bibliothèque et ajoute ce qui est nouveau. Remplacer efface d'abord la bibliothèque, puis la reconstruit à partir de la sauvegarde.</div></details>
-    <details><summary>La sauvegarde est-elle gratuite ?</summary><div class="body">Non. L'export et la restauration de fichiers .ndbackup font partie de Pro.</div></details>
-    <details><summary>Une sauvegarde inclut-elle mes mesures ?</summary><div class="body">Oui, y compris les projets Dirac Live et MultEQ-X.</div></details>
+    <details open><summary>Quel fichier Sauvegarder maintenant produit-il ?</summary><div class="body">Un fichier .ndbackup contenant chaque courbe importée octet pour octet, chaque mesure, les métadonnées de la bibliothèque, vos dossiers et étiquettes, les modifications de courbes, les noms de presets et les sauvegardes de presets.</div></details>
+    <details><summary>Quelle est la différence entre Fusionner et Remplacer ?</summary><div class="body">Fusionner garde votre bibliothèque locale et ajoute tout ce qui est nouveau. Remplacer efface d'abord toutes les courbes, mesures, dossiers et étiquettes de cet appareil, puis reconstruit la bibliothèque à partir de la sauvegarde. Remplacer ne peut pas être annulé.</div></details>
+    <details><summary>La sauvegarde de la bibliothèque est-elle gratuite ?</summary><div class="body">Non. Exporter et restaurer des fichiers .ndbackup est une fonction Pro. La sauvegarde faite avant chaque envoi est incluse dans Free et Pro.</div></details>
+    <details><summary>Puis-je restaurer une sauvegarde de preset d'enceintes vers mon récepteur ?</summary><div class="body">Pas aujourd'hui. Chaque sauvegarde de preset affiche Restauration indisponible avec la liste des valeurs que l'app ne peut pas réécrire. Une restauration de bibliothèque ne fait que remettre les enregistrements de sauvegarde dans l'app.</div></details>
+    <details><summary>Pourquoi mes noms de presets n'ont-ils pas été appliqués après une restauration ?</summary><div class="body">Ils exigent un récepteur associé du même modèle. Associez-le dans Connexion, puis restaurez à nouveau avec Fusionner.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Poursuivre la lecture</div><h2>Guides associés</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fr/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Paramètres</h3><p>Thème, couleur d'accent, taille du texte, langue, la carte Pro, le récepteur de démonstration, dossiers et tags, et Supprimer toutes les données.</p></a>
+    </div>
   </div>
 </section>
 
@@ -313,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Conditions d'utilisation</a>
       <a href="/fr/legal/">Mentions légales et marques</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une application indépendante et n'est ni affiliée à, ni approuvée par, ni sponsorisée par Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou toute autre société ou tout autre développeur cité sur ce site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous les noms sont utilisés uniquement pour identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck est une app indépendante, non affiliée à Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni à aucune autre société ou aucun autre développeur cité sur ce site, et ni approuvée ni parrainée par eux. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon et Marantz sont des marques déposées de Sound United LLC. Dirac et Dirac Live sont des marques déposées de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS et App Store sont des marques d'Apple Inc. Google Play, Android et Firebase sont des marques de Google LLC. Microsoft, Windows et Microsoft Store sont des marques du groupe de sociétés Microsoft. A1 Evo, AcoustiX et REW sont des outils de développeurs indépendants. Tous ces noms servent uniquement à identifier les fichiers que NexusDeck lit ainsi que les récepteurs et les plateformes avec lesquels il fonctionne.</div>
   </div>
 </footer>
 

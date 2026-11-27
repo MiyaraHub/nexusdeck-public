@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="da" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Demo-receiver: Prøv NexusDeck uden en AVR | NexusDeck</title>
+<meta name="description" content="Tilføj den indbyggede demo-receiver, en CINEMA 30 inde i appen. Se, hvad der virker på den, hvorfor afsendelser til den ikke bruger gratis afsendelser, og hvordan du fjerner den i Indstillinger." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="da_DK" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Demo-receiver: Prøv NexusDeck uden en AVR | NexusDeck" />
+<meta property="og:description" content="Tilføj den indbyggede demo-receiver, en CINEMA 30 inde i appen. Se, hvad der virker på den, hvorfor afsendelser til den ikke bruger gratis afsendelser, og hvordan du fjerner den i Indstillinger." />
+<meta property="og:url" content="https://nexusdeck.app/da/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Demo-receiver: Prøv NexusDeck uden en AVR | NexusDeck" />
+<meta name="twitter:description" content="Tilføj den indbyggede demo-receiver, en CINEMA 30 inde i appen. Se, hvad der virker på den, hvorfor afsendelser til den ikke bruger gratis afsendelser, og hvordan du fjerner den i Indstillinger." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Et kalibreringsbibliotek til .ady-, .oca-, Dirac Live- og MultEQ-X-filer, til AV-receivere fra Denon og Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "da"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Demo-receiveren",
+      "description": "Tilføj den indbyggede demo-receiver, en CINEMA 30 inde i appen. Se, hvad der virker på den, hvorfor afsendelser til den ikke bruger gratis afsendelser, og hvordan du fjerner den i Indstillinger.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "da",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Sender demo-receiveren noget til mit netværk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Den findes inde i appen. Dens adresselinje lyder \"inde i denne app, intet netværk\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bruger afsendelser til demoen mine 15 gratis afsendelser?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. En afsendelse til demoen springer tællingen af gratis afsendelser over, og den er åben på alle højttalerforudindstillinger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Husker demoen, hvad jeg sender?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Den husker afstande og trim, men ikke filtre, og den glemmer alt, når appen lukker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvorfor er Smart Select ikke på demoen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Demoen afspiller svar, der er gemt fra en rigtig CINEMA 30, og de svar indeholder ikke indgang, lydstyrke eller lydtilstand, så der er intet at gemme eller kalde frem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tæller demoen med i Free-grænsen for receivere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. NexusDeck Free parrer én receiver plus demoen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hvordan fjerner jeg den?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tryk på \"Fjern demo-receiveren\" i Indstillinger, eller på Fjern i menuen på dens receiverside."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Sådan prøver du NexusDeck med demo-receiveren",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Åbn Forbind",
+      "text": "Tryk på fanen Forbind. Når intet er parret, viser den Ingen receivere endnu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tilføj demoen",
+      "text": "Tryk på Prøv en demo-receiver, eller brug afsnittet Demo-receiver i Indstillinger."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Brug den",
+      "text": "Hvis en anden receiver er i brug, så tryk på Brug den i bekræftelsen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Prøv en afsendelse",
+      "text": "Åbn en kurve, og send den til en højttalerforudindstilling på demoen. Den bruger ikke en gratis afsendelse."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Fjern den",
+      "text": "Tryk på Fjern demo-receiveren i Indstillinger, når du er færdig."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hjem",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brugervejledning",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Demo-receiveren",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Gå til indhold</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/da/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Søg i guiden..." data-i18n-empty="Ingen resultater for" data-i18n-language="Sprog">
+      <a href="/da/features/">Funktioner</a>
+      <a href="/da/guide/">Brugervejledning</a>
+      <a href="/da/guide/free-and-pro/">Gratis og Pro</a>
+      <a href="/da/guide/supported-receivers/">Receivere</a>
+      <a href="/da/faq/">FAQ</a>
+      <a href="/da/download/" class="cta">Download</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/da/">Hjem</a> &rsaquo; <a href="/da/guide/">Brugerguide</a> &rsaquo; Demo-receiveren</div>
+    <div class="eyebrow">Kom i gang</div>
+    <h1><span class="g">Demo-receiveren</span></h1>
+    <p>En Marantz CINEMA 30 bygget ind i appen ud fra aflæsninger af en rigtig. Intet sendes til dit netværk, og det, du ændrer, glemmes, når appen lukker.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hvad det er</div><h2>En receiver inde i appen</h2></div>
+<div class="feat"><div><p class="lead">Demo-receiveren lader dig prøve hver skærm, før du ejer en understøttet receiver, eller uden at røre ved din egen. Indstillinger beskriver den: "En Marantz&reg; CINEMA 30 inde i denne app, bygget ud fra aflæsninger af en rigtig. Intet sendes til en receiver eller til dit netværk, og det, du ændrer i den, glemmes, når appen lukker." Skærmbillederne i denne guide stammer fra den.</p><ol class="steps"><li><b>Find den.</b> Den står som <b>Marantz CINEMA 30 (DEMO)</b> med adresselinjen <b>inde i denne app, intet netværk</b>.</li><li><b>Tjek badgen.</b> Receiverarket viser en <b>DEMO</b>-badge for den og <b>LIVE</b> for en rigtig receiver.</li><li><b>Brug fanen Forudindstillinger.</b> Når demoen er i brug, viser fanen to højttalerforudindstillinger, Sikkerhedskopier, Sammenlign forudindstillinger og Højttalerindstillinger.</li></ol></div><div class="shots one"><img alt="Fanen Forudindstillinger på telefon med demo-receiveren i brug, forudindstilling 2 aktiv, forudindstilling 1 med Gør aktiv og rækkerne Sikkerhedskopier, Sammenlign og Højttalerindstillinger" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Demoen svarer ud fra gemte aflæsninger af en rigtig CINEMA 30. Den er ikke din receiver, så dens værdier siger intet om dit rum. Når appen lukker, er det, du ændrede i den, væk.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kend forskel</div><h2>Sådan kender du demoen fra en rigtig receiver</h2></div>
+<div><p class="lead">Appen markerer demoen overalt, hvor den vises, så du altid ved, når en afsendelse slet ikke går til en receiver.</p><ol class="steps"><li><b>Fanen Forbind.</b> Dens række lyder <b>inde i denne app, intet netværk</b> efterfulgt af den aktive forudindstilling.</li><li><b>Receiverarket.</b> <b>DEMO</b>-badgen har værktøjstippet "Demo-receiver bygget ind i denne app. Intet sendes over netværket." En rigtig receiver viser <b>LIVE</b>.</li><li><b>Receiversiden.</b> Kortet starter med <b>Den indbyggede demo svarede</b>. Se <a href="/da/guide/receiver-page/">Receiveroplysninger</a>.</li><li><b>Mål for afsendelse og sikkerhedskopi.</b> Demoen hedder "Marantz CINEMA 30 (DEMO, inde i denne app, intet netværk)".</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Hvis et ark eller en side ikke viser et af disse mærker, ser du på en rigtig receiver. Tjek receiverbadgen i <a href="/da/guide/top-bar/">topbjælken</a>, før du sender.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tilføj den</div><h2>Tilføj demoen fra fanen Forbind</h2></div>
+<div class="feat rev"><div><p class="lead">Den hurtigste vej ind er den tomme fane Forbind eller kortet Kom i gang på Forudindstillinger og Kurver.</p><ol class="steps"><li><b>Åbn Forbind.</b> Tryk på fanen <b>Forbind</b>. Når intet er parret, viser den <b>Ingen receivere endnu</b>.</li><li><b>Tryk på Prøv en demo-receiver.</b> Den sidder under <b>Find min receiver</b>. Kortet Kom i gang har den samme knap.</li><li><b>Læs meddelelsen.</b> "Demo-receiver tilføjet. Den findes inde i denne app; intet sendes til en rigtig receiver."</li><li><b>Åbn Forudindstillinger.</b> Demoen er nu i brug. På kortet Kom i gang skifter trin 2 til <b>Par din egen receiver</b>.</li></ol></div><div class="shots one"><img alt="Fanen Forudindstillinger på telefon lige efter demoen er tilføjet, med meddelelsen Demo-receiver tilføjet og Kom i gang trin 2, der lyder Par din egen receiver" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Hvis demoen allerede er parret, ser du "Demo-receiveren er allerede på din liste." Hvis det mislykkes, ser du "Demo-receiveren kunne ikke tilføjes." Prøv igen fra afsnittet Demo-receiver i Indstillinger.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tilføj den fra Indstillinger</div><h2>Tilføj eller fjern demoen i Indstillinger</h2></div>
+<div class="feat"><div><p class="lead">Indstillinger har et afsnit <b>Demo-receiver</b>. Det viser beskrivelsen af demoen og én knap. Uden en parret demo er knappen <b>Prøv en demo-receiver</b>. Med demoen parret er den <b>Fjern demo-receiveren</b>.</p><ol class="steps"><li><b>Åbn Indstillinger.</b> Tryk på tandhjulet til højre i topbjælken.</li><li><b>Rul til Demo-receiver.</b> Det kommer efter afsnittet NexusDeck Pro.</li><li><b>Tryk på knappen.</b> Tilføjelse viser den samme meddelelse som på Forbind. Fjernelse viser "Demo-receiver fjernet."</li></ol></div><div class="shots one"><img alt="Indstillinger på telefon i Free, der viser tabellen NexusDeck Pro og nedenunder kortet Demo-receiver med Fjern demo-receiveren" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> Planen Free parrer én receiver plus demoen. Demoen tager aldrig din egen receivers plads i den optælling. Se <a href="/da/guide/free-and-pro/">Free og Pro</a> og <a href="/da/guide/settings-and-about/">Indstillinger og Om</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Allerede parret</div><h2>Når din egen receiver er i brug</h2></div>
+<div><p class="lead">Hvis du tilføjer demoen, mens en anden receiver er i brug, overtager demoen ikke. Meddelelsen, der bekræfter det, har en knap <b>Brug den</b>.</p><ol class="steps"><li><b>Tilføj demoen.</b> Brug Indstillinger eller fanen Forbind.</li><li><b>Tryk på Brug den.</b> Du ser "Demo-receiveren er nu den receiver, der er i brug."</li><li><b>Skift tilbage.</b> Åbn receiverbadgen i topbjælken, og vælg din egen receiver, eller brug <b>Brug denne receiver</b> på dens række i Forbind. Se <a href="/da/guide/top-bar/">Topbjælke og receiverark</a>.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Før du sender noget, så tjek, hvilken receiver der er i brug. Afsendelsesarket lister demoen først som "Marantz CINEMA 30 (DEMO, inde i denne app, intet netværk)" og rigtige receivere markeret LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hvad virker</div><h2>Hvad du kan på demoen</h2></div>
+<div><p class="lead">Uploads, forudindstillingsskiftet, Opdatér og kortet Dirac Live kører den samme kode mod demoen som mod en rigtig receiver. Du kan sende en kurve, se den sikkerhedskopi, den laver, åbne Sammenlign forudindstillinger og læse Højttalerindstillinger.</p><ol class="steps"><li><b>Send en kurve.</b> Åbn en fil, og send den til en højttalerforudindstilling. Bekræftelsesteksten siger, at afsendelsen bliver inde i appen og ikke når nogen receiver. Se <a href="/da/guide/send-to-receiver/">Send en kurve til en receiver</a>.</li><li><b>Se sikkerhedskopien.</b> Hver sending af .ady eller .oca gemmer først en sikkerhedskopi. Åbn <b>Sikkerhedskopier</b> under Forudindstillinger. Se <a href="/da/guide/presets-and-backups/">Højttalerforudindstillinger og sikkerhedskopier</a>.</li><li><b>Læs højttalerne.</b> <b>Højttalerindstillinger</b> viser demoens værdier, markeret "Fra den indbyggede demo". Se <a href="/da/guide/speaker-settings/">Højttalerindstillinger</a>.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Demoen husker afstande og trim, men ikke filtre. En kurve, du sender, gemmes ikke som et filter, og alt glemmes, når appen lukker.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratis afsendelser</div><h2>Demo-afsendelser bruger ikke dine gratis afsendelser</h2></div>
+<div><p class="lead">NexusDeck Free tillader 15 afsendelser i hele sin levetid, kun til højttalerforudindstilling 1. En afsendelse til demo-receiveren springer den tælling over. Den springer også grænsen for forudindstilling 1 over, så demoen er åben på alle højttalerforudindstillinger.</p><ol class="steps"><li><b>Øv dig frit.</b> Send til forudindstilling 1 eller forudindstilling 2 på demoen så ofte, du vil.</li><li><b>Tjek tælleren.</b> Indstillinger viser, hvor mange af de 15 gratis afsendelser der er brugt. En demo-afsendelse ændrer den ikke.</li><li><b>Send til din egen receiver.</b> Hver afsluttet afsendelse til en rigtig receiver tæller én gang i Free.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Trin 3 i Kom i gang bliver ikke markeret som færdigt af en demo-afsendelse. Din rigtige receiver beholder grænserne i Free. Se <a href="/da/guide/free-and-pro/">Free og Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ikke på demoen</div><h2>Hvad demoen ikke tilbyder</h2></div>
+<div class="feat rev"><div><p class="lead">Nogle funktioner kræver en rigtig receiver og tilbydes ikke på demoen: Diagnosesonden, <b>Find denne receiver</b> og Quick / Smart Select. Hvis du åbner Smart Select på demoen, står der "Smart Select er ikke på demo-receiveren".</p><ol class="steps"><li><b>Læs årsagen.</b> "Demo-receiveren afspiller svar, der er gemt fra en rigtig CINEMA 30. De svar indeholder ikke indgang, lydstyrke eller lydtilstand, så der er intet at gemme eller kalde frem her."</li><li><b>Par din egen.</b> Tryk på <b>Par din egen receiver</b> for at gå til Forbind. Se <a href="/da/guide/connect-a-receiver/">Forbind en receiver</a>.</li></ol></div><div class="shots one"><img alt="Skærmen Smart Select på telefon for demoen, der forklarer, at den ikke er på demo-receiveren, med knappen Par din egen receiver" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Hvad kan gå galt.</b> At skifte højttalerforudindstilling fra topbjælken er stadig en Pro-funktion, selv med demoen i brug. I Free åbner forudindstillingsbadgen Pro-arket. Intet ved demoen låser Pro-funktioner op.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fjern den</div><h2>Fjern demo-receiveren</h2></div>
+<div><p class="lead">Du kan fjerne demoen når som helst. At fjerne den ændrer intet på nogen rigtig receiver.</p><ol class="steps"><li><b>Fra Indstillinger.</b> Åbn tandhjulet, og tryk på <b>Fjern demo-receiveren</b> i afsnittet Demo-receiver.</li><li><b>Eller fra dens receiverside.</b> På Forbind skal du åbne demo-rækken under Parrede receivere, åbne menuen og trykke på <b>Fjern</b>. Se <a href="/da/guide/receiver-page/">Receiveroplysninger</a>.</li><li><b>Tjek meddelelsen.</b> Du ser "Demo-receiver fjernet." Tilføj den igen på samme måde, som du tilføjede den.</li></ol></div>
+<div class="note"><b>Hvad kan gå galt.</b> Sikkerhedskopier lavet på demoen kan ikke åbnes, når den er fjernet, selv hvis du tilføjer den igen. De lå aldrig på en rigtig receiver.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Ofte stillede spørgsmål</div>
+      <h2>Spørgsmål og svar</h2>
+    </div>
+    <details open><summary>Sender demo-receiveren noget til mit netværk?</summary><div class="body">Nej. Den findes inde i appen. Dens adresselinje lyder "inde i denne app, intet netværk".</div></details>
+    <details><summary>Bruger afsendelser til demoen mine 15 gratis afsendelser?</summary><div class="body">Nej. En afsendelse til demoen springer tællingen af gratis afsendelser over, og den er åben på alle højttalerforudindstillinger.</div></details>
+    <details><summary>Husker demoen, hvad jeg sender?</summary><div class="body">Den husker afstande og trim, men ikke filtre, og den glemmer alt, når appen lukker.</div></details>
+    <details><summary>Hvorfor er Smart Select ikke på demoen?</summary><div class="body">Demoen afspiller svar, der er gemt fra en rigtig CINEMA 30, og de svar indeholder ikke indgang, lydstyrke eller lydtilstand, så der er intet at gemme eller kalde frem.</div></details>
+    <details><summary>Tæller demoen med i Free-grænsen for receivere?</summary><div class="body">Nej. NexusDeck Free parrer én receiver plus demoen.</div></details>
+    <details><summary>Hvordan fjerner jeg den?</summary><div class="body">Tryk på "Fjern demo-receiveren" i Indstillinger, eller på Fjern i menuen på dens receiverside.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Læs videre</div><h2>Relaterede guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/da/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Installation og første start</h3><p>Installér appen, besvar spørgsmålet om nedbrudsrapporter, og brug kortet Kom i gang og Hjælp.</p></a>
+      <a class="gcard" href="/da/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>De fire faner</h3><p>Forudindstillinger, Kurver, Sikkerhedskopi og Forbind, tandhjulet, topbjælken, og hvordan layoutet ændrer sig på en tablet.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Hav alle dine kalibreringer samlet ét sted</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommer til Android, iPhone, iPad, Mac og Windows. Se, hvor hver butik står.</p>
+    <div class="badges">
+      <a class="store" href="/da/download/#google-play" data-store="google-play"><span class="sk">Kommer snart til</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/da/download/#app-store" data-store="app-store"><span class="sk">Kommer snart til</span><span class="sn">App Store</span></a>
+      <a class="store" href="/da/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Kommer snart til</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/da/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Kommer snart til</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/da/guide/">Brugervejledning</a>
+      <a href="/da/faq/">FAQ</a>
+      <a href="/da/download/">Download</a>
+      <a href="/da/guide/troubleshooting/">Fejlfinding</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/da/guide/privacy-and-data/">Privatliv og data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Privatlivspolitik</a>
+      <a href="https://www.miyarahub.com/terms.html">Brugsvilkår</a>
+      <a href="/da/legal/">Juridisk og varemærker</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck er en uafhængig app og er ikke tilknyttet, godkendt eller sponsoreret af Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller andre virksomheder eller udviklere, der er nævnt på dette websted. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon og Marantz er registrerede varemærker tilhørende Sound United LLC. Dirac og Dirac Live er registrerede varemærker tilhørende Dirac Research AB. Apple, iPhone, iPad, Mac, macOS og App Store er varemærker tilhørende Apple Inc. Google Play, Android og Firebase er varemærker tilhørende Google LLC. Microsoft, Windows og Microsoft Store er varemærker tilhørende Microsoft-koncernen. A1 Evo, AcoustiX og REW er værktøjer fra uafhængige udviklere. Alle navne bruges kun til at angive de filer, NexusDeck læser, og de receivere og platforme, den fungerer sammen med.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

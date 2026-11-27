@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Enviar una curva editada - NexusDeck</title>
-<meta name="description" content="Envía una curva .ady o .oca editada desde NexusDeck: solo al preajuste de altavoces 1, por qué se rechaza el preajuste 2 y cómo deshacer enviando de nuevo el archivo almacenado." />
+<title>Envía una curva editada al Speaker Preset 1 | NexusDeck</title>
+<meta name="description" content="Envía una edición guardada de NexusDeck solo al Speaker Preset 1: la hoja de envío, la nota del filtro calculado, la confirmación, los siete pasos de progreso y el resultado." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Enviar una curva editada - NexusDeck" />
-<meta property="og:description" content="Envía una curva .ady o .oca editada desde NexusDeck: solo al preajuste de altavoces 1, por qué se rechaza el preajuste 2 y cómo deshacer enviando de nuevo el archivo almacenado." />
+<meta property="og:title" content="Envía una curva editada al Speaker Preset 1 | NexusDeck" />
+<meta property="og:description" content="Envía una edición guardada de NexusDeck solo al Speaker Preset 1: la hoja de envío, la nota del filtro calculado, la confirmación, los siete pasos de progreso y el resultado." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/send-an-edit/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Enviar una curva editada - NexusDeck" />
-<meta name="twitter:description" content="Envía una curva .ady o .oca editada desde NexusDeck: solo al preajuste de altavoces 1, por qué se rechaza el preajuste 2 y cómo deshacer enviando de nuevo el archivo almacenado." />
+<meta name="twitter:title" content="Envía una curva editada al Speaker Preset 1 | NexusDeck" />
+<meta name="twitter:description" content="Envía una edición guardada de NexusDeck solo al Speaker Preset 1: la hoja de envío, la nota del filtro calculado, la confirmación, los siete pasos de progreso y el resultado." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/send-an-edit/#article",
       "headline": "Envía una edición al preajuste de altavoces 1",
-      "description": "Envía una curva .ady o .oca editada desde NexusDeck: solo al preajuste de altavoces 1, por qué se rechaza el preajuste 2 y cómo deshacer enviando de nuevo el archivo almacenado.",
+      "description": "Envía una edición guardada de NexusDeck solo al Speaker Preset 1: la hoja de envío, la nota del filtro calculado, la confirmación, los siete pasos de progreso y el resultado.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "es",
-      "image": "https://nexusdeck.app/screenshots/phone-send.webp"
+      "image": "https://nexusdeck.app/screenshots/editsend-01-sheet.webp"
     }
   ]
 }
@@ -163,15 +163,23 @@
       "name": "¿Por qué solo puedo enviar una edición al preajuste 1?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El contenido del preajuste 2 es un filtro calculado, no medido. La app rechaza un envío editado al preajuste 2 antes de tocar el receptor."
+        "text": "Una curva editada es un filtro calculado, no medido, y la app la envía solo al Speaker Preset 1. Una petición para el Preset 2 se rechaza antes de que ningún comando llegue al receptor."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Cómo deshago el envío de una edición?",
+      "name": "¿Enviar una edición cambia mi archivo almacenado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Envía de nuevo el archivo almacenado al preajuste 1 con el botón de deshacer. Cuenta como un envío y no se puede verificar porque los filtros no se pueden leer de vuelta."
+        "text": "No. El archivo se queda como se importó. La edición se envía como un filtro construido a partir del archivo más tus puntos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Un envío editado usa un envío de Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Cuenta como uno de los 15 envíos gratuitos de por vida. Un envío al receptor de demostración no cuenta."
       }
     },
     {
@@ -179,16 +187,56 @@
       "name": "¿Puedo enviar un archivo .oca editado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, al preajuste 1 en un receptor MultEQ XT32. Un archivo que contenga el código de canal 3 o 15 se rechaza."
+        "text": "Sí, al Speaker Preset 1 en un receptor MultEQ XT32. Un archivo con el código de canal 3 o 15 se rechaza antes de construir nada."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Enviar una edición gasta un envío de Gratis?",
+      "name": "¿Cómo vuelvo atrás tras un envío editado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí. Cuenta como uno de los 15 envíos de Gratis."
+        "text": "Usa Deshacer: envía el archivo almacenado al Preset 1 en la hoja. Vuelve a enviar el archivo almacenado y cuenta como un envío."
       }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/send-an-edit/#howto",
+  "name": "Cómo enviar una curva editada al Speaker Preset 1",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abre la edición",
+      "text": "Abre una edición guardada desde la lista Ediciones de la página de la curva."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Abre la hoja",
+      "text": "Desplázate hacia abajo y toca Enviar esta edición al Preset 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Revisa la hoja",
+      "text": "Comprueba el receptor, el Preset 1, la curva objetivo y la línea de compatibilidad."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Confirma",
+      "text": "Lee el cuadro de diálogo Reemplazar y toca Enviar sin copia restaurable."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Espera el envío",
+      "text": "Mantén la pantalla abierta durante los siete pasos hasta que diga Envío completado, y luego toca Listo."
     }
   ]
 }
@@ -228,7 +276,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -243,21 +292,52 @@
     <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Enviar una edición</div>
     <div class="eyebrow">Enviar ediciones</div>
     <h1>Envía una edición al <span class="g">preajuste de altavoces 1</span></h1>
-    <p>Una curva .ady o .oca editada se puede enviar al preajuste de altavoces 1 y a ningún otro. Para volver atrás, envía de nuevo el archivo almacenado.</p>
+    <p>Una curva .ady u .oca editada va al Speaker Preset 1 y a ningún otro sitio, como un filtro que la app calculó a partir de tus puntos. El Preset 2 no cambia.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">La regla</div><h2>Solo el preajuste 1</h2></div>
-<p class="lead">En el editor, <b>Enviar esta edición al preajuste 1</b> envía tus filtros editados. La app dice "Una curva editada se envía solo al preajuste de altavoces 1. El preajuste 2 no se modifica."</p><p class="lead">Una solicitud para el preajuste 2 se rechaza por su nombre antes de la puerta de envío y antes de que ningún comando llegue al receptor. El motivo es que el contenido del preajuste 2 es un filtro calculado, no medido, y la app lo etiqueta "Edición aplicada desde un filtro calculado, no medido."</p><p class="lead">Enviar una edición cuenta como un envío. En Gratis gasta uno de tus 15. Tanto Gratis como Pro pueden enviar una edición.</p><div class="gallery"><figure><img alt="La hoja de envío en un teléfono mostrando el receptor de demostración y las opciones de preajuste de altavoces" srcset="/screenshots/phone-send-414.webp 414w, /screenshots/phone-send.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-send.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>La hoja de envío en un teléfono.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">La regla</div><h2>Una edición va solo al Speaker Preset 1</h2></div>
+<div class="feat"><div><p class="lead">Una edición guardada se puede enviar a tu receptor como un filtro nuevo. Va al Speaker Preset 1 y a ningún otro sitio, y el Preset 2 no cambia. Úsalo cuando quieras escuchar una edición que hiciste en el <a href="/es/guide/edit-gains/">editor de curvas</a>.</p>
+<ul><li>El filtro lo calcula la app a partir de tus puntos. La hoja dice "Edición aplicada desde un filtro calculado, no medido."</li><li>El envío reemplaza la calibración del Speaker Preset 1, como cualquier otro envío.</li><li>Cuenta como un envío. En Free usa uno de tus 15 envíos de por vida. Un envío al receptor de demostración no cuenta.</li><li>Tu archivo almacenado no cambia, ni antes ni después del envío.</li></ul>
+<ol class="steps"><li><b>Abre la edición.</b> Desde la página de la curva, toca <b>Ediciones</b> y abre la edición, o sigue trabajando en una nueva.</li><li><b>Desplázate hacia abajo</b> más allá de la lista de puntos y los botones de copia.</li><li><b>Toca Enviar esta edición al Preset 1.</b> Se abre la hoja de envío.</li></ol></div>
+<div class="shots one"><img alt="Hoja Enviar al Preset 1 para una edición, con el receptor de demostración, el Preset 1 como único preset y la nota del filtro calculado" srcset="/screenshots/editsend-01-sheet-662.webp 662w, /screenshots/editsend-01-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-01-sheet.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> <b>Enviar esta edición al Preset 1</b> permanece desactivado hasta que la edición tenga al menos un punto. También necesita un receptor que tenga un Speaker Preset 1. Las capturas de esta página proceden del receptor de demostración integrado, "Marantz CINEMA 30 (DEMO)", así que nada salió del dispositivo.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dos botones</div><h2>Archivo almacenado o tu edición</h2></div>
-<table class="t"><thead><tr><th>Botón</th><th>Qué se envía</th></tr></thead><tbody><tr><td>Enviar archivo almacenado al preajuste {preset}</td><td>El archivo tal como está almacenado, sin tus ediciones</td></tr><tr><td>Enviar el archivo almacenado, sin tus ediciones</td><td>Lo mismo, desde el editor</td></tr><tr><td>Enviar esta edición al preajuste 1</td><td>Tus filtros editados, solo al preajuste 1</td></tr></tbody></table>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">La hoja</div><h2>Lee la hoja de envío</h2></div>
+<div class="feat rev"><div><p class="lead">La hoja se titula <b>Enviar al Preset 1</b>. Nombra el archivo, el receptor y el preset, y comprueba que el archivo encaja antes de escribir nada.</p>
+<ol class="steps"><li><b>Revisa la línea del archivo.</b> Aquí "Living Room - Main Seat", "MultEQ XT32 · Calibration format version 00.08 · 13 canales".</li><li><b>Elige el receptor.</b> La demo aparece primero y los receptores reales están marcados como LIVE.</li><li><b>Revisa el preset.</b> Bajo <b>Speaker Preset</b> solo se ofrece <b>Preset 1</b>, con "Una curva editada se envía solo al Speaker Preset 1. El Preset 2 no cambia."</li><li><b>Elige la curva objetivo</b> de un .ady: <b>Plana</b>, <b>Referencia</b> o <b>Desactivada (bypass)</b>. Un .oca se envía tal cual.</li><li><b>Lee la línea de compatibilidad</b>, por ejemplo "Compatible con Marantz CINEMA 30 (DEMO)".</li></ol></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si la línea de compatibilidad dice Bloqueado, el botón de envío está desactivado. Los motivos son los mismos que para un archivo almacenado, consulta <a href="/es/guide/send-to-receiver/">Enviar al receptor</a>. Los modelos compatibles están en <a href="/es/guide/supported-receivers/">Receptores compatibles</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Deshacer</div><h2>Enviar de nuevo el archivo almacenado</h2></div>
-<p class="lead">Tras enviar una edición, la hoja ofrece "Deshacer: enviar el archivo almacenado al preajuste 1". Envía de nuevo el archivo original y cuenta como un envío.</p><p class="lead">El receptor no puede leer de vuelta sus filtros, así que la app nunca llama verificado a un deshacer. La app también guarda una copia de seguridad de los ajustes del preajuste antes de cada envío, pero esa copia no contiene los filtros de calibración. Consulta <a href="/es/guide/presets-and-backups/">Preajustes y copias de seguridad</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Confirma</div><h2>Confirma el reemplazo</h2></div>
+<div class="feat"><div><p class="lead">Antes de escribir, la app te pide confirmar. El cuadro de diálogo nombra el preset, aquí <b>¿Reemplazar Speaker Preset 1 · Movies?</b>, donde "Movies" es el nombre dado a ese preset en la app.</p>
+<ol class="steps"><li><b>Lee el cuadro de diálogo.</b> Dice que el archivo reemplaza la calibración y los ajustes de altavoces de ese preset, y que primero se guarda una copia del preset, en Copias en la pestaña Presets.</li><li><b>Toca Enviar sin copia restaurable</b> para continuar, o <b>Cancelar</b> para detenerte sin enviar nada.</li></ol>
+<p>El botón dice "sin copia restaurable" porque la app guarda una copia del preset pero aún no puede volver a escribir esa copia en un receptor. Las copias de presets muestran "Restauración no disponible" con el motivo. Consulta <a href="/es/guide/presets-and-backups/">Presets y copias de seguridad</a>.</p></div>
+<div class="shots one"><img alt="Cuadro de diálogo de confirmación que pide reemplazar el Speaker Preset 1 llamado Movies, con Cancelar y Enviar sin copia restaurable" srcset="/screenshots/editsend-02-confirm-662.webp 662w, /screenshots/editsend-02-confirm.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-02-confirm.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si el receptor está en espera, la app pregunta primero "¿Encenderlo?". Si el preset contiene Dirac Live, la app pregunta "¿Borrar Dirac Live del Speaker Preset 1?" antes de continuar. Consulta <a href="/es/guide/dirac-live/">Dirac Live</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Archivos .oca</div><h2>Comprobaciones adicionales</h2></div>
-<p class="lead">Solo un receptor MultEQ XT32 tiene una estructura de filtros .oca que la app conoce. En cualquier otro receptor una edición .oca se rechaza antes de construir nada. También se comprueban los canales de altavoz.</p><ul><li>Un archivo que contiene el código de canal 3 o 15 se rechaza entero, sea cual sea el altavoz que editaste.</li><li>Un canal de subwoofer no se puede enviar.</li><li>El archivo debe contener un filtro para cada frecuencia de muestreo que cubre la edición.</li><li>Un altavoz nombrado dos veces en el archivo se rechaza.</li></ul><p class="lead">Tu edición se hace en el <a href="/es/guide/edit-gains/">editor de curvas</a>, y los pasos generales de envío están en <a href="/es/guide/send-to-receiver/">Enviar al receptor</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Progreso</div><h2>Observa el envío</h2></div>
+<div class="feat rev"><div><p class="lead">La pantalla de progreso enumera los pasos del envío y marca cada uno. Un envío puede tardar varios minutos. Mantén la pantalla abierta hasta que termine.</p>
+<ol class="steps"><li><b>Conectando y entrando en el modo de calibración</b></li><li><b>Enviando la configuración de altavoces</b></li><li><b>Enviando las curvas objetivo</b></li><li><b>Enviando los coeficientes del filtro</b></li><li><b>Finalizando</b></li><li><b>Confirmando</b></li><li><b>Liberando el bloqueo de calibración</b></li></ol>
+<p>Cuando termina, la pantalla dice <b>Envío completado</b> y "Calibración escrita en el Speaker Preset 1 de CINEMA 30 (DEMO). El estado anterior de ese preset está en tu historial de copias." Una segunda línea dice en qué preset está ahora el receptor. Toca <b>Listo</b>.</p></div>
+<div class="shots one"><img alt="Envío completado para el Speaker Preset 1 con los siete pasos marcados y la línea que dice que el receptor ha vuelto a su preset" srcset="/screenshots/editsend-03-done-662.webp 662w, /screenshots/editsend-03-done.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editsend-03-done.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si un paso falla, la pantalla dice "Error al enviar" con el motivo. Un fallo dice si el preset pudo haber cambiado. A diferencia del envío de un archivo almacenado, un envío editado no ofrece <b>Compartir este archivo</b>, porque lo que se envió no es un archivo de tu biblioteca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Después</div><h2>Qué comprueba la app tras el envío</h2></div>
+<p class="lead">Tras el envío la hoja muestra lo que la app leyó de vuelta: "Envío completado. La comprobación posterior al envío leyó el Speaker Preset 1 como activo; este modelo no informa de si la calibración se finalizó."</p>
+<p>Esa comprobación lee qué preajuste está activo. Confirma el preajuste, no los filtros en sí, así que escucha el resultado y compáralo con lo que oías antes del envío. Tu edición sigue guardada en la app, así que puedes cambiar un punto y volver a enviar. Cada envío nuevo vuelve a reemplazar el Preset 1 y cuenta como un envío. Si quieres recuperar el original, la hoja ahora ofrece <b>Deshacer: enviar el archivo guardado al Preset 1</b>, explicado en <a href="/es/guide/undo-an-edit/">Deshacer un envío editado</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Preset 2</div><h2>Por qué se rechaza el Preset 2</h2></div>
+<p class="lead">Una curva editada es un filtro calculado, no medido, y la app la envía solo al Speaker Preset 1. Una petición para el Preset 2 se rechaza antes de que ningún comando llegue al receptor.</p>
+<p>El rechazo dice "No se escribió nada en el receptor, porque la edición no se puede enviar: una curva editada se envía solo al Speaker Preset 1." Esto se aplica por igual a Free y Pro. Pro aún puede enviar el archivo almacenado, sin ediciones, al Preset 2 desde <a href="/es/guide/send-to-receiver/">Enviar al receptor</a> o <a href="/es/guide/batch-map/">Batch Map</a>.</p>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Archivos .oca</div><h2>Comprobaciones adicionales para un .oca editado</h2></div>
+<p class="lead">Un archivo .oca solo se puede enviar a un receptor MultEQ XT32, porque es el único formato de filtro que conoce la app. Una edición de .oca se rechaza antes de construir nada en cualquier otro receptor.</p>
+<ul><li>Un archivo que contiene el código de canal 3 o 15 se rechaza.</li><li>Un canal de subwoofer no se puede editar ni enviar.</li><li>Los ajustes que el .oca no contiene se nombran en la hoja y se dejan fuera del envío.</li></ul>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dos tipos de envío</div><h2>Tu edición o el archivo almacenado</h2></div>
+<p class="lead">La app mantiene separados los dos envíos, así que siempre sabes cuál tocaste.</p>
+<table class="t"><thead><tr><th>Botón</th><th>Qué se envía</th></tr></thead><tbody><tr><td><b>Enviar esta edición al preajuste 1</b></td><td>Tu filtro editado, solo Speaker Preset 1</td></tr><tr><td><b>Enviar al Preset 1</b> en la página de la curva</td><td>El archivo tal como está almacenado, sin tus ediciones</td></tr><tr><td><b>Enviar el archivo almacenado, sin tus ediciones</b></td><td>Lo mismo, desde el editor</td></tr><tr><td><b>Deshacer: enviar el archivo almacenado al Preset 1</b></td><td>De nuevo el archivo almacenado, tras un envío editado</td></tr></tbody></table>
+<div class="note"><b>Qué puede salir mal.</b> En Free, cuando se han usado los 15 envíos, la app dice "Has usado los 15 envíos gratuitos. Desbloquea Pro para envíos ilimitados a cualquier Speaker Preset." Consulta <a href="/es/guide/free-and-pro/">Free y Pro</a> y <a href="/es/guide/troubleshooting/">Solución de problemas</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -266,10 +346,22 @@
       <div class="eyebrow">Preguntas frecuentes</div>
       <h2>Preguntas y respuestas</h2>
     </div>
-    <details open><summary>¿Por qué solo puedo enviar una edición al preajuste 1?</summary><div class="body">El contenido del preajuste 2 es un filtro calculado, no medido. La app rechaza un envío editado al preajuste 2 antes de tocar el receptor.</div></details>
-    <details><summary>¿Cómo deshago el envío de una edición?</summary><div class="body">Envía de nuevo el archivo almacenado al preajuste 1 con el botón de deshacer. Cuenta como un envío y no se puede verificar porque los filtros no se pueden leer de vuelta.</div></details>
-    <details><summary>¿Puedo enviar un archivo .oca editado?</summary><div class="body">Sí, al preajuste 1 en un receptor MultEQ XT32. Un archivo que contenga el código de canal 3 o 15 se rechaza.</div></details>
-    <details><summary>¿Enviar una edición gasta un envío de Gratis?</summary><div class="body">Sí. Cuenta como uno de los 15 envíos de Gratis.</div></details>
+    <details open><summary>¿Por qué solo puedo enviar una edición al preajuste 1?</summary><div class="body">Una curva editada es un filtro calculado, no medido, y la app la envía solo al Speaker Preset 1. Una petición para el Preset 2 se rechaza antes de que ningún comando llegue al receptor.</div></details>
+    <details><summary>¿Enviar una edición cambia mi archivo almacenado?</summary><div class="body">No. El archivo se queda como se importó. La edición se envía como un filtro construido a partir del archivo más tus puntos.</div></details>
+    <details><summary>¿Un envío editado usa un envío de Free?</summary><div class="body">Sí. Cuenta como uno de los 15 envíos gratuitos de por vida. Un envío al receptor de demostración no cuenta.</div></details>
+    <details><summary>¿Puedo enviar un archivo .oca editado?</summary><div class="body">Sí, al Speaker Preset 1 en un receptor MultEQ XT32. Un archivo con el código de canal 3 o 15 se rechaza antes de construir nada.</div></details>
+    <details><summary>¿Cómo vuelvo atrás tras un envío editado?</summary><div class="body">Usa Deshacer: envía el archivo almacenado al Preset 1 en la hoja. Vuelve a enviar el archivo almacenado y cuenta como un envío.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/edit-gains/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></div><h3>Editar ganancias de la curva</h3><p>Coloca recortes de ganancia en una curva guardada, de 0 a -12 dB, guardados en la app junto al archivo.</p></a>
+      <a class="gcard" href="/es/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Deshacer un envío editado</h3><p>Deshaz un envío editado enviando de nuevo el archivo guardado al Preset 1. Cuenta como un envío.</p></a>
+      <a class="gcard" href="/es/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Enviar al receptor</h3><p>Envía un .ady o .oca guardado a un Speaker Preset: elige, comprueba, confirma y mira cómo termina.</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

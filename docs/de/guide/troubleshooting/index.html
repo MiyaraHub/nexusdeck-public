@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Fehlerbehebung - NexusDeck</title>
-<meta name="description" content="Beheben Sie häufige NexusDeck-Probleme: ein Receiver, der nicht gefunden wird, eine blockierte Sendung, ein Receiver im Standby, aufgebrauchte kostenlose Sendungen und nicht lesbare Receiver-Details." />
+<title>Fehlerbehebung bei Senden, Koppeln und Dirac Live | NexusDeck</title>
+<meta name="description" content="Beheben Sie NexusDeck-Probleme anhand der Meldung: Receiver nicht gefunden, eine Gesperrt-Datei, Standby, gesperrte kostenlose Sendungen, Wiederherstellen nicht verfügbar und Dirac Live-Portfehler." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Fehlerbehebung - NexusDeck" />
-<meta property="og:description" content="Beheben Sie häufige NexusDeck-Probleme: ein Receiver, der nicht gefunden wird, eine blockierte Sendung, ein Receiver im Standby, aufgebrauchte kostenlose Sendungen und nicht lesbare Receiver-Details." />
+<meta property="og:title" content="Fehlerbehebung bei Senden, Koppeln und Dirac Live | NexusDeck" />
+<meta property="og:description" content="Beheben Sie NexusDeck-Probleme anhand der Meldung: Receiver nicht gefunden, eine Gesperrt-Datei, Standby, gesperrte kostenlose Sendungen, Wiederherstellen nicht verfügbar und Dirac Live-Portfehler." />
 <meta property="og:url" content="https://nexusdeck.app/de/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fehlerbehebung - NexusDeck" />
-<meta name="twitter:description" content="Beheben Sie häufige NexusDeck-Probleme: ein Receiver, der nicht gefunden wird, eine blockierte Sendung, ein Receiver im Standby, aufgebrauchte kostenlose Sendungen und nicht lesbare Receiver-Details." />
+<meta name="twitter:title" content="Fehlerbehebung bei Senden, Koppeln und Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Beheben Sie NexusDeck-Probleme anhand der Meldung: Receiver nicht gefunden, eine Gesperrt-Datei, Standby, gesperrte kostenlose Sendungen, Wiederherstellen nicht verfügbar und Dirac Live-Portfehler." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "description": "Eine Kalibrierungsbibliothek für .ady-, .oca-, Dirac Live- und MultEQ-X-Dateien, für AV-Receiver von Denon und Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Fehlerbehebung",
-      "description": "Beheben Sie häufige NexusDeck-Probleme: ein Receiver, der nicht gefunden wird, eine blockierte Sendung, ein Receiver im Standby, aufgebrauchte kostenlose Sendungen und nicht lesbare Receiver-Details.",
+      "description": "Beheben Sie NexusDeck-Probleme anhand der Meldung: Receiver nicht gefunden, eine Gesperrt-Datei, Standby, gesperrte kostenlose Sendungen, Wiederherstellen nicht verfügbar und Dirac Live-Portfehler.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "de"
+      "inLanguage": "de",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Warum hat eine Sendung gemeldet, dass nichts gesendet wurde?",
+      "name": "Warum findet der Scan meinen Receiver nicht?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die App lehnt das Senden ab, wenn sie nicht sicher sein kann, dass es unbedenklich ist, zum Beispiel wenn der Receiver im Standby ist oder sein Modell nicht gemeldet hat. Lesen Sie die Meldung, beheben Sie die Ursache und versuchen Sie es erneut."
+        "text": "Er kann in einem anderen Netzwerk sein oder sich nicht melden. Schalten Sie die Netzwerksteuerung am Receiver ein oder fügen Sie ihn per IP-Adresse hinzu."
       }
     },
     {
       "@type": "Question",
-      "name": "Warum ist Speaker-Preset 2 gesperrt?",
+      "name": "Warum ist meine Datei für den Receiver Gesperrt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In Free gehen Sendungen nur an Speaker-Preset 1, und bearbeitete Kurven gehen nur an Preset 1. Pro schaltet für Dateisendungen jedes Speaker-Preset frei."
+        "text": "Sie wurde für ein anderes Modell oder eine andere MultEQ-Version erstellt. Der Receiver lehnt eine Datei ab, die für ein anderes Chassis erstellt wurde. Senden Sie eine Datei, die für diesen Receiver erstellt wurde."
       }
     },
     {
       "@type": "Question",
-      "name": "Ich habe alle 15 kostenlosen Sendungen verbraucht. Bekomme ich mehr?",
+      "name": "Warum kann ich keine Preset-Sicherung wiederherstellen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der Zähler ist eine Summe auf Lebenszeit und übersteht eine Neuinstallation. Pro hebt das Limit auf. Siehe Free und Pro."
+        "text": "Jede Preset-Sicherung zeigt heute Wiederherstellung nicht verfügbar, weil das Zurückschreiben bedeuten würde, Werte zu erfinden, die der Receiver nicht gemeldet hat."
       }
     },
     {
       "@type": "Question",
-      "name": "Wo bekomme ich Hilfe?",
+      "name": "Was bedeutet der Dirac Live-Portfehler?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Einstellungen > Info > Support und Community enthält die Discord-Community und eine Protokoll-ZIP, die Sie teilen können."
+        "text": "Der Receiver hat an seinem Dirac Live-Port nicht geantwortet. Schalten Sie ihn ein, warten Sie, bis er vollständig gestartet ist, und versuchen Sie es erneut."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum sind Sendungen in Free pausiert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Der Zähler der kostenlosen Sendungen ließ sich nicht lesen. Tippen Sie auf Erneut prüfen; die App behandelt einen ungelesenen Zähler nie als null."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie bekomme ich Hilfe bei einem Fehler?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exportieren Sie unter Über alle relevanten Logs und mailen Sie sie mit der genauen Meldung an den Support."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "So beheben Sie, dass ein NexusDeck-Receiver nicht gefunden wird",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Das Netzwerk prüfen",
+      "text": "Bringen Sie das Gerät ins selbe WLAN wie den Receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Die Netzwerksteuerung einschalten",
+      "text": "Stellen Sie Netzwerksteuerung oder Netzwerk-Standby im Netzwerk-Setup des Receivers auf Ein."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Erneut scannen",
+      "text": "Tippen Sie im Blatt Receiver hinzufügen auf Erneut scannen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Per IP-Adresse hinzufügen",
+      "text": "Geben Sie die Adresse des Receivers ein und tippen Sie auf Per IP-Adresse hinzufügen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Die Adresse prüfen",
+      "text": "Hat nichts geantwortet, vergleichen Sie die Adresse mit dem Netzwerkinfo-Bildschirm des Receivers."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/features/">Funktionen</a>
       <a href="/de/guide/">Benutzerhandbuch</a>
       <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
       <a href="/de/guide/supported-receivers/">Receiver</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Fehlerbehebung</div>
     <div class="eyebrow">Einstellungen und Hilfe</div>
     <h1>Fehler<span class="g">behebung</span></h1>
-    <p>Suchen Sie die Meldung, die Sie sehen, und lesen Sie dann, was sie bedeutet und was zu tun ist. Jede Zeile hier stammt aus dem eigenen Wortlaut der App.</p>
+    <p>Suchen Sie die Meldung, die Sie sehen, und lesen Sie dann ihre Ursache und die nummerierte Lösung. Jede hier zitierte Meldung ist der Wortlaut der App.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Den Receiver finden</div><h2>Probleme bei Suche und Kopplung</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Was Sie sehen</th><th>Was zu tun ist</th></tr></thead>
-      <tbody>
-        <tr><td>Kein Receiver hat auf die Suche geantwortet</td><td>Fügen Sie ihn per IP-Adresse hinzu. Er steht möglicherweise in einem anderen Netzwerk oder kündigt sich nicht an.</td></tr>
-        <tr><td>Unter der Adresse hat nichts als Denon- oder Marantz-Receiver geantwortet</td><td>Prüfen Sie die Adresse und ob dieses Gerät im selben Netzwerk ist.</td></tr>
-        <tr><td>Suche und IP-Eingabe schlagen unter iOS beide fehl</td><td>Erlauben Sie Lokales Netzwerk in den iOS-Einstellungen unter Datenschutz & Sicherheit > Lokales Netzwerk.</td></tr>
-        <tr><td>Nur eine der beiden Suchen konnte laufen</td><td>Android blockiert möglicherweise Multicast-Antworten. Fügen Sie den Receiver per IP-Adresse hinzu.</td></tr>
-        <tr><td>NexusDeck Free koppelt einen Receiver, plus die Demo</td><td>Schalten Sie Pro frei, um mehr zu koppeln.</td></tr>
-        <tr><td>Der Receiver antwortet nicht mehr</td><td>Nutzen Sie Receiver-Details aktualisieren oder Diesen Receiver suchen im Receiver-Menü. Prüfen Sie, ob Netzwerk-Standby eingeschaltet ist.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Sendungen</div><h2>Warum nichts gesendet wurde</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Was Sie sehen</th><th>Was zu tun ist</th></tr></thead>
-      <tbody>
-        <tr><td>Der Receiver ist im Standby. Es wurde nichts gesendet.</td><td>Schalten Sie ihn ein und versuchen Sie es erneut. NexusDeck weckt keinen Receiver.</td></tr>
-        <tr><td>Das Schreiben auf den Receiver ist in den Einstellungen ausgeschaltet, daher wurde nichts gesendet.</td><td>Das Schreiben ist standardmäßig an. Der Schalter steht im Debug-Menü unter Info.</td></tr>
-        <tr><td>Der Receiver hat seine MultEQ-Version nicht gemeldet</td><td>Aktualisieren Sie den Receiver unter Verbinden und versuchen Sie es erneut.</td></tr>
-        <tr><td>Das Modell wurde nicht gelesen, daher ist nicht bekannt, ob sie übereinstimmen</td><td>Aktualisieren Sie den Receiver und versuchen Sie es erneut.</td></tr>
-        <tr><td>Eine .oca-Datei wird blockiert</td><td>Der Receiver hat keinen bekannten Filteraufbau. Senden Sie stattdessen eine .ady-Datei.</td></tr>
-        <tr><td>Das Senden an Speaker-Preset 2 ist eine Pro-Funktion</td><td>Senden Sie an Speaker-Preset 1 oder schalten Sie Pro frei.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Den ganzen Ablauf finden Sie unter <a href="/de/guide/send-to-receiver/">An Ihren Receiver senden</a>.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Grenzen</div><h2>Kostenlose Sendungen und der Zähler</h2></div>
-    <p class="lead">Free erlaubt 15 Sendungen auf Lebenszeit der App, nur an Speaker-Preset 1. Dirac-Live-Sendungen zählen mit. Der Demo-Receiver verbraucht nie eine. Lässt sich der Zählerstand nicht lesen, pausiert das Senden und wird nie als null angenommen. Tippen Sie in den Einstellungen auf Erneut prüfen oder Käufe wiederherstellen, wenn Ihr Pro-Status falsch aussieht.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Immer noch Probleme</div><h2>Support erhalten</h2></div>
-    <p class="lead">Öffnen Sie Einstellungen > Info > Support und Community und exportieren Sie <b>Alle relevanten Protokolle</b>. Netzwerkadressen, MAC-Adressen, Seriennummern und Netzwerknamen sind in der ZIP immer ausgeblendet. Das Receiver-Menü hat außerdem einen <b>Diagnose-Test</b>. Er führt die Prüfungen zu Stromversorgung und Erreichbarkeit durch, und Sie wählen, wohin der Bericht geht.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Den Receiver finden</div><h2>Der Scan findet keinen Receiver</h2></div>
+<div><p class="lead"><b>Ursache.</b> Sie sehen „Kein Receiver hat auf den Scan geantwortet. Er kann in einem anderen Netzwerk sein oder sich nicht melden. Fügen Sie ihn unten per IP-Adresse hinzu.“ Der Scan lauscht auf Denon- und Marantz-Receiver, die sich melden. Ein Receiver in einem anderen Netzwerk oder mit ausgeschalteter Netzwerksteuerung antwortet nicht. Auf manchen Smartphones blockiert Android Multicast-Antworten, und die App sagt, dass nur eine der beiden Suchen laufen konnte.</p><ol class="steps"><li><b>Das Netzwerk prüfen.</b> Bringen Sie Smartphone oder Tablet ins selbe WLAN wie den Receiver, nicht in ein Gastnetz.</li><li><b>Die Netzwerksteuerung einschalten.</b> Stellen Sie am Receiver Netzwerksteuerung oder Netzwerk-Standby im Netzwerk-Setup-Menü auf Ein, damit er auch im Standby antwortet.</li><li><b>Auf Erneut scannen tippen.</b> Warten Sie, bis der Scan fertig ist.</li><li><b>Per IP-Adresse hinzufügen.</b> Lesen Sie die Adresse vom Netzwerkinfo-Bildschirm des Receivers ab, geben Sie sie in <b>IP-Adresse</b> ein und tippen Sie auf <b>Per IP-Adresse hinzufügen</b>.</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Haben Sie auf iPhone oder iPad beim Zugriff auf das lokale Netzwerk Nicht erlauben gewählt, schalten Sie NexusDeck in den iOS-Einstellungen unter Datenschutz &amp; Sicherheit > Lokales Netzwerk ein. Konnte der Scan gar nicht starten, gehen Sie direkt zu Schritt 4. Die vollständigen Schritte stehen unter <a href="/de/guide/connect-a-receiver/">Einen Receiver verbinden</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Den Receiver finden</div><h2>Unter der eingegebenen Adresse hat nichts geantwortet</h2></div>
+<div class="feat"><div><p class="lead"><b>Ursache.</b> Sie sehen „Unter {address} hat nichts als Denon- oder Marantz-Receiver geantwortet. Prüfen Sie die Adresse und ob dieses Gerät im selben Netzwerk ist.“ Vor dem Koppeln fragt die App die Adresse nach ihren Geräteinformationen. Dort hat nichts als Denon- oder Marantz-Receiver geantwortet: eine vertippte Adresse, ein Receiver, der eine neue Adresse bekommen hat, oder ein anderes Gerät unter dieser Adresse.</p><ol class="steps"><li><b>Die Adresse prüfen.</b> Vergleichen Sie sie Ziffer für Ziffer mit dem Netzwerkinfo-Bildschirm des Receivers.</li><li><b>Das Netzwerk prüfen.</b> Das Gerät, auf dem NexusDeck läuft, muss im selben Netzwerk sein.</li><li><b>Neu eingeben und auf Per IP-Adresse hinzufügen tippen.</b> Haben Sie einen Namen statt Zahlen eingegeben und sehen „Das ist keine IP-Adresse und kein Hostname.“, geben Sie die numerische Adresse ein.</li></ol></div>
+<div class="shots one"><img alt="Blatt Receiver hinzufügen mit einer roten Meldung, dass unter der eingegebenen Adresse nichts als Denon- oder Marantz-Receiver geantwortet hat" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Ein bereits gekoppelter Receiver, dessen Adresse sich geändert hat, lässt sich mit <b>Diesen Receiver finden</b> in seinem Menü unter Verbinden wieder finden. Die App verschiebt eine gespeicherte Adresse nur bei exakter Übereinstimmung von MAC oder Seriennummer.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Power</div><h2>Der Receiver ist im Standby, oder sein Strom lässt sich nicht lesen</h2></div>
+<div><p class="lead"><b>Ursache.</b> Ein Senden, ein Preset-Lesen oder eine Sicherung braucht den eingeschalteten Receiver. Möglich sind „Receiver ist im Standby“, „Der Receiver ist im Standby. Es wurde nichts gesendet. Schalten Sie ihn ein und versuchen Sie es erneut.“ oder „Konnte nicht lesen, ob der Receiver an ist (Telnet, Port 23). Es wurde nichts gesendet. Prüfen Sie, ob er im Netzwerk ist, und versuchen Sie es erneut.“</p><ol class="steps"><li><b>Auf Einschalten tippen</b>, wenn die App es anbietet, oder den Receiver mit seiner Fernbedienung einschalten.</li><li><b>Auf den Start warten.</b> Sehen Sie „Der Receiver hat das Einschalten nicht innerhalb von {seconds} Sekunden gemeldet. Es wurde sonst nichts gesendet.“, warten Sie etwas länger.</li><li><b>Die obere Leiste prüfen.</b> Der Stromstatus sollte <b>An</b> lauten. <b>Offline</b> oder <b>Unbekannt</b> heißt, dass die App ihn nicht erreicht, prüfen Sie also das Netzwerk.</li><li><b>Erneut versuchen.</b> Wiederholen Sie das Senden oder Lesen.</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine Preset-Pille mit „Preset ?“ bedeutet „Der Receiver hat nicht geantwortet, welches Lautsprecher-Preset aktiv ist. Er kann außerhalb des Netzwerks oder beschäftigt sein.“ Warten Sie und nutzen Sie dann <b>Receiver-Details aktualisieren</b> auf seiner Seite unter Verbinden.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Senden</div><h2>Eine Datei ist für ein anderes Receiver-Modell Gesperrt</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Ursache.</b> In der Dateiliste sehen Sie eine Zeile Gesperrt wie „Gesperrt: Diese Datei zielt auf Marantz SR8012, aber der gekoppelte AVR ist CINEMA 30 (DEMO). Der AVR lehnt das Senden bei der Chassis-Prüfung auf Leitungsebene ab.“ Eine .ady-Datei wird für ein Receiver-Modell erstellt. Der Receiver prüft das selbst und lehnt eine Datei ab, die für ein anderes Chassis erstellt wurde.</p><ol class="steps"><li><b>Die richtige Datei wählen.</b> Senden Sie eine Datei, die für Ihren Receiver erstellt wurde.</li><li><b>Oder eine neue erstellen.</b> Wie die Meldung sagt, führen Sie die Kalibrier-App an diesem Receiver aus und exportieren Sie eine neue Kalibrierung.</li><li><b>Importieren.</b> Fügen Sie die neue Datei im Tab Kurven hinzu und senden Sie sie dann.</li></ol></div>
+<div class="shots one"><img alt="Dateiliste für Senden an Preset 1, in der eine für einen Marantz SR8012 erstellte .ady eine Zeile Gesperrt zeigt, über Dateien für den CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Der Demo-Screenshot zeigt auch die Beispieldatei, „Keiner, eine Beispieldatei, die nicht gesendet werden kann“. Sie wird nie an einen Receiver gesendet. Siehe <a href="/de/guide/send-to-receiver/">An Receiver senden</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Senden</div><h2>Gesperrt wegen MultEQ-Version, einer .oca oder eines nicht gelesenen Werts</h2></div>
+<div><p class="lead"><b>Ursache.</b> Das Sende-Blatt zeigt eines von: „Gesperrt: Datei zielt auf {tier} (Schnittstellenversion {n}); AVR meldet {tier} (Schnittstellenversion {n}).“, „Gesperrt: {receiver} hat seine MultEQ-Version nicht gemeldet, daher ist nicht bekannt, ob diese Datei passt.“ oder „Gesperrt: Das Modell der Datei ({model}) oder des Receivers ({model}) wurde nicht gelesen, daher ist nicht bekannt, ob sie übereinstimmen.“ Die App rät nie. Kann sie nicht belegen, dass die Datei passt, ist Upload aus. Eine .oca geht nur an einen MultEQ XT32-Receiver, weil die App keinen anderen Filteraufbau kennt.</p><ol class="steps"><li><b>Den Receiver aktualisieren.</b> Öffnen Sie in Verbinden den Receiver und tippen Sie auf <b>Receiver-Details aktualisieren</b>. Sie sehen „Receiver-Details erneut gelesen. Zeit der letzten Synchronisierung aktualisiert.“</li><li><b>Das Sende-Blatt erneut öffnen.</b> Lautet das Urteil jetzt Kompatibel, senden Sie.</li><li><b>Weicht die Stufe wirklich ab,</b> nutzen Sie eine Datei, die für die MultEQ-Version dieses Receivers erstellt wurde.</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Ein Urteil WARNUNG, etwa bei abweichender oder nicht gemeldeter Firmware-Schnittstellenversion, lässt das Senden nach einer Bestätigung weiterhin zu. Prüfen Sie danach das Ergebnis am Receiver.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Senden</div><h2>Grenzen von Free: Preset 2, aufgebrauchte Sendungen, ein zweiter Receiver</h2></div>
+<div><p class="lead"><b>Ursache.</b> Free sendet nur an Lautsprecher-Preset 1, 15 Mal über die Lebenszeit der App. Möglich sind „Das Senden an Lautsprecher-Preset 2 ist eine Pro-Funktion.“, „Sie haben alle 15 kostenlosen Sendungen verbraucht.“ oder „Ihr Zähler der kostenlosen Sendungen ließ sich nicht lesen, daher ist das Senden pausiert.“ Free koppelt außerdem einen Receiver plus die Demo.</p><ol class="steps"><li><b>Bei einem nicht lesbaren Zähler</b> tippen Sie nach einem Moment auf <b>Erneut prüfen</b>. Die App behandelt einen ungelesenen Zähler nie als null.</li><li><b>Bei Preset 2 oder einem aufgebrauchten Zähler</b> senden Sie zum Üben an den Demo-Receiver, was nie eine Sendung verbraucht, oder schalten Sie Pro frei.</li><li><b>Für einen zweiten Receiver</b> entfernen Sie den ersten über sein Menü unter Verbinden und koppeln dann den anderen.</li><li><b>Haben Sie Pro schon gekauft,</b> tippen Sie in den Einstellungen auf <b>Käufe wiederherstellen</b>.</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Store-Fehler nennen ihren eigenen Grund, etwa „Der Store hat in diesem Konto keinen Pro-Kauf gefunden, daher wurde Pro nicht wiederhergestellt.“ Siehe <a href="/de/guide/free-and-pro/">Free und Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Senden</div><h2>Schreibzugriffe auf den Receiver sind abgeschaltet</h2></div>
+<div><p class="lead"><b>Ursache.</b> Sie sehen „Schreibzugriffe auf den Receiver sind in den Einstellungen abgeschaltet, daher wurde nichts gesendet.“ oder „AVR-Schreibzugriffe sind auf diesem Gerät abgeschaltet.“ Ein Schalter im versteckten Debug-Teil von Über stoppt jeden Schreibzugriff. Er ist standardmäßig an, jemand hat ihn also ausgeschaltet.</p><ol class="steps"><li><b>Über öffnen.</b> Einstellungen > <b>Über NexusDeck</b>.</li><li><b>Debug freischalten.</b> Tippen Sie siebenmal auf die Versionszeile.</li><li><b>Schreibzugriffe wieder einschalten.</b> Suchen Sie in Debug den Schalter für Schreibzugriffe auf den Receiver, schalten Sie ihn ein und versuchen Sie es erneut.</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Solange Schreibzugriffe aus sind, ist auch die Schaltfläche zum Dirac Live-Senden verborgen. Mehr dazu unter <a href="/de/guide/about/">Über, Rechtliches und Absturzberichte</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Senden</div><h2>Senden fehlgeschlagen, oder der Receiver hängt</h2></div>
+<div><p class="lead"><b>Ursache.</b> Ein Senden läuft Schritt für Schritt und kann Minuten dauern. Es kann mit <b>Senden fehlgeschlagen</b> abbrechen, wenn das Netzwerk ausfällt, der Receiver in den Standby geht oder eine Antwort gibt, die die App nicht lesen kann. Ein Receiver kann auch mit „Audyssey App, use mobile“ stehen bleiben.</p><ol class="steps"><li><b>Die Meldung lesen.</b> Sie sagt, was geschrieben wurde und was nicht. Die vor dem Senden erstellte Preset-Sicherung liegt in Ihrem Sicherungsverlauf.</li><li><b>Hängt der Receiver,</b> schalten Sie ihn am Receiver aus und wieder ein.</li><li><b>Die Datei prüfen.</b> Ein Senden, das sofort mit einem Parse-Fehler scheitert, kann von einer älteren .ady mit fehlenden Feldern kommen. Öffnen Sie sie in MultEQ Editor und exportieren Sie sie erneut.</li><li><b>Erneut senden.</b> Scheitert es zweimal, senden Sie <a href="/de/guide/logs-and-support/">Alle relevanten Logs</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups</div><h2>Wiederherstellung nicht verfügbar bei einer Preset-Sicherung</h2></div>
+<div class="feat"><div><p class="lead"><b>Ursache.</b> Jede Preset-Sicherung zeigt heute <b>Wiederherstellung nicht verfügbar</b>. Tippen Sie darauf, sagt die App „Diese Sicherung lässt sich nicht zurückschreiben, ohne Werte zu erfinden. Es wird nichts an den Receiver gesendet. Nicht bekannt:“ gefolgt von einer Liste, etwa Kanalcodes, die der Receiver auf eine Weise meldet und auf eine andere annimmt, Lautsprechergrößen, die nicht gespeichert sind, und Audyssey-Einstellungen, die nicht mit der Sicherung gespeichert sind.</p><ol class="steps"><li><b>Die Liste lesen.</b> Jede Zeile nennt einen Wert und warum er nicht bekannt ist.</li><li><b>Auf OK tippen.</b> Es wird nichts gesendet.</li><li><b>Die Werte am Receiver einstellen.</b> Nutzen Sie die Sicherung als Aufzeichnung dessen, was das Preset enthielt. Ändern Sie Pegel, Abstand und Trennfrequenz mit AVR Maestro oder im eigenen Menü des Receivers.</li></ol></div>
+<div class="shots one"><img alt="Dialog Wiederherstellung nicht verfügbar mit einer Liste von Werten, die die App nicht zurückschreiben kann, etwa Kanalcodes, Lautsprechergrößen, Abstände und Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Was schiefgehen kann.</b> Das ist kein Fehler. Die App weigert sich, Werte zu schreiben, die sie sich ausdenken müsste. Siehe <a href="/de/guide/preset-backups/">Preset-Sicherungen</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live-Port hat nicht geantwortet, oder die Aufnahme ist fehlgeschlagen</h2></div>
+<div><p class="lead"><b>Ursache.</b> Ein Dirac Live-Senden nutzt den eigenen Dirac Live-Port des Receivers, den die App zur Laufzeit findet. Möglich sind „Der Receiver hat an seinem Dirac Live-Port nicht geantwortet. Schalten Sie ihn ein und versuchen Sie es erneut.“ oder „Die Aufnahme hat ihre Prüfungen nicht bestanden, daher wurde nichts gesendet.“</p><ol class="steps"><li><b>Den Receiver einschalten</b> und warten, bis er vollständig gestartet ist, dann erneut versuchen.</li><li><b>Die Aufnahme prüfen.</b> Es muss Ihr eigenes aufgezeichnetes Dirac Live-Senden sein, eine pcap- oder pcapng-Datei. Zeichnen Sie es neu auf, wenn es die Prüfungen nicht besteht.</li><li><b>Ein gestopptes Übernehmen nicht wiederholen.</b> Die App sagt „Wiederholen Sie kein Senden, das beim Übernehmen-Schritt gestoppt ist. Warten Sie, bis sich der Receiver beruhigt hat, und lesen Sie dann den Slot.“</li></ol></div>
+<div class="note"><b>Was schiefgehen kann.</b> Das Sendeergebnis lautet Gespeichert, Nicht gespeichert oder Unbekannt. Nur Gespeichert bedeutet gesichert; lesen Sie bei Nicht gespeichert oder Unbekannt den Slot auf der Dirac Live Karte, bevor Sie erneut senden. Der Receiver ignoriert nach einem Sendevorgang außerdem möglicherweise bis zu 2 Minuten lang einen Preset-Wechsel. Siehe <a href="/de/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importieren</div><h2>Eine Datei wird beim Import abgelehnt</h2></div>
+<div><p class="lead"><b>Ursache.</b> Die App liest Kurven als .ady und .oca sowie Messungen als .frd, REW .txt, .liveproject und .mqx, bis zu 100 MB. Alles andere wird abgelehnt, und nichts wird importiert.</p><ol class="steps"><li><b>REW .mdat.</b> „NexusDeck liest keine REW .mdat-Projekte.“ Exportieren Sie die Messung in REW als .frd oder Text und importieren Sie dann diese.</li><li><b>Falscher Typ.</b> „Dateiformat nicht erkannt.“ Prüfen Sie die Endung anhand von <a href="/de/guide/library-and-import/">Bibliothek und Import</a>.</li><li><b>Zu groß.</b> Die Meldung nennt die Größe und die Grenze. Exportieren Sie eine kleinere Datei.</li><li><b>Eine vierte Kurve in Free.</b> „NexusDeck Free behält drei Kurvendateien plus die Beispieldatei.“ Entfernen Sie eine oder schalten Sie Pro frei.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Immer noch Probleme</div><h2>Immer noch Probleme</h2></div>
+<div><p class="lead"><b>Ursache.</b> Die Meldung steht nicht auf dieser Seite, oder eine Lösung hat nicht funktioniert.</p><ol class="steps"><li><b>Logs sammeln.</b> Einstellungen > Über NexusDeck > Support und Community > <b>Alle relevanten Logs</b>.</li><li><b>Senden.</b> Tippen Sie auf <b>E-Mail</b> und beschreiben Sie, was Sie getan haben, und die genaue Meldung.</li><li><b>Oder die Community fragen</b> mit <b>Discord Community</b>. Die Schritte stehen unter <a href="/de/guide/logs-and-support/">Logs und Support</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Häufige Fragen</div>
       <h2>Fragen und Antworten</h2>
     </div>
-    <details open><summary>Warum hat eine Sendung gemeldet, dass nichts gesendet wurde?</summary><div class="body">Die App lehnt das Senden ab, wenn sie nicht sicher sein kann, dass es unbedenklich ist, zum Beispiel wenn der Receiver im Standby ist oder sein Modell nicht gemeldet hat. Lesen Sie die Meldung, beheben Sie die Ursache und versuchen Sie es erneut.</div></details>
-    <details><summary>Warum ist Speaker-Preset 2 gesperrt?</summary><div class="body">In Free gehen Sendungen nur an Speaker-Preset 1, und bearbeitete Kurven gehen nur an Preset 1. Pro schaltet für Dateisendungen jedes Speaker-Preset frei.</div></details>
-    <details><summary>Ich habe alle 15 kostenlosen Sendungen verbraucht. Bekomme ich mehr?</summary><div class="body">Der Zähler ist eine Summe auf Lebenszeit und übersteht eine Neuinstallation. Pro hebt das Limit auf. Siehe <a href="/de/guide/free-and-pro/">Free und Pro</a>.</div></details>
-    <details><summary>Wo bekomme ich Hilfe?</summary><div class="body">Einstellungen > Info > Support und Community enthält die Discord-Community und eine Protokoll-ZIP, die Sie teilen können.</div></details>
+    <details open><summary>Warum findet der Scan meinen Receiver nicht?</summary><div class="body">Er kann in einem anderen Netzwerk sein oder sich nicht melden. Schalten Sie die Netzwerksteuerung am Receiver ein oder fügen Sie ihn per IP-Adresse hinzu.</div></details>
+    <details><summary>Warum ist meine Datei für den Receiver Gesperrt?</summary><div class="body">Sie wurde für ein anderes Modell oder eine andere MultEQ-Version erstellt. Der Receiver lehnt eine Datei ab, die für ein anderes Chassis erstellt wurde. Senden Sie eine Datei, die für diesen Receiver erstellt wurde.</div></details>
+    <details><summary>Warum kann ich keine Preset-Sicherung wiederherstellen?</summary><div class="body">Jede Preset-Sicherung zeigt heute Wiederherstellung nicht verfügbar, weil das Zurückschreiben bedeuten würde, Werte zu erfinden, die der Receiver nicht gemeldet hat.</div></details>
+    <details><summary>Was bedeutet der Dirac Live-Portfehler?</summary><div class="body">Der Receiver hat an seinem Dirac Live-Port nicht geantwortet. Schalten Sie ihn ein, warten Sie, bis er vollständig gestartet ist, und versuchen Sie es erneut.</div></details>
+    <details><summary>Warum sind Sendungen in Free pausiert?</summary><div class="body">Der Zähler der kostenlosen Sendungen ließ sich nicht lesen. Tippen Sie auf Erneut prüfen; die App behandelt einen ungelesenen Zähler nie als null.</div></details>
+    <details><summary>Wie bekomme ich Hilfe bei einem Fehler?</summary><div class="body">Exportieren Sie unter Über alle relevanten Logs und mailen Sie sie mit der genauen Meldung an den Support.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Weiterlesen</div><h2>Verwandte Anleitungen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/de/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Einstellungen</h3><p>Design, Akzentfarbe, Textgröße, Sprache, die Pro-Karte, der Demo-Receiver, Ordner und Tags und Alle Daten löschen.</p></a>
+      <a class="gcard" href="/de/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Info, Rechtliches und Absturzberichte</h3><p>Der Bildschirm Info: Version, unterstützte Formate, Support-Links, der Markenhinweis und die Absturzberichte.</p></a>
+      <a class="gcard" href="/de/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Logs und Support</h3><p>Alle relevanten Logs per Herunterladen, Teilen oder E-Mail senden, sehen, was die ZIP enthält, und den Support erreichen.</p></a>
+      <a class="gcard" href="/de/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Datenschutz und Daten</h3><p>Kein Konto, keine Werbung. Was auf Ihrem Gerät bleibt, was es verlassen kann und wie Absturzberichte funktionieren.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
       <a href="/de/legal/">Rechtliches und Marken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder anderen auf dieser Website genannten Unternehmen oder Entwicklern und wird weder von ihnen empfohlen noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken von Sound United LLC. Dirac und Dirac Live sind eingetragene Marken von Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken von Apple Inc. Google Play, Android und Firebase sind Marken von Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden nur verwendet, um die Dateien zu bezeichnen, die NexusDeck liest, sowie die Receiver und Plattformen, mit denen es funktioniert.</div>
   </div>
 </footer>
 

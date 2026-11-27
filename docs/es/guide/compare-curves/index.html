@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Compara curvas lado a lado - NexusDeck</title>
-<meta name="description" content="Elige dos curvas en NexusDeck y compáralas superpuestas o lado a lado, con una tabla de diferencias por banda y barras delta. Comparar es una función Pro." />
+<title>Compara dos curvas lado a lado en Curve Studio | NexusDeck</title>
+<meta name="description" content="Compara dos curvas en Curve Studio de NexusDeck: elige A y B, superpuestas o lado a lado, la barra de diferencia, el análisis A / B por bandas, CSV y escritura en un preset." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Compara curvas lado a lado - NexusDeck" />
-<meta property="og:description" content="Elige dos curvas en NexusDeck y compáralas superpuestas o lado a lado, con una tabla de diferencias por banda y barras delta. Comparar es una función Pro." />
+<meta property="og:title" content="Compara dos curvas lado a lado en Curve Studio | NexusDeck" />
+<meta property="og:description" content="Compara dos curvas en Curve Studio de NexusDeck: elige A y B, superpuestas o lado a lado, la barra de diferencia, el análisis A / B por bandas, CSV y escritura en un preset." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/compare-curves/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Compara curvas lado a lado - NexusDeck" />
-<meta name="twitter:description" content="Elige dos curvas en NexusDeck y compáralas superpuestas o lado a lado, con una tabla de diferencias por banda y barras delta. Comparar es una función Pro." />
+<meta name="twitter:title" content="Compara dos curvas lado a lado en Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Compara dos curvas en Curve Studio de NexusDeck: elige A y B, superpuestas o lado a lado, la barra de diferencia, el análisis A / B por bandas, CSV y escritura en un preset." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/compare-curves/#article",
-      "headline": "Mira en qué se diferencian de verdad dos curvas",
-      "description": "Elige dos curvas en NexusDeck y compáralas superpuestas o lado a lado, con una tabla de diferencias por banda y barras delta. Comparar es una función Pro.",
+      "headline": "Mira en qué se diferencian dos curvas, banda por banda",
+      "description": "Compara dos curvas en Curve Studio de NexusDeck: elige A y B, superpuestas o lado a lado, la barra de diferencia, el análisis A / B por bandas, CSV y escritura en un preset.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "es",
-      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+      "image": "https://nexusdeck.app/screenshots/compare-00-top.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "¿Comparar es gratis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. La comparación de varias curvas forma parte de Pro."
+        "text": "No. La comparación de varias curvas es una función Pro. Free puede ver una curva a la vez en Curva."
       }
     },
     {
@@ -176,19 +176,67 @@
     },
     {
       "@type": "Question",
-      "name": "¿Puedo comparar más de dos curvas?",
+      "name": "¿En qué sentido se calcula la diferencia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Comparar funciona con un par, la curva A y la curva B."
+        "text": "Cada diferencia con signo es B menos A. Intercambiar A y B invierte los signos."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Qué dice el resumen?",
+      "name": "¿Comparar dice qué curva es mejor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Da la mayor diferencia (B menos A) y dónde se produce, y la diferencia media en las frecuencias muestreadas."
+        "text": "No. Da números por banda y frecuencia, sin veredicto sobre cuál suena mejor."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo enviar una curva comparada?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Escribir A en el preset 1 y Escribir B en el preset 2 inician un envío normal de ese archivo, con la hoja y la confirmación habituales."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#howto",
+  "name": "Cómo comparar dos curvas",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abre Curve Studio",
+      "text": "Abre una curva y abre Curve Studio desde la fila Comparar y Batch Map."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Cambia a Comparar",
+      "text": "Toca Comparar. El archivo abierto es la curva A."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Elige la curva B",
+      "text": "Toca un archivo de la lista, o elige uno en el selector de B."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Elige un canal y una vista",
+      "text": "Elige el canal y Superpuestas o Lado a lado."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Lee el análisis",
+      "text": "Desplázate hasta Análisis A / B para ver la diferencia global, los promedios por banda y las frecuencias fijas."
     }
   ]
 }
@@ -228,7 +276,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -242,47 +291,67 @@
   <div class="wrap">
     <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Comparar curvas</div>
     <div class="eyebrow">Comparar</div>
-    <h1>Mira en qué <span class="g">se diferencian de verdad</span> dos curvas</h1>
-    <p>Comparar pone dos curvas de calibración en una sola pantalla y muestra la diferencia banda por banda. Requiere Pro.</p>
+    <h1>Mira en qué se <span class="g">diferencian dos curvas, banda por banda</span></h1>
+    <p>Comparar pone dos archivos de curvas en una sola gráfica, muestra el tamaño de la diferencia y la desglosa por banda y frecuencia. Lee ambos archivos y no cambia ninguno. Requiere Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Ábrelo</div>
-      <h2>Inicia una comparación</h2>
-    </div>
-<p class="lead">Toca <strong>Comparar</strong> en la página de una curva, o abre la fila <strong>Comparar y Mapa por lotes</strong> en la pestaña Curvas y elige Comparar. Después elige la curva A y la curva B. Las diferencias siempre se leen como B menos A, así que el orden en que las elijas importa para el signo.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="Pantalla de comparación de NexusDeck en un ordenador" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>La pantalla de comparación</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Vistas</div>
-      <h2>Superpuestas o lado a lado</h2>
-    </div>
-<ul><li><strong>Superposición</strong> dibuja ambas curvas en un solo gráfico.</li><li><strong>Lado a lado</strong> las muestra una junto a otra.</li><li>La tarjeta de análisis enumera la diferencia por banda. Una banda muestra <strong>sin datos</strong> donde una curva no la cubre.</li><li>Las barras delta muestran el tamaño de cada diferencia.</li><li>El resumen nombra la mayor diferencia (B menos A), dónde se produce y el tamaño medio en las frecuencias muestreadas de 20 Hz a 20 kHz.</li><li><strong>CSV</strong> exporta la comparación.</li></ul><p class="lead">Comparar es solo análisis. No fusiona curvas ni crea una nueva. NexusDeck nunca crea un filtro que el archivo guardado no tenga.</p><p class="lead">Ambas curvas deben estar ya en tu biblioteca, así que impórtalas primero. Consulta <a href="/es/guide/library-and-import/">Biblioteca e importación</a>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Cómo leerlo</div>
-      <h2>Lo que te dice el resumen</h2>
-    </div>
-<p class="lead">Cuando las dos curvas coinciden, el resumen dice que A y B están a menos de 0.1 dB entre sí en todas las frecuencias muestreadas de 20 Hz a 20 kHz.</p><p class="lead">Cuando difieren, nombra la mayor diferencia como B menos A y la frecuencia donde se produce, y luego el tamaño medio de la diferencia.</p><p class="lead">Si un archivo cubre solo parte del rango, el resumen cuenta solo las frecuencias que cubren ambos archivos, y dice cuántas son. Las bandas que una curva no alcanza muestran <strong>sin datos</strong> en lugar de cero.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pro</div>
-      <h2>Gratis y Pro</h2>
-    </div>
-<p class="lead">La comparación de varias curvas es una función Pro. En Gratis está bloqueada. Pro es una compra única dentro de la app de 19.99. Comparar tiene su propio botón <strong>CSV</strong>, para que puedas llevar los números a una hoja de cálculo. Consulta <a href="/es/guide/free-and-pro/">Gratis y Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Abre Comparar</div><h2>Abre Comparar en Curve Studio</h2></div>
+<div class="feat"><div><p class="lead">Comparar pone dos archivos de curvas en una sola gráfica y muestra dónde se diferencian. Úsalo para ver qué cambió entre dos calibraciones, por ejemplo dos asientos o dos ejecuciones de tu herramienta de calibración. Lee ambos archivos y no cambia ninguno.</p>
+<ol class="steps"><li><b>Abre una curva</b> desde la <a href="/es/guide/library-and-import/">pestaña Curvas</a> y luego abre Curve Studio desde la fila <b>Comparar y Batch Map</b>.</li><li><b>Toca Comparar</b> en el selector de arriba, que dice <b>Curva</b>, <b>Comparar</b>, <b>Batch Map</b>.</li><li><b>Lee el encabezado.</b> El archivo que tenías abierto es A. «Al tocar un archivo de la lista, pasa a B». El encabezado muestra «2 CURVAS SELECCIONADAS» cuando ambas están definidas.</li></ol>
+<p>Otra forma de entrar: en la biblioteca, mantén pulsada una curva para iniciar una selección, selecciona una segunda y luego toca Comparar.</p></div>
+<div class="shots one"><img alt="Curve Studio en modo Comparar con Living Room Main Seat como A, Living Room Front Row como B y los controles de escritura, intercambio y vista" srcset="/screenshots/compare-00-top-662.webp 662w, /screenshots/compare-00-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-00-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Comparar es Pro; en Free ves un candado, explicado al final de esta página. Las capturas de esta página provienen de la biblioteca de demostración que se usa con el receptor de demostración integrado, «Marantz CINEMA 30 (DEMO)».</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Elegir</div><h2>Elige la curva A y la curva B</h2></div>
+<div class="feat rev"><div><p class="lead">A y B tienen cada una un selector en el encabezado. Ábrelo para elegir cualquier .ady o .oca de tu biblioteca, o toca una fila de la lista bajo la gráfica para poner ese archivo en B.</p>
+<ol class="steps"><li><b>Abre el selector de B.</b> Enumera las demás curvas, como «Media Room», «Living Room - A1 Evo» y «Living Room - Front Row».</li><li><b>Toca un archivo.</b> La gráfica se redibuja con ambas curvas.</li><li><b>Cambia A de la misma forma</b> si quieres otra primera curva.</li></ol>
+<p>Cada fila de la lista indica el formato, el nombre, la herramienta que lo creó, el número de canales y la fecha, por ejemplo «ADY | Living Room - Front Row | Audyssey MultEQ Editor · 13 canales · 26 nov».</p></div>
+<div class="shots one"><img alt="Selector de curvas abierto en Comparar, con Media Room, el archivo de A1 Evo, Front Row y la muestra como opciones para B" srcset="/screenshots/compare-01-pick-662.webp 662w, /screenshots/compare-01-pick.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-01-pick.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «NexusDeck no pudo abrir 'nombre'. La comparación no ha cambiado.» significa que no se pudo leer el archivo que elegiste. «Nada que comparar. Las curvas seleccionadas no tienen datos de filtro que se puedan dibujar.» significa que ninguno de los archivos tiene un filtro que dibujar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Superpuestas</div><h2>Lee la gráfica superpuesta</h2></div>
+<div class="feat"><div><p class="lead">En <b>Superpuestas</b> ambas curvas comparten una gráfica, de un canal cada vez. «La línea continua es A, la discontinua es B. La barra de abajo muestra el tamaño de la diferencia, y cada diferencia con signo es B menos A».</p>
+<ol class="steps"><li><b>Elige el canal.</b> <b>Canal</b> empieza en <b>Frontal izquierdo</b>. El encabezado dice «CANAL FRONTAL IZQUIERDO - SUPERPUESTAS».</li><li><b>Fija el rango.</b> En <b>Rango de frecuencia mostrado</b>, mueve <b>Desde 20 Hz</b> y <b>Hasta 20 kHz</b> para acercarte a una parte de la banda. <b>Restablecer zoom</b> recupera de 20 Hz a 20 kHz.</li><li><b>Expórtala.</b> <b>CSV</b> abre «Exportar la curva dibujada» con Coma, Punto y coma o Tabulador, y puedes copiar o compartir el archivo.</li></ol></div>
+<div class="shots one"><img alt="Superposición de dos curvas en Frontal izquierdo con A continua y B discontinua, el selector de canal, CSV y los controles deslizantes del rango de frecuencia" srcset="/screenshots/compare-02-two-curves-662.webp 662w, /screenshots/compare-02-two-curves.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-02-two-curves.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «Nada que exportar entre 20 Hz y 20 kHz» cuando el canal dibujado no contiene datos. Cuando dos curvas están muy cerca, lee el análisis A / B de abajo para ver los números. Los detalles del CSV están en <a href="/es/guide/curve-page-and-charts/">Página de la curva y gráficas</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Diferencia</div><h2>La barra de diferencia</h2></div>
+<div class="feat rev"><div><p class="lead">Bajo la superposición, una barra recorre de 20 Hz a 20 kHz y muestra el tamaño de la diferencia entre A y B a lo largo de la banda. Úsala para ver dónde se separan dos calibraciones antes de leer ningún número.</p>
+<ol class="steps"><li><b>Desplázate</b> justo debajo de la gráfica hasta la barra con la etiqueta «Tamaño de la diferencia entre A y B».</li><li><b>Léela de izquierda a derecha</b>, de 20 Hz a 20 kHz.</li><li><b>Acerca el rango</b> con <b>Rango de frecuencia mostrado</b> para mirar más de cerca una parte.</li></ol></div>
+<div class="shots one"><img alt="Barra de diferencia bajo la gráfica superpuesta de 20 Hz a 20 kHz que muestra el tamaño de la diferencia entre la curva A y la curva B" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> La barra muestra el tamaño, no la dirección. Para el signo, lee B menos A en el análisis.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Análisis</div><h2>Análisis A / B</h2></div>
+<div class="feat"><div><p class="lead">Con exactamente dos curvas, Comparar añade <b>ANÁLISIS A / B</b>. «A es la primera curva, B la segunda. Cada diferencia es B menos A».</p>
+<ol class="steps"><li><b>DIFERENCIA GLOBAL.</b> Una línea sobre 200 frecuencias muestreadas. Aquí: «A y B están a menos de 0.1 dB entre sí en las 200 frecuencias muestreadas de 20 Hz a 20 kHz». Cuando difieren, indica la mayor diferencia, dónde cae y el tamaño medio.</li><li><b>CURSOR DE FRECUENCIA.</b> «Toca la gráfica para colocar el cursor, o mantén pulsado y arrastra a lo largo. El control deslizante mueve el mismo cursor». Los recuadros muestran FREC, CURVA A, CURVA B y B MENOS A.</li><li><b>PROMEDIOS POR BANDA.</b> Subgraves de 20 Hz a 60 Hz, Graves de 60 Hz a 250 Hz, Medios de 250 Hz a 800 Hz, Presencia de 800 Hz a 4 kHz, Agudos de 4 kHz a 20 kHz.</li><li><b>EN FRECUENCIAS FIJAS.</b> Una tabla de A, B y la diferencia en 12 puntos de 20 Hz a 20 kHz.</li></ol></div>
+<div class="shots one"><img alt="Análisis A y B con la línea de diferencia global, el cursor de frecuencia en 1 kHz y los promedios por banda de Subgraves a Agudos" srcset="/screenshots/compare-04-ab-analysis-662.webp 662w, /screenshots/compare-04-ab-analysis.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-04-ab-analysis.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Una banda puede indicar «sin datos» (un archivo no contiene nada ahí), «sin parte común» (A y B cubren partes distintas) o «ilegible» (un valor ahí no es un número). Un canal que falta en un archivo indica «no está en el archivo». El análisis da solo números; no dice qué curva suena mejor.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vista</div><h2>Cara a cara</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Lado a lado</b> dibuja A y B en dos gráficas, cada una titulada con su archivo, como «LIVING ROOM - MAIN SEAT» y «Audyssey .ady • Frontal izquierdo». Úsalo cuando dos líneas superpuestas son difíciles de distinguir.</p>
+<ol class="steps"><li><b>Toca Lado a lado</b> junto a <b>Superpuestas</b>.</li><li><b>Elige el canal</b> con <b>Canal</b>. Ambas gráficas lo siguen.</li><li><b>Toca Superpuestas</b> para volver a una sola gráfica y a la barra de diferencia.</li></ol></div>
+<div class="shots one"><img alt="Vista lado a lado con Living Room Main Seat y Living Room Front Row, cada una en su propia gráfica de Frontal izquierdo" srcset="/screenshots/compare-05-side-by-side-662.webp 662w, /screenshots/compare-05-side-by-side.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-05-side-by-side.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Lado a lado no tiene barra de diferencia. Vuelve a Superpuestas para verla.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Acciones</div><h2>Intercambiar, y escribir A o B en un preset</h2></div>
+<p class="lead">Tres botones están bajo los selectores de A y B.</p>
+<ol class="steps"><li><b>Intercambiar A y B</b> los cambia de sitio, así que cada cifra de B menos A cambia de signo.</li><li><b>Escribir A en el preset 1</b> inicia un envío normal del archivo A al Speaker Preset 1, con la misma hoja, confirmación y progreso que <a href="/es/guide/send-to-receiver/">Enviar al receptor</a>.</li><li><b>Escribir B en el preset 2</b> hace lo mismo con el archivo B y el Speaker Preset 2.</li></ol>
+<p>Para escribir ambos con una sola confirmación, usa <a href="/es/guide/batch-map/">Batch Map</a>. Para comparar lo último que enviaste a cada preset, usa «Comparar lo último enviado» en la pestaña Presets; usa los registros propios de la app y no lee nada del receptor. Consulta <a href="/es/guide/presets-and-backups/">Presets y copias de seguridad</a>.</p>
+<div class="note"><b>Qué puede salir mal.</b> Los botones de escritura reemplazan la calibración de ese preset. Cada escritura se confirma antes, y se guarda una copia del preset en Copias de seguridad.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tableta</div><h2>Comparar en una tableta</h2></div>
+<div class="feat"><div><p class="lead">En una tableta en horizontal, Comparar tiene espacio para los selectores, los botones de escribir e intercambiar y la gráfica en una sola pantalla.</p>
+<ol class="steps"><li><b>Gira la tableta en horizontal.</b></li><li><b>Usa los mismos controles</b>: <b>Superpuestas</b>, <b>Lado a lado</b>, <b>Canal</b> y <b>CSV</b>.</li></ol></div>
+<div class="shots one"><img alt="Comparar en una tableta en horizontal con ambas curvas elegidas, los botones de escribir e intercambiar y la gráfica superpuesta junto a ellos" srcset="/screenshots/tablet-05-compare-landscape-662.webp 662w, /screenshots/tablet-05-compare-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-05-compare-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>Comparar es una función Pro</h2></div>
+<div class="feat rev"><div><p class="lead">En Free, el modo Comparar muestra <b>La comparación de varias curvas es Pro</b>: «Los usuarios de Free pueden abrir cualquier entrada de la biblioteca para ver su respuesta en frecuencia. Superponer dos o más curvas para ver exactamente qué cambió entre calibraciones se desbloquea con Pro».</p>
+<ol class="steps"><li><b>Toca Desbloquear Pro</b> para comprar Pro, una compra única.</li><li><b>O toca Curva</b> para seguir viendo una curva a la vez, lo cual es gratis.</li></ol>
+<p>Consulta <a href="/es/guide/free-and-pro/">Free y Pro</a>.</p></div>
+<div class="shots one"><img alt="Comparar bloqueado en Free con el mensaje de Pro, el botón Desbloquear Pro y la lista de la biblioteca debajo" srcset="/screenshots/free-08-compare-locked-662.webp 662w, /screenshots/free-08-compare-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-08-compare-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si compraste Pro y sigues viendo el bloqueo, usa Restaurar compras en NexusDeck Pro dentro de Ajustes. Consulta <a href="/es/guide/troubleshooting/">Solución de problemas</a> y <a href="/es/guide/settings-and-about/">Ajustes y Acerca de</a>.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +359,20 @@
       <div class="eyebrow">Preguntas frecuentes</div>
       <h2>Preguntas y respuestas</h2>
     </div>
-    <details open><summary>¿Comparar es gratis?</summary><div class="body">No. La comparación de varias curvas forma parte de Pro.</div></details>
+    <details open><summary>¿Comparar es gratis?</summary><div class="body">No. La comparación de varias curvas es una función Pro. Free puede ver una curva a la vez en Curva.</div></details>
     <details><summary>¿Comparar cambia mis curvas?</summary><div class="body">No. Lee ambos archivos y muestra la diferencia. Ninguno de los dos cambia.</div></details>
-    <details><summary>¿Puedo comparar más de dos curvas?</summary><div class="body">Comparar funciona con un par, la curva A y la curva B.</div></details>
-    <details><summary>¿Qué dice el resumen?</summary><div class="body">Da la mayor diferencia (B menos A) y dónde se produce, y la diferencia media en las frecuencias muestreadas.</div></details>
+    <details><summary>¿En qué sentido se calcula la diferencia?</summary><div class="body">Cada diferencia con signo es B menos A. Intercambiar A y B invierte los signos.</div></details>
+    <details><summary>¿Comparar dice qué curva es mejor?</summary><div class="body">No. Da números por banda y frecuencia, sin veredicto sobre cuál suena mejor.</div></details>
+    <details><summary>¿Puedo enviar una curva comparada?</summary><div class="body">Sí. Escribir A en el preset 1 y Escribir B en el preset 2 inician un envío normal de ese archivo, con la hoja y la confirmación habituales.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/batch-map/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Mapa por lotes</h3><p>Pro: escribe un archivo en el Speaker Preset 1 y otro en el Preset 2 con una sola confirmación.</p></a>
+    </div>
   </div>
 </section>
 
@@ -323,7 +402,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Backups de predefinições: fazer backup de uma predefinição de colunas | NexusDeck</title>
+<meta name="description" content="Guarde uma Predefinição de colunas com Fazer backup agora ou antes de cada envio de .ady ou .oca, leia cada linha de backup, elimine os antigos e veja porque é que o restauro está indisponível hoje." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/pt/guide/preset-backups/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/preset-backups/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/preset-backups/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/preset-backups/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/preset-backups/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/preset-backups/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/preset-backups/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/preset-backups/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/preset-backups/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/preset-backups/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/preset-backups/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/preset-backups/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/preset-backups/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/preset-backups/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/preset-backups/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/preset-backups/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/preset-backups/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/preset-backups/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/preset-backups/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/preset-backups/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/preset-backups/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/preset-backups/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/preset-backups/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/preset-backups/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/preset-backups/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/preset-backups/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/preset-backups/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/preset-backups/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/preset-backups/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/preset-backups/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/preset-backups/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/preset-backups/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="pt_PT" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Backups de predefinições: fazer backup de uma predefinição de colunas | NexusDeck" />
+<meta property="og:description" content="Guarde uma Predefinição de colunas com Fazer backup agora ou antes de cada envio de .ady ou .oca, leia cada linha de backup, elimine os antigos e veja porque é que o restauro está indisponível hoje." />
+<meta property="og:url" content="https://nexusdeck.app/pt/guide/preset-backups/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Backups de predefinições: fazer backup de uma predefinição de colunas | NexusDeck" />
+<meta name="twitter:description" content="Guarde uma Predefinição de colunas com Fazer backup agora ou antes de cada envio de .ady ou .oca, leia cada linha de backup, elimine os antigos e veja porque é que o restauro está indisponível hoje." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Uma biblioteca de calibração para ficheiros .ady, .oca, Dirac Live e MultEQ-X, para receptores AV Denon e Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "pt"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/preset-backups/#article",
+      "headline": "Cópias de segurança das predefinições",
+      "description": "Guarde uma Predefinição de colunas com Fazer backup agora ou antes de cada envio de .ady ou .oca, leia cada linha de backup, elimine os antigos e veja porque é que o restauro está indisponível hoje.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/preset-backups/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "pt",
+      "image": "https://nexusdeck.app/screenshots/backups-01-empty.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/preset-backups/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Um backup de predefinição contém a minha curva de calibração?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Contém definições e detalhes das colunas. A app diz que não restaura a curva de calibração anterior, porque essa já foi substituída no receptor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso restaurar um backup de predefinição?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hoje não. Cada backup mostra Restauro indisponível, e a caixa de diálogo lista o que não se sabe, por isso nada é escrito de volta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como recupero uma calibração anterior?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Envie de novo o seu ficheiro .ady ou .oca guardado a partir da biblioteca. Isso conta como um envio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Fazer backup agora é uma funcionalidade Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Fazer backup agora e o backup antes de um envio de .ady ou .oca funcionam no Free e no Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso fazer backup da predefinição que não está ativa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não diretamente. Fazer backup agora guarda apenas a predefinição ativa, por isso mude primeiro para a outra predefinição."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Eliminar pergunta primeiro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Eliminar remove o backup de imediato e mostra Backup eliminado."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/preset-backups/#howto",
+  "name": "Como fazer backup de uma predefinição de colunas",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ative a predefinição",
+      "text": "Só a Predefinição de colunas ativa pode ser lida, por isso mude primeiro para ela, se necessário."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Abra Backups de predefinições",
+      "text": "Toque na linha Backups no separador Predefinições."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Toque em Fazer backup agora",
+      "text": "A app lê a predefinição ativa. Nada é enviado e a predefinição não é alterada."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Leia o resultado",
+      "text": "A app diz que o backup da predefinição foi feito, e surge uma nova linha na lista."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Início",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guia do utilizador",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cópias de segurança das predefinições",
+      "item": "https://nexusdeck.app/guide/preset-backups/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar para o conteúdo</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/pt/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Sem resultados para" data-i18n-language="Idioma">
+      <a href="/pt/features/">Funcionalidades</a>
+      <a href="/pt/guide/">Guia do utilizador</a>
+      <a href="/pt/guide/free-and-pro/">Gratuito e Pro</a>
+      <a href="/pt/guide/supported-receivers/">Recetores</a>
+      <a href="/pt/faq/">FAQ</a>
+      <a href="/pt/download/" class="cta">Transferir</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/pt/">Início</a> &rsaquo; <a href="/pt/guide/">Guia do utilizador</a> &rsaquo; Backups de predefinições</div>
+    <div class="eyebrow">Predefinições de alto-falantes</div>
+    <h1><span class="g">Backups</span> de predefinições</h1>
+    <p>O NexusDeck guarda as definições de uma Predefinição de colunas antes de cada envio de .ady ou .oca, e Fazer backup agora guarda uma manualmente. Um backup é um registo neste dispositivo. O restauro está indisponível, e a app diz porquê.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Visão geral</div><h2>O que é um backup de predefinição</h2></div>
+<div class="feat"><div><p class="lead">Um backup de predefinição é um registo das definições de uma Predefinição de colunas, guardado neste dispositivo. A app guarda um antes de cada envio de .ady ou .oca, e pode guardar um você mesmo com <b>Fazer backup agora</b>. É um registo para consultar e comparar, não uma forma de anular um envio.</p>
+<ol class="steps"><li><b>Contém definições das colunas.</b> A linha diz "definições das colunas guardadas" quando as distâncias, níveis e crossovers foram captados.</li><li><b>Não contém a curva de calibração.</b> As palavras da própria app: "NÃO restaura a curva de calibração anterior - essa já foi substituída no AVR. Para recuperar a calibração anterior, envie de novo o seu ficheiro de origem a partir da Biblioteca."</li><li><b>Fica neste dispositivo.</b> Está incluído num ficheiro de backup da biblioteca. Consulte <a href="/pt/guide/library-backup/">Backup da biblioteca</a>.</li></ol>
+<p>As capturas de ecrã desta página vêm do receptor de demonstração integrado.</p></div>
+<div class="shots one"><img alt="O ecrã Backups de predefinições do receptor de demonstração com Ainda sem backups e o botão Fazer backup agora" srcset="/screenshots/backups-01-empty-662.webp 662w, /screenshots/backups-01-empty.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-01-empty.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>O que pode correr mal.</b> Guarde na biblioteca os ficheiros .ady ou .oca que envia. São a única forma de repor uma calibração anterior, porque um backup não o consegue.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Aberta</div><h2>Abrir o ecrã Backups de predefinições</h2></div>
+<div class="feat rev"><div><p class="lead">Há três formas de entrar, e todas abrem o mesmo ecrã para o receptor em uso.</p>
+<ol class="steps"><li><b>A partir de Predefinições.</b> Toque na linha <b>Backups</b> no <a href="/pt/guide/presets-and-backups/">separador Predefinições</a>. Mostra a contagem, como "0 guardados".</li><li><b>A partir de Ligar.</b> Abra o menu do receptor em Receptores emparelhados e toque em <b>Backups de predefinições</b>.</li><li><b>A partir de Backup.</b> No separador Backup, toque em <b>Abrir backups de predefinições</b>.</li></ol>
+<p>Sem nada guardado, o ecrã diz "Ainda sem backups" e que um envio guarda aqui as definições da predefinição de colunas antes de escrever um ficheiro .ady ou .oca.</p></div>
+<div class="shots one"><img alt="O separador Predefinições com a linha Backups a mostrar 1 guardado, que abre o ecrã Backups de predefinições" srcset="/screenshots/presets-06-after-backup-662.webp 662w, /screenshots/presets-06-after-backup.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-06-after-backup.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode correr mal.</b> Se a lista não carregar, o ecrã diz "Os backups de predefinições não foram carregados." Saia e abra de novo. Remover um receptor também oculta os seus backups: "Os seus backups de predefinições já não podem ser abertos aqui depois de o remover, mesmo que o emparelhe de novo."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Manual</div><h2>Fazer cópia de segurança agora</h2></div>
+<div class="feat"><div><p class="lead"><b>Fazer backup agora</b> guarda a predefinição ativa sem enviar nada. Use-o antes de alterar coisas no receptor, para ter um registo de como a predefinição estava. Funciona no Free e no Pro.</p>
+<ol class="steps"><li><b>Ative a predefinição certa.</b> Só a predefinição ativa pode ser lida. Para fazer backup da outra, mude primeiro para ela. Consulte <a href="/pt/guide/switch-speaker-preset/">Mudar a predefinição de colunas</a>.</li><li><b>Toque em Fazer backup agora.</b> A dica diz "Guarda as definições da predefinição de colunas ativa. Nada é enviado e a predefinição não é alterada."</li><li><b>Leia o resultado.</b> "Foi feito backup da Predefinição de colunas 1." Surge uma nova linha no topo da lista.</li></ol></div>
+<div class="shots one"><img alt="Backups de predefinições após Fazer backup agora, com uma linha para a Predefinição de colunas 1, MultEQ XT32, definições das colunas guardadas e Restauro indisponível" srcset="/screenshots/backups-02-backed-up-662.webp 662w, /screenshots/backups-02-backed-up.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-02-backed-up.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode correr mal.</b> Nada é guardado quando a leitura falha. As mensagens são: "Nada foi guardado. O receptor não indicou qual a Predefinição de colunas ativa. Certifique-se de que está ligado e conectado e tente de novo.", "Nada foi guardado. A Predefinição de colunas mudou de {before} para {after} enquanto era lida. Tente de novo.", "Nada foi guardado. Não foi possível ler as definições das colunas da Predefinição de colunas {preset}. Certifique-se de que o receptor está ligado e conectado e tente de novo." e "O backup não terminou. Nada foi guardado." Fazer backup agora não acorda um receptor em modo de espera. Se a gravação funcionou mas faltaram partes, diz "...tem backup, mas as suas definições das colunas estavam incompletas: {gap}."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Automático</div><h2>O backup antes de um envio de curva</h2></div>
+<div><div><p class="lead">Cada envio de .ady ou .oca guarda primeiro a predefinição de destino. Não precisa de fazer nada. Funciona em Free e Pro.</p>
+<ol class="steps"><li><b>Inicie um envio.</b> A confirmação diz que uma cópia da predefinição é guardada primeiro, em Backups no separador Predefinições. Consulte <a href="/pt/guide/send-to-receiver/">Enviar uma curva</a>.</li><li><b>A app faz o backup.</b> Lê a predefinição antes de escrever o que quer que seja.</li><li><b>O envio termina.</b> A linha fica então marcada com o que a substituiu, como "substituído por "{name}"".</li></ol>
+<p>O Mapa em lote faz backup de cada predefinição antes de a escrever. Consulte <a href="/pt/guide/batch-map/">Mapa em lote</a>.</p></div>
+</div>
+<div class="note"><b>O que pode correr mal.</b> Se o backup falhou as definições das colunas, uma segunda caixa de diálogo pergunta se quer continuar, com <b>Cancelar</b> ou <b>Enviar mesmo assim</b>. Se o receptor não mudou para a predefinição certa para o backup, a app não escreve nada nessa predefinição. Uma linha só é marcada "substituído por" depois de o carregamento terminar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Linhas</div><h2>Ler uma linha de backup</h2></div>
+<div><div><p class="lead">Cada linha é um backup de uma predefinição.</p>
+<ol class="steps"><li><b>Título.</b> "Predefinição de colunas {preset} · {timestamp}".</li><li><b>Detalhes.</b> O nível MultEQ, a versão do formato de calibração e o estado das definições das colunas: "definições das colunas guardadas", "definições das colunas incompletas", "definições das colunas não captadas" ou "definições das colunas ilegíveis".</li><li><b>O que a substituiu.</b> "substituído por "{name}"", "substituído por um ficheiro da biblioteca", "substituído por um ficheiro da biblioteca (nome não lido)" ou "substituído por um ficheiro que já não está na biblioteca".</li><li><b>Outro modelo.</b> Um backup de outro modelo mostra "{model} (modelo diferente)".</li></ol>
+<p>Os valores de um backup alimentam também <a href="/pt/guide/speaker-settings/">Definições das colunas</a> para uma predefinição que não está ativa.</p></div>
+</div>
+<div class="note"><b>O que pode correr mal.</b> Uma linha marcada "definições das colunas não captadas" não tem tabela para mostrar. Guarde um novo com <b>Fazer backup agora</b> enquanto o receptor está ligado.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Restaurar</div><h2>Restauro indisponível, e porquê</h2></div>
+<div class="feat rev"><div><p class="lead">Cada cópia de segurança mostra hoje <b>Restauração indisponível</b>. Toque para ver porquê. A caixa de diálogo diz: "Esta cópia de segurança não pode ser reposta sem inventar valores. Nada é enviado para o recetor. Desconhecido:" e lista cada lacuna. Restaurar no recetor chega <a href="/pt/features/#coming-soon">em breve</a>.</p>
+<ol class="steps"><li><b>códigos de canal:</b> "o receptor comunica as definições como SL, SR e SW e aceita-as como SLA, SRA e SWMIX1; não foi medida nenhuma tabela entre os dois".</li><li><b>tamanhos das colunas:</b> "os tamanhos das colunas não são guardados; o receptor comunica cada grupo de colunas como YES, NO ou 2SP".</li><li><b>distâncias</b> e <b>níveis:</b> a mesma lacuna de códigos de canal acima.</li><li><b>crossovers:</b> "os crossovers são guardados por grupo de colunas, e não se sabe que canais um grupo abrange".</li><li><b>Não guardado com este backup:</b> indicador de Audyssey concluído, Dynamic EQ, nível de referência do Dynamic EQ, Dynamic Volume, definição do Dynamic Volume, MultEQ ligado ou desligado, curva MultEQ e Low frequency containment (LFC).</li></ol>
+<p>Toque em <b>OK</b> para fechar. Nada foi enviado.</p></div>
+<div class="shots one"><img alt="A caixa de diálogo Restauro indisponível a listar códigos de canal, tamanhos de colunas, distâncias, níveis, crossovers e definições Audyssey como desconhecidos" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode correr mal.</b> Não conte com um backup para desfazer um envio. Para recuperar uma calibração anterior, envie de novo o seu ficheiro guardado a partir da <a href="/pt/guide/library-and-import/">biblioteca</a>. Isso conta como um envio.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eliminar</div><h2>Eliminar um backup</h2></div>
+<div class="feat"><div><p class="lead">O menu de cada linha tem um item, <b>Eliminar</b>. Use-o para limpar backups antigos de que já não precisa.</p>
+<ol class="steps"><li><b>Toque no menu.</b> O botão à direita da linha, chamado <b>Mostrar menu</b> para leitores de ecrã.</li><li><b>Toque em Eliminar.</b> O backup é removido de imediato e a app diz "Backup eliminado".</li></ol></div>
+<div class="shots one"><img alt="O menu de uma linha de backup da Predefinição de colunas 1 no receptor de demonstração, aberto com um único item Eliminar" srcset="/screenshots/backups-04-menu-662.webp 662w, /screenshots/backups-04-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-04-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode correr mal.</b> Não há passo de confirmação nem anular. Se puder precisar do registo mais tarde, faça primeiro um <a href="/pt/guide/library-backup/">backup da biblioteca</a>, que inclui os backups de predefinições.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Cópia de segurança da biblioteca</div><h2>Backups de predefinições num ficheiro de backup da biblioteca</h2></div>
+<div class="feat rev"><div><p class="lead">No separador Backup, <b>Fazer backup agora</b> grava um ficheiro .ndbackup com "Curvas, medições, pastas, etiquetas e backups de predefinições num só ficheiro". É um botão diferente do de Backups de predefinições. Os ficheiros de backup da biblioteca são Pro.</p>
+<ol class="steps"><li><b>Abra o separador Backup.</b></li><li><b>Toque em Fazer backup agora.</b> Os backups e os nomes das predefinições viajam no ficheiro, associados ao modelo do receptor.</li><li><b>Restaure mais tarde.</b> <b>Restaurar a partir de backup</b> junta ou substitui a biblioteca num dispositivo.</li></ol></div>
+<div class="shots one"><img alt="O separador Predefinições no Free a mostrar Backups com 6 guardados para este receptor e a Predefinição 1 chamada Filmes" srcset="/screenshots/free-01-presets-662.webp 662w, /screenshots/free-01-presets.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-01-presets.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode correr mal.</b> No Free, o separador Backup mostra "Os ficheiros de backup da biblioteca são Pro". Os backups de predefinições neste dispositivo não são alterados por isso. Consulte <a href="/pt/guide/free-and-pro/">Free e Pro</a> para saber o que é Pro.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Perguntas frequentes</div>
+      <h2>Perguntas e respostas</h2>
+    </div>
+    <details open><summary>Um backup de predefinição contém a minha curva de calibração?</summary><div class="body">Não. Contém definições e detalhes das colunas. A app diz que não restaura a curva de calibração anterior, porque essa já foi substituída no receptor.</div></details>
+    <details><summary>Posso restaurar um backup de predefinição?</summary><div class="body">Hoje não. Cada backup mostra Restauro indisponível, e a caixa de diálogo lista o que não se sabe, por isso nada é escrito de volta.</div></details>
+    <details><summary>Como recupero uma calibração anterior?</summary><div class="body">Envie de novo o seu ficheiro .ady ou .oca guardado a partir da biblioteca. Isso conta como um envio.</div></details>
+    <details><summary>Fazer backup agora é uma funcionalidade Pro?</summary><div class="body">Não. Fazer backup agora e o backup antes de um envio de .ady ou .oca funcionam no Free e no Pro.</div></details>
+    <details><summary>Posso fazer backup da predefinição que não está ativa?</summary><div class="body">Não diretamente. Fazer backup agora guarda apenas a predefinição ativa, por isso mude primeiro para a outra predefinição.</div></details>
+    <details><summary>Eliminar pergunta primeiro?</summary><div class="body">Não. Eliminar remove o backup de imediato e mostra Backup eliminado.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continue a ler</div><h2>Guias relacionados</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pt/guide/presets-and-backups/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>O separador Predefinições</h3><p>A lista de predefinições, o distintivo ATIVA, Enviar uma curva para a predefinição N e as linhas que levam aos backups.</p></a>
+      <a class="gcard" href="/pt/guide/switch-speaker-preset/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>Alternar a predefinição de alto-falantes</h3><p>Torne ativa outra predefinição de alto-falantes, confirme a mudança e leia o que o receptor indica.</p></a>
+      <a class="gcard" href="/pt/guide/speaker-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><circle cx="12" cy="14" r="3"/><circle cx="12" cy="7.5" r="1"/></svg></div><h3>Definições das colunas</h3><p>Leia distâncias, níveis e crossovers de uma predefinição, dê um nome à predefinição e atualize a leitura.</p></a>
+      <a class="gcard" href="/pt/guide/compare-presets/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c4-8 6 2 9-3s6 0 9-5"/><path d="M3 20c4-6 6 1 9-2s6 0 9-3" opacity=".6"/></svg></div><h3>Comparar predefinições</h3><p>Veja que curvas esta app enviou por último para a predefinição 1 e a predefinição 2, e compare-as com Comparar últimos enviados.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Todas as calibrações num só sítio</h2>
+    <p class="lead" style="margin:0 auto 26px">O NexusDeck vai chegar ao Android, iPhone, iPad, Mac e Windows. Veja em que ponto está cada loja.</p>
+    <div class="badges">
+      <a class="store" href="/pt/download/#google-play" data-store="google-play"><span class="sk">Brevemente na</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/pt/download/#app-store" data-store="app-store"><span class="sk">Brevemente na</span><span class="sn">App Store</span></a>
+      <a class="store" href="/pt/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Brevemente na</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/pt/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Brevemente na</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/pt/guide/">Guia do Utilizador</a>
+      <a href="/pt/faq/">FAQ</a>
+      <a href="/pt/download/">Transferir</a>
+      <a href="/pt/guide/troubleshooting/">Resolução de problemas</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Suporte</a>
+      <a href="/pt/guide/privacy-and-data/">Privacidade e dados</a>
+      <a href="https://www.miyarahub.com/privacy.html">Política de privacidade</a>
+      <a href="https://www.miyarahub.com/terms.html">Termos de utilização</a>
+      <a href="/pt/legal/">Informações legais e marcas registadas</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é uma app independente e não é afiliado, aprovado nem patrocinado por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou qualquer outra empresa ou programador mencionado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registadas da Sound United LLC. Dirac e Dirac Live são marcas registadas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de programadores independentes. Todos os nomes são usados apenas para identificar os ficheiros que o NexusDeck lê e os receptores e plataformas com que funciona.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

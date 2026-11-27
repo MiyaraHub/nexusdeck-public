@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>故障排除 - NexusDeck</title>
-<meta name="description" content="解决 NexusDeck 的常见问题：找不到接收机、发送被阻止、接收机处于待机、免费发送次数用完，以及接收机详情无法读取。" />
+<title>发送、配对和 Dirac Live 的故障排除 | NexusDeck</title>
+<meta name="description" content="根据你看到的消息解决 NexusDeck 的问题：找不到接收机、已阻止的文件、待机、被锁定的免费发送、“无法恢复”以及 Dirac Live 端口错误。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="故障排除 - NexusDeck" />
-<meta property="og:description" content="解决 NexusDeck 的常见问题：找不到接收机、发送被阻止、接收机处于待机、免费发送次数用完，以及接收机详情无法读取。" />
+<meta property="og:title" content="发送、配对和 Dirac Live 的故障排除 | NexusDeck" />
+<meta property="og:description" content="根据你看到的消息解决 NexusDeck 的问题：找不到接收机、已阻止的文件、待机、被锁定的免费发送、“无法恢复”以及 Dirac Live 端口错误。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hans/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="故障排除 - NexusDeck" />
-<meta name="twitter:description" content="解决 NexusDeck 的常见问题：找不到接收机、发送被阻止、接收机处于待机、免费发送次数用完，以及接收机详情无法读取。" />
+<meta name="twitter:title" content="发送、配对和 Dirac Live 的故障排除 | NexusDeck" />
+<meta name="twitter:description" content="根据你看到的消息解决 NexusDeck 的问题：找不到接收机、已阻止的文件、待机、被锁定的免费发送、“无法恢复”以及 Dirac Live 端口错误。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "面向 Denon 和 Marantz AV 接收机的校准文件库。",
+      "description": "一个用于 .ady、.oca、Dirac Live 和 MultEQ-X 文件的校准库，适用于 Denon 和 Marantz AV 接收机。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "故障排除",
-      "description": "解决 NexusDeck 的常见问题：找不到接收机、发送被阻止、接收机处于待机、免费发送次数用完，以及接收机详情无法读取。",
+      "description": "根据你看到的消息解决 NexusDeck 的问题：找不到接收机、已阻止的文件、待机、被锁定的免费发送、“无法恢复”以及 Dirac Live 端口错误。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "zh-Hans"
+      "inLanguage": "zh-Hans",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "为什么发送提示未发送任何内容？",
+      "name": "为什么扫描找不到我的接收机？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "当应用无法确保安全时，例如接收机处于待机状态或尚未报告型号，它会拒绝发送。请阅读提示，排除原因后重试。"
+        "text": "它可能在另一个网络上，或者没有对外宣告自己。请在接收机上开启网络控制，或通过 IP 地址添加它。"
       }
     },
     {
       "@type": "Question",
-      "name": "为什么扬声器预设 2 被锁定？",
+      "name": "为什么我的文件对接收机显示“已阻止”？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "在免费版中，发送只发往扬声器预设 1，编辑后的曲线也只发往预设 1。Pro 版解锁任意扬声器预设的文件发送。"
+        "text": "它是为另一个型号或 MultEQ 版本制作的。接收机会拒绝为另一种机型制作的文件。请发送为这台接收机制作的文件。"
       }
     },
     {
       "@type": "Question",
-      "name": "我用完了全部 15 次免费发送。还能再获得吗？",
+      "name": "为什么我无法恢复预设备份？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "计数是终身总数，重新安装后依然保留。Pro 版会解除限制。请参阅免费版与 Pro 版。"
+        "text": "目前每个预设备份都显示“无法恢复”，因为写回它就意味着要编造接收机没有报告的值。"
       }
     },
     {
       "@type": "Question",
-      "name": "在哪里获得帮助？",
+      "name": "Dirac Live 端口错误是什么意思？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "“设置 > 关于 > 支持与社区”中有 Discord 社区和一个可分享的日志压缩包。"
+        "text": "接收机没有在它的 Dirac Live 端口上响应。请把它打开，等它完全启动，然后重试。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么 Free 中的发送被暂停？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "无法读取免费发送次数。点按“再次检查”；应用从不把未读取到的次数当作零。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "遇到故障如何获得帮助？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "从“关于”导出所有相关日志，并连同确切的消息一起通过电子邮件发送给支持团队。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "如何修复 NexusDeck 找不到接收机的问题",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "检查网络",
+      "text": "让设备与接收机连接同一个 Wi-Fi 网络。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "开启网络控制",
+      "text": "在接收机的网络设置中，把网络控制或网络待机设为开。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "再次扫描",
+      "text": "在“添加接收机”面板上点按“再次扫描”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "通过 IP 地址添加",
+      "text": "输入接收机的地址并点按“通过 IP 地址添加”。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "检查地址",
+      "text": "如果没有任何响应，请把地址与接收机的网络信息界面核对。"
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/zh-hans/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="菜单" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜索指南…" data-i18n-empty="没有找到匹配项：" data-i18n-language="语言">
+      <a href="/zh-hans/features/">功能</a>
       <a href="/zh-hans/guide/">用户指南</a>
       <a href="/zh-hans/guide/free-and-pro/">免费版和 Pro</a>
       <a href="/zh-hans/guide/supported-receivers/">接收机</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/zh-hans/">首页</a> &rsaquo; <a href="/zh-hans/guide/">用户指南</a> &rsaquo; 故障排除</div>
     <div class="eyebrow">设置与帮助</div>
     <h1>故障<span class="g">排除</span></h1>
-    <p>找到你看到的提示，然后阅读它的含义和该怎么做。这里的每一行都来自应用自己的措辞。</p>
+    <p>找到你看到的消息，然后阅读它的原因和带编号的解决办法。这里引用的每条消息都是应用自己的措辞。</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">查找接收机</div><h2>扫描和配对问题</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>你看到的内容</th><th>怎么做</th></tr></thead>
-      <tbody>
-        <tr><td>没有接收机响应扫描</td><td>按 IP 地址添加。它可能在另一个网络中，或没有主动广播自己。</td></tr>
-        <tr><td>该地址上没有任何设备以 Denon 或 Marantz 接收机的身份响应</td><td>检查地址，并确认此设备在同一网络中。</td></tr>
-        <tr><td>在 iOS 上扫描和 IP 输入都失败</td><td>在 iOS 的“设置 > 隐私与安全性 > 本地网络”中允许本地网络。</td></tr>
-        <tr><td>两种搜索中只有一种能运行</td><td>Android 可能在阻止组播回复。请按 IP 地址添加接收机。</td></tr>
-        <tr><td>NexusDeck 免费版可配对一台接收机，外加演示接收机</td><td>解锁 Pro 可配对更多。</td></tr>
-        <tr><td>接收机不再响应</td><td>使用接收机菜单中的“刷新接收机详情”或“查找此接收机”。检查网络待机是否已开启。</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">发送</div><h2>为什么没有发送任何内容</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>你看到的内容</th><th>怎么做</th></tr></thead>
-      <tbody>
-        <tr><td>接收机处于待机状态。未发送任何内容。</td><td>开机后重试。NexusDeck 不会唤醒接收机。</td></tr>
-        <tr><td>“设置”中已关闭接收机写入，因此未发送任何内容。</td><td>写入默认开启。开关在“关于”的调试菜单中。</td></tr>
-        <tr><td>接收机没有报告它的 MultEQ 版本</td><td>在“连接”中刷新接收机，然后重试。</td></tr>
-        <tr><td>未读取到型号，因此不知道它们是否匹配</td><td>刷新接收机，然后重试。</td></tr>
-        <tr><td>.oca 文件被阻止</td><td>接收机没有已知的滤波器布局。请改为发送 .ady 文件。</td></tr>
-        <tr><td>发送到扬声器预设 2 是 Pro 功能</td><td>发送到扬声器预设 1，或解锁 Pro。</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">完整流程请参阅<a href="/zh-hans/guide/send-to-receiver/">发送到你的接收机</a>。</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">限制</div><h2>免费发送与计数</h2></div>
-    <p class="lead">免费版在应用的整个使用期内允许 15 次发送，且仅限扬声器预设 1。Dirac Live 发送也计入。演示接收机从不占用次数。如果无法读取计数，发送会暂停，绝不会假定为零。如果你的 Pro 状态看起来不对，请在“设置”中点按“再次检查”或“恢复购买”。</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">仍然解决不了</div><h2>获取支持</h2></div>
-    <p class="lead">打开“设置 > 关于 > 支持与社区”并导出<b>所有相关日志</b>。网络地址、MAC 地址、序列号和网络名称在压缩包中始终被隐去。接收机菜单中还有<b>诊断探测</b>。它会对电源和可达性进行检查，报告发送到哪里由你选择。</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">查找接收机</div><h2>扫描找不到接收机</h2></div>
+<div><p class="lead"><b>原因。</b>你看到“没有接收机响应扫描。它可能在另一个网络上，或没有对外宣告自己。请在下方通过 IP 地址添加。”扫描会监听宣告自身的 Denon 和 Marantz 接收机。位于另一个网络的接收机，或关闭了网络控制的接收机，不会响应。在某些手机上，Android 会阻止多播回复，应用会说两种搜索中只有一种能够运行。</p><ol class="steps"><li><b>检查网络。</b>让手机或平板与接收机连接同一个 Wi-Fi 网络，而不是访客网络。</li><li><b>开启网络控制。</b>在接收机的网络设置菜单中，把网络控制或网络待机设为开，这样它在待机时也会响应。</li><li><b>点按“再次扫描”。</b>等待扫描完成。</li><li><b>通过 IP 地址添加。</b>从接收机的网络信息界面读取地址，在<b>IP 地址</b>中输入，并点按<b>通过 IP 地址添加</b>。</li></ol></div>
+<div class="note"><b>可能出什么问题。</b>在 iPhone 或 iPad 上，如果你对本地网络访问回答了“不允许”，请在 iOS 设置 > 隐私与安全性 > 本地网络中打开 NexusDeck。如果扫描根本无法启动，请直接进行第 4 步。完整步骤见<a href="/zh-hans/guide/connect-a-receiver/">连接接收机</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">查找接收机</div><h2>你输入的地址没有任何响应</h2></div>
+<div class="feat"><div><p class="lead"><b>原因。</b>你看到“{address} 处没有任何设备作为 Denon 或 Marantz 接收机响应。请检查地址，并确认此设备在同一网络上。”配对之前，应用会向该地址询问它的设备信息。那里没有任何设备作为 Denon 或 Marantz 接收机响应：可能是地址输错了，接收机换到了新地址，或者该地址上是另一台设备。</p><ol class="steps"><li><b>检查地址。</b>把它与接收机自己的网络信息界面逐位核对。</li><li><b>检查网络。</b>运行 NexusDeck 的设备必须在同一个网络中。</li><li><b>重新输入并点按“通过 IP 地址添加”。</b>如果你输入的是名称而不是数字，并看到“这不是 IP 地址或主机名。”，请输入数字地址。</li></ol></div>
+<div class="shots one"><img alt="“添加接收机”面板，显示一条红色消息，说明所输入的地址处没有任何设备作为 Denon 或 Marantz 接收机响应" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>已配对但地址改变的接收机，可以通过“连接”中它菜单里的<b>重新查找此接收机</b>再次找到。只有 MAC 或序列号完全匹配时，应用才会移动已存储的地址。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">电源</div><h2>接收机处于待机，或无法读取其电源状态</h2></div>
+<div><p class="lead"><b>原因。</b>发送、预设读取或备份都需要接收机开机。你可能会看到“接收机处于待机”、“接收机处于待机。没有发送任何内容。请把它打开后重试。”或“无法读取接收机是否开机（Telnet，端口 23）。没有发送任何内容。请检查它是否在网络上，然后重试。”</p><ol class="steps"><li>应用提供时<b>点按“开机”</b>，或用遥控器把接收机打开。</li><li><b>等它启动。</b>如果你看到“接收机没有在 {seconds} 秒内报告已开机。没有发送其他任何内容。”，请再多等一会儿。</li><li><b>查看顶部栏。</b>电源状态应显示<b>开</b>。<b>离线</b>或<b>未知</b>表示应用无法连接到它，请检查网络。</li><li><b>重试。</b>重复发送或读取。</li></ol></div>
+<div class="note"><b>可能出什么问题。</b>显示“Preset ?”的预设标签表示“接收机没有回答哪个扬声器预设处于启用状态。它可能不在网络上，或者正忙。”请稍等，然后在“连接”中它的页面上使用<b>刷新接收机详情</b>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>文件对另一款接收机型号显示“已阻止”</h2></div>
+<div class="feat rev"><div><p class="lead"><b>原因。</b>在文件列表中你会看到一行“已阻止”，例如“已阻止：此文件针对 Marantz SR8012，但已配对的 AVR 是 CINEMA 30 (DEMO)。AVR 会在底层机型检查时拒绝这次发送。”.ady 文件是为某一款接收机型号制作的。接收机会自行检查，并拒绝为另一种机型制作的文件。</p><ol class="steps"><li><b>选对文件。</b>发送为你的接收机制作的文件。</li><li><b>或者制作一个新的。</b>如消息所说，针对这台接收机运行校准应用并导出新的校准。</li><li><b>导入它。</b>在“曲线”标签页添加新文件，然后发送。</li></ol></div>
+<div class="shots one"><img alt="“发送到 Preset 1”文件列表，其中为 Marantz SR8012 制作的 .ady 显示“已阻止”一行，位于 CINEMA 30 的文件之上" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>演示截图中也显示了示例文件，“无，示例文件无法发送”。它从不会发送到任何接收机。参见<a href="/zh-hans/guide/send-to-receiver/">发送到接收机</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>因 MultEQ 版本、.oca 或未读取到的值而被阻止</h2></div>
+<div><p class="lead"><b>原因。</b>发送面板显示以下之一：“已阻止：文件针对 {tier}（接口版本 {n}）；AVR 报告为 {tier}（接口版本 {n}）。”、“已阻止：{receiver} 没有报告它的 MultEQ 版本，所以不知道此文件是否适合它。”或“已阻止：没有读取到文件的型号（{model}）或接收机的型号（{model}），所以不知道两者是否匹配。”应用从不猜测。当它无法证明文件适合时，上传会关闭。.oca 只能发送到 MultEQ XT32 接收机，因为应用不了解其他滤波器布局。</p><ol class="steps"><li><b>刷新接收机。</b>在“连接”中打开该接收机并点按<b>刷新接收机详情</b>。你会看到“接收机详情已重新读取。上次同步时间已更新。”</li><li><b>再次打开发送面板。</b>如果结论现在显示为“兼容”，就可以发送。</li><li><b>如果级别确实不同，</b>请使用为这台接收机的 MultEQ 版本制作的文件。</li></ol></div>
+<div class="note"><b>可能出什么问题。</b>“警告”结论，例如固件接口版本不同或未报告，仍然允许你在确认后发送。之后请在接收机上检查结果。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>Free 的限制：Preset 2、发送次数用完、第二台接收机</h2></div>
+<div><p class="lead"><b>原因。</b>Free 只能发送到 Speaker Preset 1，在应用的整个生命周期内共 15 次。你可能会看到“发送到 Speaker Preset 2 是 Pro 功能。”、“你已用完全部 15 次免费发送。”或“无法读取你的免费发送次数，所以发送已暂停。”Free 还只能配对一台接收机，外加演示接收机。</p><ol class="steps"><li><b>对于无法读取的次数，</b>稍等片刻后点按<b>再次检查</b>。应用从不把未读取到的次数当作零。</li><li><b>对于 Preset 2 或用完的次数，</b>请发送到演示接收机练习（这从不消耗发送次数），或解锁 Pro。</li><li><b>对于第二台接收机，</b>先在“连接”中从它的菜单里移除第一台，再配对另一台。</li><li><b>如果你已经购买了 Pro，</b>请在设置中点按<b>恢复购买</b>。</li></ol></div>
+<div class="note"><b>可能出什么问题。</b>商店故障会给出各自的原因，例如“商店在此账户下没有找到 Pro 购买记录，所以没有恢复 Pro。”参见 <a href="/zh-hans/guide/free-and-pro/">Free 与 Pro</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>接收机写入已关闭</h2></div>
+<div><p class="lead"><b>原因。</b>你看到“设置中已关闭接收机写入，所以没有发送任何内容。”或“此设备上已关闭 AVR 写入。”“关于”的隐藏调试部分中的一个开关会停止所有写入。它默认是开启的，所以是有人把它关掉了。</p><ol class="steps"><li><b>打开“关于”。</b>设置 > <b>关于 NexusDeck</b>。</li><li><b>解锁调试。</b>连续点按版本行七次。</li><li><b>重新开启写入。</b>在调试中找到接收机写入开关并把它打开，然后重试。</li></ol></div>
+<div class="note"><b>可能出什么问题。</b>写入关闭时，Dirac Live 的发送按钮也会隐藏。更多内容见<a href="/zh-hans/guide/about/">关于、法律信息与崩溃报告</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">发送</div><h2>发送失败，或接收机卡住</h2></div>
+<div><p class="lead"><b>原因。</b>发送是逐步进行的，可能需要几分钟。如果网络中断、接收机进入待机，或它给出应用无法读取的回复，发送会以<b>发送失败</b>停止。接收机也可能一直显示“Audyssey App, use mobile”。</p><ol class="steps"><li><b>阅读消息。</b>它会说明哪些内容已写入、哪些没有。发送之前做的预设备份在你的备份历史中。</li><li><b>如果接收机卡住，</b>请在接收机上把它关闭再打开。</li><li><b>检查文件。</b>立即以解析错误失败的发送，可能来自缺少字段的较旧 .ady。请在 MultEQ Editor 中打开它并重新导出。</li><li><b>再次发送。</b>如果失败两次，请发送<a href="/zh-hans/guide/logs-and-support/">所有相关日志</a>。</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">备份</div><h2>预设备份上的“无法恢复”</h2></div>
+<div class="feat"><div><p class="lead"><b>原因。</b>目前每个预设备份都显示<b>无法恢复</b>。点按它，应用会提示“若不编造数值，就无法把此备份写回。没有向接收机发送任何内容。未知项：”后面跟着一个列表，例如接收机以一种方式报告却以另一种方式接收的通道代码、未存储的扬声器大小，以及未随备份存储的 Audyssey 设置。</p><ol class="steps"><li><b>阅读列表。</b>每一行都写明一个值以及它未知的原因。</li><li><b>点按“好”。</b>不会发送任何内容。</li><li><b>在接收机上设置这些值。</b>把备份当作该预设内容的记录。请用 AVR Maestro 或接收机自己的菜单更改电平、距离和分频。</li></ol></div>
+<div class="shots one"><img alt="“无法恢复”对话框，列出应用无法写回的值，例如通道代码、扬声器大小、距离和 Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什么问题。</b>这不是故障。应用拒绝写入它必须编造的值。参见<a href="/zh-hans/guide/preset-backups/">预设备份</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live 端口没有响应，或捕获失败</h2></div>
+<div><p class="lead"><b>原因。</b>Dirac Live 发送使用接收机自己的 Dirac Live 端口，应用在运行时发现该端口。你可能会看到“接收机没有在它的 Dirac Live 端口上响应。请把它打开后重试。”或“捕获未通过检查，所以没有发送任何内容。”</p><ol class="steps"><li><b>把接收机打开</b>，等它完全启动，然后重试。</li><li><b>检查捕获。</b>它必须是你自己录制的 Dirac Live 发送，即 pcap 或 pcapng 文件。如果它未通过检查，请重新录制。</li><li><b>不要重试已停止的提交。</b>应用会提示“不要重试在提交步骤停止的发送。请等接收机稳定下来，然后读取该槽位。”</li></ol></div>
+<div class="note"><b>可能出错的地方。</b>发送结果会显示“已保留”“未保留”或“未知”。只有“已保留”才表示已保存；出现“未保留”或“未知”时，请先在 Dirac Live 卡片上读取槽位，再重新发送。发送后，接收机也可能在最长 2 分钟内忽略预设更改。请参阅 <a href="/zh-hans/guide/dirac-live/">Dirac Live</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">导入</div><h2>导入时文件被拒绝</h2></div>
+<div><p class="lead"><b>原因。</b>应用读取 .ady 和 .oca 曲线，以及 .frd、REW .txt、.liveproject 和 .mqx 测量，最大 100 MB。其他任何内容都会被拒绝，不导入任何东西。</p><ol class="steps"><li><b>REW .mdat。</b>“NexusDeck 不读取 REW .mdat 项目。”请在 REW 中把测量导出为 .frd 或文本，然后导入它。</li><li><b>类型错误。</b>“无法识别文件格式。”请对照<a href="/zh-hans/guide/library-and-import/">资料库与导入</a>检查扩展名。</li><li><b>太大。</b>消息会写明大小和上限。请导出较小的文件。</li><li><b>Free 中的第四条曲线。</b>“NexusDeck Free 保留三个曲线文件，外加示例文件。”请移除一个，或解锁 Pro。</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">仍然解决不了</div><h2>仍然解决不了</h2></div>
+<div><p class="lead"><b>原因。</b>此页面没有该消息，或某个解决办法没有奏效。</p><ol class="steps"><li><b>收集日志。</b>设置 > 关于 NexusDeck > 支持与社区 > <b>所有相关日志</b>。</li><li><b>发送它们。</b>点按<b>电子邮件</b>，并描述你做了什么以及确切的消息。</li><li><b>或者向社区求助</b>，使用 <b>Discord 社区</b>。步骤见<a href="/zh-hans/guide/logs-and-support/">日志与支持</a>。</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">常见问题</div>
       <h2>常见问题解答</h2>
     </div>
-    <details open><summary>为什么发送提示未发送任何内容？</summary><div class="body">当应用无法确保安全时，例如接收机处于待机状态或尚未报告型号，它会拒绝发送。请阅读提示，排除原因后重试。</div></details>
-    <details><summary>为什么扬声器预设 2 被锁定？</summary><div class="body">在免费版中，发送只发往扬声器预设 1，编辑后的曲线也只发往预设 1。Pro 版解锁任意扬声器预设的文件发送。</div></details>
-    <details><summary>我用完了全部 15 次免费发送。还能再获得吗？</summary><div class="body">计数是终身总数，重新安装后依然保留。Pro 版会解除限制。请参阅<a href="/zh-hans/guide/free-and-pro/">免费版与 Pro 版</a>。</div></details>
-    <details><summary>在哪里获得帮助？</summary><div class="body">“设置 > 关于 > 支持与社区”中有 Discord 社区和一个可分享的日志压缩包。</div></details>
+    <details open><summary>为什么扫描找不到我的接收机？</summary><div class="body">它可能在另一个网络上，或者没有对外宣告自己。请在接收机上开启网络控制，或通过 IP 地址添加它。</div></details>
+    <details><summary>为什么我的文件对接收机显示“已阻止”？</summary><div class="body">它是为另一个型号或 MultEQ 版本制作的。接收机会拒绝为另一种机型制作的文件。请发送为这台接收机制作的文件。</div></details>
+    <details><summary>为什么我无法恢复预设备份？</summary><div class="body">目前每个预设备份都显示“无法恢复”，因为写回它就意味着要编造接收机没有报告的值。</div></details>
+    <details><summary>Dirac Live 端口错误是什么意思？</summary><div class="body">接收机没有在它的 Dirac Live 端口上响应。请把它打开，等它完全启动，然后重试。</div></details>
+    <details><summary>为什么 Free 中的发送被暂停？</summary><div class="body">无法读取免费发送次数。点按“再次检查”；应用从不把未读取到的次数当作零。</div></details>
+    <details><summary>遇到故障如何获得帮助？</summary><div class="body">从“关于”导出所有相关日志，并连同确切的消息一起通过电子邮件发送给支持团队。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">继续阅读</div><h2>相关指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hans/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>设置</h3><p>主题、强调色、文字大小、语言、Pro 卡片、演示接收机、文件夹和标签，以及“删除所有数据”。</p></a>
+      <a class="gcard" href="/zh-hans/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>关于、法律声明与崩溃报告</h3><p>“关于”画面：版本、支持的格式、支持链接、商标声明和崩溃报告。</p></a>
+      <a class="gcard" href="/zh-hans/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>日志与支持</h3><p>通过“下载”、“分享”或“邮件”发送所有相关日志，查看 zip 里有什么，并联系支持。</p></a>
+      <a class="gcard" href="/zh-hans/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>隐私与数据</h3><p>无需账户，没有广告。哪些内容留在你的设备上，哪些可能离开设备，以及崩溃报告如何运作。</p></a>
+    </div>
   </div>
 </section>
 
@@ -332,9 +404,9 @@
       <a href="/zh-hans/guide/privacy-and-data/">隐私与数据</a>
       <a href="https://www.miyarahub.com/privacy.html">隐私政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用条款</a>
-      <a href="/zh-hans/legal/">法律与商标</a>
+      <a href="/zh-hans/legal/">法律声明与商标</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本网站提及的任何其他公司或开发者均无关联，也未获得其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者制作的工具。所有名称仅用于说明 NexusDeck 读取哪些文件，以及适用于哪些接收机和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是一款独立应用，与 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本站提及的任何其他公司或开发者均无关联，也未获其认可或赞助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的注册商标。Dirac 和 Dirac Live 是 Dirac Research AB 的注册商标。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商标。Google Play、Android 和 Firebase 是 Google LLC 的商标。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集团的商标。A1 Evo、AcoustiX 和 REW 是独立开发者的工具。所有名称仅用于说明 NexusDeck 读取的文件，以及它支持的接收机和平台。</div>
   </div>
 </footer>
 

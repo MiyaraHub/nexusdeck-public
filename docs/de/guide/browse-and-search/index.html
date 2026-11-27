@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kurvenbibliothek durchsuchen, filtern und sortieren | NexusDeck</title>
+<meta name="description" content="Jede Kurve in NexusDeck finden: Namen, Notizen und Tags durchsuchen, nach .ady, .oca, Markiert oder Ordner filtern, die Sortierung ändern und zur Rasteransicht wechseln." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/de/guide/browse-and-search/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/browse-and-search/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/browse-and-search/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/browse-and-search/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/browse-and-search/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/browse-and-search/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/browse-and-search/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/browse-and-search/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/browse-and-search/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/browse-and-search/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/browse-and-search/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/browse-and-search/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/browse-and-search/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/browse-and-search/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/browse-and-search/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/browse-and-search/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/browse-and-search/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/browse-and-search/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/browse-and-search/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/browse-and-search/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/browse-and-search/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Kurvenbibliothek durchsuchen, filtern und sortieren | NexusDeck" />
+<meta property="og:description" content="Jede Kurve in NexusDeck finden: Namen, Notizen und Tags durchsuchen, nach .ady, .oca, Markiert oder Ordner filtern, die Sortierung ändern und zur Rasteransicht wechseln." />
+<meta property="og:url" content="https://nexusdeck.app/de/guide/browse-and-search/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kurvenbibliothek durchsuchen, filtern und sortieren | NexusDeck" />
+<meta name="twitter:description" content="Jede Kurve in NexusDeck finden: Namen, Notizen und Tags durchsuchen, nach .ady, .oca, Markiert oder Ordner filtern, die Sortierung ändern und zur Rasteransicht wechseln." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Eine Kalibrierungsbibliothek für .ady-, .oca-, Dirac Live- und MultEQ-X-Dateien, für AV-Receiver von Denon und Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "de"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/browse-and-search/#article",
+      "headline": "Ihre Kurven durchsuchen und sortieren",
+      "description": "Jede Kurve in NexusDeck finden: Namen, Notizen und Tags durchsuchen, nach .ady, .oca, Markiert oder Ordner filtern, die Sortierung ändern und zur Rasteransicht wechseln.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/browse-and-search/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "de",
+      "image": "https://nexusdeck.app/screenshots/library-11-search.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/browse-and-search/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was durchsucht die Suche?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kurvennamen, Ihre Notizen und Ihre Tags. Sie liest nicht in der Kalibrierdatei."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was zeigt der Chip Markiert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kurven mit einem Stern oder mehr. Unbewertete Kurven sind ausgeblendet, solange er an ist."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Warum hat sich meine Sortierung geändert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard ist Neueste zuerst, bis Sie eine Kurve bewerten. Dann wird es Beste Bewertung zuerst. Wählen Sie eine andere Reihenfolge unter Weitere Aktionen, Sortierung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie hebe ich alle Filter auf einmal auf?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tippen Sie auf den Chip Filter zurücksetzen am Ende der Chip-Reihe. Er löscht die Suche und jeden Chip."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Woher kommen die Ordner-Chips?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck legt jeden Import in einen Hersteller-Ordner wie Audyssey oder A1 Evo / AcoustiX. Auch Ihre eigenen Ordner bekommen Chips."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/browse-and-search/#howto",
+  "name": "So finden Sie eine Kurve in der NexusDeck-Bibliothek",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Suche",
+      "text": "Tippen Sie im Tab Kurven auf das Suchfeld und geben Sie einen Teil eines Namens, einer Notiz oder eines Tags ein."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Mit einem Chip filtern",
+      "text": "Tippen Sie auf .ady, .oca, Markiert, einen Ordner-Chip oder einen Tag-Chip, um die Liste einzugrenzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Die Reihenfolge ändern",
+      "text": "Öffnen Sie Weitere Aktionen, tippen Sie auf Sortierung und wählen Sie Neueste zuerst, Beste Bewertung zuerst oder Name (A -> Z)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Eine Mindestbewertung festlegen",
+      "text": "Öffnen Sie Weitere Aktionen, tippen Sie auf Nach Bewertung filtern und wählen Sie eine Mindestzahl an Sternen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Das Layout wechseln",
+      "text": "Öffnen Sie Weitere Aktionen und tippen Sie auf Rasteransicht oder Listenansicht."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Benutzerhandbuch",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Durchsuchen und sortieren",
+      "item": "https://nexusdeck.app/guide/browse-and-search/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/features/">Funktionen</a>
+      <a href="/de/guide/">Benutzerhandbuch</a>
+      <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
+      <a href="/de/guide/supported-receivers/">Receiver</a>
+      <a href="/de/faq/">FAQ</a>
+      <a href="/de/download/" class="cta">Herunterladen</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/de/">Start</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Durchsuchen und sortieren</div>
+    <div class="eyebrow">Ihre Bibliothek</div>
+    <h1>Ihre Kurven durchsuchen und <span class="g">sortieren</span></h1>
+    <p>Ein Suchfeld, eine Chip-Reihe und ein Menü machen aus einer langen Bibliothek die drei Dateien, die Sie wirklich wollen.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Suche</div><h2>Die Bibliothek durchsuchen</h2></div>
+<div class="feat"><div><p class="lead">Das Suchfeld sitzt oben im Tab <b>Kurven</b>. Sein Hinweis zählt Ihre Kurven, zum Beispiel <b>5 Kurven durchsuchen</b>. Nutzen Sie es, wenn Sie einen Teil eines Namens, ein Wort aus Ihren Notizen oder einen Tag kennen.</p>
+<ol class="steps"><li><b>Auf das Suchfeld tippen.</b> Die Tastatur öffnet sich.</li><li><b>Ein paar Buchstaben eingeben.</b> Die Liste wird beim Tippen enger. Die Suche liest Kurvennamen, Notizen und Tags, daher findet "living" jede Kurve mit diesem Wort in einem davon.</li><li><b>Ein Ergebnis öffnen.</b> Tippen Sie auf eine Zeile, um ihre <a href="/de/guide/curve-page-and-charts/">Kurvenseite</a> zu öffnen.</li><li><b>Zurücksetzen.</b> Tippen Sie auf <b>Suche löschen</b>, das Kreuz rechts im Feld, um wieder die ganze Liste zu sehen.</li></ol>
+<p>Die Screenshots auf dieser Seite stammen vom eingebauten Demo-Receiver, angezeigt als Marantz CINEMA 30 (DEMO), mit vier importierten Kurven und dem Beispiel.</p></div>
+<div class="shots one"><img alt="Der Tab Kurven mit der Suche nach living, drei Living-Room-Kurven und der Taste Suche löschen im Feld" srcset="/screenshots/library-11-search-662.webp 662w, /screenshots/library-11-search.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-11-search.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Die Suche liest nicht in der Datei und findet daher keinen Kanalnamen und keine Frequenz. Sie liest nur, was die Bibliothek speichert: den Namen, Ihre <a href="/de/guide/folders-tags-search/">Notizen und Tags</a>. Passt nichts, sagt die Liste <b>Keine Treffer</b> und <b>Keine Kurven passen zur aktuellen Suche oder zum Filter.</b></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Format-Chips</div><h2>Nach .ady oder .oca filtern</h2></div>
+<div class="feat rev"><div><p class="lead">Die Chips unter dem Suchfeld filtern nach Dateityp. <b>Alle</b> zeigt jede Kurve. <b>.ady</b> zeigt nur Audyssey-Dateien. <b>.oca</b> zeigt nur A1 Evo- und AcoustiX-Dateien.</p>
+<ol class="steps"><li><b>Auf einen Chip tippen.</b> Tippen Sie zum Beispiel auf <b>.oca</b>. Der Chip schaltet sich ein, und die Liste behält nur .oca-Kurven.</li><li><b>Erneut tippen</b>, um ihn auszuschalten.</li><li><b>Zurück zu allem.</b> Tippen Sie auf <b>Alle</b>.</li></ol>
+<p>Die Chip-Reihe scrollt seitwärts, wenn mehr Chips da sind, als auf den Bildschirm passen.</p></div>
+<div class="shots one"><img alt="Die mit dem Chip .oca gefilterte Bibliothek, in der Liste bleibt nur die Kurve Living Room - A1 Evo" srcset="/screenshots/library-04-filter-chip-662.webp 662w, /screenshots/library-04-filter-chip.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-04-filter-chip.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Ein Chip filtert nur Kurven. Ihre <a href="/de/guide/measurements/">Messungen</a> bleiben unter ihrer eigenen Überschrift unter den Kurven, welcher Chip auch an ist. Lässt ein Chip keine Kurve übrig, zeigt die Liste <b>Keine Treffer</b> mit einer Taste <b>Filter zurücksetzen</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Markiert</div><h2>Der Chip Markiert</h2></div>
+<div class="feat"><div><p class="lead"><b>Markiert</b> behält die Kurven, die Sie mit einem Stern oder mehr bewertet haben. Nutzen Sie ihn, um eine lange Bibliothek auf die Dateien zu kürzen, die Ihnen gefallen haben.</p>
+<ol class="steps"><li><b>Zuerst eine Kurve bewerten.</b> Öffnen Sie sie, tippen Sie auf <b>Details</b> und tippen Sie auf einen Stern. Siehe <a href="/de/guide/folders-tags-search/">Ordner, Tags, Bewertung und Notizen</a>.</li><li><b>Auf Markiert tippen</b> im Tab Kurven. Unbewertete Kurven verschwinden aus der Liste.</li><li><b>Erneut auf Markiert tippen</b>, um jede Kurve zu zeigen.</li></ol></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Markiert und <b>Nach Bewertung filtern</b> stellen dasselbe ein. Sieht die Liste kurz aus, prüfen Sie neben dem Chip auch den Bewertungsfilter im Menü <b>Weitere Aktionen</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ordner- und Tag-Chips</div><h2>Ordner-Chips und Tag-Chips</h2></div>
+<div class="feat rev"><div><p class="lead">Nach den Format-Chips kommt ein Chip pro Ordner, mit Ordner-Symbol, und ein Chip pro Tag, mit seinem Farbpunkt. NexusDeck legt jeden Import in einen Hersteller-Ordner wie <b>Audyssey</b> oder <b>A1 Evo / AcoustiX</b>, daher haben Sie ab dem ersten Import Ordner-Chips.</p>
+<ol class="steps"><li><b>Auf einen Ordner-Chip tippen</b>, um nur die Kurven in diesem Ordner zu sehen.</li><li><b>Auf einen Tag-Chip tippen</b>, um nur die Kurven mit diesem Tag zu sehen.</li><li><b>Kombinieren.</b> Ein Chip und eine Suche arbeiten zusammen.</li><li><b>Von vorn beginnen.</b> Ist ein Filter an, erscheint am Ende der Reihe ein Chip <b>Filter zurücksetzen</b>. Tippen Sie darauf, um die Suche und jeden Chip zu löschen.</li></ol>
+<p>Legen Sie eigene Ordner und Tags in den Einstellungen unter <b>Bibliothek</b>, <b>Ordner und Tags</b> an, oder direkt auf der Detailseite einer Kurve.</p></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Ein neuer Tag erscheint erst als Chip, wenn er existiert. Erwarten Sie einen Chip und sehen keinen, scrollen Sie die Chip-Reihe nach rechts.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Weitere Aktionen</div><h2>Das Menü Weitere Aktionen</h2></div>
+<div class="feat"><div><p class="lead">Die Taste <b>Weitere Aktionen</b> mit den drei Punkten in der oberen Leiste des Tabs Kurven enthält die Steuerung für Ansicht und Reihenfolge.</p>
+<ol class="steps"><li><b>Auf Weitere Aktionen tippen.</b> Das Menü öffnet sich.</li><li><b>Einen Eintrag wählen.</b> <b>Vergleichen und Batch Map</b> öffnet das Curve Studio; es erscheint, sobald die Bibliothek eine Kurve enthält. <b>Rasteransicht</b> oder <b>Listenansicht</b> wechselt das Layout. <b>Sortierung</b> zeigt die aktuelle Reihenfolge in Klammern. <b>Nach Bewertung filtern</b> legt eine Mindestzahl an Sternen fest.</li><li><b>Ohne Auswahl schließen.</b> Tippen Sie neben das Menü.</li></ol>
+<p>Vergleichen und Batch Map sind Pro. Siehe <a href="/de/guide/compare-curves/">Kurven vergleichen</a> und <a href="/de/guide/batch-map/">Batch Map</a>.</p></div>
+<div class="shots one"><img alt="Das geöffnete Menü Weitere Aktionen mit Vergleichen und Batch Map, Rasteransicht, Sortierung (Beste Bewertung zuerst) und Nach Bewertung filtern" srcset="/screenshots/library-03-menu-662.webp 662w, /screenshots/library-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Es gibt keine Suche in den Einstellungen und keinen Suchpunkt in diesem Menü; das Suchfeld ist immer im Tab. Die Einstellungen sind das Zahnrad rechts neben Weitere Aktionen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Sortierung</div><h2>Die Sortierung ändern</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Sortierung</b> legt fest, wie die Kurven aufgelistet werden. Es gibt drei Reihenfolgen.</p>
+<ol class="steps"><li><b>Weitere Aktionen öffnen</b> und auf <b>Sortierung</b> tippen.</li><li><b>Eine wählen.</b> <b>Neueste zuerst</b> listet den letzten Import oben. <b>Beste Bewertung zuerst</b> listet die höchste Sternezahl oben. <b>Name (A -&gt; Z)</b> listet alphabetisch.</li><li><b>Das Menü prüfen.</b> Der Eintrag lautet jetzt zum Beispiel <b>Sortierung (Name (A -&gt; Z))</b>.</li></ol></div>
+<div class="shots one"><img alt="Das Blatt Sortierung mit Neueste zuerst, Beste Bewertung zuerst und Name von A bis Z, wobei Beste Bewertung zuerst die aktuelle Wahl ist" srcset="/screenshots/library-05-sort-662.webp 662w, /screenshots/library-05-sort.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-05-sort.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Standard ist Neueste zuerst, bis Sie eine Kurve bewerten; dann wird es Beste Bewertung zuerst. Wirken neue Importe mitten in der Liste, ist das der Grund. Wählen Sie <b>Neueste zuerst</b>, um sie wieder nach oben zu setzen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bewertungsfilter</div><h2>Nach Bewertung filtern</h2></div>
+<div class="feat"><div><p class="lead"><b>Nach Bewertung filtern</b> blendet Kurven unter einer Sternezahl aus. Nutzen Sie es, um nur Ihre besten wenigen zu sehen.</p>
+<ol class="steps"><li><b>Weitere Aktionen öffnen</b> und auf <b>Nach Bewertung filtern</b> tippen.</li><li><b>Ein Minimum wählen.</b> Wählen Sie von <b>>= 1 Stern</b> bis <b>>= 5 Sterne</b>.</li><li><b>Ausschalten.</b> Öffnen Sie es erneut und wählen Sie <b>Kein Bewertungsfilter</b>.</li></ol></div>
+<div class="shots one"><img alt="Das Blatt Nach Bewertung filtern mit Kein Bewertungsfilter und den Optionen von mindestens 1 Stern bis mindestens 5 Sterne" srcset="/screenshots/library-06-rating-filter-662.webp 662w, /screenshots/library-06-rating-filter.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-06-rating-filter.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine unbewertete Kurve passiert einen Bewertungsfilter nie. Ist eine benötigte Kurve verschwunden, wählen Sie <b>Kein Bewertungsfilter</b> oder tippen Sie auf <b>Filter zurücksetzen</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rasteransicht</div><h2>Rasteransicht und Listenansicht</h2></div>
+<div class="feat rev"><div><p class="lead">Die Liste ist kompakt. Das Raster zeigt pro Kurve eine Karte mit mehr Angaben: den Namen, den Ziel-Receiver, das Format, die Bewertung und die Kanalzahl.</p>
+<ol class="steps"><li><b>Weitere Aktionen öffnen</b> und auf <b>Rasteransicht</b> tippen.</li><li><b>Die Karten lesen.</b> Zum Beispiel <b>Living Room - Main Seat</b>, <b>Marantz CINEMA 30</b>, <b>Audyssey .ady</b>, <b>13 Kanäle</b>. Die Beispielkarte trägt das Abzeichen <b>Beispiel</b>.</li><li><b>Zurückwechseln.</b> Derselbe Menüeintrag lautet jetzt <b>Listenansicht</b>.</li></ol>
+<p>Eine Karte öffnet sich, reagiert auf langes Drücken und wählt sich aus wie eine Zeile. Siehe <a href="/de/guide/select-many/">Mehrere Kurven auswählen</a>.</p></div>
+<div class="shots one"><img alt="Die Bibliothek in der Rasteransicht mit Karten, die für jede Kurve Name, Ziel-Receiver, Format, Bewertung und Kanalzahl zeigen" srcset="/screenshots/library-07-grid-662.webp 662w, /screenshots/library-07-grid.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-07-grid.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Der Ziel-Receiver auf einer Karte ist das in der Datei genannte Modell, nicht ein von Ihnen gekoppelter Receiver. Eine Datei für ein anderes Modell lässt sich trotzdem senden, aber das Sendeblatt warnt Sie vorher; siehe <a href="/de/guide/send-to-receiver/">An einen Receiver senden</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Auf einem Tablet</h2></div>
+<div class="feat"><div><p class="lead">In einem Fenster ab 760 dp Breite zeigt der Tab Kurven links die Liste und rechts die geöffnete Kurve. Suche, Chips und das Menü Weitere Aktionen funktionieren gleich. Siehe das Tablet-Layout unter <a href="/de/guide/curve-page-and-charts/">Kurvenseite und Diagramme</a>.</p></div>
+</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Häufige Fragen</div>
+      <h2>Fragen und Antworten</h2>
+    </div>
+    <details open><summary>Was durchsucht die Suche?</summary><div class="body">Kurvennamen, Ihre Notizen und Ihre Tags. Sie liest nicht in der Kalibrierdatei.</div></details>
+    <details><summary>Was zeigt der Chip Markiert?</summary><div class="body">Kurven mit einem Stern oder mehr. Unbewertete Kurven sind ausgeblendet, solange er an ist.</div></details>
+    <details><summary>Warum hat sich meine Sortierung geändert?</summary><div class="body">Standard ist Neueste zuerst, bis Sie eine Kurve bewerten. Dann wird es Beste Bewertung zuerst. Wählen Sie eine andere Reihenfolge unter Weitere Aktionen, Sortierung.</div></details>
+    <details><summary>Wie hebe ich alle Filter auf einmal auf?</summary><div class="body">Tippen Sie auf den Chip Filter zurücksetzen am Ende der Chip-Reihe. Er löscht die Suche und jeden Chip.</div></details>
+    <details><summary>Woher kommen die Ordner-Chips?</summary><div class="body">NexusDeck legt jeden Import in einen Hersteller-Ordner wie Audyssey oder A1 Evo / AcoustiX. Auch Ihre eigenen Ordner bekommen Chips.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Weiterlesen</div><h2>Verwandte Anleitungen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/de/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Bibliothek und Import</h3><p>Der Tab Kurven, die Taste Importieren, welche Dateien sich importieren lassen, und die Free-Grenze von drei Kurvendateien.</p></a>
+      <a class="gcard" href="/de/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Mehrere Kurven auswählen</h3><p>Mit langem Drücken wählen Sie mehrere Kurven aus und können sie dann zusammen vergleichen, löschen, in einen Ordner verschieben oder taggen.</p></a>
+      <a class="gcard" href="/de/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Ordner, Tags, Bewertung und Notizen</h3><p>Legen Sie eine Kurve in einen Ordner, taggen Sie sie, bewerten Sie sie und schreiben Sie Notizen auf ihrer Detailseite.</p></a>
+      <a class="gcard" href="/de/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Kurvenseite und Diagramme</h3><p>Die Kurvenseite: Diagramm, Kanal-Chips, Senden, Vergleichen, Gains bearbeiten, Exportieren, Teilen und Curve Studio.</p></a>
+      <a class="gcard" href="/de/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Kurvendetails</h3><p>Die Detailseite: Dateifakten, Ihre Karten und ein Diagramm für Filter, Impuls und Gruppenlaufzeit je Kanal.</p></a>
+      <a class="gcard" href="/de/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Messungen</h3><p>Messungen in .frd, REW-Text, Dirac .liveproject und MultEQ-X .mqx ansehen sowie ihre Kurven anzeigen und vergleichen.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Alle Kalibrierungen an einem Ort</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommt für Android, iPhone, iPad, Mac und Windows. Hier sehen Sie, wie weit jeder Store ist.</p>
+    <div class="badges">
+      <a class="store" href="/de/download/#google-play" data-store="google-play"><span class="sk">Demnächst bei</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/de/download/#app-store" data-store="app-store"><span class="sk">Demnächst im</span><span class="sn">App Store</span></a>
+      <a class="store" href="/de/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Demnächst im</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/de/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Demnächst im</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/de/guide/">Benutzerhandbuch</a>
+      <a href="/de/faq/">FAQ</a>
+      <a href="/de/download/">Herunterladen</a>
+      <a href="/de/guide/troubleshooting/">Fehlerbehebung</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/de/guide/privacy-and-data/">Datenschutz und Daten</a>
+      <a href="https://www.miyarahub.com/privacy.html">Datenschutzerklärung</a>
+      <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
+      <a href="/de/legal/">Rechtliches und Marken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder anderen auf dieser Website genannten Unternehmen oder Entwicklern und wird weder von ihnen empfohlen noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken von Sound United LLC. Dirac und Dirac Live sind eingetragene Marken von Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken von Apple Inc. Google Play, Android und Firebase sind Marken von Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden nur verwendet, um die Dateien zu bezeichnen, die NexusDeck liest, sowie die Receiver und Plattformen, mit denen es funktioniert.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

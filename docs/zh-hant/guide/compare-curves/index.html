@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>並排比較曲線 - NexusDeck</title>
-<meta name="description" content="在 NexusDeck 中選擇兩條曲線，以疊加或並排方式比較，並提供各頻段差異表和差異長條圖。比較是 Pro 功能。" />
+<title>在 Curve Studio 中並排比較兩條曲線 | NexusDeck</title>
+<meta name="description" content="在 NexusDeck Curve Studio 中比較兩條曲線：選擇 A 和 B，疊加或並排，差異列，依頻段的 A / B 分析，CSV，以及寫入預設。" />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
-<meta property="og:title" content="並排比較曲線 - NexusDeck" />
-<meta property="og:description" content="在 NexusDeck 中選擇兩條曲線，以疊加或並排方式比較，並提供各頻段差異表和差異長條圖。比較是 Pro 功能。" />
+<meta property="og:title" content="在 Curve Studio 中並排比較兩條曲線 | NexusDeck" />
+<meta property="og:description" content="在 NexusDeck Curve Studio 中比較兩條曲線：選擇 A 和 B，疊加或並排，差異列，依頻段的 A / B 分析，CSV，以及寫入預設。" />
 <meta property="og:url" content="https://nexusdeck.app/zh-hant/guide/compare-curves/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="並排比較曲線 - NexusDeck" />
-<meta name="twitter:description" content="在 NexusDeck 中選擇兩條曲線，以疊加或並排方式比較，並提供各頻段差異表和差異長條圖。比較是 Pro 功能。" />
+<meta name="twitter:title" content="在 Curve Studio 中並排比較兩條曲線 | NexusDeck" />
+<meta name="twitter:description" content="在 NexusDeck Curve Studio 中比較兩條曲線：選擇 A 和 B，疊加或並排，差異列，依頻段的 A / B 分析，CSV，以及寫入預設。" />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "專為 Denon 和 Marantz AV 接收器打造的校正檔案庫。",
+      "description": "適用於 Denon 與 Marantz AV 接收器的校正媒體櫃，支援 .ady、.oca、Dirac Live 和 MultEQ-X 檔案。",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/compare-curves/#article",
-      "headline": "看出兩條曲線究竟有何不同",
-      "description": "在 NexusDeck 中選擇兩條曲線，以疊加或並排方式比較，並提供各頻段差異表和差異長條圖。比較是 Pro 功能。",
+      "headline": "逐頻段查看兩條曲線的差異",
+      "description": "在 NexusDeck Curve Studio 中比較兩條曲線：選擇 A 和 B，疊加或並排，差異列，依頻段的 A / B 分析，CSV，以及寫入預設。",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "zh-Hant",
-      "image": "https://nexusdeck.app/screenshots/desktop-compare.webp"
+      "image": "https://nexusdeck.app/screenshots/compare-00-top.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "比較功能是免費的嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "不是。多曲線比較屬於 Pro 功能。"
+        "text": "不是。多曲線比較是 Pro 功能。Free 可以在「曲線」中一次檢視一條曲線。"
       }
     },
     {
@@ -176,19 +176,67 @@
     },
     {
       "@type": "Question",
-      "name": "可以比較兩條以上的曲線嗎？",
+      "name": "差異是以哪個方向計算的？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "比較以一對曲線為單位，即曲線 A 和曲線 B。"
+        "text": "每個帶正負號的差異都是 B 減 A。「對調 A 與 B」會讓正負號反過來。"
       }
     },
     {
       "@type": "Question",
-      "name": "摘要會說明什麼？",
+      "name": "比較會說哪條曲線比較好嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "它會列出最大差異（B 減 A）及其所在位置，以及取樣頻率上的平均差異。"
+        "text": "不會。它只提供依頻段和頻率的數字，不會評斷哪條聽起來比較好。"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以傳送比較過的曲線嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。「把 A 寫入預設 1」和「把 B 寫入預設 2」會啟動該檔案的一般傳送，使用一般的面板和確認。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/compare-curves/#howto",
+  "name": "如何比較兩條曲線",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "開啟 Curve Studio",
+      "text": "開啟一條曲線，再從「比較與 Batch Map」列開啟 Curve Studio。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "切換到比較",
+      "text": "點選「比較」。已開啟的檔案是曲線 A。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "選擇曲線 B",
+      "text": "點選清單中的檔案，或在 B 選擇器中選一個。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "選擇聲道和檢視",
+      "text": "選擇聲道，以及「疊加」或「左右並排」。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "閱讀分析",
+      "text": "捲動到「A / B 分析」，查看整體差異、頻段平均值和固定頻率。"
     }
   ]
 }
@@ -228,6 +276,7 @@
     <a class="brand" href="/zh-hant/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="選單" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="搜尋指南..." data-i18n-empty="找不到符合的結果：" data-i18n-language="語言">
+      <a href="/zh-hant/features/">功能</a>
       <a href="/zh-hant/guide/">使用指南</a>
       <a href="/zh-hant/guide/free-and-pro/">免費與 Pro</a>
       <a href="/zh-hant/guide/supported-receivers/">接收器</a>
@@ -242,47 +291,67 @@
   <div class="wrap">
     <div class="crumb"><a href="/zh-hant/">首頁</a> &rsaquo; <a href="/zh-hant/guide/">使用指南</a> &rsaquo; 比較曲線</div>
     <div class="eyebrow">比較</div>
-    <h1>看出兩條曲線<span class="g">究竟有何不同</span></h1>
-    <p>比較會將兩條校正曲線放在同一個畫面上，並逐頻段顯示差異。需要 Pro。</p>
+    <h1>查看兩條曲線<span class="g">逐頻段的差異</span></h1>
+    <p>「比較」把兩個曲線檔案放在同一張圖表上，顯示差異的大小，並依頻段和頻率拆解。它會讀取兩個檔案，但不會更改任何一個。需要 Pro。</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">開啟</div>
-      <h2>開始比較</h2>
-    </div>
-<p class="lead">在曲線頁面點選<strong>比較</strong>，或開啟「曲線」分頁上的<strong>比較與批次對應</strong>列並選擇比較。然後選擇曲線 A 和曲線 B。差異一律以 B 減 A 計算，因此選擇的順序會影響正負號。</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:720px;margin:26px auto 0"><figure><img alt="桌面版上的 NexusDeck 比較畫面" srcset="/screenshots/desktop-compare-800.webp 800w, /screenshots/desktop-compare.webp 1600w" sizes="(max-width: 700px) 92vw, 560px" src="/screenshots/desktop-compare.webp" width="1600" height="900" decoding="async" loading="lazy" /><figcaption>比較畫面</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">檢視方式</div>
-      <h2>疊加或並排</h2>
-    </div>
-<ul><li><strong>疊加</strong>會將兩條曲線畫在同一張圖表上。</li><li><strong>並排</strong>會將兩條曲線並排顯示。</li><li>分析卡片會列出每個頻段的差異。若曲線未涵蓋某個頻段，該頻段會顯示<strong>無資料</strong>。</li><li>差異長條圖顯示每項差異的大小。</li><li>摘要會列出最大差異（B 減 A）、其所在位置，以及 20 Hz 到 20 kHz 取樣頻率上的平均大小。</li><li><strong>CSV</strong> 可匯出比較結果。</li></ul><p class="lead">比較僅供分析。它不會合併曲線，也不會建立新曲線。NexusDeck 絕不會建立儲存檔案所沒有的濾波器。</p><p class="lead">兩條曲線都必須已在你的檔案庫中，因此請先匯入。請參閱<a href="/zh-hant/guide/library-and-import/">檔案庫與匯入</a>。</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">閱讀方式</div>
-      <h2>摘要告訴你什麼</h2>
-    </div>
-<p class="lead">當兩條曲線相符時，摘要會說明在 20 Hz 到 20 kHz 的所有取樣頻率上，A 和 B 相差都在 0.1 dB 以內。</p><p class="lead">當兩者不同時，摘要會列出以 B 減 A 計算的最大差異及其所在頻率，接著是差異的平均大小。</p><p class="lead">如果檔案只涵蓋部分範圍，摘要只會計算兩個檔案都涵蓋的頻率，並說明有多少個。曲線未涵蓋的頻段會顯示<strong>無資料</strong>，而不是零。</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Pro</div>
-      <h2>免費與 Pro</h2>
-    </div>
-<p class="lead">多曲線比較是 Pro 功能。免費版中此功能為鎖定狀態。Pro 是一次性的應用程式內購買，價格為 19.99。比較有自己的 <strong>CSV</strong> 按鈕，可讓你將數字帶入試算表。請參閱<a href="/zh-hant/guide/free-and-pro/">免費版與 Pro 版</a>。</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">開啟比較</div><h2>在 Curve Studio 中開啟比較</h2></div>
+<div class="feat"><div><p class="lead">「比較」把兩個曲線檔案放在同一張圖表上，顯示它們的差異之處。用它看兩份校正之間改變了什麼，例如兩個座位，或你的校正工具的兩次執行。它會讀取兩個檔案，但不會更改任何一個。</p>
+<ol class="steps"><li><b>開啟一條曲線</b>，從<a href="/zh-hant/guide/library-and-import/">「曲線」分頁</a>進入，再從<b>比較與 Batch Map</b> 列開啟 Curve Studio。</li><li><b>點選「比較」</b>，位於頂端顯示<b>曲線</b>、<b>比較</b>、<b>Batch Map</b> 的切換列中。</li><li><b>閱讀標頭。</b>你原本開啟的檔案是 A。「點選清單中的檔案會把它放進 B。」兩者都設定後，標頭會顯示「已選取 2 條曲線」。</li></ol>
+<p>另一種進入方式：在媒體櫃中長按一條曲線開始選取，選取第二條，然後點選「比較」。</p></div>
+<div class="shots one"><img alt="Curve Studio 的比較模式，A 為 Living Room Main Seat，B 為 Living Room Front Row，並有寫入、對調和檢視控制項" srcset="/screenshots/compare-00-top-662.webp 662w, /screenshots/compare-00-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-00-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>比較是 Pro；在 Free 上你會看到鎖定，本頁最後會說明。本頁的截圖來自搭配內建示範接收器「Marantz CINEMA 30 (DEMO)」使用的示範媒體櫃。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">選擇</div><h2>選擇曲線 A 和曲線 B</h2></div>
+<div class="feat rev"><div><p class="lead">A 和 B 在標頭中各有一個選擇器。開啟它可選擇媒體櫃中的任何 .ady 或 .oca，或點選圖表下方清單中的一列，把該檔案放進 B。</p>
+<ol class="steps"><li><b>開啟 B 選擇器。</b>它會列出其他曲線，例如「Media Room」、「Living Room - A1 Evo」和「Living Room - Front Row」。</li><li><b>點選檔案。</b>圖表會以兩條曲線重新繪製。</li><li>如果你想換一條第一條曲線，<b>以同樣方式變更 A</b>。</li></ol>
+<p>清單中的每一列都會提供格式、名稱、製作它的工具、聲道數和日期，例如「ADY | Living Room - Front Row | Audyssey MultEQ Editor · 13 個聲道 · 11月26日」。</p></div>
+<div class="shots one"><img alt="比較中開啟的曲線選擇器，列出 Media Room、A1 Evo 檔案、Front Row 和範例，作為 B 的選項" srcset="/screenshots/compare-01-pick-662.webp 662w, /screenshots/compare-01-pick.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-01-pick.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>「NexusDeck 無法開啟「name」。比較維持不變。」表示你選擇的檔案無法讀取。「沒有可比較的內容。所選曲線沒有可繪製的濾波器資料。」表示兩個檔案都沒有可繪製的濾波器。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">疊加</div><h2>閱讀疊加圖表</h2></div>
+<div class="feat"><div><p class="lead">在<b>疊加</b>中，兩條曲線共用一張圖表，一次顯示一個聲道。「實線是 A，虛線是 B。下方的列顯示差異的大小，每個帶正負號的差異都是 B 減 A。」</p>
+<ol class="steps"><li><b>選擇聲道。</b><b>聲道</b>預設為<b>前左</b>。標頭顯示「聲道 前左 - 疊加」。</li><li><b>設定範圍。</b>在<b>顯示的頻率範圍</b>下，移動<b>從 20 Hz</b>和<b>到 20 kHz</b>即可放大頻段的一部分。<b>重設縮放</b>會恢復 20 Hz 到 20 kHz。</li><li><b>匯出。</b><b>CSV</b> 會開啟「匯出已繪製的曲線」，可選逗號、分號或 Tab，你可以複製或分享該檔案。</li></ol></div>
+<div class="shots one"><img alt="前左聲道上兩條曲線的疊加，A 為實線、B 為虛線，並有聲道選擇器、CSV 和頻率範圍滑桿" srcset="/screenshots/compare-02-two-curves-662.webp 662w, /screenshots/compare-02-two-curves.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-02-two-curves.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>當繪製的聲道沒有資料時，會顯示「20 Hz 到 20 kHz 之間沒有可匯出的內容」。當兩條曲線很接近時，請閱讀下方的 A / B 分析以取得數字。CSV 的詳細資料請見<a href="/zh-hant/guide/curve-page-and-charts/">曲線頁面與圖表</a>。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">差異</div><h2>差異列</h2></div>
+<div class="feat rev"><div><p class="lead">疊加圖表下方有一條從 20 Hz 到 20 kHz 的列，沿頻段顯示 A 和 B 之間差異的大小。在閱讀任何數字之前，用它找出兩份校正在哪裡分歧。</p>
+<ol class="steps"><li><b>向下捲動</b>到圖表正下方標示「A 和 B 之間差異的大小」的列。</li><li><b>由左向右閱讀</b>，從 20 Hz 到 20 kHz。</li><li><b>縮放範圍</b>，使用<b>顯示的頻率範圍</b>，更仔細地查看某一部分。</li></ol></div>
+<div class="shots one"><img alt="疊加圖表下方的差異列，從 20 Hz 到 20 kHz，顯示曲線 A 和曲線 B 之間差異的大小" srcset="/screenshots/compare-03-difference-662.webp 662w, /screenshots/compare-03-difference.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-03-difference.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>這個列顯示大小，不顯示方向。要看正負號，請閱讀分析中的 B 減 A。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">分析</div><h2>A / B 分析</h2></div>
+<div class="feat"><div><p class="lead">剛好兩條曲線時，「比較」會加上 <b>A / B 分析</b>。「A 是第一條曲線，B 是第二條。每個差異都是 B 減 A。」</p>
+<ol class="steps"><li><b>整體差異。</b>以 200 個取樣頻率得出的一行摘要。此處為：「A 和 B 在 20 Hz 到 20 kHz 的所有 200 個取樣頻率上，彼此相差都在 0.1 dB 以內。」當它們不同時，會給出最大差異、出現的位置，以及平均大小。</li><li><b>頻率游標。</b>「點選圖表即可放置游標，或按住並沿著它拖曳。滑桿會移動同一個游標。」圖塊顯示頻率、曲線 A、曲線 B 和 B 減 A。</li><li><b>頻段平均值。</b>超低音 20 Hz 到 60 Hz、低音 60 Hz 到 250 Hz、中音 250 Hz 到 800 Hz、臨場感 800 Hz 到 4 kHz、高音 4 kHz 到 20 kHz。</li><li><b>固定頻率。</b>一張表格，列出從 20 Hz 到 20 kHz 的 12 個點上的 A、B 和差異。</li></ol></div>
+<div class="shots one"><img alt="A 和 B 分析，含整體差異行、位於 1 kHz 的頻率游標，以及從超低音到高音的頻段平均值" srcset="/screenshots/compare-04-ab-analysis-662.webp 662w, /screenshots/compare-04-ab-analysis.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-04-ab-analysis.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>頻段可能顯示「無資料」（檔案在那裡沒有內容）、「無共同部分」（A 和 B 涵蓋它的不同部分）或「無法讀取」（那裡的值不是數字）。某個檔案缺少的聲道會顯示「檔案中沒有」。分析只提供數字，不會說哪條曲線聽起來比較好。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">檢視</div><h2>並排比較</h2></div>
+<div class="feat rev"><div><p class="lead"><b>左右並排</b>把 A 和 B 繪製在兩張圖表上，每張以其檔案為標題，例如「LIVING ROOM - MAIN SEAT」和「Audyssey .ady • 前左」。當疊加的兩條線難以區分時使用它。</p>
+<ol class="steps"><li><b>點選「左右並排」</b>，位於<b>疊加</b>旁邊。</li><li><b>選擇聲道</b>，使用<b>聲道</b>。兩張圖表都會跟隨。</li><li><b>點選「疊加」</b>即可回到一張圖表和差異列。</li></ol></div>
+<div class="shots one"><img alt="左右並排檢視，Living Room Main Seat 和 Living Room Front Row 各自在自己的前左聲道圖表上" srcset="/screenshots/compare-05-side-by-side-662.webp 662w, /screenshots/compare-05-side-by-side.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/compare-05-side-by-side.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>左右並排沒有差異列。切換回「疊加」才能看到它。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">操作</div><h2>對調，並把 A 或 B 寫入預設</h2></div>
+<p class="lead">A 和 B 選擇器下方有三個按鈕。</p>
+<ol class="steps"><li><b>對調 A 與 B</b>會交換兩者，所以每個 B 減 A 的數字都會改變正負號。</li><li><b>把 A 寫入預設 1</b>會啟動檔案 A 到喇叭預設 1 的一般傳送，使用與<a href="/zh-hant/guide/send-to-receiver/">傳送到接收器</a>相同的面板、確認和進度。</li><li><b>把 B 寫入預設 2</b>對檔案 B 和喇叭預設 2 做同樣的事。</li></ol>
+<p>若要一次確認就寫入兩個，請使用 <a href="/zh-hant/guide/batch-map/">Batch Map</a>。若要比較你最近傳送到每個預設的內容，請使用「預設」分頁的「比較最近傳送的內容」；它使用應用程式自己的記錄，不會從接收器讀取任何內容。請參閱<a href="/zh-hant/guide/presets-and-backups/">預設與備份</a>。</p>
+<div class="note"><b>可能出什麼問題。</b>寫入按鈕會取代該預設中的校正。每次寫入都會先確認，並在「備份」下儲存預設的副本。</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">平板</div><h2>平板上的比較</h2></div>
+<div class="feat"><div><p class="lead">平板橫向持握時，「比較」有足夠空間在同一個畫面放下選擇器、寫入和對調按鈕，以及圖表。</p>
+<ol class="steps"><li><b>把平板轉為橫向。</b></li><li><b>使用相同的控制項</b>：<b>疊加</b>、<b>左右並排</b>、<b>聲道</b>和 <b>CSV</b>。</li></ol></div>
+<div class="shots one"><img alt="平板橫向的比較，兩條曲線已選定，旁邊是寫入和對調按鈕，以及疊加圖表" srcset="/screenshots/tablet-05-compare-landscape-662.webp 662w, /screenshots/tablet-05-compare-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-05-compare-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pro</div><h2>比較是 Pro 功能</h2></div>
+<div class="feat rev"><div><p class="lead">在 Free 上，「比較」模式會顯示<b>多曲線比較為 Pro 功能</b>：「Free 使用者可以開啟任何單一媒體櫃項目來檢視其頻率響應。疊加兩條或更多曲線，以精確了解校正之間改變了什麼，需要解鎖 Pro。」</p>
+<ol class="steps"><li><b>點選「解鎖 Pro」</b>購買 Pro，這是一次性購買。</li><li><b>或點選「曲線」</b>，繼續一次檢視一條曲線，這是免費的。</li></ol>
+<p>請參閱 <a href="/zh-hant/guide/free-and-pro/">Free 與 Pro</a>。</p></div>
+<div class="shots one"><img alt="比較在 Free 上被鎖定，顯示 Pro 訊息、「解鎖 Pro」按鈕，下方是媒體櫃清單" srcset="/screenshots/free-08-compare-locked-662.webp 662w, /screenshots/free-08-compare-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-08-compare-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>可能出什麼問題。</b>如果你已購買 Pro 卻仍看到鎖定，請使用「設定」中 NexusDeck Pro 下的「恢復購買」。請參閱<a href="/zh-hant/guide/troubleshooting/">疑難排解</a>和<a href="/zh-hant/guide/settings-and-about/">設定與關於</a>。</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +359,20 @@
       <div class="eyebrow">常見問題</div>
       <h2>常見問題解答</h2>
     </div>
-    <details open><summary>比較功能是免費的嗎？</summary><div class="body">不是。多曲線比較屬於 Pro 功能。</div></details>
+    <details open><summary>比較功能是免費的嗎？</summary><div class="body">不是。多曲線比較是 Pro 功能。Free 可以在「曲線」中一次檢視一條曲線。</div></details>
     <details><summary>比較會更改我的曲線嗎？</summary><div class="body">不會。它只讀取兩個檔案並顯示差異，兩個檔案都不會被更改。</div></details>
-    <details><summary>可以比較兩條以上的曲線嗎？</summary><div class="body">比較以一對曲線為單位，即曲線 A 和曲線 B。</div></details>
-    <details><summary>摘要會說明什麼？</summary><div class="body">它會列出最大差異（B 減 A）及其所在位置，以及取樣頻率上的平均差異。</div></details>
+    <details><summary>差異是以哪個方向計算的？</summary><div class="body">每個帶正負號的差異都是 B 減 A。「對調 A 與 B」會讓正負號反過來。</div></details>
+    <details><summary>比較會說哪條曲線比較好嗎？</summary><div class="body">不會。它只提供依頻段和頻率的數字，不會評斷哪條聽起來比較好。</div></details>
+    <details><summary>我可以傳送比較過的曲線嗎？</summary><div class="body">可以。「把 A 寫入預設 1」和「把 B 寫入預設 2」會啟動該檔案的一般傳送，使用一般的面板和確認。</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">繼續閱讀</div><h2>相關指南</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/zh-hant/guide/batch-map/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h4M7 14h10"/></svg></div><h3>批次對應</h3><p>Pro：一次確認就把一個檔案寫入喇叭預設 1，一個寫入預設 2。</p></a>
+    </div>
   </div>
 </section>
 
@@ -321,9 +400,9 @@
       <a href="/zh-hant/guide/privacy-and-data/">隱私權與資料</a>
       <a href="https://www.miyarahub.com/privacy.html">隱私權政策</a>
       <a href="https://www.miyarahub.com/terms.html">使用條款</a>
-      <a href="/zh-hant/legal/">法律與商標</a>
+      <a href="/zh-hant/legal/">法律資訊與商標</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立應用程式，與 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或本網站提及的任何其他公司或開發者均無關聯，也未獲得其認可或贊助。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 公司集團的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者製作的工具。所有名稱僅用於說明 NexusDeck 讀取哪些檔案，以及適用於哪些接收器和平台。</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC。NexusDeck 是獨立的應用程式，與本網站提到的 Denon、Marantz、Sound United、Audyssey、Dirac Research、Apple、Google、Microsoft 或任何其他公司或開發者均無隸屬、背書或贊助關係。Audyssey、MultEQ、MultEQ-X、MultEQ Editor、Denon 和 Marantz 是 Sound United LLC 的註冊商標。Dirac 和 Dirac Live 是 Dirac Research AB 的註冊商標。Apple、iPhone、iPad、Mac、macOS 和 App Store 是 Apple Inc. 的商標。Google Play、Android 和 Firebase 是 Google LLC 的商標。Microsoft、Windows 和 Microsoft Store 是 Microsoft 集團旗下公司的商標。A1 Evo、AcoustiX 和 REW 是獨立開發者的工具。所有名稱僅用於說明 NexusDeck 讀取的檔案，以及它支援的接收器和平台。</div>
   </div>
 </footer>
 

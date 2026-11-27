@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Curve Page, Charts and Export - NexusDeck</title>
-<meta name="description" content="Open a curve in NexusDeck to read its frequency response, switch channels, see impulse response and group delay, export PNG or CSV, and share the file." />
+<title>Curve Page, Charts, Export and Curve Studio | NexusDeck</title>
+<meta name="description" content="Read a curve in NexusDeck: pick a channel or the all-channel overlay, send, compare, edit gains, export a PNG or CSV, share the file and use Curve Studio." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Curve Page, Charts and Export - NexusDeck" />
-<meta property="og:description" content="Open a curve in NexusDeck to read its frequency response, switch channels, see impulse response and group delay, export PNG or CSV, and share the file." />
+<meta property="og:title" content="Curve Page, Charts, Export and Curve Studio | NexusDeck" />
+<meta property="og:description" content="Read a curve in NexusDeck: pick a channel or the all-channel overlay, send, compare, edit gains, export a PNG or CSV, share the file and use Curve Studio." />
 <meta property="og:url" content="https://nexusdeck.app/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Curve Page, Charts and Export - NexusDeck" />
-<meta name="twitter:description" content="Open a curve in NexusDeck to read its frequency response, switch channels, see impulse response and group delay, export PNG or CSV, and share the file." />
+<meta name="twitter:title" content="Curve Page, Charts, Export and Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Read a curve in NexusDeck: pick a channel or the all-channel overlay, send, compare, edit gains, export a PNG or CSV, share the file and use Curve Studio." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "Read a curve channel by channel",
-      "description": "Open a curve in NexusDeck to read its frequency response, switch channels, see impulse response and group delay, export PNG or CSV, and share the file.",
+      "description": "Read a curve in NexusDeck: pick a channel or the all-channel overlay, send, compare, edit gains, export a PNG or CSV, share the file and use Curve Studio.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "Does smoothing change my file?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Smoothing is display-only and is never saved to the stored file."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Where do I see impulse response and group delay?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "On the Details page of an .ady curve. They are derived from the stored response."
+        "text": "No. Smoothing changes the drawing only. The file, and what a Send to Preset button sends, stay as stored."
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "What does Share file send?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The original stored file, unchanged."
+        "text": "The stored file, byte for byte as you imported it. Your edits are not in it."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I export the chart?",
+      "name": "How do I see every channel at once?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Export a PNG image of the chart, or a CSV with the delimiter and point set you choose."
+        "text": "Tap the All chip. The caption becomes All channels overlay."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I export?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A PNG of the chart, or a CSV of the drawn curve with a comma, semicolon or tab delimiter and optional columns."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the send button say Preset 2?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It follows the Speaker Preset the receiver is on. Sending to Preset 2 is Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are impulse response and group delay?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the Details page, one chart per channel. Tap the Details row on the curve page."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "How to export a curve chart as CSV in NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open the curve",
+      "text": "Tap the curve on the Curves tab."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pick what to export",
+      "text": "Tap a channel chip, or All for every channel."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Tap Export",
+      "text": "Choose Share the data as CSV."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Set the format",
+      "text": "Pick Comma, Semicolon or Tab, and any optional columns."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Copy or share",
+      "text": "Check the preview, then copy the CSV or share the file."
     }
   ]
 }
@@ -228,6 +284,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Curve page and charts</div>
-    <div class="eyebrow">The library</div>
+    <div class="eyebrow">Your library</div>
     <h1>Read a curve <span class="g">channel by channel</span></h1>
-    <p>Tap a curve and you land on its page. The chart, the channel chips and the buttons are all there.</p>
+    <p>Tap a curve and its page opens: the filter chart, one chip per channel, and every action for that file.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Curve page</div>
-      <h2>The chart and its buttons</h2>
-    </div>
-<p class="lead">The curve page draws the frequency response. Each channel has its own chip. Tap a chip to turn that channel on or off.</p><p class="lead">Edits you make with <strong>Edit gains</strong> are stored beside the curve. The original file is not changed.</p><p class="lead">The buttons are <strong>Send</strong>, <strong>Compare</strong>, <strong>Edit gains</strong> and <strong>Export</strong>. Two rows lead on: <strong>Edits</strong> and <strong>Details</strong>. For sending, see <a href="/guide/send-to-receiver/">Send</a>. For edits, see <a href="/guide/edit-gains/">Edit</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="The NexusDeck curve page with a frequency response chart and channel chips" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>The curve page</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Details</div>
-      <h2>What the Details page holds</h2>
-    </div>
-<ul><li>The name, source tool, channels, import date and file information.</li><li>Your rating, notes, folder and tags. See <a href="/guide/folders-tags-search/">Folders, tags and search</a>.</li><li>A card for each channel with its stats.</li><li><strong>Share file</strong> shares the original stored file.</li><li>Rename and delete. Delete asks you to confirm first.</li></ul><p class="lead">For an .ady curve, the page also offers <strong>Impulse</strong> and <strong>Group delay</strong>. Both are worked out from the stored response and are for viewing only.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Studio</div>
-      <h2>Reading the chart closely</h2>
-    </div>
-<p class="lead">Curve Studio opens from the <strong>Compare and Batch Map</strong> row on the Curves tab. It has a log frequency axis and a dB axis. Tap or drag across the chart to place a cursor. The readout shows the frequency and the level, or <strong>no data</strong> where the curve has no point.</p><p class="lead">Smoothing offers fractions of an octave from 1 to 48, boxcar or gaussian, plus a raw-trace switch. Smoothing changes only what you see on screen. It is never saved to the file.</p><p class="lead">Labels along the axis mark the ranges: <strong>SUB-BASS</strong>, <strong>BASS</strong>, <strong>MIDRANGE</strong>, <strong>PRESENCE</strong> and <strong>BRILLIANCE</strong>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Export</div>
-      <h2>Get the chart out</h2>
-    </div>
-<ul><li><strong>Share chart as PNG</strong> makes an image of the chart.</li><li><strong>CSV</strong> asks for a delimiter (<strong>Comma</strong>, <strong>Semicolon</strong> or <strong>Tab</strong>) and the points: <strong>Every point</strong>, <strong>ISO 31 bands</strong> or <strong>96 log steps</strong>.</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve page</div><h2>Open a curve</h2></div>
+<div class="feat"><div><p class="lead">Tap any curve on the <b>Curves</b> tab and its curve page opens. This is where you read the filter, send the file, start an edit, export the chart or share the file. Everything you need for one curve is on this one screen.</p>
+<ol class="steps"><li><b>Tap a curve.</b> The page title is the curve's name, here <b>Living Room - Main Seat</b>.</li><li><b>Read the chart.</b> It draws the filter for one channel, from 20 Hz to 20 kHz. The caption names the channel and gives the extremes, for example <b>FRONT LEFT</b>, <b>As drawn: highest -1.1 dB at 135 Hz, lowest -20.1 dB at 36.7 Hz</b>.</li><li><b>Use the buttons below.</b> The send button, then <b>Compare</b>, <b>Edit gains</b> and <b>Export</b>, then the <b>Edits</b> and <b>Details</b> rows.</li></ol>
+<p>The screenshots on this page come from the built-in demo receiver, shown as Marantz CINEMA 30 (DEMO).</p></div>
+<div class="shots one"><img alt="Curve page for Living Room - Main Seat with the Front Left filter chart, channel chips, Send to Preset 1, Compare, Edit gains and Export" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> If the file could not be read, the page says so in place of the chart and nothing is drawn. A legacy .mdat entry from version 0.5.0 shows <b>Format not supported</b>; new imports must be .ady or .oca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Channels</div><h2>Pick a channel, or see them all</h2></div>
+<div class="feat rev"><div><p class="lead">The chips under the chart pick what is drawn. There is one chip per channel, in speaker order with the subwoofers last, and an <b>All</b> chip first.</p>
+<ol class="steps"><li><b>Tap a channel chip</b>, for example <b>Center</b>. The chart and its caption switch to that channel.</li><li><b>Tap All.</b> The caption becomes <b>ALL CHANNELS OVERLAY</b> and every channel is drawn on one chart.</li><li><b>Scroll the chips sideways</b> to reach the rest of a 13-channel file.</li></ol>
+<p>The order on screen is for reading only. The file keeps its own channel order.</p></div>
+<div class="shots one"><img alt="Curve page with the All chip on, drawing every channel of the file together under All channels overlay" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> Every series is a color and a dash pattern, so two channels never share a line. In the overlay the highest and lowest line is not shown, because it belongs to one channel.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Send</div><h2>The send button</h2></div>
+<div class="feat"><div><p class="lead">The wide button under the chart sends this stored file to the receiver in use. It names the Speaker Preset it will write, for example <b>Send to Preset 1</b>, and follows the preset the receiver is on. When the active preset is not known, it offers Preset 1.</p>
+<ol class="steps"><li><b>Check the receiver.</b> The top bar names the receiver in use.</li><li><b>Tap the send button.</b> The upload sheet opens and checks the file against the receiver.</li><li><b>Confirm.</b> Nothing is written until you confirm. The whole flow is on <a href="/guide/send-to-receiver/">Send to a receiver</a>.</li></ol></div>
+</div>
+<div class="note"><b>What can go wrong.</b> The button is missing on the sample, which cannot be sent. With no receiver paired, the note reads <b>No receiver is paired yet. Pair one on the Connect tab first.</b> (see <a href="/guide/connect-a-receiver/">Connect a receiver</a>). On Free, a send to Speaker Preset 2 opens the Pro sheet; see <a href="/guide/free-and-pro/">Free and Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Compare</div><h2>Compare</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Compare</b> opens Curve Studio in Compare mode with this file as A. Tap a file in the list to put it in B. Compare is Pro.</p>
+<p>The A and B analysis, the cursor and the band averages are on <a href="/guide/compare-curves/">Compare curves</a>.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Edit gains</div><h2>Edit gains</h2></div>
+<div class="feat"><div><p class="lead"><b>Edit gains</b> opens the curve editor, where you place gain cuts on a filter the file already holds. Cuts only, from 0 dB to -12 dB. The edit is saved beside the curve and the file is never changed.</p>
+<p>How to place, move and save points is on <a href="/guide/edit-gains/">Edit gains</a>. Sending an edit, to Speaker Preset 1 only, is on <a href="/guide/send-an-edit/">Send an edit</a>.</p></div>
+</div>
+<div class="note"><b>What can go wrong.</b> <b>Edit gains</b> is off on the sample. The editor does not make a new curve from a measurement and never adds a filter the file lacks.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Export</div><h2>Export the chart or the data</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Export</b> hands what is drawn to another app. Use it to post a chart on a forum or to load the numbers into a spreadsheet.</p>
+<ol class="steps"><li><b>Pick the channel</b> or <b>All</b> first. The export follows what is on the chart.</li><li><b>Tap Export.</b> A sheet offers <b>Share chart as PNG</b> and <b>Share the data as CSV</b>.</li><li><b>For a picture,</b> tap <b>Share chart as PNG</b>. Your share sheet opens with the image.</li><li><b>For numbers,</b> tap <b>Share the data as CSV</b>. The <b>Export the drawn curve</b> dialog opens. Pick the <b>DELIMITER</b>: <b>Comma</b>, <b>Semicolon</b> or <b>Tab</b>. Turn on any <b>OPTIONAL COLUMNS</b>. Check the preview, then copy it or share the file.</li></ol></div>
+<div class="shots one"><img alt="Export sheet open from the curve page offering Share chart as PNG and Share the data as CSV" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> If the chart has not finished drawing, the app says <b>Chart not ready yet, try again.</b> Numbers in the CSV always use a decimal point, whatever the delimiter. If nothing lies between 20 Hz and 20 kHz, the dialog says <b>Nothing to export between 20 Hz and 20 kHz</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Edits and Details</div><h2>The Edits and Details rows</h2></div>
+<div class="feat"><div><ul><li><b>Edits</b> shows how many saved edits this curve has, for example <b>0</b>. Tap it for the Edits card, where you open an edit or start a new one. The card says <b>An edit is a set of gain cuts you place on this curve. Edits are saved in this app. An edited .ady or .oca can be sent to Speaker Preset 1 only, as a computed filter, not measured.</b></li><li><b>Details</b>, <b>Target, notes, channels</b>, opens the Details page: the file facts, the rating, notes, folder and tags, and a chart per channel. See <a href="/guide/curve-details/">Curve details</a> and <a href="/guide/folders-tags-search/">Folders, tags, rating and notes</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Share and menu</div><h2>Share file, Rename and Delete</h2></div>
+<div class="feat rev"><div><p class="lead">The top bar of the curve page has <b>Share file</b> and <b>Show menu</b>.</p>
+<ol class="steps"><li><b>Share the file.</b> Tap <b>Share file</b>. Your share sheet gets the stored file, byte for byte as you imported it. Edits are not in it.</li><li><b>Open the menu.</b> Tap <b>Show menu</b>, the three dots. It holds <b>Rename</b> and <b>Delete</b>.</li><li><b>Rename.</b> Tap <b>Rename</b>, type a new name in <b>Rename curve</b>, and save. Only the library name changes.</li><li><b>Delete.</b> Tap <b>Delete</b>. The dialog <b>Delete curve?</b> says the curve will be removed from your library and the original file on your device is not touched. If the curve has edits, it says they go too.</li></ol></div>
+<div class="shots one"><img alt="Curve page with its menu open from the three dots, offering Rename and Delete" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> Delete has no undo. To keep a copy, share the file first or make a <a href="/guide/library-backup/">library backup</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio, Curve mode</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio is the bigger workbench. Open it from the Curves tab: <b>More actions</b>, <b>Compare and Batch Map</b>. Its switch reads <b>Curve</b>, <b>Compare</b> and <b>Batch Map</b>. Curve mode draws one file with more controls than the curve page.</p>
+<ol class="steps"><li><b>Read the header.</b> <b>CURVE</b> names the file, and <b>SEND TO RECEIVER</b> names the receiver in use, here <b>Marantz CINEMA 30 (DEMO, inside this app, no network)</b>.</li><li><b>Pick a channel</b> with the chips, or <b>All</b>. Drag on the chart for a readout; where the file holds nothing it reads "no data".</li><li><b>Smooth the drawing.</b> Under <b>SMOOTHING, ON SCREEN ONLY</b>, pick <b>Off</b> or a fraction such as <b>1/3 oct</b>. Turn on <b>Show the stored curve too</b> to draw the stored curve dashed behind it.</li><li><b>Send.</b> <b>Send to Preset 1</b> and <b>Send to Preset 2</b> sit under the chart.</li></ol></div>
+<div class="shots one"><img alt="Curve Studio in Curve mode with the filter chart, Send to Preset 1 and 2 buttons, channel chips and smoothing choices" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> Smoothing changes the drawing only. The file, and what a Send to Preset button sends, stay as stored. Batch Map is on <a href="/guide/batch-map/">Batch Map</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Two panes on a tablet</h2></div>
+<div class="feat rev"><div><p class="lead">On a window 760 dp wide or more, the Curves tab splits in two. The library list stays on the left and the curve page opens on the right.</p>
+<ol class="steps"><li><b>Tap a curve</b> in the left pane. Its page fills the right pane, with the same chart, chips and buttons as on a phone.</li><li><b>Tap another curve</b> to switch without going back.</li><li><b>Use the top bar</b> of the right pane for <b>Share file</b> and the menu.</li></ol></div>
+<div class="shots one"><img alt="Tablet two-pane layout with the curve list on the left and Living Room - Main Seat open on the right with Send to Preset 2" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> The send button follows the receiver's active preset. In this shot the demo receiver is on Speaker Preset 2, so the button reads <b>Send to Preset 2</b>, which is Pro.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Does smoothing change my file?</summary><div class="body">No. Smoothing is display-only and is never saved to the stored file.</div></details>
-    <details><summary>Where do I see impulse response and group delay?</summary><div class="body">On the Details page of an .ady curve. They are derived from the stored response.</div></details>
-    <details><summary>What does Share file send?</summary><div class="body">The original stored file, unchanged.</div></details>
-    <details><summary>Can I export the chart?</summary><div class="body">Yes. Export a PNG image of the chart, or a CSV with the delimiter and point set you choose.</div></details>
+    <details open><summary>Does smoothing change my file?</summary><div class="body">No. Smoothing changes the drawing only. The file, and what a Send to Preset button sends, stay as stored.</div></details>
+    <details><summary>What does Share file send?</summary><div class="body">The stored file, byte for byte as you imported it. Your edits are not in it.</div></details>
+    <details><summary>How do I see every channel at once?</summary><div class="body">Tap the All chip. The caption becomes All channels overlay.</div></details>
+    <details><summary>What can I export?</summary><div class="body">A PNG of the chart, or a CSV of the drawn curve with a comma, semicolon or tab delimiter and optional columns.</div></details>
+    <details><summary>Why does the send button say Preset 2?</summary><div class="body">It follows the Speaker Preset the receiver is on. Sending to Preset 2 is Pro.</div></details>
+    <details><summary>Where are impulse response and group delay?</summary><div class="body">On the Details page, one chart per channel. Tap the Details row on the curve page.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Library and import</h3><p>The Curves tab, the Import button, which files import, and the Free limit of three curve files.</p></a>
+      <a class="gcard" href="/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Browse, search and sort</h3><p>Search, filter chips, sort order, rating filter, and grid or list view on the Curves tab.</p></a>
+      <a class="gcard" href="/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Select several curves</h3><p>Long-press to select several curves, then compare, delete, move to a folder or tag them at once.</p></a>
+      <a class="gcard" href="/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Folders, tags, rating and notes</h3><p>Put a curve in a folder, tag it, rate it and write notes on its Details page.</p></a>
+      <a class="gcard" href="/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Curve details</h3><p>The Details page: file facts, your cards, and a filter, impulse and group delay chart per channel.</p></a>
+      <a class="gcard" href="/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Measurements</h3><p>View .frd, REW text, Dirac .liveproject and MultEQ-X .mqx measurements, and view and compare their curves.</p></a>
+    </div>
   </div>
 </section>
 

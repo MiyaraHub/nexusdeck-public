@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Λεπτομέρειες καμπύλης: στοιχεία αρχείου και γραφήματα καναλιών | NexusDeck</title>
+<meta name="description" content="Διαβάστε τη σελίδα Λεπτομερειών μιας καμπύλης στο NexusDeck: δέκτης-στόχος, βαθμίδα MultEQ και καμπύλη-στόχος, και μετά η απόσταση, η στάθμη, το crossover, το φίλτρο και η κρουστική απόκριση κάθε καναλιού." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/el/guide/curve-details/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/curve-details/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/curve-details/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/curve-details/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/curve-details/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/curve-details/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/curve-details/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/curve-details/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/curve-details/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/curve-details/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/curve-details/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/curve-details/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/curve-details/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/curve-details/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/curve-details/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/curve-details/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/curve-details/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/curve-details/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/curve-details/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/curve-details/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/curve-details/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/curve-details/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/curve-details/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/curve-details/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/curve-details/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/curve-details/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/curve-details/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/curve-details/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/curve-details/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/curve-details/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/curve-details/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/curve-details/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="el_GR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Λεπτομέρειες καμπύλης: στοιχεία αρχείου και γραφήματα καναλιών | NexusDeck" />
+<meta property="og:description" content="Διαβάστε τη σελίδα Λεπτομερειών μιας καμπύλης στο NexusDeck: δέκτης-στόχος, βαθμίδα MultEQ και καμπύλη-στόχος, και μετά η απόσταση, η στάθμη, το crossover, το φίλτρο και η κρουστική απόκριση κάθε καναλιού." />
+<meta property="og:url" content="https://nexusdeck.app/el/guide/curve-details/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Λεπτομέρειες καμπύλης: στοιχεία αρχείου και γραφήματα καναλιών | NexusDeck" />
+<meta name="twitter:description" content="Διαβάστε τη σελίδα Λεπτομερειών μιας καμπύλης στο NexusDeck: δέκτης-στόχος, βαθμίδα MultEQ και καμπύλη-στόχος, και μετά η απόσταση, η στάθμη, το crossover, το φίλτρο και η κρουστική απόκριση κάθε καναλιού." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Μια βιβλιοθήκη βαθμονόμησης για αρχεία .ady, .oca, Dirac Live και MultEQ-X, για δέκτες AV Denon και Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "el"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/curve-details/#article",
+      "headline": "Λεπτομέρειες καμπύλης, κανάλι προς κανάλι",
+      "description": "Διαβάστε τη σελίδα Λεπτομερειών μιας καμπύλης στο NexusDeck: δέκτης-στόχος, βαθμίδα MultEQ και καμπύλη-στόχος, και μετά η απόσταση, η στάθμη, το crossover, το φίλτρο και η κρουστική απόκριση κάθε καναλιού.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/curve-details/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "el",
+      "image": "https://nexusdeck.app/screenshots/detail-01-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/curve-details/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Πώς ανοίγω τη σελίδα Λεπτομερειών;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ανοίξτε την καμπύλη από την καρτέλα Καμπύλες και πατήστε τη γραμμή Λεπτομέρειες, που γράφει Στόχος, σημειώσεις, κανάλια."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Τι σημαίνει άγνωστη στάθμη;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Το αρχείο δεν περιέχει στάθμη που η εφαρμογή μπορεί να διαβάσει για αυτό το κανάλι. Δεν είναι στάθμη μηδέν."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Μπορώ να αλλάξω την απόσταση ή το crossover ενός ηχείου εδώ;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Όχι. Η σελίδα Λεπτομέρειες μόνο τις διαβάζει από το αρχείο. Μια αποστολή γράφει τις τιμές που περιέχει το αρχείο και το NexusDeck δεν έχει τρόπο να τις επεξεργαστεί· το AVR Maestro είναι η εφαρμογή γι' αυτό."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ποιες είναι οι δύο γραμμές σε ένα γράφημα καναλιού;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Το Φίλτρο, συνεχής γραμμή, είναι η διόρθωση που είναι αποθηκευμένη στο αρχείο. Το Θέση μικροφώνου 1, διακεκομμένη, είναι η απόκριση που μετρήθηκε στην πρώτη θέση του μικροφώνου."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Από πού προέρχονται η κρουστική απόκριση και η καθυστέρηση ομάδας;",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Υπολογίζονται από το φίλτρο που είναι αποθηκευμένο στο αρχείο, στα 48 kHz. Πατήστε Κρουστική ή Καθυστέρηση ομάδας κάτω από κάθε γράφημα."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-details/#howto",
+  "name": "Πώς να ελέγξετε τις λεπτομέρειες μιας καμπύλης στο NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Ανοίξτε την καμπύλη",
+      "text": "Πατήστε την καμπύλη στην καρτέλα Καμπύλες."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Πατήστε Λεπτομέρειες",
+      "text": "Πατήστε τη γραμμή Λεπτομέρειες κάτω από τα κουμπιά ενεργειών."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Ελέγξτε τα στοιχεία του αρχείου",
+      "text": "Διαβάστε τα Δέκτης-στόχος, Βαθμίδα MultEQ και Καμπύλη-στόχος στον πίνακα."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Κάντε κύλιση σε ένα κανάλι",
+      "text": "Διαβάστε τη γραμμή απόστασης, στάθμης και crossover, και μετά το γράφημα Φίλτρο και Θέση μικροφώνου 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Αλλάξτε την προβολή χρόνου",
+      "text": "Πατήστε Κρουστική ή Καθυστέρηση ομάδας κάτω από το γράφημα."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Αρχική",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Οδηγός Χρήσης",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Λεπτομέρειες καμπύλης",
+      "item": "https://nexusdeck.app/guide/curve-details/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/el/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Μενού" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Αναζήτηση στον οδηγό..." data-i18n-empty="Δεν βρέθηκαν αποτελέσματα για" data-i18n-language="Γλώσσα">
+      <a href="/el/features/">Χαρακτηριστικά</a>
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/guide/free-and-pro/">Δωρεάν και Pro</a>
+      <a href="/el/guide/supported-receivers/">Δέκτες</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/" class="cta">Λήψη</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/el/">Αρχική</a> &rsaquo; <a href="/el/guide/">Οδηγός χρήσης</a> &rsaquo; Λεπτομέρειες καμπύλης</div>
+    <div class="eyebrow">Η βιβλιοθήκη σας</div>
+    <h1>Λεπτομέρειες καμπύλης, <span class="g">κανάλι προς κανάλι</span></h1>
+    <p>Η σελίδα Λεπτομερειών διαβάζει ό,τι περιέχει ένα αρχείο βαθμονόμησης: για ποιον φτιάχτηκε, πώς, και τι φέρει κάθε κανάλι.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Σελίδα Λεπτομερειών</div><h2>Ανοίξτε τη σελίδα Λεπτομερειών</h2></div>
+<div class="feat"><div><p class="lead">Η σελίδα Λεπτομερειών δείχνει τι υπάρχει μέσα σε ένα αρχείο βαθμονόμησης, κανάλι προς κανάλι, μαζί με τη δική σας βαθμολογία, τις σημειώσεις, τον φάκελο και τις ετικέτες. Χρησιμοποιήστε την για να ελέγξετε ένα αρχείο πριν το στείλετε: για ποιον δέκτη φτιάχτηκε, ποια βαθμίδα MultEQ, ποια καμπύλη-στόχος και τι περιέχει κάθε κανάλι.</p>
+<ol class="steps"><li><b>Ανοίξτε μια καμπύλη.</b> Πατήστε την στην καρτέλα <b>Καμπύλες</b>. Ανοίγει η <a href="/el/guide/curve-page-and-charts/">σελίδα καμπύλης</a>.</li><li><b>Πατήστε Λεπτομέρειες.</b> Η γραμμή γράφει <b>Λεπτομέρειες</b>, <b>Στόχος, σημειώσεις, κανάλια</b>.</li><li><b>Διαβάστε από την κορυφή.</b> Η σελίδα έχει τίτλο <b>Λεπτομέρειες</b>. Η πρώτη κάρτα περιέχει το όνομα της καμπύλης και έναν πίνακα με στοιχεία του αρχείου.</li></ol>
+<p>Τα στιγμιότυπα σε αυτή τη σελίδα προέρχονται από τον ενσωματωμένο δέκτη επίδειξης, που εμφανίζεται ως Marantz CINEMA 30 (DEMO), με το αρχείο .ady Living Room - Main Seat.</p></div>
+<div class="shots one"><img alt="Η κορυφή της σελίδας Λεπτομερειών με τον πίνακα στοιχείων αρχείου για το Living Room - Main Seat, τα αστέρια βαθμολογίας, την κενή κάρτα σημειώσεων και το Οργάνωση" srcset="/screenshots/detail-01-top-662.webp 662w, /screenshots/detail-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-01-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Αν το αρχείο δεν μπόρεσε να διαβαστεί, η σελίδα το λέει στη θέση του πίνακα. Ένα αρχείο .oca δείχνει το δικό του σύνολο γραμμών, και μια τιμή που το αρχείο δεν περιέχει γράφει <b>Δεν αποθηκεύεται σε αυτό το αρχείο</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Στοιχεία αρχείου</div><h2>Ανάγνωση του πίνακα στοιχείων αρχείου</h2></div>
+<div class="feat rev"><div><p class="lead">Ο πίνακας επαναλαμβάνει όσα λέει το αρχείο για τον εαυτό του. Το NexusDeck τα διαβάζει· δεν υπολογίζει τίποτα από αυτά.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Γραμμή</th><th>Στο στιγμιότυπο</th><th>Τι σας λέει</th></tr></thead><tbody>
+<tr><td>Μορφή</td><td>Audyssey .ady</td><td>Το είδος του αρχείου.</td></tr>
+<tr><td>Δέκτης-στόχος</td><td>Marantz CINEMA 30</td><td>Το μοντέλο για το οποίο φτιάχτηκε το αρχείο.</td></tr>
+<tr><td>Έκδοση μορφής βαθμονόμησης</td><td>00.08</td><td>Η έκδοση που είναι γραμμένη στο αρχείο.</td></tr>
+<tr><td>Βαθμίδα MultEQ</td><td>MultEQ XT32</td><td>Η βαθμίδα Audyssey, που πρέπει να ταιριάζει με τον δέκτη.</td></tr>
+<tr><td>Καμπύλη στόχος</td><td>Audyssey Reference</td><td>Ο στόχος με τον οποίο φτιάχτηκε το αρχείο.</td></tr>
+<tr><td>Κανάλια</td><td>13</td><td>Πόσα κανάλια περιέχει το αρχείο.</td></tr>
+<tr><td>Dynamic EQ, Dynamic Volume, LFC, Auro-3D</td><td>On, Off, Off, On</td><td>Οι ρυθμίσεις που είναι αποθηκευμένες στο αρχείο.</td></tr>
+<tr><td>Εργαλείο προέλευσης</td><td>Audyssey MultEQ Editor</td><td>Το πρόγραμμα που έφτιαξε το αρχείο.</td></tr>
+<tr><td>Μέγεθος αρχείου, Εισαγωγή</td><td>3.4 MB, 26 Νοε 2026 4:26 μ.μ.</td><td>Το αποθηκευμένο μέγεθος και πότε το εισαγάγατε.</td></tr>
+</tbody></table></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Ένα αρχείο του οποίου η βαθμίδα MultEQ δεν ταιριάζει με τον δέκτη μπλοκάρεται κατά την αποστολή, και ένα διαφορετικό μοντέλο δέκτη-στόχου φέρνει πρώτα μια προειδοποίηση. Ελέγξτε αυτές τις δύο γραμμές πριν στείλετε. Δείτε <a href="/el/guide/send-to-receiver/">Αποστολή σε δέκτη</a> και <a href="/el/guide/supported-receivers/">Υποστηριζόμενοι δέκτες</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Οι κάρτες σας</div><h2>Βαθμολογία, σημειώσεις και οργάνωση</h2></div>
+<div class="feat"><div><p class="lead">Κάτω από τον πίνακα βρίσκονται τρεις κάρτες που ανήκουν σε εσάς, όχι στο αρχείο.</p>
+<ul><li><b>ΒΑΘΜΟΛΟΓΙΑ</b>: ένα έως πέντε αστέρια. <b>Πατήστε ένα αστέρι για να βαθμολογήσετε αυτή την καμπύλη. Πατήστε την τρέχουσα βαθμολογία για να τη διαγράψετε.</b></li><li><b>ΣΗΜΕΙΩΣΕΙΣ</b>: ελεύθερο κείμενο, με το <b>Προσθήκη σημειώσεων</b> ή το <b>Επεξεργασία σημειώσεων</b>.</li><li><b>ΟΡΓΑΝΩΣΗ</b>: <b>Φάκελος και ετικέτες</b>, με το πεδίο <b>Φάκελος</b>, τα chips ετικετών σας και το <b>Νέα ετικέτα</b>.</li></ul>
+<p>Βήμα προς βήμα και για τις τρεις βρίσκεται στους <a href="/el/guide/folders-tags-search/">Φακέλους, ετικέτες, βαθμολογία και σημειώσεις</a>.</p></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Καμία από αυτές δεν αλλάζει το αρχείο ούτε φτάνει στον δέκτη. Η αναζήτηση διαβάζει τις σημειώσεις και τις ετικέτες σας, οπότε σας βοηθούν και να βρείτε την καμπύλη αργότερα· δείτε <a href="/el/guide/browse-and-search/">Περιήγηση, αναζήτηση και ταξινόμηση</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Κάρτες καναλιών</div><h2>Οι κάρτες καναλιών</h2></div>
+<div class="feat rev"><div><p class="lead">Κάτω από το ΟΡΓΑΝΩΣΗ, η σελίδα δείχνει μία κάρτα ανά κανάλι. Κάθε κάρτα ξεκινά με το όνομα του καναλιού και μία γραμμή στοιχείων ηχείου από το αρχείο.</p>
+<ol class="steps"><li><b>Κάντε κύλιση προς τα κάτω</b> μετά το ΟΡΓΑΝΩΣΗ. Η πρώτη κάρτα εδώ είναι το <b>FRONT LEFT</b>.</li><li><b>Διαβάστε τη γραμμή στοιχείων.</b> Δίνει την απόσταση, τη στάθμη και το crossover, για παράδειγμα <b>απόσταση 2.43 m • άγνωστη στάθμη • crossover πλήρους εύρους</b>.</li><li><b>Διαβάστε το γράφημα</b> από κάτω. Η επόμενη ενότητα εξηγεί τις γραμμές.</li></ol></div>
+<div class="shots one"><img alt="Η σελίδα Λεπτομερειών κυλισμένη στην κάρτα Front Left με απόσταση 2.43 m, άγνωστη στάθμη, crossover πλήρους εύρους και το γράφημα φίλτρου της" srcset="/screenshots/detail-04-scroll1-662.webp 662w, /screenshots/detail-04-scroll1.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-04-scroll1.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Το «άγνωστη στάθμη» σημαίνει ότι το αρχείο δεν περιέχει στάθμη που η εφαρμογή μπορεί να διαβάσει για το κανάλι· δεν σημαίνει στάθμη μηδέν. Το «διαχωρισμός πλήρους εύρους» σημαίνει ότι το αρχείο δεν περιέχει συχνότητα διαχωρισμού για αυτό το ηχείο. Η σελίδα Λεπτομέρειες τα εμφανίζει από το αρχείο. Μια αποστολή γράφει τις στάθμες, τις αποστάσεις και τις συχνότητες διαχωρισμού που περιέχει το αρχείο· το NexusDeck δεν μπορεί να τις επεξεργαστεί. Χρησιμοποιήστε το AVR Maestro γι' αυτό. Δείτε <a href="/el/guide/speaker-settings/">Ρυθμίσεις ηχείων</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Γράφημα φίλτρου</div><h2>Το φίλτρο και η γραμμή θέσης μικροφώνου</h2></div>
+<div class="feat"><div><p class="lead">Κάθε γράφημα καναλιού μπορεί να έχει δύο γραμμές, που ονομάζονται στη λεζάντα από κάτω.</p>
+<ul><li><b>Φίλτρο</b>, η συνεχής γραμμή: το φίλτρο διόρθωσης που είναι αποθηκευμένο στο αρχείο για αυτό το κανάλι.</li><li><b>Θέση μικροφώνου 1</b>, η διακεκομμένη γραμμή: η απόκριση που μετρήθηκε στην πρώτη θέση του μικροφώνου, όταν το αρχείο την περιέχει.</li></ul>
+<ol class="steps"><li><b>Βρείτε τη λεζάντα</b> κάτω από το γράφημα: <b>Φίλτρο</b> και <b>Θέση μικροφώνου 1</b>.</li><li><b>Συγκρίνετε τις δύο γραμμές.</b> Η διακεκομμένη γραμμή είναι ό,τι άκουσε το μικρόφωνο· η συνεχής είναι αυτό με το οποίο διορθώνει το αρχείο.</li><li><b>Προχωρήστε</b> στην επόμενη κάρτα, εδώ το <b>CENTER</b> με <b>απόσταση 1.80 m</b>.</li></ol></div>
+<div class="shots one"><img alt="Γράφημα κρουστικής απόκρισης του Front Left και από κάτω η κάρτα Center με απόσταση 1.80 m και το γράφημα φίλτρου της" srcset="/screenshots/detail-05-scroll2-662.webp 662w, /screenshots/detail-05-scroll2.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-05-scroll2.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Ένα κανάλι χωρίς καμία από τις δύο γραμμές δείχνει <b>Δεν υπάρχουν δεδομένα φίλτρου ή μέτρησης σε αυτό το κανάλι.</b> Η κλίμακα στάθμης του γραφήματος μπορεί να διαφέρει από κάρτα σε κάρτα, οπότε διαβάστε τον άξονα πριν συγκρίνετε δύο κανάλια με το μάτι. Για να επικαλύψετε κανάλια σε μία κλίμακα, χρησιμοποιήστε το <b>Όλα</b> στη <a href="/el/guide/curve-page-and-charts/">σελίδα καμπύλης</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Κρουστική και καθυστέρηση ομάδας</div><h2>Κρουστική και καθυστέρηση ομάδας</h2></div>
+<div class="feat rev"><div><p class="lead">Κάτω από κάθε γράφημα φίλτρου, ένας διακόπτης δείχνει το ίδιο φίλτρο στον χρόνο. Η <b>Κρουστική</b> σχεδιάζει την κρουστική απόκριση από 0 έως 8 ms. Η <b>Καθυστέρηση ομάδας</b> σχεδιάζει την καθυστέρηση ως προς τη συχνότητα. Και τα δύο υπολογίζονται από το φίλτρο που είναι αποθηκευμένο στο αρχείο, στα 48 kHz.</p>
+<ol class="steps"><li><b>Πατήστε Κρουστική</b> για να δείτε την κρουστική απόκριση. Εμφανίζεται πρώτη.</li><li><b>Πατήστε Καθυστέρηση ομάδας</b> για να αλλάξετε.</li><li><b>Επαναλάβετε για κάθε κανάλι.</b> Κάθε κάρτα έχει τον δικό της διακόπτη.</li></ol></div>
+<div class="shots one"><img alt="Γράφημα κρουστικής απόκρισης του κεντρικού καναλιού από 0 έως 8 ms και από κάτω η κάρτα Front Right με απόσταση 2.19 m" srcset="/screenshots/detail-06-scroll3-662.webp 662w, /screenshots/detail-06-scroll3.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-06-scroll3.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Αυτά τα γραφήματα δείχνουν το φίλτρο, όχι το δωμάτιό σας. Είναι μόνο για ανάγνωση και τίποτα σε αυτά δεν μπορεί να αλλάξει ή να σταλεί.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Περισσότερα κανάλια</div><h2>Κύλιση σε όλα τα κανάλια</h2></div>
+<div class="feat"><div><p class="lead">Οι κάρτες συνεχίζονται για κάθε κανάλι του αρχείου: <b>FRONT RIGHT</b> με <b>απόσταση 2.19 m</b>, μετά <b>SURROUND LEFT</b> με <b>απόσταση 2.43 m</b>, και ούτω καθεξής μέχρι το τελευταίο κανάλι του αρχείου.</p>
+<ol class="steps"><li><b>Συνεχίστε την κύλιση</b> για να φτάσετε στο κανάλι που θέλετε.</li><li><b>Επιστρέψτε πάνω</b> στην κορυφή για τον πίνακα και τις κάρτες σας.</li></ol></div>
+<div class="shots one"><img alt="Η κάρτα Front Right με το γράφημα χρόνου της και από κάτω η κάρτα Surround Left που ξεκινά με απόσταση 2.43 m" srcset="/screenshots/detail-07-scroll4-662.webp 662w, /screenshots/detail-07-scroll4.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/detail-07-scroll4.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Ένα αρχείο 13 καναλιών δίνει μακριά σελίδα. Αν θέλετε μόνο το σχήμα κάθε καναλιού, η επικάλυψη <b>Όλα</b> της σελίδας καμπύλης είναι πιο γρήγορη.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Αρχεία .oca</div><h2>Λεπτομέρειες ενός αρχείου .oca</h2></div>
+<div class="feat rev"><div><p class="lead">Ένα αρχείο .oca από το A1 Evo ή το AcoustiX περιέχει διαφορετικά στοιχεία από ένα .ady, οπότε η σελίδα Λεπτομερειών του δείχνει τις δικές του γραμμές. Ανάλογα με το αρχείο, περιλαμβάνουν <b>Βαθμίδα EQ</b>, <b>Προεπιλογή καμπύλης-στόχου</b>, τις ρυθμίσεις Dynamic EQ, Dynamic Volume και LFC, <b>Bass fill</b>, <b>Soft roll</b>, <b>LFE LPF</b>, <b>Amp assign</b> και <b>Subwoofers</b>.</p>
+<p>Κάθε κάρτα καναλιού .oca απαριθμεί το ηχείο, την απόσταση και τη στάθμη που περιέχει το αρχείο. Μια τιμή που το αρχείο παραλείπει γράφει <b>Δεν αποθηκεύεται σε αυτό το αρχείο</b>, και ένα κανάλι χωρίς φίλτρο γράφει <b>Δεν υπάρχουν δεδομένα φίλτρου σε αυτό το κανάλι.</b></p></div>
+</div>
+<div class="note"><b>Τι μπορεί να πάει στραβά.</b> Ένα αρχείο .oca μπλοκάρεται πριν την αποστολή σε δέκτη του οποίου τη διάταξη φίλτρων η εφαρμογή δεν γνωρίζει. Ελέγξτε τη βαθμίδα πριν στείλετε· δείτε <a href="/el/guide/send-to-receiver/">Αποστολή σε δέκτη</a> και <a href="/el/guide/supported-receivers/">Υποστηριζόμενοι δέκτες</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Επάνω γραμμή</div><h2>Κοινοποίηση αρχείου και το μενού</h2></div>
+<div class="feat"><div><p class="lead">Η σελίδα Λεπτομερειών έχει τις ίδιες ενέργειες στην επάνω γραμμή με τη σελίδα καμπύλης.</p>
+<ul><li>Το <b>Κοινοποίηση αρχείου</b> μοιράζεται το αποθηκευμένο αρχείο, byte προς byte.</li><li>Το <b>Εμφάνιση μενού</b> περιέχει τα <b>Μετονομασία</b> και <b>Διαγραφή</b>.</li><li>Το <b>Πίσω</b> επιστρέφει στη σελίδα καμπύλης.</li></ul>
+<p>Τα κουμπιά αποστολής, σύγκρισης και επεξεργασίας βρίσκονται στη σελίδα καμπύλης, όχι εδώ. Δείτε <a href="/el/guide/send-to-receiver/">Αποστολή σε δέκτη</a> και <a href="/el/guide/edit-gains/">Επεξεργασία κερδών</a>.</p></div>
+</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Συχνές ερωτήσεις</div>
+      <h2>Ερωτήσεις και απαντήσεις</h2>
+    </div>
+    <details open><summary>Πώς ανοίγω τη σελίδα Λεπτομερειών;</summary><div class="body">Ανοίξτε την καμπύλη από την καρτέλα Καμπύλες και πατήστε τη γραμμή Λεπτομέρειες, που γράφει Στόχος, σημειώσεις, κανάλια.</div></details>
+    <details><summary>Τι σημαίνει άγνωστη στάθμη;</summary><div class="body">Το αρχείο δεν περιέχει στάθμη που η εφαρμογή μπορεί να διαβάσει για αυτό το κανάλι. Δεν είναι στάθμη μηδέν.</div></details>
+    <details><summary>Μπορώ να αλλάξω την απόσταση ή το crossover ενός ηχείου εδώ;</summary><div class="body">Όχι. Η σελίδα Λεπτομέρειες μόνο τις διαβάζει από το αρχείο. Μια αποστολή γράφει τις τιμές που περιέχει το αρχείο και το NexusDeck δεν έχει τρόπο να τις επεξεργαστεί· το AVR Maestro είναι η εφαρμογή γι' αυτό.</div></details>
+    <details><summary>Ποιες είναι οι δύο γραμμές σε ένα γράφημα καναλιού;</summary><div class="body">Το Φίλτρο, συνεχής γραμμή, είναι η διόρθωση που είναι αποθηκευμένη στο αρχείο. Το Θέση μικροφώνου 1, διακεκομμένη, είναι η απόκριση που μετρήθηκε στην πρώτη θέση του μικροφώνου.</div></details>
+    <details><summary>Από πού προέρχονται η κρουστική απόκριση και η καθυστέρηση ομάδας;</summary><div class="body">Υπολογίζονται από το φίλτρο που είναι αποθηκευμένο στο αρχείο, στα 48 kHz. Πατήστε Κρουστική ή Καθυστέρηση ομάδας κάτω από κάθε γράφημα.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Συνεχίστε την ανάγνωση</div><h2>Σχετικοί οδηγοί</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/el/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Βιβλιοθήκη και εισαγωγή</h3><p>Η καρτέλα Καμπύλες, το κουμπί Εισαγωγή, ποια αρχεία εισάγονται και το όριο του Free των τριών αρχείων καμπυλών.</p></a>
+      <a class="gcard" href="/el/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Περιήγηση, αναζήτηση και ταξινόμηση</h3><p>Αναζήτηση, chips φίλτρων, σειρά ταξινόμησης, φίλτρο βαθμολογίας και προβολή πλέγματος ή λίστας στην καρτέλα Καμπύλες.</p></a>
+      <a class="gcard" href="/el/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Επιλογή πολλών καμπυλών</h3><p>Πατήστε παρατεταμένα για να επιλέξετε πολλές καμπύλες, και μετά συγκρίνετε, διαγράψτε, μετακινήστε σε φάκελο ή βάλτε ετικέτα σε όλες ταυτόχρονα.</p></a>
+      <a class="gcard" href="/el/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Φάκελοι, ετικέτες, βαθμολογία και σημειώσεις</h3><p>Βάλτε μια καμπύλη σε φάκελο, δώστε της ετικέτα, βαθμολογήστε την και γράψτε σημειώσεις στη σελίδα Λεπτομερειών της.</p></a>
+      <a class="gcard" href="/el/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Σελίδα καμπύλης και διαγράμματα</h3><p>Η σελίδα καμπύλης: γράφημα, chips καναλιών, αποστολή, σύγκριση, επεξεργασία κερδών, εξαγωγή, κοινοποίηση και Curve Studio.</p></a>
+      <a class="gcard" href="/el/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Μετρήσεις</h3><p>Δείτε μετρήσεις .frd, κειμένου REW, Dirac .liveproject και MultEQ-X .mqx και δείτε και συγκρίνετε τις καμπύλες τους.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Κρατήστε κάθε βαθμονόμηση σε ένα μέρος</h2>
+    <p class="lead" style="margin:0 auto 26px">Το NexusDeck έρχεται σε Android, iPhone, iPad, Mac και Windows. Δείτε σε ποιο σημείο βρίσκεται κάθε κατάστημα.</p>
+    <div class="badges">
+      <a class="store" href="/el/download/#google-play" data-store="google-play"><span class="sk">Σύντομα στο</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/el/download/#app-store" data-store="app-store"><span class="sk">Σύντομα στο</span><span class="sn">App Store</span></a>
+      <a class="store" href="/el/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Σύντομα στο</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/el/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Σύντομα στο</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/el/guide/">Οδηγός Χρήσης</a>
+      <a href="/el/faq/">FAQ</a>
+      <a href="/el/download/">Λήψη</a>
+      <a href="/el/guide/troubleshooting/">Αντιμετώπιση προβλημάτων</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Υποστήριξη</a>
+      <a href="/el/guide/privacy-and-data/">Απόρρητο και δεδομένα</a>
+      <a href="https://www.miyarahub.com/privacy.html">Πολιτική απορρήτου</a>
+      <a href="https://www.miyarahub.com/terms.html">Όροι χρήσης</a>
+      <a href="/el/legal/">Νομικά και εμπορικά σήματα</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. Το NexusDeck είναι μια ανεξάρτητη εφαρμογή και δεν σχετίζεται με, δεν εγκρίνεται και δεν χορηγείται από τις εταιρείες Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ή οποιαδήποτε άλλη εταιρεία ή προγραμματιστή αναφέρεται σε αυτόν τον ιστότοπο. Τα Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon και Marantz είναι σήματα κατατεθέντα της Sound United LLC. Τα Dirac και Dirac Live είναι σήματα κατατεθέντα της Dirac Research AB. Τα Apple, iPhone, iPad, Mac, macOS και App Store είναι εμπορικά σήματα της Apple Inc. Τα Google Play, Android και Firebase είναι εμπορικά σήματα της Google LLC. Τα Microsoft, Windows και Microsoft Store είναι εμπορικά σήματα του ομίλου εταιρειών Microsoft. Τα A1 Evo, AcoustiX και REW είναι εργαλεία ανεξάρτητων προγραμματιστών. Όλα τα ονόματα χρησιμοποιούνται μόνο για να προσδιορίσουν τα αρχεία που διαβάζει το NexusDeck και τους δέκτες και τις πλατφόρμες με τις οποίες λειτουργεί.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Úprava zesílení křivky - NexusDeck</title>
-<meta name="description" content="Snižte zesílení uložené křivky Audyssey v NexusDeck: 0 až -12 dB, nejvýše 16 bodů na kanál, uloženo vedle vašeho souboru, který se nikdy nezmění." />
+<title>Úprava zesílení křivky krok za krokem v NexusDeck | NexusDeck</title>
+<meta name="description" content="Upravte uloženou křivku .ady nebo .oca v NexusDeck: přidejte, posuňte a zkopírujte snížení od 0 do -12 dB, uložte úpravu vedle souboru, znovu ji otevřete nebo zahoďte změny." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Úprava zesílení křivky - NexusDeck" />
-<meta property="og:description" content="Snižte zesílení uložené křivky Audyssey v NexusDeck: 0 až -12 dB, nejvýše 16 bodů na kanál, uloženo vedle vašeho souboru, který se nikdy nezmění." />
+<meta property="og:title" content="Úprava zesílení křivky krok za krokem v NexusDeck | NexusDeck" />
+<meta property="og:description" content="Upravte uloženou křivku .ady nebo .oca v NexusDeck: přidejte, posuňte a zkopírujte snížení od 0 do -12 dB, uložte úpravu vedle souboru, znovu ji otevřete nebo zahoďte změny." />
 <meta property="og:url" content="https://nexusdeck.app/cs/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Úprava zesílení křivky - NexusDeck" />
-<meta name="twitter:description" content="Snižte zesílení uložené křivky Audyssey v NexusDeck: 0 až -12 dB, nejvýše 16 bodů na kanál, uloženo vedle vašeho souboru, který se nikdy nezmění." />
+<meta name="twitter:title" content="Úprava zesílení křivky krok za krokem v NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Upravte uloženou křivku .ady nebo .oca v NexusDeck: přidejte, posuňte a zkopírujte snížení od 0 do -12 dB, uložte úpravu vedle souboru, znovu ji otevřete nebo zahoďte změny." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Knihovna kalibračních souborů pro AV přijímače Denon a Marantz.",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Snižte zesílení uložené křivky, vedle souboru",
-      "description": "Snižte zesílení uložené křivky Audyssey v NexusDeck: 0 až -12 dB, nejvýše 16 bodů na kanál, uloženo vedle vašeho souboru, který se nikdy nezmění.",
+      "description": "Upravte uloženou křivku .ady nebo .oca v NexusDeck: přidejte, posuňte a zkopírujte snížení od 0 do -12 dB, uložte úpravu vedle souboru, znovu ji otevřete nebo zahoďte změny.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "cs",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Mění úprava můj původní soubor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ne. Úprava se uloží vedle souboru v této aplikaci a uložený soubor zůstane nedotčený."
+        "text": "Ne. Úprava se ukládá v této aplikaci vedle křivky a uložený soubor se nikdy nemění. Odstranění křivky odstraní i její úpravy."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Mohu frekvenci zesílit?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ne. Úpravy jsou pouze snížení, od 0 dB dolů do -12 dB, mezi 20 Hz a 20 kHz."
+        "text": "Ne. Úpravy jsou pouze snížení, od 0 dB dolů do -12 dB, mezi 20 Hz a 20 kHz. Bod posunutý nad 0 dB se zastaví na 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "Proč editor říká, že filtr nelze sestavit?",
+      "name": "Jak přesně upravený filtr sleduje mé body?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sestavený filtr musí sledovat vaše body s odchylkou do 0,5 dB. Zpráva uvádí důvod. Úpravu můžete přesto uložit."
+        "text": "Stavový řádek to říká pro každou úpravu, například \"Sleduje vaše body s přesností 0.01 dB od 20 Hz do 20 kHz.\" Pokud filtr nelze vytvořit, uvede důvod a úpravu lze přesto uložit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kolik bodů může kanál obsahovat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nejvýše 16 bodů na kanál, alespoň 1/12 oktávy od sebe."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Mohu upravit kanál subwooferu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ne. Aplikace subwooferové filtry neodesílá, takže tyto kanály nelze upravovat."
+        "text": "Ne. Aplikace neodesílá filtry subwooferu, takže kanály subwooferu jsou v editoru zamčeny."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Co se stane, když odejdu bez uložení?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aplikace se zeptá \"Zahodit změny?\". Pokračovat v úpravách vás vrátí do editoru a Zahodit zahodí změny od posledního uložení."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Jak upravit zesílení uložené křivky",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otevřete editor",
+      "text": "Otevřete křivku a klepněte na Upravit zesílení, nebo otevřete Úpravy a klepněte na Nová úprava."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Přidejte bod",
+      "text": "Poklepejte na graf nebo klepněte na Přidat bod. Nový bod začíná na -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Upravte bod",
+      "text": "Vyberte jej a klepněte na 0.5 dB dolů nebo 0.5 dB nahoru, nebo jej přetáhněte. Odebrat bod jej odstraní."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Upravte další kanály",
+      "text": "Klepněte na štítek kanálu, nebo zkopírujte body aktuálního kanálu do skupiny kanálů."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Pojmenujte úpravu",
+      "text": "Zadejte název do Název úpravy, nebo ponechte výchozí název."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Uložit",
+      "text": "Klepněte na Uložit. Aplikace řekne, že úprava byla uložena v této aplikaci, a vrátí se ke křivce."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/">Funkce</a>
       <a href="/cs/guide/">Uživatelská příručka</a>
       <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
       <a href="/cs/guide/supported-receivers/">Přijímače</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Úprava zesílení křivky</div>
     <div class="eyebrow">Editor křivky</div>
     <h1>Snižte zesílení uložené křivky, <span class="g">vedle souboru</span></h1>
-    <p>Editor křivky vám umožní stáhnout odezvu kanálu až o 12 dB. Úprava se uloží vedle souboru. Samotný soubor se nikdy nezmění.</p>
+    <p>Editor křivek umísťuje snížení až o 12 dB na filtr, který váš uložený soubor již obsahuje. Úprava se ukládá v této aplikaci a samotný soubor se nikdy nemění.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co editor dělá</div><h2>Pouze snížení, na filtru, který soubor už obsahuje</h2></div>
-<p class="lead">NexusDeck křivky nevytváří a nic neměří. Editor použije snížení zesílení na filtr, který váš uložený soubor už obsahuje. Nikdy nesestaví křivku z měření, nikdy nepřidá filtr, který soubor nemá, a nikdy nenahradí uložený soubor.</p><table class="t"><thead><tr><th>Omezení</th><th>Hodnota</th></tr></thead><tbody><tr><td>Zesílení</td><td>0 dB dolů do -12 dB. Legenda uvádí "Povolené úpravy: 0 dB až -12 dB"</td></tr><tr><td>Frekvence</td><td>20 Hz až 20 kHz</td></tr><tr><td>Bodů na kanál</td><td>Nejvýše 16</td></tr><tr><td>Rozestup</td><td>Body jsou od sebe nejméně 1/12 oktávy</td></tr><tr><td>Zpět</td><td>50 kroků</td></tr></tbody></table><p class="lead">Zkuste zesílit a editor řekne "Zesílení není povoleno" a zastaví bod na horním okraji rozsahu. Přetáhněte bod za rozsah a skončí na nejbližší povolené hodnotě.</p><div class="gallery"><figure><img alt="Obrazovka Upravit křivku v telefonu s grafem uložené odezvy a ovládacími prvky úprav" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Editor křivky v telefonu.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Začněte tady</div><h2>Co editor křivek dělá</h2></div>
+<div class="feat"><div><p class="lead">Editor křivek umísťuje snížení zesílení na filtr, který váš uložený soubor .ady nebo .oca již obsahuje. Použijte jej, když má jeden kanál špičku, kterou chcete stáhnout dolů, aniž byste spouštěli novou kalibraci.</p>
+<p>NexusDeck neměří a nevytváří křivky. Editor nikdy nevytváří křivku z měření, nikdy nepřidává filtr, který soubor nemá, a nikdy nemění uložený soubor. Vaše úprava se ukládá v této aplikaci, vedle souboru.</p>
+<ul><li>Pouze snížení, od 0 dB dolů do -12 dB. Legenda zní <b>Povolené úpravy: 0 dB až -12 dB</b>.</li><li>Od 20 Hz do 20 kHz.</li><li>Nejvýše 16 bodů na kanál, alespoň 1/12 oktávy od sebe.</li><li>Kanály subwooferu jsou zamčeny: "Tato aplikace neodesílá filtry subwooferu, takže je nelze upravovat".</li></ul>
+<ol class="steps"><li><b>Otevřete křivku.</b> Na <a href="/cs/guide/library-and-import/">kartě Křivky</a> otevřete soubor .ady nebo .oca.</li><li><b>Zahajte úpravu.</b> Klepněte na <b>Upravit zesílení</b>, nebo otevřete řádek <b>Úpravy</b> a klepněte na <b>Nová úprava</b>.</li></ol></div>
+<div class="shots one"><img alt="Obrazovka Nová úprava pro Přední levý bez bodů, s tipem na otočení nahoře a Uložit vypnutým, dokud neexistuje bod" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Pokud nelze upravit žádný kanál, editor říká "Žádný kanál v tomto souboru nelze upravit" a uvede každý důvod. Rozložení filtru, které aplikace nezná, je zamčeno zprávou "Tento filtr má rozložení, které aplikace nezná, takže jej nelze upravit". Snímky na této stránce pocházejí z vestavěného ukázkového přijímače, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Provedení úpravy</div><h2>Umístěte body a tvarujte snížení</h2></div>
-<ol><li>Otevřete křivku z knihovny a zvolte její úpravu. Obrazovka má název "Upravit křivku".</li><li>Dvojitým klepnutím na graf přidáte bod, nebo stiskněte <b>Přidat bod</b>. Nový bod začíná na -3 dB v nejširší volné mezeře.</li><li>Přetáhněte bod, nebo použijte <b>0,5 dB dolů</b> a <b>0,5 dB nahoru</b>. Jemný krok je 0,1 dB.</li><li>Pomocí <b>Odebrat bod</b> smažete jeden bod, nebo pomocí <b>Vymazat</b> u kanálu začnete tento kanál od začátku.</li><li>Zadejte název do pole <b>Název úpravy</b> a uložte. Výchozí název je "{name} úprava".</li></ol><p class="lead">Legenda grafu rozlišuje "Uloženo v souboru", "Vaše změna zesílení" a "Náhled: uložená odezva plus vaše body". Přiblížíte štípnutím a po přiblížení posunete graf tažením za prázdné místo. V telefonu ho otočte na šířku pro graf na celou obrazovku.</p><p class="lead">Tlačítka <b>Kopírovat</b> zkopírují body kanálu do skupiny nebo do všech ostatních kanálů. Výběr <b>Referenční křivka</b> vykreslí druhou křivku jen pro porovnání. S úpravou se neukládá.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nová úprava</div><h2>Obrazovka úprav</h2></div>
+<div class="feat rev"><div><p class="lead">Nová úprava se otevře na prvním kanálu s názvem <b>Nová úprava</b>. Graf ukazuje tři čáry a stavový řádek pod grafem říká, zda lze upravený filtr vytvořit.</p>
+<ul><li><b>Uloženo v souboru</b>: filtr tak, jak jej soubor obsahuje.</li><li><b>Vaše změna zesílení</b>: snížení, která umístíte.</li><li><b>Náhled: uložená odezva plus vaše body</b>: obojí dohromady.</li></ul>
+<p>Na telefonu se nahoře na obrazovce zobrazuje "Otočte pro plný pohled: otočte telefon na stranu a graf vyplní obrazovku." Klepnutím na <b>Zavřít</b> tip skryjete. Dokud nepřidáte bod, je <b>Uložit</b> vypnuto a obrazovka říká "Před uložením přidejte alespoň jeden bod". Stavový řádek zní "Žádné body na Přední levý, takže není žádný upravený filtr k vytvoření."</p>
+<ol class="steps"><li><b>Přečtěte si nápovědu.</b> "Poklepáním na graf přidáte bod. Přetažením bodu jej přesunete. Pouze snížení, až do -12 dB. Stažením prstů přiblížíte. Při přiblížení přetažením prázdného grafu se pohybujete."</li><li><b>Zkontrolujte kanál.</b> Řada štítků pod grafem ukazuje, na kterém kanálu jste.</li></ol></div></div>
+<div class="note"><b>Co se může pokazit.</b> "Uložený soubor neodpovídá záznamu v knihovně, takže jej nelze upravit. Importujte soubor znovu" znamená, že se soubor v zařízení po importu změnil. Importujte jej znovu z <a href="/cs/guide/library-and-import/">knihovny</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kde se ukládá</div><h2>Vedle souboru, nikdy v něm</h2></div>
-<p class="lead">Úprava se ukládá v této aplikaci vedle křivky, svázaná s přesně tímto souborem. Pokud importujete změněnou verzi souboru, stará úprava se nepoužije a aplikace uvede, že vznikla proti jiné verzi. Smazání křivky smaže i její úpravy. Úpravy jsou součástí exportu zálohy knihovny.</p><p class="lead">Uložení nezapíše nic do přijímače. Běžná tlačítka odeslání používají křivku tak, jak je uložená, bez vašich úprav. K odeslání úpravy viz <a href="/cs/guide/send-an-edit/">Odeslání úpravy</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Body</div><h2>Přidejte bod</h2></div>
+<div class="feat"><div><p class="lead">Bod je jedno snížení na jedné frekvenci. Editor vytvoří filtr, který sleduje vaše body, a průběžně jej kontroluje.</p>
+<ol class="steps"><li><b>Poklepejte na graf</b>, kde chcete snížení, nebo klepněte na <b>Přidat bod</b>. Nový bod začíná na -3 dB.</li><li><b>Přečtěte bod.</b> Seznam pod <b>BODY NA PŘEDNÍ LEVÝ (1)</b> jej ukazuje, například "632 Hz, -3.0 dB", a označuje jej "Vybráno".</li><li><b>Přečtěte stavový řádek.</b> Když lze filtr vytvořit, říká "Upravený filtr lze vytvořit. Sleduje vaše body s přesností 0.01 dB od 20 Hz do 20 kHz. Nebyl odeslán do přijímače."</li></ol>
+<p>Číslo v tomto řádku říká, jak přesně vytvořený filtr sleduje vaše body pro tuto úpravu. Při tažení řádek zní "Filtr se vytvoří znovu, když bod pustíte."</p></div>
+<div class="shots one"><img alt="Přední levý s jedním bodem na 632 Hz a -3.0 dB a stavovým řádkem říkajícím, že filtr sleduje body s přesností 0.01 dB" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> "Kanál obsahuje nejvýše 16 bodů", když je kanál plný. "Příliš blízko jinému bodu. Body jsou od sebe alespoň 1/12 oktávy", když nový bod dopadne vedle stávajícího. "Upravený filtr nelze vytvořit" uvede důvod a úpravu lze přesto uložit.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kontrola sestavení</div><h2>Editor vám řekne, zda lze úpravu odeslat</h2></div>
-<p class="lead">Při úpravě se aplikace pokusí upravený filtr sestavit a ukáže výsledek. Když to jde, uvede, že filtr sleduje vaše body s odchylkou v uvedeném počtu dB a že nebyl odeslán. Když to nejde, uvede důvod a úpravu můžete přesto uložit.</p><p class="lead">Kontrola je přísná. Sestavený filtr se odmítne, pokud se kdekoli liší od vašich bodů o více než 0,5 dB nebo je hlasitější než uložený filtr o více než 0,25 dB.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Jemné ladění</div><h2>Přesunutí, posunutí a odebrání bodu</h2></div>
+<div class="feat rev"><div><p class="lead">Jakmile je bod vybrán, tlačítka pod seznamem jej mění po krocích. Použijte je, když je tažení na malé obrazovce příliš hrubé.</p>
+<ol class="steps"><li><b>Vyberte bod.</b> Klepněte na něj v grafu nebo v seznamu. Když není nic vybráno, seznam říká "Klepněte na bod v grafu nebo v seznamu a vyberte jej. Šipky jej pak posouvají o 0.5 dB."</li><li><b>Posuňte jej.</b> Klepněte na <b>0.5 dB dolů</b> nebo <b>0.5 dB nahoru</b>.</li><li><b>Nebo jej přetáhněte</b> po grafu, abyste změnili frekvenci i hloubku.</li><li><b>Odeberte jej.</b> Klepněte na <b>Odebrat bod</b>, nebo klepněte na <b>Vymazat Přední levý</b> a začněte ten kanál znovu.</li><li><b>Vraťte krok.</b> Použijte <b>Zpět</b> a <b>Znovu</b> v liště nad grafem. Po přiblížení stažením prstů <b>Zobrazit celou křivku</b> vrátí celý rozsah.</li></ol></div>
+<div class="shots one"><img alt="Bod Předního levého posunutý z -3.0 dB na -4.0 dB, stále vybraný, s 0.5 dB dolů, 0.5 dB nahoru a Odebrat bod pod ním" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Zesílení se nikdy neumístí. Posuňte bod nad 0 dB a editor řekne "Zesílení není povoleno. Úpravy pouze snižují, od 0 dB do -12 dB, takže se bod zastaví na 0 dB." Přetáhněte za -12 dB a poznámka řekne, že bod byl umístěn na nejbližší hodnotu.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Co nelze upravit</div><h2>Zámky, na které můžete narazit</h2></div>
-<ul><li>Kanály subwooferu. Aplikace subwooferové filtry neodesílá, takže je nelze upravovat.</li><li>Filtr s rozložením, které aplikace nezná.</li><li>Soubor, který už neodpovídá záznamu v knihovně. Importujte soubor znovu.</li><li>Vestavěnou ukázku lze upravit a uložit, ale nikdy se neodesílá do přijímače.</li></ul><p class="lead">Odchod s neuloženými změnami se nejprve zeptá "Zahodit změny?".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanály</div><h2>Úprava dalšího kanálu</h2></div>
+<div class="feat"><div><p class="lead">Každý kanál má své vlastní body. Řada štítků pod grafem přepíná kanál a štítek ukazuje počet svých bodů, například <b>Přední levý (1)</b>.</p>
+<ol class="steps"><li><b>Klepněte na štítek kanálu</b>, například <b>Střed</b>.</li><li><b>Přidejte body</b> stejným způsobem. Nadpis se změní na <b>FILTR STŘEDU</b> a seznam na <b>BODY NA STŘEDU</b>.</li><li><b>Vraťte se</b> k libovolnému štítku a pokračujte v práci na tomto kanálu.</li></ol>
+<p>Volič <b>Referenční křivky</b> může za tuto křivku vykreslit jinou křivku z knihovny. "Referenční křivka se vykresluje jen pro porovnání. Neukládá se s úpravou." Chcete-li porovnat dva celé soubory, použijte <a href="/cs/guide/compare-curves/">Porovnat</a>.</p></div>
+<div class="shots one"><img alt="Střed vybraný ve štítcích kanálů s jedním bodem na 632 Hz, zatímco štítek Přední levý stále ukazuje svůj vlastní počet bodů" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Zamčený kanál ukazuje svůj důvod jako řádek, například subwoofer. Pokud referenční soubor takový kanál nemá, editor to řekne a referenci tam nevykreslí.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Název a kopírování</div><h2>Pojmenování úpravy a kopírování bodů</h2></div>
+<div class="feat rev"><div><p class="lead">Pod seznamem bodů je pole <b>Název úpravy</b>, tlačítka kopírování a tlačítko odeslání. Posuňte se dolů, abyste se k nim dostali.</p>
+<ol class="steps"><li><b>Pojmenujte ji.</b> Výchozí název je název křivky plus "úprava", zde "Living Room - Main Seat úprava". Přepište jej, nebo klepněte na <b>Vymazat název</b>. Počítadlo ukazuje zbývající znaky.</li><li><b>Zkopírujte body.</b> Klepnutím na tlačítko kopírování dáte body aktuálního kanálu na jiné kanály: <b>Kopírovat Přední levý na Přední L/P</b>, <b>Kopírovat Přední levý na Střed</b>, <b>Kopírovat Přední levý na Okolní</b>, <b>Kopírovat Přední levý na Výškové</b> nebo <b>Kopírovat Přední levý na všechny ostatní kanály</b>.</li><li><b>Odešlete, pokud chcete.</b> <b>Odeslat tuto úpravu do předvolby 1</b> je popsáno v části <a href="/cs/guide/send-an-edit/">Odeslání úpravy</a>.</li></ol></div>
+<div class="shots one"><img alt="Spodní část editoru s polem Název úpravy, tlačítky kopírování Předního levého pro každou skupinu a Odeslat tuto úpravu do předvolby 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> "Před uložením pojmenujte úpravu", pokud je název prázdný. "Na tomto kanálu nejsou žádné body ke kopírování", pokud kanál, ze kterého kopírujete, žádné nemá.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Uložit</div><h2>Uložení úpravy</h2></div>
+<div class="feat"><div><p class="lead">Uložit ponechá úpravu v této aplikaci, vedle křivky. Nic nezapíše do přijímače a nemění soubor.</p>
+<ol class="steps"><li><b>Klepněte na Uložit</b> vpravo nahoře. Potřebuje název a alespoň jeden bod.</li><li><b>Přečtěte si oznámení.</b> Aplikace říká "Uloženo \"Living Room - Main Seat úprava\" v této aplikaci" a zavře editor.</li><li><b>Zkontrolujte stránku křivky.</b> Řádek <b>Úpravy</b> nyní ukazuje počet 1.</li></ol>
+<p>Běžné tlačítko <b>Odeslat do předvolby 1</b> na stránce křivky stále odesílá soubor tak, jak je uložen, bez vašich úprav. Viz <a href="/cs/guide/send-to-receiver/">Odeslání do přijímače</a>.</p></div>
+<div class="shots one"><img alt="Stránka křivky po uložení s řádkem Úpravy ukazujícím 1 a tlačítky Odeslat do předvolby 1, Porovnat, Upravit zesílení a Exportovat" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> "Úprava nebyla uložena." nebo "Neuloženo:" s důvodem znamená, že nic nebylo uloženo. Vaše body zůstanou na obrazovce, zkuste to znovu. Odstranění křivky z knihovny odstraní i její úpravy.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Seznam úprav</div><h2>Najít, otevřít nebo odstranit úpravu</h2></div>
+<div class="feat rev"><div><p class="lead">Řádek <b>Úpravy</b> na stránce křivky otevře seznam úprav uložených pro tuto křivku. Každý řádek uvádí název, počet bodů na kanál a kdy byla úprava uložena.</p>
+<p>Seznam začíná oznámením: "Úprava je sada snížení zesílení, kterou umístíte na tuto křivku. Úpravy se ukládají v této aplikaci. Upravený .ady nebo .oca lze odeslat pouze do předvolby reproduktorů 1, jako vypočítaný filtr, ne naměřený."</p>
+<ol class="steps"><li><b>Klepněte na Úpravy</b> na stránce křivky.</li><li><b>Přečtěte řádek</b>, například "2 body: PL 1, S 1".</li><li><b>Otevřete jej</b> klepnutím na řádek, nebo zahajte další pomocí <b>Nová úprava</b>.</li><li><b>Odstraňte jej</b> pomocí <b>Odstranit úpravu</b>. Dialog <b>Odstranit úpravu?</b> říká, že úprava "bude odebrána z této aplikace. Soubor křivky zůstane nedotčen."</li></ol></div>
+<div class="shots one"><img alt="List Úpravy s jednou uloženou úpravou o dvou bodech, PL 1 a S 1, s časem uložení, Odstranit úpravu a Nová úprava" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> "Úpravy se nenačetly." znamená, že seznam nešlo přečíst; zavřete jej a otevřete znovu. Prázdný seznam zní "Zatím žádné úpravy této křivky."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Znovu otevřít</div><h2>Znovu otevřít uloženou úpravu</h2></div>
+<div class="feat"><div><p class="lead">Uložená úprava se otevře s názvem <b>Upravit křivku</b>, se všemi body tam, kde jste je nechali. Obrazovka říká "Od uložení této úpravy se nic nezměnilo" a Uložit nemá co dělat.</p>
+<ol class="steps"><li><b>Otevřete úpravu</b> ze seznamu Úpravy.</li><li><b>Zkontrolujte štítky.</b> Kanály s body ukazují počet, zde <b>Přední levý (1)</b> a <b>Střed (1)</b>.</li><li><b>Změňte ji</b> a klepněte na <b>Uložit</b>, nebo odejděte přes Zpět, pokud se nic nezměnilo.</li></ol></div>
+<div class="shots one"><img alt="Uložená úprava znovu otevřená jako Upravit křivku, s Předním levým a Středem po jednom bodě a poznámkou, že se nic nezměnilo" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> "Tato úprava byla vytvořena proti jiné verzi souboru křivky, takže se její body zde neaplikují" se zobrazí, když byla křivka znovu importována ve změněné podobě. Úprava je svázána s přesným souborem, na kterém byla vytvořena.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odchod</div><h2>Zahodit změny</h2></div>
+<div class="feat rev"><div><p class="lead">Pokud opustíte editor s neuloženými změnami, aplikace se nejprve zeptá.</p>
+<ol class="steps"><li><b>Klepněte na Zpět</b> s neuloženými změnami.</li><li><b>Přečtěte si dialog.</b> "Zahodit změny?" s "Změny této úpravy nebyly uloženy."</li><li><b>Vyberte.</b> <b>Pokračovat v úpravách</b> vás vrátí do editoru. <b>Zahodit</b> odejde a zahodí změny od posledního uložení.</li></ol></div>
+<div class="shots one"><img alt="Dialog Zahodit změny na tabletu s textem, že změny této úpravy nebyly uloženy, s Pokračovat v úpravách a Zahodit" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co se může pokazit.</b> Zahození nelze vrátit zpět. Uložená verze úpravy, pokud existuje, zůstane tak, jak byla.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tablet</div><h2>Na výšku a na šířku na tabletu</h2></div>
+<div class="feat"><div><p class="lead">Na tabletu editor používá stejné ovládací prvky s větším prostorem. Na výšku je graf nad seznamem bodů a polem názvu, stejně jako na telefonu.</p>
+<ol class="steps"><li><b>Držte jej svisle</b> pro skládané rozvržení.</li><li><b>Otočte jej na stranu</b> pro plný pohled. Graf vyplní levou stranu a boční panel obsahuje seznam bodů, tlačítka posunu, <b>KONFIGURACE KŘIVKY</b>, název úpravy a volič <b>Kanál</b>.</li><li><b>Přečtěte si poznámku v bočním panelu:</b> "Úpravy se ukládají pouze v této aplikaci. Odeslání používá křivku tak, jak je uložena, bez vašich úprav."</li></ol></div>
+<div class="gallery"><figure><img alt="Editor na tabletu na výšku s grafem nad seznamem bodů Předního levého, tlačítky posunu a polem názvu úpravy" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Krok 1: na výšku.</figcaption></figure><figure><img alt="Plný pohled na tabletu na šířku s grafem vlevo a bočním panelem s body, konfigurací křivky a voličem kanálu" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Krok 2: plný pohled na šířku.</figcaption></figure></div></div>
+<div class="note"><b>Co se může pokazit.</b> Plný pohled vyžaduje otočení zařízení na stranu. Další krok viz <a href="/cs/guide/send-an-edit/">Odeslání úpravy</a> a <a href="/cs/guide/undo-an-edit/">Vrácení odeslané úpravy</a>. Limity Free a Pro jsou na <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Časté dotazy</div>
       <h2>Otázky a odpovědi</h2>
     </div>
-    <details open><summary>Mění úprava můj původní soubor?</summary><div class="body">Ne. Úprava se uloží vedle souboru v této aplikaci a uložený soubor zůstane nedotčený.</div></details>
-    <details><summary>Mohu frekvenci zesílit?</summary><div class="body">Ne. Úpravy jsou pouze snížení, od 0 dB dolů do -12 dB, mezi 20 Hz a 20 kHz.</div></details>
-    <details><summary>Proč editor říká, že filtr nelze sestavit?</summary><div class="body">Sestavený filtr musí sledovat vaše body s odchylkou do 0,5 dB. Zpráva uvádí důvod. Úpravu můžete přesto uložit.</div></details>
-    <details><summary>Mohu upravit kanál subwooferu?</summary><div class="body">Ne. Aplikace subwooferové filtry neodesílá, takže tyto kanály nelze upravovat.</div></details>
+    <details open><summary>Mění úprava můj původní soubor?</summary><div class="body">Ne. Úprava se ukládá v této aplikaci vedle křivky a uložený soubor se nikdy nemění. Odstranění křivky odstraní i její úpravy.</div></details>
+    <details><summary>Mohu frekvenci zesílit?</summary><div class="body">Ne. Úpravy jsou pouze snížení, od 0 dB dolů do -12 dB, mezi 20 Hz a 20 kHz. Bod posunutý nad 0 dB se zastaví na 0 dB.</div></details>
+    <details><summary>Jak přesně upravený filtr sleduje mé body?</summary><div class="body">Stavový řádek to říká pro každou úpravu, například "Sleduje vaše body s přesností 0.01 dB od 20 Hz do 20 kHz." Pokud filtr nelze vytvořit, uvede důvod a úpravu lze přesto uložit.</div></details>
+    <details><summary>Kolik bodů může kanál obsahovat?</summary><div class="body">Nejvýše 16 bodů na kanál, alespoň 1/12 oktávy od sebe.</div></details>
+    <details><summary>Mohu upravit kanál subwooferu?</summary><div class="body">Ne. Aplikace neodesílá filtry subwooferu, takže kanály subwooferu jsou v editoru zamčeny.</div></details>
+    <details><summary>Co se stane, když odejdu bez uložení?</summary><div class="body">Aplikace se zeptá "Zahodit změny?". Pokračovat v úpravách vás vrátí do editoru a Zahodit zahodí změny od posledního uložení.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Čtěte dál</div><h2>Související příručky</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/cs/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Odeslání úpravy</h3><p>Odešlete uloženou úpravu do předvolby reproduktorů 1 jako vypočítaný filtr, pak potvrďte a sledujte, jak skončí.</p></a>
+      <a class="gcard" href="/cs/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Vrácení odeslané úpravy</h3><p>Vraťte odeslanou úpravu opětovným odesláním uloženého souboru do předvolby 1. Počítá se jako odeslání.</p></a>
+      <a class="gcard" href="/cs/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Odeslání do přijímače</h3><p>Odešlete uložený .ady nebo .oca do předvolby reproduktorů: vyberte, zkontrolujte, potvrďte a sledujte, jak skončí.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
       <a href="/cs/legal/">Právní informace a ochranné známky</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není spojena se společnostmi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na tomto webu, ani jimi není schválena či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy slouží pouze k označení souborů, které NexusDeck čte, a receiverů a platforem, se kterými funguje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
   </div>
 </footer>
 

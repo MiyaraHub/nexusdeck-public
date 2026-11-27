@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>מקלט הדגמה: נסו את NexusDeck בלי AVR | NexusDeck</title>
+<meta name="description" content="הוסיפו את מקלט ההדגמה המובנה, CINEMA 30 בתוך האפליקציה. ראו מה עובד בו, למה השליחות אליו לא משתמשות בשליחות החינמיות, ואיך מסירים אותו בהגדרות." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="he_IL" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="מקלט הדגמה: נסו את NexusDeck בלי AVR | NexusDeck" />
+<meta property="og:description" content="הוסיפו את מקלט ההדגמה המובנה, CINEMA 30 בתוך האפליקציה. ראו מה עובד בו, למה השליחות אליו לא משתמשות בשליחות החינמיות, ואיך מסירים אותו בהגדרות." />
+<meta property="og:url" content="https://nexusdeck.app/he/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="מקלט הדגמה: נסו את NexusDeck בלי AVR | NexusDeck" />
+<meta name="twitter:description" content="הוסיפו את מקלט ההדגמה המובנה, CINEMA 30 בתוך האפליקציה. ראו מה עובד בו, למה השליחות אליו לא משתמשות בשליחות החינמיות, ואיך מסירים אותו בהגדרות." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "ספריית כיול לקובצי .ady, .oca, Dirac Live ו-MultEQ-X, עבור מקלטי AV של Denon ו-Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "he"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "מקלט ההדגמה",
+      "description": "הוסיפו את מקלט ההדגמה המובנה, CINEMA 30 בתוך האפליקציה. ראו מה עובד בו, למה השליחות אליו לא משתמשות בשליחות החינמיות, ואיך מסירים אותו בהגדרות.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "he",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "האם מקלט ההדגמה שולח משהו לרשת שלי?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "לא. הוא חי בתוך האפליקציה. שורת הכתובת שלו אומרת \"בתוך האפליקציה הזו, בלי רשת\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "האם שליחות להדגמה משתמשות ב-15 השליחות החינמיות שלי?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "לא. שליחה להדגמה מדלגת על ספירת השליחות החינמיות, והיא פתוחה בכל פריסט רמקולים."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "האם ההדגמה שומרת את מה ששלחתי?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "היא שומרת מרחקים וחיתוכים אבל לא מסננים, והיא שוכחת הכול כשהאפליקציה נסגרת."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "למה Smart Select לא קיים בהדגמה?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ההדגמה משמיעה תשובות ששמורות מ-CINEMA 30 אמיתי, והתשובות האלה לא כוללות כניסה, עוצמת קול או מצב סאונד, ולכן אין מה לשמור או לשחזר."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "האם ההדגמה נספרת במגבלת המקלטים של Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "לא. NexusDeck Free מתאימה מקלט אחד, בנוסף להדגמה."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "איך מסירים אותה?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "הקישו על \"הסרת מקלט ההדגמה\" בהגדרות, או על הסרה בתפריט בדף המקלט שלה."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "איך לנסות את NexusDeck עם מקלט ההדגמה",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "פתחו את החיבור",
+      "text": "הקישו על לשונית החיבור. כשאין שום דבר מותאם היא מציגה אין מקלטים עדיין."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "הוסיפו את ההדגמה",
+      "text": "הקישו על נסו מקלט הדגמה, או השתמשו בסעיף מקלט הדגמה בהגדרות."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "השתמשו בו",
+      "text": "אם מקלט אחר בשימוש, הקישו על שימוש בו באישור."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "נסו שליחה",
+      "text": "פתחו עקומה ושלחו אותה לפריסט רמקולים של ההדגמה. זה לא משתמש בשליחה חינמית."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "הסירו אותו",
+      "text": "כשתסיימו, הקישו על הסרת מקלט ההדגמה בהגדרות."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "בית",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "מדריך למשתמש",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "מקלט ההדגמה",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">דלגו לתוכן</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/he/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="תפריט" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="חיפוש במדריך..." data-i18n-empty="אין התאמות עבור" data-i18n-language="שפה">
+      <a href="/he/features/">תכונות</a>
+      <a href="/he/guide/">מדריך למשתמש</a>
+      <a href="/he/guide/free-and-pro/">חינם ו-Pro</a>
+      <a href="/he/guide/supported-receivers/">מקלטים</a>
+      <a href="/he/faq/">שאלות נפוצות (FAQ)</a>
+      <a href="/he/download/" class="cta">הורדה</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/he/">בית</a> &rsaquo; <a href="/he/guide/">מדריך למשתמש</a> &rsaquo; מקלט ההדגמה</div>
+    <div class="eyebrow">להתחלה</div>
+    <h1><span class="g">מקלט ההדגמה</span></h1>
+    <p>Marantz CINEMA 30 מובנה באפליקציה, מבוסס על קריאות ממקלט אמיתי. שום דבר לא נשלח לרשת שלכם, ומה ששיניתם נשכח כשהאפליקציה נסגרת.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">מה זו האפליקציה</div><h2>מקלט בתוך האפליקציה</h2></div>
+<div class="feat"><div><p class="lead">מקלט ההדגמה מאפשר לכם לנסות כל מסך לפני שיש לכם מקלט נתמך, או בלי לגעת במקלט שלכם. ההגדרות מתארות אותו: "Marantz&reg; CINEMA 30 בתוך האפליקציה הזו, מבוסס על קריאות ממקלט אמיתי. שום דבר לא נשלח למקלט או לרשת שלכם, ומה שאתם משנים בו נשכח כשהאפליקציה נסגרת." צילומי המסך במדריך הזה לקוחים ממנו.</p><ol class="steps"><li><b>זהו אותו.</b> הוא מופיע כ<b>Marantz CINEMA 30 (DEMO)</b>, עם שורת הכתובת <b>בתוך האפליקציה הזו, בלי רשת</b>.</li><li><b>בדקו את התג.</b> גיליון המקלט מציג עבורו תג <b>DEMO</b>, ו<b>LIVE</b> למקלט אמיתי.</li><li><b>השתמשו בלשונית הפריסטים.</b> כשההדגמה בשימוש, הלשונית מציגה שני פריסטי רמקולים, גיבויים, השוואת פריסטים והגדרות רמקולים.</li></ol></div><div class="shots one"><img alt="לשונית הפריסטים בטלפון עם מקלט ההדגמה בשימוש, פריסט 2 פעיל, פריסט 1 עם הפיכה לפעיל, ושורות הגיבויים, ההשוואה והגדרות הרמקולים" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>מה עלול להשתבש.</b> ההדגמה עונה מקריאות שמורות של CINEMA 30 אמיתי. זה לא המקלט שלכם, ולכן הערכים שלה לא אומרים דבר על החדר שלכם. כשהאפליקציה נסגרת, מה ששיניתם בה נעלם.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">הבחינו ביניהם</div><h2>איך להבדיל בין ההדגמה למקלט אמיתי</h2></div>
+<div><p class="lead">האפליקציה מסמנת את ההדגמה בכל מקום שבו היא מופיעה, כך שתמיד תדעו מתי שליחה הולכת לאף מקלט.</p><ol class="steps"><li><b>לשונית החיבור.</b> השורה שלו אומרת <b>בתוך האפליקציה הזו, בלי רשת</b>, ואחריה הפריסט הפעיל.</li><li><b>גיליון המקלט.</b> לתג <b>DEMO</b> יש הסבר "מקלט הדגמה מובנה באפליקציה הזו. שום דבר לא נשלח ברשת." מקלט אמיתי מציג <b>LIVE</b>.</li><li><b>דף המקלט.</b> הכרטיס מתחיל ב<b>ההדגמה המובנית ענתה</b>. ראו <a href="/he/guide/receiver-page/">פרטי מקלט</a>.</li><li><b>יעדי שליחה וגיבוי.</b> ההדגמה נקראת "Marantz CINEMA 30 (DEMO, בתוך האפליקציה הזו, בלי רשת)".</li></ol></div>
+<div class="note"><b>מה עלול להשתבש.</b> אם גיליון או דף לא מציגים אחד מהסימנים האלה, אתם מסתכלים על מקלט אמיתי. בדקו את צ'יפ המקלט ב<a href="/he/guide/top-bar/">סרגל העליון</a> לפני שליחה.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">הוספה</div><h2>הוסיפו את ההדגמה מלשונית החיבור</h2></div>
+<div class="feat rev"><div><p class="lead">הדרך המהירה ביותר פנימה היא לשונית החיבור הריקה, או כרטיס תחילת העבודה בפריסטים ובעקומות.</p><ol class="steps"><li><b>פתחו את החיבור.</b> הקישו על לשונית <b>חיבור</b>. כשאין שום דבר מותאם היא מציגה <b>אין מקלטים עדיין</b>.</li><li><b>הקישו על נסו מקלט הדגמה.</b> הוא נמצא מתחת ל<b>איתור המקלט שלי</b>. בכרטיס תחילת העבודה יש אותו כפתור.</li><li><b>קראו את ההודעה.</b> "מקלט ההדגמה נוסף. הוא חי בתוך האפליקציה הזו; שום דבר לא נשלח למקלט אמיתי."</li><li><b>פתחו את הפריסטים.</b> ההדגמה בשימוש עכשיו. בכרטיס תחילת העבודה, שלב 2 משתנה ל<b>התאימו את המקלט שלכם</b>.</li></ol></div><div class="shots one"><img alt="לשונית הפריסטים בטלפון מיד אחרי הוספת ההדגמה, עם ההודעה שמקלט ההדגמה נוסף ושלב 2 בתחילת העבודה אומר התאימו את המקלט שלכם" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>מה עלול להשתבש.</b> אם ההדגמה כבר מותאמת, תראו "מקלט ההדגמה כבר ברשימה שלכם." אם זה נכשל, תראו "אי אפשר היה להוסיף את מקלט ההדגמה." נסו שוב מסעיף מקלט הדגמה בהגדרות.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">הוספה מההגדרות</div><h2>הוספה או הסרה של ההדגמה בהגדרות</h2></div>
+<div class="feat"><div><p class="lead">בהגדרות יש סעיף <b>מקלט הדגמה</b>. הוא מציג את תיאור ההדגמה וכפתור אחד. כשאין הדגמה מותאמת הכפתור הוא <b>נסו מקלט הדגמה</b>. כשההדגמה מותאמת הוא <b>הסרת מקלט ההדגמה</b>.</p><ol class="steps"><li><b>פתחו את ההגדרות.</b> הקישו על הגלגל בצד ימין של הסרגל העליון.</li><li><b>גללו אל מקלט הדגמה.</b> הוא בא אחרי הסעיף NexusDeck Pro.</li><li><b>הקישו על הכפתור.</b> הוספה מציגה את אותה הודעה כמו בחיבור. הסרה מציגה "מקלט ההדגמה הוסר."</li></ol></div><div class="shots one"><img alt="הגדרות בטלפון ב-Free עם טבלת NexusDeck Pro ומתחתיה כרטיס מקלט ההדגמה עם הסרת מקלט ההדגמה" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>מה עלול להשתבש.</b> תוכנית Free מתאימה מקלט אחד, בנוסף להדגמה. ההדגמה אף פעם לא תופסת את מקומו של המקלט שלכם בספירה הזו. ראו <a href="/he/guide/free-and-pro/">Free ו-Pro</a> ו<a href="/he/guide/settings-and-about/">הגדרות ואודות</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">כבר מותאם</div><h2>כשהמקלט שלכם בשימוש</h2></div>
+<div><p class="lead">אם אתם מוסיפים את ההדגמה בזמן שמקלט אחר בשימוש, ההדגמה לא משתלטת. ההודעה שמאשרת זאת כוללת כפתור <b>שימוש בו</b>.</p><ol class="steps"><li><b>הוסיפו את ההדגמה.</b> השתמשו בהגדרות או בלשונית החיבור.</li><li><b>הקישו על שימוש בו.</b> תראו "מקלט ההדגמה הוא עכשיו המקלט בשימוש."</li><li><b>חזרו.</b> פתחו את צ'יפ המקלט בסרגל העליון ובחרו את המקלט שלכם, או השתמשו ב<b>שימוש במקלט הזה</b> בשורה שלו בחיבור. ראו <a href="/he/guide/top-bar/">סרגל עליון וגיליון המקלט</a>.</li></ol></div>
+<div class="note"><b>מה עלול להשתבש.</b> לפני ששולחים משהו, בדקו איזה מקלט בשימוש. גיליון השליחה מציג את ההדגמה ראשונה כ"Marantz CINEMA 30 (DEMO, בתוך האפליקציה הזו, בלי רשת)", ומקלטים אמיתיים מסומנים LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">מה עובד</div><h2>מה אפשר לעשות בהדגמה</h2></div>
+<div><p class="lead">העלאות, החלפת הפריסט, הרענון וכרטיס Dirac Live מריצים את אותו קוד מול ההדגמה כמו מול מקלט אמיתי. אפשר לשלוח עקומה, להסתכל על הגיבוי שהיא יוצרת, לפתוח השוואת פריסטים ולקרוא הגדרות רמקולים.</p><ol class="steps"><li><b>שלחו עקומה.</b> פתחו קובץ ושלחו אותו לפריסט רמקולים. טקסט האישור אומר שהשליחה נשארת בתוך האפליקציה ולא מגיעה לאף מקלט. ראו <a href="/he/guide/send-to-receiver/">שליחת עקומה למקלט</a>.</li><li><b>עיינו בגיבוי.</b> כל שליחת .ady או .oca שומרת קודם גיבוי. פתחו את <b>גיבויים</b> בלשונית פריסטים. ראו <a href="/he/guide/presets-and-backups/">פריסטי רמקולים וגיבויים</a>.</li><li><b>קראו את הרמקולים.</b> <b>הגדרות רמקולים</b> מציג את ערכי ההדגמה, מסומנים "מההדגמה המובנית". ראו <a href="/he/guide/speaker-settings/">הגדרות רמקולים</a>.</li></ol></div>
+<div class="note"><b>מה עלול להשתבש.</b> ההדגמה שומרת מרחקים וחיתוכים, אבל לא מסננים. עקומה ששלחתם לא נשמרת כמסנן, והכול נשכח כשהאפליקציה נסגרת.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">שליחות חינם</div><h2>שליחות להדגמה לא משתמשות בשליחות החינמיות שלכם</h2></div>
+<div><p class="lead">NexusDeck Free מאפשרת 15 שליחות לאורך החיים, לפריסט רמקולים 1 בלבד. שליחה למקלט ההדגמה מדלגת על הספירה הזו. היא גם מדלגת על מגבלת פריסט 1, ולכן ההדגמה פתוחה בכל פריסט רמקולים.</p><ol class="steps"><li><b>תתאמנו בחופשיות.</b> שלחו לפריסט 1 או לפריסט 2 של ההדגמה בכל תדירות שתרצו.</li><li><b>בדקו את המונה.</b> ההגדרות מציגות כמה מ-15 השליחות החינמיות נוצלו. שליחה להדגמה לא משנה אותו.</li><li><b>שלחו למקלט שלכם.</b> כל שליחה שהסתיימה למקלט אמיתי נספרת פעם אחת ב-Free.</li></ol></div>
+<div class="note"><b>מה עלול להשתבש.</b> שלב 3 בתחילת העבודה לא מסומן כבוצע בגלל שליחה להדגמה. המקלט האמיתי שלכם שומר על מגבלות Free. ראו <a href="/he/guide/free-and-pro/">Free ו-Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">לא בהדגמה</div><h2>מה ההדגמה לא מציעה</h2></div>
+<div class="feat rev"><div><p class="lead">חלק מהתכונות צריכות מקלט אמיתי ולא מוצעות להדגמה: בדיקת האבחון, <b>איתור המקלט הזה</b> ו-Quick / Smart Select. פתיחת Smart Select בהדגמה מציגה "Smart Select לא קיים במקלט ההדגמה".</p><ol class="steps"><li><b>קראו את הסיבה.</b> "מקלט ההדגמה משמיע תשובות ששמורות מ-CINEMA 30 אמיתי. התשובות האלה לא כוללות כניסה, עוצמת קול או מצב סאונד, ולכן אין כאן מה לשמור או לשחזר."</li><li><b>התאימו את שלכם.</b> הקישו על <b>התאימו את המקלט שלכם</b> כדי לעבור לחיבור. ראו <a href="/he/guide/connect-a-receiver/">חיבור מקלט</a>.</li></ol></div><div class="shots one"><img alt="מסך Smart Select בטלפון עבור ההדגמה, מסביר שהוא לא קיים במקלט ההדגמה, עם כפתור התאימו את המקלט שלכם" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>מה עלול להשתבש.</b> החלפת פריסט הרמקולים מהסרגל העליון היא עדיין תכונת Pro כשההדגמה בשימוש. ב-Free, תג הפריסט פותח את גיליון Pro. שום דבר בהדגמה לא פותח תכונות Pro.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">הסירו אותו</div><h2>הסרת מקלט ההדגמה</h2></div>
+<div><p class="lead">אפשר להסיר את ההדגמה בכל עת. הסרתה לא משנה דבר באף מקלט אמיתי.</p><ol class="steps"><li><b>מההגדרות.</b> פתחו את הגלגל והקישו על <b>הסרת מקלט ההדגמה</b> בסעיף מקלט הדגמה.</li><li><b>או מדף המקלט שלו.</b> בחיבור, פתחו את שורת ההדגמה תחת מקלטים מותאמים, פתחו את התפריט והקישו על <b>הסרה</b>. ראו <a href="/he/guide/receiver-page/">פרטי מקלט</a>.</li><li><b>בדקו את ההודעה.</b> תראו "מקלט ההדגמה הוסר." הוסיפו אותו בחזרה באותה דרך שבה הוספתם אותו.</li></ol></div>
+<div class="note"><b>מה עלול להשתבש.</b> גיבויים שנעשו בהדגמה אי אפשר לפתוח אחרי שהיא הוסרה, גם אם תוסיפו אותה שוב. הם אף פעם לא היו על מקלט אמיתי.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">שאלות נפוצות</div>
+      <h2>שאלות ותשובות</h2>
+    </div>
+    <details open><summary>האם מקלט ההדגמה שולח משהו לרשת שלי?</summary><div class="body">לא. הוא חי בתוך האפליקציה. שורת הכתובת שלו אומרת "בתוך האפליקציה הזו, בלי רשת".</div></details>
+    <details><summary>האם שליחות להדגמה משתמשות ב-15 השליחות החינמיות שלי?</summary><div class="body">לא. שליחה להדגמה מדלגת על ספירת השליחות החינמיות, והיא פתוחה בכל פריסט רמקולים.</div></details>
+    <details><summary>האם ההדגמה שומרת את מה ששלחתי?</summary><div class="body">היא שומרת מרחקים וחיתוכים אבל לא מסננים, והיא שוכחת הכול כשהאפליקציה נסגרת.</div></details>
+    <details><summary>למה Smart Select לא קיים בהדגמה?</summary><div class="body">ההדגמה משמיעה תשובות ששמורות מ-CINEMA 30 אמיתי, והתשובות האלה לא כוללות כניסה, עוצמת קול או מצב סאונד, ולכן אין מה לשמור או לשחזר.</div></details>
+    <details><summary>האם ההדגמה נספרת במגבלת המקלטים של Free?</summary><div class="body">לא. NexusDeck Free מתאימה מקלט אחד, בנוסף להדגמה.</div></details>
+    <details><summary>איך מסירים אותה?</summary><div class="body">הקישו על "הסרת מקלט ההדגמה" בהגדרות, או על הסרה בתפריט בדף המקלט שלה.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">ממשיכים לקרוא</div><h2>מדריכים קשורים</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/he/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>התקנה והפעלה ראשונה</h3><p>התקינו את האפליקציה, ענו על שאלת דוח הקריסות והשתמשו בכרטיס תחילת העבודה ובעזרה.</p></a>
+      <a class="gcard" href="/he/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>ארבע הלשוניות</h3><p>פריסטים, עקומות, גיבוי וחיבור, הגלגל, הסרגל העליון, ואיך הפריסה משתנה בטאבלט.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>כל הכיולים במקום אחד</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck בדרך ל-Android, ל-iPhone, ל-iPad, ל-Mac ול-Windows. כאן אפשר לראות איפה עומדת כל חנות.</p>
+    <div class="badges">
+      <a class="store" href="/he/download/#google-play" data-store="google-play"><span class="sk">בקרוב ב-</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/he/download/#app-store" data-store="app-store"><span class="sk">בקרוב ב-</span><span class="sn">App Store</span></a>
+      <a class="store" href="/he/download/#mac-app-store" data-store="mac-app-store"><span class="sk">בקרוב ב-</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/he/download/#microsoft-store" data-store="microsoft-store"><span class="sk">בקרוב ב-</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/he/guide/">מדריך למשתמש</a>
+      <a href="/he/faq/">שאלות נפוצות (FAQ)</a>
+      <a href="/he/download/">הורדה</a>
+      <a href="/he/guide/troubleshooting/">פתרון בעיות</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">תמיכה</a>
+      <a href="/he/guide/privacy-and-data/">פרטיות ונתונים</a>
+      <a href="https://www.miyarahub.com/privacy.html">מדיניות פרטיות</a>
+      <a href="https://www.miyarahub.com/terms.html">תנאי שימוש</a>
+      <a href="/he/legal/">מידע משפטי וסימנים מסחריים</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck היא אפליקציה עצמאית ואינה קשורה, מאושרת או ממומנת על ידי Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft או כל חברה או מפתח אחרים הנזכרים באתר זה. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ו-Marantz הם סימנים מסחריים רשומים של Sound United LLC. Dirac ו-Dirac Live הם סימנים מסחריים רשומים של Dirac Research AB. Apple, iPhone, iPad, Mac, macOS ו-App Store הם סימנים מסחריים של Apple Inc. Google Play, Android ו-Firebase הם סימנים מסחריים של Google LLC. Microsoft, Windows ו-Microsoft Store הם סימנים מסחריים של קבוצת החברות Microsoft. A1 Evo, AcoustiX ו-REW הם כלים של מפתחים עצמאיים. כל השמות משמשים אך ורק לזיהוי הקבצים ש-NexusDeck קוראת ושל המקלטים והפלטפורמות שהיא פועלת איתם.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

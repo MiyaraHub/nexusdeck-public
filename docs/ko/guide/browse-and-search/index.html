@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>커브 라이브러리 검색, 필터, 정렬 | NexusDeck</title>
+<meta name="description" content="NexusDeck에서 커브 찾기: 이름, 메모, 태그 검색, .ady, .oca, 별표 표시 또는 폴더로 필터링, 정렬 순서 변경, 그리드 보기 전환." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/ko/guide/browse-and-search/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/browse-and-search/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/browse-and-search/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/browse-and-search/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/browse-and-search/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/browse-and-search/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/browse-and-search/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/browse-and-search/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/browse-and-search/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/browse-and-search/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/browse-and-search/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/browse-and-search/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/browse-and-search/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/browse-and-search/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/browse-and-search/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/browse-and-search/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/browse-and-search/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/browse-and-search/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/browse-and-search/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/browse-and-search/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/browse-and-search/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/browse-and-search/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/browse-and-search/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/browse-and-search/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="커브 라이브러리 검색, 필터, 정렬 | NexusDeck" />
+<meta property="og:description" content="NexusDeck에서 커브 찾기: 이름, 메모, 태그 검색, .ady, .oca, 별표 표시 또는 폴더로 필터링, 정렬 순서 변경, 그리드 보기 전환." />
+<meta property="og:url" content="https://nexusdeck.app/ko/guide/browse-and-search/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="커브 라이브러리 검색, 필터, 정렬 | NexusDeck" />
+<meta name="twitter:description" content="NexusDeck에서 커브 찾기: 이름, 메모, 태그 검색, .ady, .oca, 별표 표시 또는 폴더로 필터링, 정렬 순서 변경, 그리드 보기 전환." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Denon 및 Marantz AV 리시버를 위한 .ady, .oca, Dirac Live, MultEQ-X 파일 보정 라이브러리입니다.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/browse-and-search/#article",
+      "headline": "커브 탐색, 검색, 정렬",
+      "description": "NexusDeck에서 커브 찾기: 이름, 메모, 태그 검색, .ady, .oca, 별표 표시 또는 폴더로 필터링, 정렬 순서 변경, 그리드 보기 전환.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/browse-and-search/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "ko",
+      "image": "https://nexusdeck.app/screenshots/library-11-search.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/browse-and-search/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "검색은 무엇을 살펴보나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "커브 이름, 내 메모, 내 태그입니다. 캘리브레이션 파일 안쪽은 읽지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "별표 표시 칩은 무엇을 보여 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "별 하나 이상으로 평가한 커브입니다. 켜져 있는 동안 평가하지 않은 커브는 숨겨집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "정렬 순서가 바뀐 이유는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "커브에 평점을 매기기 전까지 기본값은 최신순입니다. 평점을 매기면 평점순으로 바뀝니다. 추가 작업의 정렬 순서에서 다른 순서를 선택하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "모든 필터를 한 번에 해제하려면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "칩 행 끝의 필터 초기화 칩을 탭하세요. 검색과 모든 칩이 해제됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "폴더 칩은 어디서 생겼나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NexusDeck는 가져온 파일을 Audyssey나 A1 Evo / AcoustiX 같은 제조사 폴더로 분류합니다. 내가 만든 폴더에도 칩이 생깁니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/browse-and-search/#howto",
+  "name": "NexusDeck 라이브러리에서 커브를 찾는 방법",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "검색",
+      "text": "커브 탭의 검색창을 탭하고 이름, 메모, 태그의 일부를 입력하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "칩으로 필터링",
+      "text": ".ady, .oca, 별표 표시, 폴더 칩 또는 태그 칩을 탭해 목록을 좁히세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "순서 변경",
+      "text": "추가 작업을 열고 정렬 순서를 탭한 다음 최신순, 평점순, 이름순(A -> Z) 중에서 선택하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "최소 평점 설정",
+      "text": "추가 작업을 열고 평점으로 필터링을 탭한 다음 최소 별 개수를 선택하세요."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "레이아웃 전환",
+      "text": "추가 작업을 열고 그리드 보기 또는 목록 보기를 탭하세요."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "사용 설명서",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "탐색, 검색, 정렬",
+      "item": "https://nexusdeck.app/guide/browse-and-search/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/ko/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="메뉴" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="가이드 검색..." data-i18n-empty="검색 결과 없음:" data-i18n-language="언어">
+      <a href="/ko/features/">기능</a>
+      <a href="/ko/guide/">사용 설명서</a>
+      <a href="/ko/guide/free-and-pro/">무료 및 Pro</a>
+      <a href="/ko/guide/supported-receivers/">리시버</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/" class="cta">다운로드</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/ko/">홈</a> &rsaquo; <a href="/ko/guide/">사용자 가이드</a> &rsaquo; 탐색, 검색, 정렬</div>
+    <div class="eyebrow">내 라이브러리</div>
+    <h1><span class="g">커브</span> 탐색, 검색, 정렬</h1>
+    <p>검색창 하나, 칩 한 줄, 메뉴 하나면 긴 라이브러리에서 정말 필요한 파일 세 개를 바로 찾을 수 있습니다.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">검색</div><h2>라이브러리 검색</h2></div>
+<div class="feat"><div><p class="lead">검색창은 <b>커브</b> 탭 맨 위에 있습니다. 힌트에 <b>커브 5개 검색</b>처럼 커브 개수가 표시됩니다. 이름의 일부, 메모의 단어, 태그를 알 때 사용하세요.</p>
+<ol class="steps"><li><b>검색창을 탭합니다.</b> 키보드가 열립니다.</li><li><b>몇 글자를 입력합니다.</b> 입력하는 동안 목록이 좁혀집니다. 검색은 커브 이름, 메모, 태그를 읽으므로 "living"을 입력하면 그 단어가 어디에든 들어간 모든 커브가 나옵니다.</li><li><b>결과를 엽니다.</b> 행을 탭하면 <a href="/ko/guide/curve-page-and-charts/">커브 페이지</a>가 열립니다.</li><li><b>지웁니다.</b> 검색창 오른쪽의 X인 <b>검색 지우기</b>를 탭하면 전체 목록이 다시 표시됩니다.</li></ol>
+<p>이 페이지의 스크린샷은 Marantz CINEMA 30 (DEMO)로 표시되는 내장 데모 리시버에서 가져온 것이며, 가져온 커브 네 개와 샘플이 있습니다.</p></div>
+<div class="shots one"><img alt="living을 검색해 Living Room 커브 세 개와 검색창의 검색 지우기 버튼이 표시된 커브 탭" srcset="/screenshots/library-11-search-662.webp 662w, /screenshots/library-11-search.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-11-search.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 검색은 파일 안쪽을 읽지 않으므로 채널 이름이나 주파수는 찾지 못합니다. 라이브러리에 저장된 이름, <a href="/ko/guide/folders-tags-search/">메모와 태그</a>만 읽습니다. 일치하는 것이 없으면 목록에 <b>일치 항목 없음</b>과 <b>현재 검색이나 필터에 맞는 커브가 없습니다.</b>가 표시됩니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">형식 칩</div><h2>.ady 또는 .oca로 필터링</h2></div>
+<div class="feat rev"><div><p class="lead">검색창 아래의 칩은 파일 형식으로 필터링합니다. <b>전체</b>는 모든 커브를 보여 줍니다. <b>.ady</b>는 Audyssey 파일만, <b>.oca</b>는 A1 Evo 및 AcoustiX 파일만 보여 줍니다.</p>
+<ol class="steps"><li><b>칩을 탭합니다.</b> 예를 들어 <b>.oca</b>를 탭하세요. 칩이 켜지고 목록에는 .oca 커브만 남습니다.</li><li><b>다시 탭하면</b> 꺼집니다.</li><li><b>전체로 돌아갑니다.</b> <b>전체</b>를 탭하세요.</li></ol>
+<p>칩이 화면에 다 들어가지 않으면 칩 행이 옆으로 스크롤됩니다.</p></div>
+<div class="shots one"><img alt=".oca 칩으로 필터링되어 목록에 Living Room - A1 Evo 커브만 남은 라이브러리" srcset="/screenshots/library-04-filter-chip-662.webp 662w, /screenshots/library-04-filter-chip.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-04-filter-chip.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 칩은 커브만 필터링합니다. <a href="/ko/guide/measurements/">측정 데이터</a>는 어떤 칩이 켜져 있든 커브 아래의 별도 제목 아래에 그대로 남습니다. 칩 때문에 커브가 하나도 남지 않으면 목록에 <b>일치 항목 없음</b>과 <b>필터 초기화</b> 버튼이 표시됩니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">별표 표시</div><h2>별표 표시 칩</h2></div>
+<div class="feat"><div><p class="lead"><b>별표 표시</b>는 별 하나 이상으로 평가한 커브만 남깁니다. 긴 라이브러리를 마음에 든 파일로 줄일 때 사용하세요.</p>
+<ol class="steps"><li><b>먼저 커브를 평가합니다.</b> 커브를 열고 <b>세부 정보</b>를 탭한 다음 별을 탭하세요. <a href="/ko/guide/folders-tags-search/">폴더, 태그, 평점, 메모</a>를 참조하세요.</li><li>커브 탭에서 <b>별표 표시를 탭합니다.</b> 평가하지 않은 커브는 목록에서 사라집니다.</li><li><b>별표 표시를 다시 탭하면</b> 모든 커브가 표시됩니다.</li></ol></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 별표 표시와 <b>평점으로 필터링</b>은 같은 것을 설정합니다. 목록이 짧아 보이면 칩뿐 아니라 <b>추가 작업</b> 메뉴의 평점 필터도 확인하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">폴더 및 태그 칩</div><h2>폴더 칩과 태그 칩</h2></div>
+<div class="feat rev"><div><p class="lead">형식 칩 다음에는 폴더마다 폴더 아이콘이 있는 칩이, 태그마다 색상 점이 있는 칩이 하나씩 나옵니다. NexusDeck는 가져온 파일을 <b>Audyssey</b>나 <b>A1 Evo / AcoustiX</b> 같은 제조사 폴더에 넣으므로 첫 가져오기부터 폴더 칩이 생깁니다.</p>
+<ol class="steps"><li><b>폴더 칩을 탭하면</b> 해당 폴더의 커브만 표시됩니다.</li><li><b>태그 칩을 탭하면</b> 해당 태그가 붙은 커브만 표시됩니다.</li><li><b>함께 사용합니다.</b> 칩과 검색은 함께 작동합니다.</li><li><b>처음부터 다시 시작합니다.</b> 필터가 켜져 있으면 행 끝에 <b>필터 초기화</b> 칩이 나타납니다. 탭하면 검색과 모든 칩이 해제됩니다.</li></ol>
+<p>폴더와 태그는 설정의 <b>라이브러리</b>, <b>폴더와 태그</b>에서 만들거나 커브의 세부 정보 페이지에서 바로 만드세요.</p></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 새 태그는 만들어진 뒤에야 칩으로 표시됩니다. 칩이 있을 텐데 보이지 않으면 칩 행을 오른쪽으로 스크롤하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">추가 작업</div><h2>추가 작업 메뉴</h2></div>
+<div class="feat"><div><p class="lead">커브 탭 상단 바의 점 세 개 <b>추가 작업</b> 버튼에는 보기와 순서 컨트롤이 있습니다.</p>
+<ol class="steps"><li><b>추가 작업을 탭합니다.</b> 메뉴가 열립니다.</li><li><b>항목을 선택합니다.</b> <b>비교 및 Batch Map</b>은 Curve Studio를 엽니다. 라이브러리에 커브가 있으면 나열됩니다. <b>그리드 보기</b> 또는 <b>목록 보기</b>는 레이아웃을 전환합니다. <b>정렬 순서</b>에는 현재 순서가 괄호 안에 표시됩니다. <b>평점으로 필터링</b>은 최소 별 개수를 설정합니다.</li><li><b>선택하지 않고 닫습니다.</b> 메뉴 바깥을 탭하세요.</li></ol>
+<p>비교와 Batch Map은 Pro 기능입니다. <a href="/ko/guide/compare-curves/">커브 비교</a>와 <a href="/ko/guide/batch-map/">Batch Map</a>을 참조하세요.</p></div>
+<div class="shots one"><img alt="비교 및 Batch Map, 그리드 보기, 정렬 순서(평점순), 평점으로 필터링이 표시된 추가 작업 메뉴" srcset="/screenshots/library-03-menu-662.webp 662w, /screenshots/library-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 설정 검색은 없으며 이 메뉴에도 검색 항목이 없습니다. 검색창은 항상 탭에 있습니다. 설정은 추가 작업 오른쪽의 톱니바퀴입니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">정렬 순서</div><h2>정렬 순서 변경</h2></div>
+<div class="feat rev"><div><p class="lead"><b>정렬 순서</b>는 커브가 나열되는 방식을 정합니다. 세 가지 순서가 있습니다.</p>
+<ol class="steps"><li><b>추가 작업을 열고</b> <b>정렬 순서</b>를 탭하세요.</li><li><b>하나를 선택합니다.</b> <b>최신순</b>은 가장 최근에 가져온 것이 맨 위에 옵니다. <b>평점순</b>은 별이 가장 많은 것이 맨 위에 옵니다. <b>이름순(A -&gt; Z)</b>은 가나다순으로 나열합니다.</li><li><b>메뉴를 확인합니다.</b> 항목에 이제 <b>정렬 순서(이름순(A -&gt; Z))</b>처럼 표시됩니다.</li></ol></div>
+<div class="shots one"><img alt="최신순, 평점순, 이름순(A에서 Z)이 나열되고 평점순이 현재 선택된 정렬 순서 시트" srcset="/screenshots/library-05-sort-662.webp 662w, /screenshots/library-05-sort.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-05-sort.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 커브에 평점을 매기기 전까지 기본값은 최신순이며, 평점을 매기면 평점순으로 바뀝니다. 새로 가져온 파일이 목록 중간에 들어가는 것처럼 보이는 이유가 이것입니다. <b>최신순</b>을 선택하면 다시 맨 위에 옵니다.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">평점 필터</div><h2>평점으로 필터링</h2></div>
+<div class="feat"><div><p class="lead"><b>평점으로 필터링</b>은 별 개수가 기준 미만인 커브를 숨깁니다. 가장 좋은 몇 개만 볼 때 사용하세요.</p>
+<ol class="steps"><li><b>추가 작업을 열고</b> <b>평점으로 필터링</b>을 탭하세요.</li><li><b>최소 평점을 선택합니다.</b> <b>>= 1 star</b>부터 <b>>= 5 stars</b>까지 선택할 수 있습니다.</li><li><b>끕니다.</b> 다시 열고 <b>평점 필터 없음</b>을 선택하세요.</li></ol></div>
+<div class="shots one"><img alt="평점 필터 없음과 별 1개 이상부터 별 5개 이상까지의 옵션이 나열된 평점으로 필터링 시트" srcset="/screenshots/library-06-rating-filter-662.webp 662w, /screenshots/library-06-rating-filter.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-06-rating-filter.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 평가하지 않은 커브는 평점 필터를 절대 통과하지 못합니다. 필요한 커브가 사라졌다면 <b>평점 필터 없음</b>을 설정하거나 <b>필터 초기화</b>를 탭하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">그리드 보기</div><h2>그리드 보기와 목록 보기</h2></div>
+<div class="feat rev"><div><p class="lead">목록은 간결합니다. 그리드는 커브마다 카드를 보여 주며 이름, 대상 리시버, 형식, 평점, 채널 수 등 더 많은 정보가 있습니다.</p>
+<ol class="steps"><li><b>추가 작업을 열고</b> <b>그리드 보기</b>를 탭하세요.</li><li><b>카드를 읽습니다.</b> 예를 들어 <b>Living Room - Main Seat</b>, <b>Marantz CINEMA 30</b>, <b>Audyssey .ady</b>, <b>13개 채널</b>입니다. 샘플 카드에는 <b>샘플</b> 배지가 있습니다.</li><li><b>다시 전환합니다.</b> 같은 메뉴 항목이 이제 <b>목록 보기</b>로 표시됩니다.</li></ol>
+<p>카드는 행과 똑같이 열고, 길게 누르고, 선택할 수 있습니다. <a href="/ko/guide/select-many/">여러 커브 선택</a>을 참조하세요.</p></div>
+<div class="shots one"><img alt="각 커브의 이름, 대상 리시버, 형식, 평점, 채널 수가 표시된 카드가 있는 그리드 보기의 라이브러리" srcset="/screenshots/library-07-grid-662.webp 662w, /screenshots/library-07-grid.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-07-grid.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>문제가 생길 수 있는 경우.</b> 카드의 대상 리시버는 파일 안에 명시된 모델이며 페어링한 리시버가 아닙니다. 다른 모델용으로 만든 파일도 전송할 수 있지만 전송 시트가 먼저 경고합니다. <a href="/ko/guide/send-to-receiver/">리시버로 전송</a>을 참조하세요.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">태블릿</div><h2>태블릿에서</h2></div>
+<div class="feat"><div><p class="lead">너비 760 dp 이상의 창에서는 커브 탭에 왼쪽에는 목록, 오른쪽에는 열린 커브가 표시됩니다. 검색, 칩, 추가 작업 메뉴는 똑같이 작동합니다. 태블릿 레이아웃은 <a href="/ko/guide/curve-page-and-charts/">커브 페이지와 차트</a>를 참조하세요.</p></div>
+</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">자주 묻는 질문</div>
+      <h2>궁금한 점과 답변</h2>
+    </div>
+    <details open><summary>검색은 무엇을 살펴보나요?</summary><div class="body">커브 이름, 내 메모, 내 태그입니다. 캘리브레이션 파일 안쪽은 읽지 않습니다.</div></details>
+    <details><summary>별표 표시 칩은 무엇을 보여 주나요?</summary><div class="body">별 하나 이상으로 평가한 커브입니다. 켜져 있는 동안 평가하지 않은 커브는 숨겨집니다.</div></details>
+    <details><summary>정렬 순서가 바뀐 이유는 무엇인가요?</summary><div class="body">커브에 평점을 매기기 전까지 기본값은 최신순입니다. 평점을 매기면 평점순으로 바뀝니다. 추가 작업의 정렬 순서에서 다른 순서를 선택하세요.</div></details>
+    <details><summary>모든 필터를 한 번에 해제하려면 어떻게 하나요?</summary><div class="body">칩 행 끝의 필터 초기화 칩을 탭하세요. 검색과 모든 칩이 해제됩니다.</div></details>
+    <details><summary>폴더 칩은 어디서 생겼나요?</summary><div class="body">NexusDeck는 가져온 파일을 Audyssey나 A1 Evo / AcoustiX 같은 제조사 폴더로 분류합니다. 내가 만든 폴더에도 칩이 생깁니다.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">계속 읽기</div><h2>관련 가이드</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ko/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>라이브러리와 가져오기</h3><p>커브 탭, 가져오기 버튼, 가져올 수 있는 파일, 커브 파일 세 개라는 Free 한도.</p></a>
+      <a class="gcard" href="/ko/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>여러 커브 선택</h3><p>길게 눌러 여러 커브를 선택한 다음 한 번에 비교, 삭제, 폴더 이동 또는 태그를 지정하세요.</p></a>
+      <a class="gcard" href="/ko/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>폴더, 태그, 평점, 메모</h3><p>세부 정보 페이지에서 커브를 폴더에 넣고, 태그를 붙이고, 평가하고, 메모를 작성하세요.</p></a>
+      <a class="gcard" href="/ko/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>곡선 페이지와 차트</h3><p>커브 페이지: 차트, 채널 칩, 전송, 비교, 게인 편집, 내보내기, 공유, Curve Studio.</p></a>
+      <a class="gcard" href="/ko/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>커브 세부 정보</h3><p>세부 정보 페이지: 파일 정보, 내 카드, 채널별 필터, 임펄스, 군지연 차트.</p></a>
+      <a class="gcard" href="/ko/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>측정값</h3><p>.frd, REW 텍스트, Dirac .liveproject, MultEQ-X .mqx 측정을 열어 보고, 그 커브를 보고 비교하세요.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>모든 보정 파일을 한 곳에</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck는 Android, iPhone, iPad, Mac, Windows용으로 출시될 예정입니다. 각 스토어의 현황을 확인하세요.</p>
+    <div class="badges">
+      <a class="store" href="/ko/download/#google-play" data-store="google-play"><span class="sk">출시 예정:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/ko/download/#app-store" data-store="app-store"><span class="sk">출시 예정:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/ko/download/#mac-app-store" data-store="mac-app-store"><span class="sk">출시 예정:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/ko/download/#microsoft-store" data-store="microsoft-store"><span class="sk">출시 예정:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/ko/guide/">사용자 가이드</a>
+      <a href="/ko/faq/">FAQ</a>
+      <a href="/ko/download/">다운로드</a>
+      <a href="/ko/guide/troubleshooting/">문제 해결</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">지원</a>
+      <a href="/ko/guide/privacy-and-data/">개인정보 및 데이터</a>
+      <a href="https://www.miyarahub.com/privacy.html">개인정보 처리방침</a>
+      <a href="https://www.miyarahub.com/terms.html">이용 약관</a>
+      <a href="/ko/legal/">법적 고지 및 상표</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck는 독립 앱이며 Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft 및 이 사이트에 언급된 그 밖의 어떤 회사나 개발자와도 제휴, 보증, 후원 관계가 없습니다. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon, Marantz는 Sound United LLC의 등록 상표입니다. Dirac 및 Dirac Live는 Dirac Research AB의 등록 상표입니다. Apple, iPhone, iPad, Mac, macOS, App Store는 Apple Inc.의 상표입니다. Google Play, Android, Firebase는 Google LLC의 상표입니다. Microsoft, Windows, Microsoft Store는 Microsoft 그룹 계열사의 상표입니다. A1 Evo, AcoustiX, REW는 독립 개발자가 만든 도구입니다. 모든 이름은 NexusDeck가 읽는 파일과 함께 작동하는 리시버 및 플랫폼을 식별하는 용도로만 사용됩니다.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

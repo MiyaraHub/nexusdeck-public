@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Vianmääritys - NexusDeck</title>
-<meta name="description" content="Korjaa yleisiä NexusDeck-ongelmia: vastaanotinta ei löydy, lähetys on estetty, vastaanotin on valmiustilassa, ilmaiset lähetykset on käytetty tai vastaanottimen tietoja ei voi lukea." />
+<title>Lähetysten, yhdistämisen ja Dirac Liven vianmääritys | NexusDeck</title>
+<meta name="description" content="Korjaa NexusDeckin ongelmat näkemäsi viestin mukaan: vastaanotinta ei löydy, Estetty tiedosto, valmiustila, lukitut ilmaiset lähetykset, Palautus ei käytettävissä ja Dirac Live -porttivirheet." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Vianmääritys - NexusDeck" />
-<meta property="og:description" content="Korjaa yleisiä NexusDeck-ongelmia: vastaanotinta ei löydy, lähetys on estetty, vastaanotin on valmiustilassa, ilmaiset lähetykset on käytetty tai vastaanottimen tietoja ei voi lukea." />
+<meta property="og:title" content="Lähetysten, yhdistämisen ja Dirac Liven vianmääritys | NexusDeck" />
+<meta property="og:description" content="Korjaa NexusDeckin ongelmat näkemäsi viestin mukaan: vastaanotinta ei löydy, Estetty tiedosto, valmiustila, lukitut ilmaiset lähetykset, Palautus ei käytettävissä ja Dirac Live -porttivirheet." />
 <meta property="og:url" content="https://nexusdeck.app/fi/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Vianmääritys - NexusDeck" />
-<meta name="twitter:description" content="Korjaa yleisiä NexusDeck-ongelmia: vastaanotinta ei löydy, lähetys on estetty, vastaanotin on valmiustilassa, ilmaiset lähetykset on käytetty tai vastaanottimen tietoja ei voi lukea." />
+<meta name="twitter:title" content="Lähetysten, yhdistämisen ja Dirac Liven vianmääritys | NexusDeck" />
+<meta name="twitter:description" content="Korjaa NexusDeckin ongelmat näkemäsi viestin mukaan: vastaanotinta ei löydy, Estetty tiedosto, valmiustila, lukitut ilmaiset lähetykset, Palautus ei käytettävissä ja Dirac Live -porttivirheet." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Kalibrointitiedostojen kirjasto Denon- ja Marantz-AV-vastaanottimille.",
+      "description": "Kalibrointikirjasto .ady-, .oca-, Dirac Live- ja MultEQ-X-tiedostoille, Denon- ja Marantz-AV-vastaanottimille.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Vianmääritys",
-      "description": "Korjaa yleisiä NexusDeck-ongelmia: vastaanotinta ei löydy, lähetys on estetty, vastaanotin on valmiustilassa, ilmaiset lähetykset on käytetty tai vastaanottimen tietoja ei voi lukea.",
+      "description": "Korjaa NexusDeckin ongelmat näkemäsi viestin mukaan: vastaanotinta ei löydy, Estetty tiedosto, valmiustila, lukitut ilmaiset lähetykset, Palautus ei käytettävissä ja Dirac Live -porttivirheet.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "fi"
+      "inLanguage": "fi",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Miksi lähetys kertoi, ettei mitään lähetetty?",
+      "name": "Miksi skannaus ei löydä vastaanotintani?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sovellus kieltäytyy lähettämästä, kun se ei voi olla varma turvallisuudesta, esimerkiksi kun vastaanotin on valmiustilassa tai ei ole ilmoittanut malliaan. Lue viesti, korjaa syy ja yritä uudelleen."
+        "text": "Se voi olla toisessa verkossa tai ei ilmoita itsestään. Kytke vastaanottimen verkon hallinta päälle tai lisää se IP-osoitteella."
       }
     },
     {
       "@type": "Question",
-      "name": "Miksi kaiutinesiasetus 2 on lukittu?",
+      "name": "Miksi tiedostoni on Estetty vastaanottimelle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Free-versiossa lähetykset menevät vain kaiutinesiasetukseen 1, ja muokatut käyrät vain esiasetukseen 1. Pro avaa minkä tahansa kaiutinesiasetuksen tiedostolähetyksille."
+        "text": "Se tehtiin toiselle mallille tai MultEQ-versiolle. Vastaanotin hylkää tiedoston, joka on tehty toiselle rungolle. Lähetä tälle vastaanottimelle tehty tiedosto."
       }
     },
     {
       "@type": "Question",
-      "name": "Käytin kaikki 15 ilmaista lähetystä. Voinko saada lisää?",
+      "name": "Miksi en voi palauttaa esiasetuksen varmuuskopiota?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Määrä on elinikäinen kokonaismäärä ja säilyy uudelleenasennuksessa. Pro poistaa rajan. Katso Free ja Pro."
+        "text": "Jokaisessa esiasetuksen varmuuskopiossa lukee tällä hetkellä Palautus ei käytettävissä, koska sen kirjoittaminen takaisin tarkoittaisi arvojen keksimistä, joita vastaanotin ei raportoinut."
       }
     },
     {
       "@type": "Question",
-      "name": "Mistä saan apua?",
+      "name": "Mitä Dirac Live -porttivirhe tarkoittaa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Asetukset > Tietoja > Tuki ja yhteisö sisältää Discord-yhteisön ja lokien zipin, jonka voit jakaa."
+        "text": "Vastaanotin ei vastannut Dirac Live -portillaan. Kytke se päälle, odota, että se on täysin käynnistynyt, ja yritä uudelleen."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Miksi lähetykset on keskeytetty Free-versiossa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ilmaisten lähetysten määrää ei voitu lukea. Napauta Tarkista uudelleen; sovellus ei koskaan käsittele lukematonta määrää nollana."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miten saan apua vikaan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vie Kaikki asiaankuuluvat lokit Tietoja-näytöltä ja lähetä ne sähköpostilla tukeen täsmällisen viestin kanssa."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Näin korjaat NexusDeckin vastaanottimen, jota ei löydy",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Tarkista verkko",
+      "text": "Laita laite samaan Wi-Fi-verkkoon kuin vastaanotin."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Kytke verkon hallinta päälle",
+      "text": "Aseta verkon hallinta tai verkkovalmiustila päälle vastaanottimen verkkoasetuksissa."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Skannaa uudelleen",
+      "text": "Napauta Skannaa uudelleen Lisää vastaanotin -näkymässä."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Lisää IP-osoitteella",
+      "text": "Kirjoita vastaanottimen osoite ja napauta Lisää IP-osoitteella."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Tarkista osoite",
+      "text": "Jos mikään ei vastannut, vertaa osoitetta vastaanottimen verkkotietonäyttöön."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/fi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Valikko" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Hae oppaasta..." data-i18n-empty="Ei osumia haulle" data-i18n-language="Kieli">
+      <a href="/fi/features/">Ominaisuudet</a>
       <a href="/fi/guide/">Käyttöopas</a>
       <a href="/fi/guide/free-and-pro/">Ilmainen ja Pro</a>
       <a href="/fi/guide/supported-receivers/">Vastaanottimet</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/fi/">Etusivu</a> &rsaquo; <a href="/fi/guide/">Käyttöopas</a> &rsaquo; Vianmääritys</div>
     <div class="eyebrow">Asetukset ja ohje</div>
     <h1>Vian<span class="g">määritys</span></h1>
-    <p>Etsi näkemäsi viesti, lue sitten, mitä se tarkoittaa ja mitä tehdä. Jokainen rivi tässä on sovelluksen omaa sanamuotoa.</p>
+    <p>Etsi näkemäsi viesti ja lue sen syy ja numeroitu korjaus. Jokainen tässä lainattu viesti on sovelluksen oma sanamuoto.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Vastaanottimen löytäminen</div><h2>Skannauksen ja pariutuksen ongelmat</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Mitä näet</th><th>Mitä tehdä</th></tr></thead>
-      <tbody>
-        <tr><td>Mikään vastaanotin ei vastannut skannaukseen</td><td>Lisää se IP-osoitteella. Se voi olla toisessa verkossa tai ei mainosta itseään.</td></tr>
-        <tr><td>Osoitteessa mikään ei vastannut Denon- tai Marantz-vastaanottimena</td><td>Tarkista osoite ja että tämä laite on samassa verkossa.</td></tr>
-        <tr><td>Sekä skannaus että IP-osoitteen syöttö epäonnistuvat iOS:llä</td><td>Salli Lähiverkko iOS:n kohdassa Asetukset > Tietosuoja ja turvallisuus > Lähiverkko.</td></tr>
-        <tr><td>Vain toinen kahdesta hausta pystyttiin ajamaan</td><td>Android voi estää multicast-vastaukset. Lisää vastaanotin IP-osoitteella.</td></tr>
-        <tr><td>NexusDeck Free pariuttaa yhden vastaanottimen sekä demon</td><td>Avaa Pro pariuttaaksesi useampia.</td></tr>
-        <tr><td>Vastaanotin lakkasi vastaamasta</td><td>Käytä toimintoa Päivitä vastaanottimen tiedot tai Etsi tämä vastaanotin vastaanottimen valikossa. Tarkista, että Verkon valmiustila on päällä.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Lähetykset</div><h2>Miksi mitään ei lähetetty</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Mitä näet</th><th>Mitä tehdä</th></tr></thead>
-      <tbody>
-        <tr><td>Vastaanotin on valmiustilassa. Mitään ei lähetetty.</td><td>Kytke virta päälle ja yritä uudelleen. NexusDeck ei herätä vastaanotinta.</td></tr>
-        <tr><td>Vastaanottimen kirjoitukset on kytketty pois Asetuksissa, joten mitään ei lähetetty.</td><td>Kirjoitukset ovat oletuksena päällä. Kytkin on Tietoja-osion virheenkorjausvalikossa.</td></tr>
-        <tr><td>Vastaanotin ei ilmoittanut MultEQ-versiotaan</td><td>Päivitä vastaanotin Yhdistä-välilehdellä ja yritä sitten uudelleen.</td></tr>
-        <tr><td>Mallia ei luettu, joten ei tiedetä, täsmäävätkö ne</td><td>Päivitä vastaanotin ja yritä sitten uudelleen.</td></tr>
-        <tr><td>.oca-tiedosto on estetty</td><td>Vastaanottimella ei ole tunnettua suodatinrakennetta. Lähetä sen sijaan .ady-tiedosto.</td></tr>
-        <tr><td>Lähettäminen kaiutinesiasetukseen 2 on Pro-ominaisuus</td><td>Lähetä kaiutinesiasetukseen 1 tai avaa Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Koko kulku on kohdassa <a href="/fi/guide/send-to-receiver/">Lähetä vastaanottimeesi</a>.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Rajoitukset</div><h2>Ilmaiset lähetykset ja määrä</h2></div>
-    <p class="lead">Free sallii 15 lähetystä sovelluksen eliniän aikana, vain kaiutinesiasetukseen 1. Dirac Live -lähetykset lasketaan myös. Demovastaanotin ei koskaan kuluta yhtään. Jos määrää ei voi lukea, lähettäminen keskeytetään eikä sitä koskaan oleteta nollaksi. Napauta Tarkista uudelleen tai Palauta ostokset Asetuksissa, jos Pro-tilasi näyttää väärältä.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Yhä jumissa</div><h2>Hae tukea</h2></div>
-    <p class="lead">Avaa Asetukset > Tietoja > Tuki ja yhteisö ja vie <b>Kaikki olennaiset lokit</b>. Verkko-osoitteet, MAC-osoitteet, sarjanumerot ja verkkojen nimet piilotetaan zipissä aina. Vastaanottimen valikossa on myös <b>Diagnostiikkakysely</b>. Se ajaa tarkistukset virrasta ja tavoitettavuudesta, ja valitset, minne raportti menee.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vastaanottimen löytäminen</div><h2>Skannaus ei löydä vastaanotinta</h2></div>
+<div><p class="lead"><b>Syy.</b> Näet "Mikään vastaanotin ei vastannut skannaukseen. Se voi olla toisessa verkossa tai ei ilmoita itsestään. Lisää se IP-osoitteella alla." Skannaus kuuntelee Denon- ja Marantz-vastaanottimia, jotka ilmoittavat itsestään. Vastaanotin toisessa verkossa tai sellainen, jonka verkon hallinta on pois, ei vastaa. Joillakin puhelimilla Android estää monilähetysvastaukset, ja sovellus kertoo, että vain toinen kahdesta hausta voitiin suorittaa.</p><ol class="steps"><li><b>Tarkista verkko.</b> Laita puhelin tai tabletti samaan Wi-Fi-verkkoon kuin vastaanotin, ei vierasverkkoon.</li><li><b>Kytke verkon hallinta päälle.</b> Aseta vastaanottimessa verkon hallinta tai verkkovalmiustila päälle sen verkkoasetusvalikossa, jotta se vastaa valmiustilassa.</li><li><b>Napauta Skannaa uudelleen.</b> Odota, että skannaus päättyy.</li><li><b>Lisää se IP-osoitteella.</b> Lue osoite vastaanottimen verkkotietonäytöltä, kirjoita se kenttään <b>IP-osoite</b> ja napauta <b>Lisää IP-osoitteella</b>.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> iPhonella tai iPadilla, jos vastasit Älä salli paikallisverkon käytölle, kytke NexusDeck päälle iOS:n kohdassa Asetukset > Tietosuoja &amp; turvallisuus > Paikallisverkko. Jos skannausta ei voitu käynnistää lainkaan, siirry suoraan vaiheeseen 4. Täydet ohjeet ovat sivulla <a href="/fi/guide/connect-a-receiver/">Yhdistä vastaanotin</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vastaanottimen löytäminen</div><h2>Kirjoittamassasi osoitteessa ei vastattu mitään</h2></div>
+<div class="feat"><div><p class="lead"><b>Syy.</b> Näet "Osoitteessa {address} mikään ei vastannut Denon- tai Marantz-vastaanottimena. Tarkista osoite ja että tämä laite on samassa verkossa." Ennen yhdistämistä sovellus pyytää osoitteesta laitetietoja. Mikään ei vastannut siellä Denon- tai Marantz-vastaanottimena: kirjoitusvirhe osoitteessa, vastaanotin, joka siirtyi uuteen osoitteeseen, tai toinen laite kyseisessä osoitteessa.</p><ol class="steps"><li><b>Tarkista osoite.</b> Vertaa sitä numero numerolta vastaanottimen omaan verkkotietonäyttöön.</li><li><b>Tarkista verkko.</b> NexusDeckiä käyttävän laitteen täytyy olla samassa verkossa.</li><li><b>Kirjoita uudelleen ja napauta Lisää IP-osoitteella.</b> Jos kirjoitit nimen numeroiden sijaan ja näet "Tämä ei ole IP-osoite tai isäntänimi.", kirjoita numeerinen osoite.</li></ol></div>
+<div class="shots one"><img alt="Lisää vastaanotin -näkymä, jossa punainen viesti kertoo, ettei kirjoitetussa osoitteessa mikään vastannut Denon- tai Marantz-vastaanottimena" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Jo yhdistetty vastaanotin, jonka osoite on muuttunut, löytyy uudelleen kohdalla <b>Etsi tämä vastaanotin</b> sen valikossa Yhdistä-välilehdellä. Sovellus siirtää tallennetun osoitteen vain, kun MAC-osoite tai sarjanumero täsmää tarkasti.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Virta</div><h2>Vastaanotin on valmiustilassa tai sen virtaa ei voi lukea</h2></div>
+<div><p class="lead"><b>Syy.</b> Lähetys, esiasetuksen luku tai varmuuskopio vaatii, että vastaanotin on päällä. Saatat nähdä "Vastaanotin on valmiustilassa", "Vastaanotin on valmiustilassa. Mitään ei lähetetty. Kytke virta päälle ja yritä uudelleen." tai "Ei voitu lukea, onko vastaanotin päällä (telnet, portti 23). Mitään ei lähetetty. Tarkista, että se on verkossa, ja yritä uudelleen."</p><ol class="steps"><li><b>Napauta Kytke virta päälle</b>, kun sovellus tarjoaa sitä, tai kytke vastaanotin päälle sen kaukosäätimellä.</li><li><b>Odota, että se käynnistyy.</b> Jos näet "Vastaanotin ei ilmoittanut virran päällä olosta {seconds} sekunnin kuluessa. Mitään muuta ei lähetetty.", odota hieman pidempään.</li><li><b>Tarkista yläpalkki.</b> Virtatilan pitäisi olla <b>On</b>. <b>Offline</b> tai <b>Unknown</b> tarkoittaa, ettei sovellus tavoita sitä, joten tarkista verkko.</li><li><b>Yritä uudelleen.</b> Toista lähetys tai luku.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Esiasetusmerkki, jossa lukee "Esiasetus ?", tarkoittaa "Vastaanotin ei vastannut, mikä kaiutinesiasetus on aktiivinen. Se voi olla pois verkosta tai varattu." Odota ja käytä sitten kohtaa <b>Päivitä vastaanottimen tiedot</b> sen sivulla Yhdistä-välilehdellä.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lähettäminen</div><h2>Tiedosto on Estetty toiselle vastaanotinmallille</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Syy.</b> Tiedostoluettelossa näet Estetty-rivin, kuten "Estetty: tämä tiedosto on tehty mallille Marantz SR8012, mutta yhdistetty AV-vastaanotin on CINEMA 30 (DEMO). AV-vastaanotin hylkää lähetyksen johdon tasolla tehtävässä runkotarkistuksessa." .ady-tiedosto tehdään yhdelle vastaanotinmallille. Vastaanotin tarkistaa tämän itse ja hylkää toiselle rungolle tehdyn tiedoston.</p><ol class="steps"><li><b>Valitse oikea tiedosto.</b> Lähetä tiedosto, joka on tehty omalle vastaanottimellesi.</li><li><b>Tai tee uusi.</b> Kuten viesti sanoo, aja kalibrointisovellus tälle vastaanottimelle ja vie uusi kalibrointi.</li><li><b>Tuo se.</b> Lisää uusi tiedosto Käyrät-välilehdellä ja lähetä se sitten.</li></ol></div>
+<div class="shots one"><img alt="Lähetä esiasetukseen 1 -tiedostoluettelo, jossa Marantz SR8012:lle tehty .ady näyttää Estetty-rivin CINEMA 30:n tiedostojen yläpuolella" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Demon kuvakaappauksessa näkyy myös esimerkkitiedosto, "Ei mitään, esimerkkitiedostoa ei voi lähettää". Sitä ei koskaan lähetetä millekään vastaanottimelle. Katso <a href="/fi/guide/send-to-receiver/">Lähetä vastaanottimeen</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lähettäminen</div><h2>Estetty MultEQ-version, .oca-tiedoston tai lukematta jääneen arvon vuoksi</h2></div>
+<div><p class="lead"><b>Syy.</b> Lähetysnäkymä näyttää yhden näistä: "Estetty: tiedosto on tehty tasolle {tier} (rajapintaversio {n}); AV-vastaanotin raportoi tason {tier} (rajapintaversio {n}).", "Estetty: {receiver} ei raportoinut MultEQ-versiotaan, joten ei tiedetä, sopiiko tiedosto sille." tai "Estetty: tiedoston mallia ({model}) tai vastaanottimen mallia ({model}) ei luettu, joten ei tiedetä, täsmäävätkö ne." Sovellus ei koskaan arvaa. Kun se ei voi todistaa tiedoston sopivan, Lähetys on pois käytöstä. .oca menee vain MultEQ XT32 -vastaanottimeen, koska sovellus ei tunne muuta suodatinrakennetta.</p><ol class="steps"><li><b>Päivitä vastaanotin.</b> Avaa Yhdistä-välilehdellä vastaanotin ja napauta <b>Päivitä vastaanottimen tiedot</b>. Näet "Vastaanottimen tiedot luettu uudelleen. Viimeksi synkronoitu -aika päivitetty."</li><li><b>Avaa lähetysnäkymä uudelleen.</b> Jos tuomio on nyt Yhteensopiva, lähetä.</li><li><b>Jos taso todella eroaa,</b> käytä tiedostoa, joka on tehty tämän vastaanottimen MultEQ-versiolle.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> VAROITUS-tuomio, esimerkiksi laiteohjelmiston rajapintaversio, joka eroaa tai jota ei raportoitu, sallii silti lähetyksen vahvistuksen jälkeen. Tarkista tulos vastaanottimella jälkeenpäin.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lähettäminen</div><h2>Free-rajat: esiasetus 2, lähetykset käytetty loppuun, toinen vastaanotin</h2></div>
+<div><p class="lead"><b>Syy.</b> Free lähettää vain kaiutinesiasetukseen 1, 15 kertaa sovelluksen elinaikana. Saatat nähdä "Lähetys kaiutinesiasetukseen 2 on Pro-ominaisuus.", "Olet käyttänyt kaikki 15 ilmaista lähetystä." tai "Ilmaisten lähetysten määrää ei voitu lukea, joten lähetys on keskeytetty." Free yhdistää myös yhden vastaanottimen sekä demon.</p><ol class="steps"><li><b>Lukemattoman määrän kohdalla</b> napauta hetken kuluttua <b>Tarkista uudelleen</b>. Sovellus ei koskaan käsittele lukematonta määrää nollana.</li><li><b>Esiasetuksen 2 tai loppuun käytetyn määrän kohdalla</b> lähetä demovastaanottimeen harjoitellaksesi, mikä ei koskaan kuluta lähetystä, tai avaa Pro.</li><li><b>Toisen vastaanottimen kohdalla</b> poista ensimmäinen sen valikosta Yhdistä-välilehdellä ja yhdistä sitten toinen.</li><li><b>Jos olet jo ostanut Pron,</b> napauta Asetuksissa <b>Palauta ostokset</b>.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Kaupan viat nimeävät oman syynsä, kuten "Kauppa ei löytänyt Pro-ostoa tältä tililtä, joten Proa ei palautettu." Katso <a href="/fi/guide/free-and-pro/">Free ja Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lähettäminen</div><h2>Vastaanottimen kirjoitukset on kytketty pois</h2></div>
+<div><p class="lead"><b>Syy.</b> Näet "Vastaanottimen kirjoitukset on kytketty pois Asetuksista, joten mitään ei lähetetty." tai "AV-vastaanottimen kirjoitukset on kytketty pois tällä laitteella." Tietoja-näytön piilotetun Debug-osion kytkin pysäyttää jokaisen kirjoituksen. Se on oletuksena päällä, joten joku kytki sen pois.</p><ol class="steps"><li><b>Avaa Tietoja.</b> Asetukset > <b>Tietoja: NexusDeck</b>.</li><li><b>Avaa Debug.</b> Napauta versiolinjaa seitsemän kertaa.</li><li><b>Kytke kirjoitukset takaisin päälle.</b> Etsi Debugista vastaanottimen kirjoituskytkin ja kytke se päälle, yritä sitten uudelleen.</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Kun kirjoitukset ovat pois, myös Dirac Live -lähetyspainike on piilotettu. Lisää sivulla <a href="/fi/guide/about/">Tietoja, lakiasiat ja kaatumisraportit</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lähettäminen</div><h2>Lähetys epäonnistui tai vastaanotin on jumissa</h2></div>
+<div><p class="lead"><b>Syy.</b> Lähetys etenee vaihe vaiheelta ja voi kestää minuutteja. Se voi pysähtyä viestiin <b>Lähetys epäonnistui</b>, jos verkko katkeaa, vastaanotin siirtyy valmiustilaan tai se antaa vastauksen, jota sovellus ei osaa lukea. Vastaanotin voi myös jäädä näyttämään "Audyssey App, use mobile".</p><ol class="steps"><li><b>Lue viesti.</b> Se kertoo, mitä kirjoitettiin ja mitä ei. Ennen lähetystä otettu esiasetuksen varmuuskopio on varmuuskopiohistoriassasi.</li><li><b>Jos vastaanotin on jumissa,</b> katkaise siitä virta ja kytke se uudelleen päälle vastaanottimessa.</li><li><b>Tarkista tiedosto.</b> Heti epäonnistuva lähetys jäsennysvirheeseen voi johtua vanhemmasta .ady-tiedostosta, josta puuttuu kenttiä. Avaa se MultEQ Editorissa ja vie se uudelleen.</li><li><b>Lähetä uudelleen.</b> Jos se epäonnistuu kahdesti, lähetä <a href="/fi/guide/logs-and-support/">Kaikki asiaankuuluvat lokit</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Varmuuskopiot</div><h2>Palautus ei käytettävissä esiasetuksen varmuuskopiossa</h2></div>
+<div class="feat"><div><p class="lead"><b>Syy.</b> Jokaisessa esiasetuksen varmuuskopiossa lukee tällä hetkellä <b>Palautus ei käytettävissä</b>. Napauta sitä, ja sovellus kertoo "Tätä varmuuskopiota ei voi kirjoittaa takaisin arvoja keksimättä. Mitään ei lähetetä vastaanottimeen. Ei tiedossa:" ja luettelo, kuten kanavakoodit, jotka vastaanotin raportoi yhdellä tavalla ja ottaa vastaan toisella, kaiuttimien koot, joita ei ole tallennettu, ja Audyssey-asetukset, joita ei tallennettu varmuuskopion mukana.</p><ol class="steps"><li><b>Lue luettelo.</b> Jokainen rivi nimeää arvon ja syyn, miksi sitä ei tiedetä.</li><li><b>Napauta OK.</b> Mitään ei lähetetä.</li><li><b>Aseta arvot vastaanottimessa.</b> Käytä varmuuskopiota tietueena siitä, mitä esiasetus sisälsi. Muuta taso, etäisyys ja jakotaajuus AVR Maestrolla tai vastaanottimen omasta valikosta.</li></ol></div>
+<div class="shots one"><img alt="Palautus ei käytettävissä -valintaikkuna, joka luettelee arvot, joita sovellus ei voi kirjoittaa takaisin, kuten kanavakoodit, kaiuttimien koot, etäisyydet ja Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Tämä ei ole vika. Sovellus kieltäytyy kirjoittamasta arvoja, jotka sen pitäisi keksiä. Katso <a href="/fi/guide/preset-backups/">Esiasetusten varmuuskopiot</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Dirac Live -portti ei vastannut tai tallenne epäonnistui</h2></div>
+<div><p class="lead"><b>Syy.</b> Dirac Live -lähetys käyttää vastaanottimen omaa Dirac Live -porttia, jonka sovellus löytää ajon aikana. Saatat nähdä "Vastaanotin ei vastannut Dirac Live -portillaan. Kytke se päälle ja yritä uudelleen." tai "Tallenne ei läpäissyt tarkistuksiaan, joten mitään ei lähetetty."</p><ol class="steps"><li><b>Kytke vastaanotin päälle</b> ja odota, että se on täysin käynnistynyt, yritä sitten uudelleen.</li><li><b>Tarkista tallenne.</b> Sen täytyy olla oma tallentamasi Dirac Live -lähetys, pcap- tai pcapng-tiedosto. Tallenna se uudelleen, jos se ei läpäise tarkistuksia.</li><li><b>Älä yritä uudelleen pysähtynyttä vahvistusta.</b> Sovellus kertoo "Älä yritä uudelleen lähetystä, joka pysähtyi vahvistusvaiheeseen. Odota, että vastaanotin rauhoittuu, ja lue sitten paikka."</li></ol></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Lähetyksen tulos on Säilyi, Ei säilynyt tai Ei tiedossa. Vain Säilyi tarkoittaa tallennettua; kun tulos on Ei säilynyt tai Ei tiedossa, lue paikka Dirac Live -kortilta ennen uutta lähetystä. Vastaanotin voi myös jättää esiasetuksen vaihdon huomiotta jopa 2 minuutin ajan lähetyksen jälkeen. Katso <a href="/fi/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tuonti</div><h2>Tiedosto hylätään tuonnissa</h2></div>
+<div><p class="lead"><b>Syy.</b> Sovellus lukee .ady- ja .oca-käyrät sekä .frd-, REW .txt-, .liveproject- ja .mqx-mittaukset, enintään 100 MB. Kaikki muu hylätään eikä mitään tuoda.</p><ol class="steps"><li><b>REW .mdat.</b> "NexusDeck ei lue REW .mdat -projekteja." Vie mittaus REW:ssä .frd- tai tekstitiedostona ja tuo se sitten.</li><li><b>Väärä tyyppi.</b> "Tiedostomuotoa ei tunnistettu." Tarkista tiedostopääte sivulta <a href="/fi/guide/library-and-import/">Kirjasto ja tuonti</a>.</li><li><b>Liian suuri.</b> Viesti nimeää koon ja rajan. Vie pienempi tiedosto.</li><li><b>Neljäs käyrä Free-versiossa.</b> "NexusDeck Free säilyttää kolme käyrätiedostoa sekä esimerkin." Poista yksi tai avaa Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Yhä jumissa</div><h2>Yhä jumissa</h2></div>
+<div><p class="lead"><b>Syy.</b> Viestiä ei ole tällä sivulla tai korjaus ei auttanut.</p><ol class="steps"><li><b>Kerää lokit.</b> Asetukset > Tietoja: NexusDeck > Tuki ja yhteisö > <b>Kaikki asiaankuuluvat lokit</b>.</li><li><b>Lähetä ne.</b> Napauta <b>Sähköposti</b> ja kerro, mitä teit ja mikä täsmälleen oli viesti.</li><li><b>Tai kysy yhteisöltä</b> kohdalla <b>Discord Community</b>. Ohjeet ovat sivulla <a href="/fi/guide/logs-and-support/">Lokit ja tuki</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Usein kysyttyä</div>
       <h2>Kysymyksiä ja vastauksia</h2>
     </div>
-    <details open><summary>Miksi lähetys kertoi, ettei mitään lähetetty?</summary><div class="body">Sovellus kieltäytyy lähettämästä, kun se ei voi olla varma turvallisuudesta, esimerkiksi kun vastaanotin on valmiustilassa tai ei ole ilmoittanut malliaan. Lue viesti, korjaa syy ja yritä uudelleen.</div></details>
-    <details><summary>Miksi kaiutinesiasetus 2 on lukittu?</summary><div class="body">Free-versiossa lähetykset menevät vain kaiutinesiasetukseen 1, ja muokatut käyrät vain esiasetukseen 1. Pro avaa minkä tahansa kaiutinesiasetuksen tiedostolähetyksille.</div></details>
-    <details><summary>Käytin kaikki 15 ilmaista lähetystä. Voinko saada lisää?</summary><div class="body">Määrä on elinikäinen kokonaismäärä ja säilyy uudelleenasennuksessa. Pro poistaa rajan. Katso <a href="/fi/guide/free-and-pro/">Free ja Pro</a>.</div></details>
-    <details><summary>Mistä saan apua?</summary><div class="body">Asetukset > Tietoja > Tuki ja yhteisö sisältää Discord-yhteisön ja lokien zipin, jonka voit jakaa.</div></details>
+    <details open><summary>Miksi skannaus ei löydä vastaanotintani?</summary><div class="body">Se voi olla toisessa verkossa tai ei ilmoita itsestään. Kytke vastaanottimen verkon hallinta päälle tai lisää se IP-osoitteella.</div></details>
+    <details><summary>Miksi tiedostoni on Estetty vastaanottimelle?</summary><div class="body">Se tehtiin toiselle mallille tai MultEQ-versiolle. Vastaanotin hylkää tiedoston, joka on tehty toiselle rungolle. Lähetä tälle vastaanottimelle tehty tiedosto.</div></details>
+    <details><summary>Miksi en voi palauttaa esiasetuksen varmuuskopiota?</summary><div class="body">Jokaisessa esiasetuksen varmuuskopiossa lukee tällä hetkellä Palautus ei käytettävissä, koska sen kirjoittaminen takaisin tarkoittaisi arvojen keksimistä, joita vastaanotin ei raportoinut.</div></details>
+    <details><summary>Mitä Dirac Live -porttivirhe tarkoittaa?</summary><div class="body">Vastaanotin ei vastannut Dirac Live -portillaan. Kytke se päälle, odota, että se on täysin käynnistynyt, ja yritä uudelleen.</div></details>
+    <details><summary>Miksi lähetykset on keskeytetty Free-versiossa?</summary><div class="body">Ilmaisten lähetysten määrää ei voitu lukea. Napauta Tarkista uudelleen; sovellus ei koskaan käsittele lukematonta määrää nollana.</div></details>
+    <details><summary>Miten saan apua vikaan?</summary><div class="body">Vie Kaikki asiaankuuluvat lokit Tietoja-näytöltä ja lähetä ne sähköpostilla tukeen täsmällisen viestin kanssa.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Lue lisää</div><h2>Aiheeseen liittyvät oppaat</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fi/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Asetukset</h3><p>Teema, korostusväri, tekstin koko, kieli, Pro-kortti, demovastaanotin, kansiot ja tunnisteet sekä Poista kaikki tiedot.</p></a>
+      <a class="gcard" href="/fi/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Tietoja, oikeudelliset tiedot ja kaatumisraportit</h3><p>Tietoja-näyttö: versio, tuetut muodot, tukilinkit, tavaramerkki-ilmoitus ja kaatumisraportointi.</p></a>
+      <a class="gcard" href="/fi/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Lokit ja tuki</h3><p>Lähetä Kaikki olennaiset lokit Lataa-, Jaa- tai Sähköposti-painikkeella, katso mitä zip sisältää ja tavoita tuki.</p></a>
+      <a class="gcard" href="/fi/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Tietosuoja ja tiedot</h3><p>Ei tiliä, ei mainoksia. Mikä pysyy laitteellasi, mikä voi poistua sieltä ja miten kaatumisraportit toimivat.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Käyttöehdot</a>
       <a href="/fi/legal/">Oikeudelliset tiedot ja tavaramerkit</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck on itsenäinen sovellus, eikä se ole sidoksissa Denoniin, Marantziin, Sound Unitediin, Audysseyyn, Dirac Researchiin, Appleen, Googleen, Microsoftiin tai mihinkään muuhun tällä sivustolla mainittuun yritykseen tai kehittäjään, eikä kukaan niistä tue tai sponsoroi sitä. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ja Marantz ovat Sound United LLC:n rekisteröityjä tavaramerkkejä. Dirac ja Dirac Live ovat Dirac Research AB:n rekisteröityjä tavaramerkkejä. Apple, iPhone, iPad, Mac, macOS ja App Store ovat Apple Inc.:n tavaramerkkejä. Google Play, Android ja Firebase ovat Google LLC:n tavaramerkkejä. Microsoft, Windows ja Microsoft Store ovat Microsoft-yhtiöryhmän tavaramerkkejä. A1 Evo, AcoustiX ja REW ovat riippumattomien kehittäjien työkaluja. Kaikkia nimiä käytetään vain tunnistamaan tiedostot, joita NexusDeck lukee, sekä vastaanottimet ja alustat, joiden kanssa se toimii.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck on itsenäinen sovellus, eikä Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft tai mikään muu tällä sivustolla mainittu yritys tai kehittäjä ole sen kanssa sidoksissa, tue sitä tai sponsoroi sitä. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ja Marantz ovat Sound United LLC:n rekisteröityjä tavaramerkkejä. Dirac ja Dirac Live ovat Dirac Research AB:n rekisteröityjä tavaramerkkejä. Apple, iPhone, iPad, Mac, macOS ja App Store ovat Apple Inc.:n tavaramerkkejä. Google Play, Android ja Firebase ovat Google LLC:n tavaramerkkejä. Microsoft, Windows ja Microsoft Store ovat Microsoft-yhtiöryhmän tavaramerkkejä. A1 Evo, AcoustiX ja REW ovat itsenäisten kehittäjien työkaluja. Kaikkia nimiä käytetään vain kertomaan, mitä tiedostoja NexusDeck lukee ja minkä vastaanottimien ja alustojen kanssa se toimii.</div>
   </div>
 </footer>
 

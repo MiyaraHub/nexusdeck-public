@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Pemecahan Masalah - NexusDeck</title>
-<meta name="description" content="Atasi masalah umum NexusDeck: receiver yang tidak ditemukan, pengiriman yang diblokir, receiver dalam standby, pengiriman gratis habis, dan detail receiver yang tidak terbaca." />
+<title>Pemecahan Masalah Pengiriman, Pemasangan, dan Dirac Live | NexusDeck</title>
+<meta name="description" content="Atasi masalah NexusDeck berdasarkan pesan yang Anda lihat: receiver tidak ditemukan, file Diblokir, siaga, pengiriman gratis terkunci, Pemulihan tidak tersedia, dan galat port Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Pemecahan Masalah - NexusDeck" />
-<meta property="og:description" content="Atasi masalah umum NexusDeck: receiver yang tidak ditemukan, pengiriman yang diblokir, receiver dalam standby, pengiriman gratis habis, dan detail receiver yang tidak terbaca." />
+<meta property="og:title" content="Pemecahan Masalah Pengiriman, Pemasangan, dan Dirac Live | NexusDeck" />
+<meta property="og:description" content="Atasi masalah NexusDeck berdasarkan pesan yang Anda lihat: receiver tidak ditemukan, file Diblokir, siaga, pengiriman gratis terkunci, Pemulihan tidak tersedia, dan galat port Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/id/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Pemecahan Masalah - NexusDeck" />
-<meta name="twitter:description" content="Atasi masalah umum NexusDeck: receiver yang tidak ditemukan, pengiriman yang diblokir, receiver dalam standby, pengiriman gratis habis, dan detail receiver yang tidak terbaca." />
+<meta name="twitter:title" content="Pemecahan Masalah Pengiriman, Pemasangan, dan Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Atasi masalah NexusDeck berdasarkan pesan yang Anda lihat: receiver tidak ditemukan, file Diblokir, siaga, pengiriman gratis terkunci, Pemulihan tidak tersedia, dan galat port Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Pustaka file kalibrasi untuk receiver AV Denon dan Marantz.",
+      "description": "Pustaka kalibrasi untuk file .ady, .oca, Dirac Live, dan MultEQ-X, untuk receiver AV Denon dan Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Pemecahan masalah",
-      "description": "Atasi masalah umum NexusDeck: receiver yang tidak ditemukan, pengiriman yang diblokir, receiver dalam standby, pengiriman gratis habis, dan detail receiver yang tidak terbaca.",
+      "description": "Atasi masalah NexusDeck berdasarkan pesan yang Anda lihat: receiver tidak ditemukan, file Diblokir, siaga, pengiriman gratis terkunci, Pemulihan tidak tersedia, dan galat port Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "id"
+      "inLanguage": "id",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Mengapa pengiriman menyatakan tidak ada yang dikirim?",
+      "name": "Mengapa pemindaian tidak menemukan receiver saya?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aplikasi menolak mengirim saat tidak dapat memastikan keamanannya, misalnya saat receiver dalam standby atau belum melaporkan modelnya. Baca pesannya, perbaiki penyebabnya, lalu coba lagi."
+        "text": "Mungkin receiver ada di jaringan lain atau tidak mengumumkan dirinya. Aktifkan kontrol jaringan pada receiver, atau tambahkan dengan alamat IP."
       }
     },
     {
       "@type": "Question",
-      "name": "Mengapa Speaker Preset 2 terkunci?",
+      "name": "Mengapa file saya Diblokir untuk receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Di Gratis, pengiriman hanya ke Speaker Preset 1, dan kurva yang diedit hanya ke Preset 1. Pro membuka Speaker Preset mana pun untuk pengiriman file."
+        "text": "File dibuat untuk model atau versi MultEQ lain. Receiver menolak file yang dibuat untuk sasis lain. Kirim file yang dibuat untuk receiver ini."
       }
     },
     {
       "@type": "Question",
-      "name": "Saya sudah memakai semua 15 pengiriman gratis. Bisakah saya mendapat lebih?",
+      "name": "Mengapa saya tidak bisa memulihkan cadangan preset?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hitungannya adalah total seumur hidup dan bertahan setelah instal ulang. Pro menghapus batasnya. Lihat Gratis dan Pro."
+        "text": "Setiap cadangan preset menampilkan Pemulihan tidak tersedia saat ini, karena menulisnya kembali berarti mengarang nilai yang tidak dilaporkan receiver."
       }
     },
     {
       "@type": "Question",
-      "name": "Di mana saya mendapat bantuan?",
+      "name": "Apa arti galat port Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pengaturan > Tentang > Dukungan dan Komunitas memiliki Komunitas Discord dan zip log yang bisa Anda bagikan."
+        "text": "Receiver tidak menjawab pada port Dirac Live-nya. Nyalakan, tunggu sampai sepenuhnya mulai, lalu coba lagi."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Mengapa pengiriman dijeda di Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jumlah pengiriman gratis tidak bisa dibaca. Ketuk Periksa lagi; aplikasi tidak pernah menganggap jumlah yang tidak terbaca sebagai nol."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bagaimana cara mendapat bantuan untuk sebuah masalah?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ekspor Semua Log Relevan dari Tentang dan kirim lewat email ke dukungan beserta pesan persisnya."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Cara memperbaiki receiver NexusDeck yang tidak ditemukan",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Periksa jaringan",
+      "text": "Letakkan perangkat di jaringan Wi-Fi yang sama dengan receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Aktifkan kontrol jaringan",
+      "text": "Setel kontrol jaringan atau siaga jaringan ke on di pengaturan jaringan receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Pindai lagi",
+      "text": "Ketuk Pindai lagi pada lembar Tambah receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Tambahkan dengan alamat IP",
+      "text": "Ketik alamat receiver dan ketuk Tambahkan dengan alamat IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Periksa alamatnya",
+      "text": "Jika tidak ada yang menjawab, bandingkan alamat dengan layar info jaringan receiver."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/id/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Cari di panduan..." data-i18n-empty="Tidak ada hasil untuk" data-i18n-language="Bahasa">
+      <a href="/id/features/">Fitur</a>
       <a href="/id/guide/">Panduan Pengguna</a>
       <a href="/id/guide/free-and-pro/">Gratis dan Pro</a>
       <a href="/id/guide/supported-receivers/">Receiver</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/id/">Beranda</a> &rsaquo; <a href="/id/guide/">Panduan Pengguna</a> &rsaquo; Pemecahan masalah</div>
     <div class="eyebrow">Pengaturan dan bantuan</div>
     <h1>Pemecahan <span class="g">masalah</span></h1>
-    <p>Temukan pesan yang Anda lihat, lalu baca artinya dan apa yang harus dilakukan. Setiap baris di sini berasal dari kata-kata aplikasi itu sendiri.</p>
+    <p>Temukan pesan yang Anda lihat, lalu baca penyebab dan perbaikan bernomornya. Setiap pesan yang dikutip di sini adalah kata-kata aplikasi itu sendiri.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Menemukan receiver</div><h2>Masalah pemindaian dan pemasangan</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Yang Anda lihat</th><th>Yang harus dilakukan</th></tr></thead>
-      <tbody>
-        <tr><td>Tidak ada receiver yang menjawab pemindaian</td><td>Tambahkan lewat alamat IP. Mungkin berada di jaringan lain atau tidak mengumumkan dirinya.</td></tr>
-        <tr><td>Tidak ada yang di alamat itu yang menjawab sebagai receiver Denon atau Marantz</td><td>Periksa alamatnya dan pastikan perangkat ini berada di jaringan yang sama.</td></tr>
-        <tr><td>Pemindaian dan entri IP sama-sama gagal di iOS</td><td>Izinkan Jaringan Lokal di Pengaturan iOS > Privacy & Security > Local Network.</td></tr>
-        <tr><td>Hanya satu dari dua pencarian yang bisa berjalan</td><td>Android mungkin memblokir balasan multicast. Tambahkan receiver lewat alamat IP.</td></tr>
-        <tr><td>NexusDeck Gratis memasangkan satu receiver, ditambah demo</td><td>Buka Pro untuk memasangkan lebih banyak.</td></tr>
-        <tr><td>Receiver berhenti menjawab</td><td>Gunakan Segarkan detail receiver, atau Temukan receiver ini di menu receiver. Pastikan Network Standby aktif.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Pengiriman</div><h2>Mengapa tidak ada yang dikirim</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Yang Anda lihat</th><th>Yang harus dilakukan</th></tr></thead>
-      <tbody>
-        <tr><td>Receiver dalam standby. Tidak ada yang dikirim.</td><td>Nyalakan lalu coba lagi. NexusDeck tidak membangunkan receiver.</td></tr>
-        <tr><td>Penulisan receiver dimatikan di Pengaturan, jadi tidak ada yang dikirim.</td><td>Penulisan aktif secara bawaan. Sakelarnya ada di menu debug Tentang.</td></tr>
-        <tr><td>Receiver tidak melaporkan versi MultEQ-nya</td><td>Segarkan receiver di Hubungkan, lalu coba lagi.</td></tr>
-        <tr><td>Model tidak terbaca, jadi tidak diketahui apakah cocok</td><td>Segarkan receiver, lalu coba lagi.</td></tr>
-        <tr><td>File .oca diblokir</td><td>Receiver tidak memiliki tata letak filter yang dikenal. Kirim file .ady sebagai gantinya.</td></tr>
-        <tr><td>Mengirim ke Speaker Preset 2 adalah fitur Pro</td><td>Kirim ke Speaker Preset 1, atau buka Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Lihat <a href="/id/guide/send-to-receiver/">Kirim ke receiver Anda</a> untuk alur lengkapnya.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Batasan</div><h2>Pengiriman gratis dan hitungannya</h2></div>
-    <p class="lead">Gratis mengizinkan 15 pengiriman seumur aplikasi, hanya ke Speaker Preset 1. Pengiriman Dirac Live juga dihitung. Receiver demo tidak pernah memakainya. Jika hitungan tidak dapat dibaca, pengiriman dijeda dan tidak pernah dianggap nol. Ketuk Periksa lagi atau Pulihkan Pembelian di Pengaturan jika status Pro Anda tampak salah.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Masih buntu</div><h2>Dapatkan dukungan</h2></div>
-    <p class="lead">Buka Pengaturan > Tentang > Dukungan dan Komunitas dan ekspor <b>Semua Log Relevan</b>. Alamat jaringan, alamat MAC, nomor seri, dan nama jaringan selalu disembunyikan di dalam zip. Menu receiver juga memiliki <b>Probe diagnostik</b>. Probe ini menjalankan pemeriksaan daya dan keterjangkauan, dan Anda memilih ke mana laporan dikirim.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Menemukan receiver</div><h2>Pemindaian tidak menemukan receiver</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Anda melihat "Tidak ada receiver yang menjawab pemindaian. Mungkin receiver ada di jaringan lain atau tidak mengumumkan dirinya. Tambahkan dengan alamat IP di bawah." Pemindaian mendengarkan receiver Denon dan Marantz yang mengumumkan dirinya. Receiver di jaringan lain, atau dengan kontrol jaringan mati, tidak menjawab. Pada beberapa ponsel Android memblokir balasan multicast, dan aplikasi menyatakan hanya satu dari dua pencarian yang bisa berjalan.</p><ol class="steps"><li><b>Periksa jaringan.</b> Letakkan ponsel atau tablet di jaringan Wi-Fi yang sama dengan receiver, bukan jaringan tamu.</li><li><b>Aktifkan kontrol jaringan.</b> Di receiver, setel kontrol jaringan atau siaga jaringan ke on di menu pengaturan jaringannya, agar receiver menjawab saat dalam mode siaga.</li><li><b>Ketuk Pindai lagi.</b> Tunggu pemindaian selesai.</li><li><b>Tambahkan dengan alamat IP.</b> Baca alamat dari layar info jaringan receiver, ketik di <b>Alamat IP</b> dan ketuk <b>Tambahkan dengan alamat IP</b>.</li></ol></div>
+<div class="note"><b>Apa yang bisa salah.</b> Di iPhone atau iPad, jika Anda menjawab Don't Allow pada akses Jaringan Lokal, aktifkan NexusDeck di Setelan iOS > Privasi &amp; Keamanan > Jaringan Lokal. Jika pemindaian sama sekali tidak bisa dimulai, langsung ke langkah 4. Langkah lengkap ada di <a href="/id/guide/connect-a-receiver/">Hubungkan receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Menemukan receiver</div><h2>Tidak ada yang menjawab di alamat yang Anda ketik</h2></div>
+<div class="feat"><div><p class="lead"><b>Penyebab.</b> Anda melihat "Tidak ada apa pun di {address} yang menjawab sebagai receiver Denon atau Marantz. Periksa alamat dan pastikan perangkat ini berada di jaringan yang sama." Sebelum memasangkan, aplikasi menanyakan informasi perangkat kepada alamat itu. Tidak ada yang menjawab sebagai receiver Denon atau Marantz di sana: alamat salah ketik, receiver yang pindah ke alamat baru, atau perangkat lain di alamat itu.</p><ol class="steps"><li><b>Periksa alamat.</b> Bandingkan angka demi angka dengan layar info jaringan receiver itu sendiri.</li><li><b>Periksa jaringan.</b> Perangkat yang menjalankan NexusDeck harus berada di jaringan yang sama.</li><li><b>Ketik ulang dan ketuk Tambahkan dengan alamat IP.</b> Jika Anda mengetik nama alih-alih angka dan melihat "Itu bukan alamat IP atau nama host.", ketik alamat numeriknya.</li></ol></div>
+<div class="shots one"><img alt="Lembar Tambah receiver yang menampilkan pesan merah bahwa tidak ada apa pun di alamat yang diketik yang menjawab sebagai receiver Denon atau Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> Receiver yang sudah dipasangkan dan berubah alamat bisa ditemukan lagi dengan <b>Temukan receiver ini</b> di menunya pada Hubungkan. Aplikasi memindahkan alamat tersimpan hanya jika MAC atau serial cocok persis.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Daya</div><h2>Receiver dalam mode siaga, atau dayanya tidak bisa dibaca</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Pengiriman, pembacaan preset, atau cadangan memerlukan receiver menyala. Anda mungkin melihat "Receiver dalam mode siaga", "Receiver dalam mode siaga. Tidak ada yang dikirim. Nyalakan dan coba lagi." atau "Tidak dapat membaca apakah receiver menyala (telnet, port 23). Tidak ada yang dikirim. Periksa bahwa receiver ada di jaringan dan coba lagi."</p><ol class="steps"><li><b>Ketuk Nyalakan</b> saat aplikasi menawarkannya, atau nyalakan receiver dengan remotenya.</li><li><b>Tunggu sampai mulai.</b> Jika Anda melihat "Receiver tidak melaporkan menyala dalam {seconds} detik. Tidak ada hal lain yang dikirim.", tunggu sedikit lebih lama.</li><li><b>Periksa bilah atas.</b> Status daya seharusnya berbunyi <b>On</b>. <b>Offline</b> atau <b>Tidak diketahui</b> berarti aplikasi tidak bisa menjangkaunya, jadi periksa jaringan.</li><li><b>Coba lagi.</b> Ulangi pengiriman atau pembacaan.</li></ol></div>
+<div class="note"><b>Apa yang bisa salah.</b> Lencana preset yang berbunyi "Preset ?" berarti "Receiver tidak menjawab preset speaker mana yang aktif. Mungkin receiver ada di luar jaringan, atau sibuk." Tunggu, lalu gunakan <b>Segarkan detail receiver</b> pada halamannya di Hubungkan.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mengirim</div><h2>File Diblokir untuk model receiver lain</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Penyebab.</b> Di daftar file Anda melihat baris Diblokir seperti "Diblokir: file ini menargetkan Marantz SR8012, tetapi AVR yang dipasangkan adalah CINEMA 30 (DEMO). AVR akan menolak pengiriman pada pemeriksaan sasis tingkat wire." File .ady dibuat untuk satu model receiver. Receiver memeriksanya sendiri dan menolak file yang dibuat untuk sasis lain.</p><ol class="steps"><li><b>Pilih file yang tepat.</b> Kirim file yang dibuat untuk receiver yang Anda miliki.</li><li><b>Atau buat yang baru.</b> Seperti kata pesannya, jalankan aplikasi kalibrasi pada receiver ini dan ekspor kalibrasi baru.</li><li><b>Impor.</b> Tambahkan file baru di tab Kurva, lalu kirim.</li></ol></div>
+<div class="shots one"><img alt="Daftar file Kirim ke Preset 1 tempat .ady yang dibuat untuk Marantz SR8012 menampilkan baris Diblokir, di atas file untuk CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> Tangkapan layar demo juga menampilkan file contoh, "Tidak ada, file contoh yang tidak bisa dikirim". File ini tidak pernah dikirim ke receiver mana pun. Lihat <a href="/id/guide/send-to-receiver/">Kirim ke receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mengirim</div><h2>Diblokir karena versi MultEQ, sebuah .oca, atau nilai yang tidak terbaca</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Lembar kirim menampilkan salah satu dari: "Diblokir: file menargetkan {tier} (versi antarmuka {n}); AVR melaporkan {tier} (versi antarmuka {n}).", "Diblokir: {receiver} tidak melaporkan versi MultEQ-nya, jadi tidak diketahui apakah file ini cocok." atau "Diblokir: model file ({model}) atau model receiver ({model}) tidak terbaca, jadi tidak diketahui apakah keduanya cocok." Aplikasi tidak pernah menebak. Jika tidak bisa membuktikan file cocok, Unggah dinonaktifkan. File .oca hanya dikirim ke receiver MultEQ XT32, karena aplikasi tidak mengenal tata letak filter lain.</p><ol class="steps"><li><b>Segarkan receiver.</b> Di Hubungkan, buka receiver dan ketuk <b>Segarkan detail receiver</b>. Anda melihat "Detail receiver dibaca lagi. Waktu sinkron terakhir diperbarui."</li><li><b>Buka lembar kirim lagi.</b> Jika vonis kini berbunyi Kompatibel, kirim.</li><li><b>Jika tingkatnya memang berbeda,</b> gunakan file yang dibuat untuk versi MultEQ receiver ini.</li></ol></div>
+<div class="note"><b>Apa yang bisa salah.</b> Vonis PERINGATAN, seperti versi antarmuka firmware yang berbeda atau tidak dilaporkan, tetap memungkinkan Anda mengirim setelah konfirmasi. Periksa hasilnya pada receiver sesudahnya.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mengirim</div><h2>Batas Free: Preset 2, pengiriman habis, receiver kedua</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Free hanya mengirim ke Preset Speaker 1, 15 kali seumur aplikasi. Anda mungkin melihat "Mengirim ke Preset Speaker 2 adalah fitur Pro.", "Anda telah menggunakan semua 15 pengiriman gratis." atau "Jumlah pengiriman gratis Anda tidak bisa dibaca, jadi pengiriman dijeda." Free juga hanya memasangkan satu receiver, ditambah demo.</p><ol class="steps"><li><b>Untuk jumlah yang tidak terbaca,</b> ketuk <b>Periksa lagi</b> setelah beberapa saat. Aplikasi tidak pernah menganggap jumlah yang tidak terbaca sebagai nol.</li><li><b>Untuk Preset 2 atau jumlah yang habis,</b> kirim ke receiver demo untuk berlatih, yang tidak pernah memakai pengiriman, atau buka kunci Pro.</li><li><b>Untuk receiver kedua,</b> hapus yang pertama dari menunya di Hubungkan, lalu pasangkan yang lain.</li><li><b>Jika Anda sudah membeli Pro,</b> ketuk <b>Pulihkan Pembelian</b> di Setelan.</li></ol></div>
+<div class="note"><b>Apa yang bisa salah.</b> Gangguan toko menyebutkan alasannya sendiri, seperti "Toko tidak menemukan pembelian Pro di akun ini, jadi Pro tidak dipulihkan." Lihat <a href="/id/guide/free-and-pro/">Free dan Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mengirim</div><h2>Penulisan ke receiver dimatikan</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Anda melihat "Penulisan ke receiver dimatikan di Setelan, jadi tidak ada yang dikirim." atau "Penulisan AVR dimatikan di perangkat ini." Sebuah sakelar di bagian Debug tersembunyi pada Tentang menghentikan setiap penulisan. Sakelar ini menyala secara default, jadi seseorang mematikannya.</p><ol class="steps"><li><b>Buka Tentang.</b> Setelan > <b>Tentang NexusDeck</b>.</li><li><b>Buka kunci Debug.</b> Ketuk baris versi tujuh kali.</li><li><b>Nyalakan kembali penulisan.</b> Temukan sakelar penulisan receiver di Debug dan nyalakan, lalu coba lagi.</li></ol></div>
+<div class="note"><b>Apa yang bisa salah.</b> Selagi penulisan mati, tombol kirim Dirac Live juga disembunyikan. Selengkapnya di <a href="/id/guide/about/">Tentang, legal, dan laporan crash</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mengirim</div><h2>Pengiriman gagal, atau receiver macet</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Pengiriman berjalan langkah demi langkah dan bisa memakan beberapa menit. Pengiriman bisa berhenti dengan <b>Pengiriman gagal</b> jika jaringan terputus, receiver masuk mode siaga, atau memberi balasan yang tidak bisa dibaca aplikasi. Receiver juga bisa tertinggal menampilkan "Audyssey App, use mobile".</p><ol class="steps"><li><b>Baca pesannya.</b> Pesan menyatakan apa yang ditulis dan tidak ditulis. Cadangan preset yang dibuat sebelum pengiriman ada di riwayat cadangan Anda.</li><li><b>Jika receiver macet,</b> matikan dan nyalakan pada receivernya.</li><li><b>Periksa file.</b> Pengiriman yang langsung gagal dengan galat parse bisa berasal dari .ady lama yang kekurangan kolom. Buka di MultEQ Editor dan ekspor lagi.</li><li><b>Kirim lagi.</b> Jika gagal dua kali, kirim <a href="/id/guide/logs-and-support/">Semua Log Relevan</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Cadangan</div><h2>Pemulihan tidak tersedia pada cadangan preset</h2></div>
+<div class="feat"><div><p class="lead"><b>Penyebab.</b> Setiap cadangan preset menampilkan <b>Pemulihan tidak tersedia</b> saat ini. Ketuk dan aplikasi menyatakan "Cadangan ini tidak bisa ditulis kembali tanpa mengarang nilai. Tidak ada yang dikirim ke receiver. Tidak diketahui:" diikuti sebuah daftar, seperti kode kanal yang dilaporkan receiver dengan satu cara dan diterimanya dengan cara lain, ukuran speaker yang tidak disimpan, dan setelan Audyssey yang tidak disimpan bersama cadangan.</p><ol class="steps"><li><b>Baca daftarnya.</b> Setiap baris menyebutkan sebuah nilai dan mengapa nilai itu tidak diketahui.</li><li><b>Ketuk OK.</b> Tidak ada yang dikirim.</li><li><b>Atur nilainya pada receiver.</b> Gunakan cadangan sebagai catatan tentang apa yang dimuat preset. Ubah level, jarak, dan crossover dengan AVR Maestro atau menu receiver sendiri.</li></ol></div>
+<div class="shots one"><img alt="Dialog Pemulihan tidak tersedia yang mencantumkan nilai yang tidak bisa ditulis kembali oleh aplikasi, seperti kode kanal, ukuran speaker, jarak, dan Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Apa yang bisa salah.</b> Ini bukan gangguan. Aplikasi menolak menulis nilai yang harus dikarangnya. Lihat <a href="/id/guide/preset-backups/">Cadangan preset</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Port Dirac Live tidak menjawab, atau tangkapan gagal</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Pengiriman Dirac Live memakai port Dirac Live milik receiver, yang ditemukan aplikasi saat runtime. Anda mungkin melihat "Receiver tidak menjawab pada port Dirac Live-nya. Nyalakan dan coba lagi." atau "Tangkapan gagal dalam pemeriksaan, jadi tidak ada yang dikirim."</p><ol class="steps"><li><b>Nyalakan receiver</b> dan tunggu sampai sepenuhnya mulai, lalu coba lagi.</li><li><b>Periksa tangkapan.</b> Harus berupa pengiriman Dirac Live yang Anda rekam sendiri, file pcap atau pcapng. Rekam lagi jika gagal dalam pemeriksaan.</li><li><b>Jangan ulangi commit yang berhenti.</b> Aplikasi menyatakan "Jangan ulangi pengiriman yang berhenti pada langkah commit. Tunggu sampai receiver stabil, lalu baca slotnya."</li></ol></div>
+<div class="note"><b>Apa yang bisa salah.</b> Hasil pengiriman berbunyi Tersimpan, Tidak tersimpan, atau Tidak diketahui. Hanya Tersimpan yang berarti tersimpan; setelah Tidak tersimpan atau Tidak diketahui, baca slot pada kartu Dirac Live sebelum mengirim lagi. Receiver juga bisa mengabaikan perubahan preset hingga 2 menit setelah pengiriman. Lihat <a href="/id/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mengimpor</div><h2>File ditolak saat impor</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Aplikasi membaca kurva .ady dan .oca serta pengukuran .frd, REW .txt, .liveproject, dan .mqx, hingga 100 MB. Selain itu ditolak dan tidak ada yang diimpor.</p><ol class="steps"><li><b>REW .mdat.</b> "NexusDeck tidak membaca proyek REW .mdat." Di REW, ekspor pengukuran sebagai .frd atau teks, lalu impor itu.</li><li><b>Jenis salah.</b> "Format file tidak dikenali." Periksa ekstensi pada <a href="/id/guide/library-and-import/">Pustaka dan impor</a>.</li><li><b>Terlalu besar.</b> Pesan menyebutkan ukuran dan batasnya. Ekspor file yang lebih kecil.</li><li><b>Kurva keempat di Free.</b> "NexusDeck Free menyimpan tiga file kurva, ditambah contoh." Hapus satu atau buka kunci Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Masih buntu</div><h2>Masih buntu</h2></div>
+<div><p class="lead"><b>Penyebab.</b> Pesannya tidak ada di halaman ini, atau perbaikan tidak berhasil.</p><ol class="steps"><li><b>Kumpulkan log.</b> Setelan > Tentang NexusDeck > Dukungan dan Komunitas > <b>Semua Log Relevan</b>.</li><li><b>Kirim.</b> Ketuk <b>Email</b> dan jelaskan apa yang Anda lakukan beserta pesan persisnya.</li><li><b>Atau tanya komunitas</b> dengan <b>Discord Community</b>. Langkahnya ada di <a href="/id/guide/logs-and-support/">Log dan dukungan</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Pertanyaan umum</div>
       <h2>Pertanyaan dan jawabannya</h2>
     </div>
-    <details open><summary>Mengapa pengiriman menyatakan tidak ada yang dikirim?</summary><div class="body">Aplikasi menolak mengirim saat tidak dapat memastikan keamanannya, misalnya saat receiver dalam standby atau belum melaporkan modelnya. Baca pesannya, perbaiki penyebabnya, lalu coba lagi.</div></details>
-    <details><summary>Mengapa Speaker Preset 2 terkunci?</summary><div class="body">Di Gratis, pengiriman hanya ke Speaker Preset 1, dan kurva yang diedit hanya ke Preset 1. Pro membuka Speaker Preset mana pun untuk pengiriman file.</div></details>
-    <details><summary>Saya sudah memakai semua 15 pengiriman gratis. Bisakah saya mendapat lebih?</summary><div class="body">Hitungannya adalah total seumur hidup dan bertahan setelah instal ulang. Pro menghapus batasnya. Lihat <a href="/id/guide/free-and-pro/">Gratis dan Pro</a>.</div></details>
-    <details><summary>Di mana saya mendapat bantuan?</summary><div class="body">Pengaturan > Tentang > Dukungan dan Komunitas memiliki Komunitas Discord dan zip log yang bisa Anda bagikan.</div></details>
+    <details open><summary>Mengapa pemindaian tidak menemukan receiver saya?</summary><div class="body">Mungkin receiver ada di jaringan lain atau tidak mengumumkan dirinya. Aktifkan kontrol jaringan pada receiver, atau tambahkan dengan alamat IP.</div></details>
+    <details><summary>Mengapa file saya Diblokir untuk receiver?</summary><div class="body">File dibuat untuk model atau versi MultEQ lain. Receiver menolak file yang dibuat untuk sasis lain. Kirim file yang dibuat untuk receiver ini.</div></details>
+    <details><summary>Mengapa saya tidak bisa memulihkan cadangan preset?</summary><div class="body">Setiap cadangan preset menampilkan Pemulihan tidak tersedia saat ini, karena menulisnya kembali berarti mengarang nilai yang tidak dilaporkan receiver.</div></details>
+    <details><summary>Apa arti galat port Dirac Live?</summary><div class="body">Receiver tidak menjawab pada port Dirac Live-nya. Nyalakan, tunggu sampai sepenuhnya mulai, lalu coba lagi.</div></details>
+    <details><summary>Mengapa pengiriman dijeda di Free?</summary><div class="body">Jumlah pengiriman gratis tidak bisa dibaca. Ketuk Periksa lagi; aplikasi tidak pernah menganggap jumlah yang tidak terbaca sebagai nol.</div></details>
+    <details><summary>Bagaimana cara mendapat bantuan untuk sebuah masalah?</summary><div class="body">Ekspor Semua Log Relevan dari Tentang dan kirim lewat email ke dukungan beserta pesan persisnya.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Lanjutkan membaca</div><h2>Panduan terkait</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/id/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Pengaturan</h3><p>Tema, aksen, ukuran teks, bahasa, kartu Pro, receiver demo, folder dan tag, serta Hapus semua data.</p></a>
+      <a class="gcard" href="/id/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Tentang, hukum, dan laporan crash</h3><p>Layar Tentang: versi, format yang didukung, tautan dukungan, pemberitahuan merek dagang, dan pelaporan crash.</p></a>
+      <a class="gcard" href="/id/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Log dan dukungan</h3><p>Kirim Semua Log Terkait dengan Unduh, Bagikan, atau Email, lihat isi file zip, dan hubungi dukungan.</p></a>
+      <a class="gcard" href="/id/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Privasi dan data</h3><p>Tanpa akun, tanpa iklan. Apa yang tetap di perangkat Anda, apa yang bisa keluar, dan cara kerja laporan crash.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Ketentuan penggunaan</a>
       <a href="/id/legal/">Hukum dan merek dagang</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck adalah aplikasi independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft, atau perusahaan atau pengembang lain mana pun yang disebut di situs ini. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon dan Marantz adalah merek dagang terdaftar milik Sound United LLC. Dirac dan Dirac Live adalah merek dagang terdaftar milik Dirac Research AB. Apple, iPhone, iPad, Mac, macOS dan App Store adalah merek dagang milik Apple Inc. Google Play, Android dan Firebase adalah merek dagang milik Google LLC. Microsoft, Windows dan Microsoft Store adalah merek dagang milik grup perusahaan Microsoft. A1 Evo, AcoustiX dan REW adalah alat buatan pengembang independen. Semua nama hanya digunakan untuk mengidentifikasi file yang dibaca NexusDeck serta receiver dan platform yang didukungnya.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck adalah aplikasi independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft, maupun perusahaan atau pengembang lain yang disebutkan di situs ini. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon, dan Marantz adalah merek dagang terdaftar milik Sound United LLC. Dirac dan Dirac Live adalah merek dagang terdaftar milik Dirac Research AB. Apple, iPhone, iPad, Mac, macOS, dan App Store adalah merek dagang milik Apple Inc. Google Play, Android, dan Firebase adalah merek dagang milik Google LLC. Microsoft, Windows, dan Microsoft Store adalah merek dagang milik grup perusahaan Microsoft. A1 Evo, AcoustiX, dan REW adalah alat buatan pengembang independen. Semua nama hanya dipakai untuk menyebutkan file yang dibaca NexusDeck serta receiver dan platform yang kompatibel dengannya.</div>
   </div>
 </footer>
 

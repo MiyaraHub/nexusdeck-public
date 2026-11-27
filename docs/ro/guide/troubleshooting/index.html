@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Depanare - NexusDeck</title>
-<meta name="description" content="Rezolvă probleme frecvente din NexusDeck: un receiver care nu este găsit, o trimitere blocată, un receiver în standby, trimiteri gratuite epuizate și detalii de receiver care nu pot fi citite." />
+<title>Depanarea trimiterilor, asocierii și Dirac Live | NexusDeck</title>
+<meta name="description" content="Rezolvă problemele NexusDeck după mesajul pe care îl vezi: receiver negăsit, un fișier Blocat, standby, trimiteri gratuite blocate, Restaurare indisponibilă și erori de port Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Depanare - NexusDeck" />
-<meta property="og:description" content="Rezolvă probleme frecvente din NexusDeck: un receiver care nu este găsit, o trimitere blocată, un receiver în standby, trimiteri gratuite epuizate și detalii de receiver care nu pot fi citite." />
+<meta property="og:title" content="Depanarea trimiterilor, asocierii și Dirac Live | NexusDeck" />
+<meta property="og:description" content="Rezolvă problemele NexusDeck după mesajul pe care îl vezi: receiver negăsit, un fișier Blocat, standby, trimiteri gratuite blocate, Restaurare indisponibilă și erori de port Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/ro/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Depanare - NexusDeck" />
-<meta name="twitter:description" content="Rezolvă probleme frecvente din NexusDeck: un receiver care nu este găsit, o trimitere blocată, un receiver în standby, trimiteri gratuite epuizate și detalii de receiver care nu pot fi citite." />
+<meta name="twitter:title" content="Depanarea trimiterilor, asocierii și Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Rezolvă problemele NexusDeck după mesajul pe care îl vezi: receiver negăsit, un fișier Blocat, standby, trimiteri gratuite blocate, Restaurare indisponibilă și erori de port Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "O bibliotecă de fișiere de calibrare pentru receivere AV Denon și Marantz.",
+      "description": "O bibliotecă de calibrare pentru fișiere .ady, .oca, Dirac Live și MultEQ-X, pentru receivere AV Denon și Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Depanare",
-      "description": "Rezolvă probleme frecvente din NexusDeck: un receiver care nu este găsit, o trimitere blocată, un receiver în standby, trimiteri gratuite epuizate și detalii de receiver care nu pot fi citite.",
+      "description": "Rezolvă problemele NexusDeck după mesajul pe care îl vezi: receiver negăsit, un fișier Blocat, standby, trimiteri gratuite blocate, Restaurare indisponibilă și erori de port Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "ro"
+      "inLanguage": "ro",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "De ce a spus o trimitere că nu s-a trimis nimic?",
+      "name": "De ce scanarea nu îmi găsește receiverul?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Aplicația refuză să trimită când nu poate fi sigură că este sigur, de exemplu când receiverul este în standby sau nu și-a raportat modelul. Citește mesajul, remediază cauza și încearcă din nou."
+        "text": "Poate fi în altă rețea sau nu se anunță singur. Pornește controlul prin rețea pe receiver sau adaugă-l după adresa IP."
       }
     },
     {
       "@type": "Question",
-      "name": "De ce este Speaker Preset 2 blocat?",
+      "name": "De ce fișierul meu este Blocat pentru receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pe Free, trimiterile merg doar către Speaker Preset 1, iar curbele editate merg doar către Preset 1. Pro deblochează orice Speaker Preset pentru trimiterile de fișiere."
+        "text": "A fost făcut pentru alt model sau altă versiune MultEQ. Receiverul refuză un fișier făcut pentru alt șasiu. Trimite un fișier făcut pentru acest receiver."
       }
     },
     {
       "@type": "Question",
-      "name": "Am folosit toate cele 15 trimiteri gratuite. Pot primi mai multe?",
+      "name": "De ce nu pot restaura o copie de rezervă a unei presetări?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Numărul este un total pe viață și supraviețuiește reinstalării. Pro elimină limita. Vezi Free și Pro."
+        "text": "Fiecare copie de rezervă a unei presetări arată Restaurare indisponibilă în prezent, deoarece scrierea ei înapoi ar însemna să inventăm valori pe care receiverul nu le-a raportat."
       }
     },
     {
       "@type": "Question",
-      "name": "Unde primesc ajutor?",
+      "name": "Ce înseamnă eroarea de port Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Settings > About > Support and Community conține Discord Community și o arhivă zip cu jurnale pe care o poți partaja."
+        "text": "Receiverul nu a răspuns pe portul lui Dirac Live. Pornește-l, așteaptă până se inițializează complet și încearcă din nou."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "De ce sunt trimiterile în pauză pe Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Numărul trimiterilor gratuite nu a putut fi citit. Atinge Verifică din nou; aplicația nu tratează niciodată un număr necitit ca zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cum primesc ajutor pentru o defecțiune?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Exportă Toate jurnalele relevante din Despre și trimite-le prin e-mail la asistență, cu mesajul exact."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Cum repari un receiver NexusDeck care nu este găsit",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Verifică rețeaua",
+      "text": "Pune dispozitivul în aceeași rețea Wi-Fi cu receiverul."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pornește controlul prin rețea",
+      "text": "Setează controlul prin rețea sau standby-ul în rețea pe pornit în configurarea rețelei receiverului."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Scanează din nou",
+      "text": "Atinge Scanează din nou pe foaia Adaugă receiver."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Adaugă după adresa IP",
+      "text": "Scrie adresa receiverului și atinge Adaugă după adresa IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Verifică adresa",
+      "text": "Dacă nu a răspuns nimic, compară adresa cu ecranul de informații de rețea al receiverului."
     }
   ]
 }
@@ -227,7 +284,8 @@
     <a class="brand" href="/ro/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meniu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Căutați în ghid..." data-i18n-empty="Niciun rezultat pentru" data-i18n-language="Limbă">
-      <a href="/ro/guide/">Ghidul utilizatorului</a>
+      <a href="/ro/features/">Funcții</a>
+      <a href="/ro/guide/">Ghid de utilizare</a>
       <a href="/ro/guide/free-and-pro/">Gratuit și Pro</a>
       <a href="/ro/guide/supported-receivers/">Receivere</a>
       <a href="/ro/faq/">Întrebări frecvente</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/ro/">Acasă</a> &rsaquo; <a href="/ro/guide/">Ghidul utilizatorului</a> &rsaquo; Depanare</div>
     <div class="eyebrow">Setări și ajutor</div>
     <h1>De<span class="g">panare</span></h1>
-    <p>Găsește mesajul pe care îl vezi, apoi citește ce înseamnă și ce ai de făcut. Fiecare rând de aici provine din formulările aplicației însăși.</p>
+    <p>Găsește mesajul pe care îl vezi, apoi citește cauza și remedierea numerotată. Fiecare mesaj citat aici este formularea proprie a aplicației.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Găsirea receiverului</div><h2>Probleme de scanare și asociere</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Ce vezi</th><th>Ce faci</th></tr></thead>
-      <tbody>
-        <tr><td>No receiver answered the scan</td><td>Adaugă-l după adresa IP. Poate fi în altă rețea sau nu se anunță singur.</td></tr>
-        <tr><td>Nothing at the address answered as a Denon or Marantz receiver</td><td>Verifică adresa și că acest dispozitiv este în aceeași rețea.</td></tr>
-        <tr><td>Scanarea și introducerea IP eșuează ambele pe iOS</td><td>Permite Local Network în iOS Settings > Privacy & Security > Local Network.</td></tr>
-        <tr><td>Doar una dintre cele două căutări a putut rula</td><td>Android poate bloca răspunsurile multicast. Adaugă receiverul după adresa IP.</td></tr>
-        <tr><td>NexusDeck Free asociază un receiver, plus demo</td><td>Deblochează Pro ca să asociezi mai multe.</td></tr>
-        <tr><td>Receiverul a încetat să răspundă</td><td>Folosește Refresh receiver details sau Find this receiver din meniul receiverului. Verifică dacă Network Standby este activat.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Trimiteri</div><h2>De ce nu s-a trimis nimic</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>Ce vezi</th><th>Ce faci</th></tr></thead>
-      <tbody>
-        <tr><td>The receiver is in standby. Nothing was sent.</td><td>Pornește-l și încearcă din nou. NexusDeck nu trezește un receiver.</td></tr>
-        <tr><td>Receiver writes are turned off in Settings, so nothing was sent.</td><td>Scrierile sunt activate implicit. Comutatorul este în meniul de depanare din About.</td></tr>
-        <tr><td>The receiver did not report its MultEQ version</td><td>Reîmprospătează receiverul în Connect, apoi încearcă din nou.</td></tr>
-        <tr><td>The model was not read, so it is not known whether they match</td><td>Reîmprospătează receiverul, apoi încearcă din nou.</td></tr>
-        <tr><td>An .oca file is blocked</td><td>Receiverul nu are o structură de filtre cunoscută. Trimite în schimb un fișier .ady.</td></tr>
-        <tr><td>Sending to Speaker Preset 2 is a Pro feature</td><td>Trimite către Speaker Preset 1 sau deblochează Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Vezi <a href="/ro/guide/send-to-receiver/">Trimitere către receiver</a> pentru fluxul complet.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Limite</div><h2>Trimiterile gratuite și numărul</h2></div>
-    <p class="lead">Free permite 15 trimiteri pe durata de viață a aplicației, doar către Speaker Preset 1. Se numără și trimiterile Dirac Live. Receiverul demo nu consumă niciuna. Dacă numărul nu poate fi citit, trimiterea este oprită și nu se presupune niciodată zero. Atinge Check again sau Restore Purchases în Settings dacă starea ta Pro pare greșită.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Tot blocat</div><h2>Obține suport</h2></div>
-    <p class="lead">Deschide Settings > About > Support and Community și exportă <b>All Relevant Logs</b>. Adresele de rețea, adresele MAC, numerele de serie și numele rețelelor sunt întotdeauna ascunse în arhiva zip. Meniul receiverului are și un <b>Diagnostic probe</b>. Rulează verificările de alimentare și accesibilitate, iar tu alegi unde merge raportul.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Găsirea receiverului</div><h2>Scanarea nu găsește niciun receiver</h2></div>
+<div><p class="lead"><b>Cauză.</b> Vezi „Niciun receiver nu a răspuns la scanare. Poate fi în altă rețea sau nu se anunță singur. Adaugă-l după adresa IP mai jos.” Scanarea ascultă receiverele Denon și Marantz care se anunță singure. Un receiver din altă rețea sau unul cu controlul prin rețea oprit nu răspunde. Pe unele telefoane Android blochează răspunsurile multicast, iar aplicația spune că doar una dintre cele două căutări a putut rula.</p><ol class="steps"><li><b>Verifică rețeaua.</b> Pune telefonul sau tableta în aceeași rețea Wi-Fi cu receiverul, nu într-o rețea pentru oaspeți.</li><li><b>Pornește controlul prin rețea.</b> Pe receiver, setează controlul prin rețea sau standby-ul în rețea pe pornit în meniul de configurare a rețelei, ca să răspundă cât timp este în standby.</li><li><b>Atinge Scanează din nou.</b> Așteaptă să se termine scanarea.</li><li><b>Adaugă-l după adresa IP.</b> Citește adresa de pe ecranul de informații de rețea al receiverului, scrie-o în <b>Adresa IP</b> și atinge <b>Adaugă după adresa IP</b>.</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> Pe iPhone sau iPad, dacă ai răspuns Don't Allow la accesul la rețeaua locală, pornește NexusDeck în Setări iOS > Privacy &amp; Security > Local Network. Dacă scanarea nu a putut porni deloc, treci direct la pasul 4. Pașii compleți sunt la <a href="/ro/guide/connect-a-receiver/">Conectează un receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Găsirea receiverului</div><h2>Nimic nu a răspuns la adresa pe care ai scris-o</h2></div>
+<div class="feat"><div><p class="lead"><b>Cauză.</b> Vezi „Nimic de la {address} nu a răspuns ca receiver Denon sau Marantz. Verifică adresa și că acest dispozitiv este în aceeași rețea.” Înainte de asociere, aplicația cere adresei informațiile despre dispozitiv. Nimic nu a răspuns acolo ca receiver Denon sau Marantz: o adresă scrisă greșit, un receiver care s-a mutat la o adresă nouă sau alt dispozitiv la acea adresă.</p><ol class="steps"><li><b>Verifică adresa.</b> Compară-o cifră cu cifră cu ecranul de informații de rețea al receiverului.</li><li><b>Verifică rețeaua.</b> Dispozitivul pe care rulează NexusDeck trebuie să fie în aceeași rețea.</li><li><b>Scrie din nou și atinge Adaugă după adresa IP.</b> Dacă ai scris un nume în loc de cifre și vezi „Aceasta nu este o adresă IP sau un nume de gazdă.”, scrie adresa numerică.</li></ol></div>
+<div class="shots one"><img alt="Foaia Adaugă receiver care arată un mesaj roșu că nimic de la adresa scrisă nu a răspuns ca receiver Denon sau Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Ce poate merge prost.</b> Un receiver deja asociat care și-a schimbat adresa poate fi găsit din nou cu <b>Găsește acest receiver</b> din meniul lui din Conectare. Aplicația mută o adresă stocată doar la o potrivire exactă a adresei MAC sau a numărului de serie.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Alimentare</div><h2>Receiverul este în standby sau alimentarea lui nu poate fi citită</h2></div>
+<div><p class="lead"><b>Cauză.</b> O trimitere, o citire de presetare sau o copie de rezervă are nevoie ca receiverul să fie pornit. Poți vedea „Receiverul este în standby”, „Receiverul este în standby. Nu s-a trimis nimic. Pornește-l și încearcă din nou.” sau „Nu s-a putut citi dacă receiverul este pornit (Telnet, port 23). Nu s-a trimis nimic. Verifică dacă este în rețea și încearcă din nou.”</p><ol class="steps"><li><b>Atinge Pornește</b> când aplicația o oferă sau pornește receiverul cu telecomanda lui.</li><li><b>Așteaptă să pornească.</b> Dacă vezi „Receiverul nu a raportat pornirea în {seconds} secunde. Nu s-a trimis nimic altceva.”, mai așteaptă puțin.</li><li><b>Verifică bara de sus.</b> Starea alimentării ar trebui să spună <b>Pornit</b>. <b>Offline</b> sau <b>Necunoscut</b> înseamnă că aplicația nu îl poate contacta, deci verifică rețeaua.</li><li><b>Încearcă din nou.</b> Repetă trimiterea sau citirea.</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> O insignă de presetare care spune „Preset ?” înseamnă „Receiverul nu a răspuns ce speaker preset este activ. Poate fi în afara rețelei sau ocupat.” Așteaptă, apoi folosește <b>Reîmprospătează detaliile receiverului</b> pe pagina lui din Conectare.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trimitere</div><h2>Un fișier este Blocat pentru alt model de receiver</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Cauză.</b> În lista de fișiere vezi o linie Blocat precum „Blocat: acest fișier vizează Marantz SR8012, dar AVR-ul asociat este CINEMA 30 (DEMO). AVR-ul va refuza trimiterea la verificarea șasiului la nivel de fir.” Un fișier .ady este făcut pentru un singur model de receiver. Receiverul verifică singur acest lucru și refuză un fișier făcut pentru alt șasiu.</p><ol class="steps"><li><b>Alege fișierul potrivit.</b> Trimite un fișier făcut pentru receiverul pe care îl ai.</li><li><b>Sau fă unul nou.</b> Cum spune mesajul, rulează aplicația de calibrare pe acest receiver și exportă o calibrare nouă.</li><li><b>Importă-l.</b> Adaugă noul fișier în fila Curbe, apoi trimite-l.</li></ol></div>
+<div class="shots one"><img alt="Lista de fișiere Trimite în Preset 1, unde un .ady făcut pentru un Marantz SR8012 arată o linie Blocat, deasupra fișierelor pentru CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce poate merge prost.</b> Captura demo arată și fișierul de probă, „Niciunul, un fișier de probă care nu poate fi trimis”. Nu este trimis niciodată la vreun receiver. Vezi <a href="/ro/guide/send-to-receiver/">Trimite la un receiver</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trimitere</div><h2>Blocat pentru versiunea MultEQ, un .oca sau o valoare necitită</h2></div>
+<div><p class="lead"><b>Cauză.</b> Foaia de trimitere arată una dintre: „Blocat: fișierul vizează {tier} (versiunea interfeței {n}); AVR-ul raportează {tier} (versiunea interfeței {n}).”, „Blocat: {receiver} nu a raportat versiunea MultEQ, deci nu se știe dacă acest fișier i se potrivește.” sau „Blocat: modelul fișierului ({model}) sau al receiverului ({model}) nu a fost citit, deci nu se știe dacă se potrivesc.” Aplicația nu ghicește niciodată. Când nu poate dovedi că fișierul se potrivește, Încărcarea este oprită. Un .oca merge doar la un receiver MultEQ XT32, deoarece aplicația nu cunoaște altă structură de filtre.</p><ol class="steps"><li><b>Reîmprospătează receiverul.</b> În Conectare, deschide receiverul și atinge <b>Reîmprospătează detaliile receiverului</b>. Vezi „Detaliile receiverului au fost citite din nou. Ora ultimei sincronizări a fost actualizată.”</li><li><b>Deschide din nou foaia de trimitere.</b> Dacă verdictul spune acum Compatibil, trimite.</li><li><b>Dacă nivelul chiar diferă,</b> folosește un fișier făcut pentru versiunea MultEQ a acestui receiver.</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> Un verdict AVERTISMENT, precum o versiune de interfață firmware care diferă sau nu a fost raportată, îți permite totuși să trimiți după o confirmare. Verifică după aceea rezultatul pe receiver.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trimitere</div><h2>Limite Free: Preset 2, trimiteri epuizate, un al doilea receiver</h2></div>
+<div><p class="lead"><b>Cauză.</b> Free trimite doar în Speaker Preset 1, de 15 ori pe durata de viață a aplicației. Poți vedea „Trimiterea în Speaker Preset 2 este o funcție Pro.”, „Ai folosit toate cele 15 trimiteri gratuite.” sau „Numărul tău de trimiteri gratuite nu a putut fi citit, deci trimiterea este în pauză.” Free asociază și un singur receiver, plus demo-ul.</p><ol class="steps"><li><b>Pentru un număr necitibil,</b> atinge <b>Verifică din nou</b> după un moment. Aplicația nu tratează niciodată un număr necitit ca zero.</li><li><b>Pentru Preset 2 sau un număr epuizat,</b> trimite la receiverul demo pentru a exersa, ceea ce nu consumă niciodată o trimitere, sau deblochează Pro.</li><li><b>Pentru un al doilea receiver,</b> elimină-l pe primul din meniul lui din Conectare, apoi asociază-l pe celălalt.</li><li><b>Dacă ai cumpărat deja Pro,</b> atinge <b>Restaurează achizițiile</b> în Setări.</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> Erorile magazinului își numesc singure motivul, precum „Magazinul nu a găsit nicio achiziție Pro în acest cont, deci Pro nu a fost restaurat.” Vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trimitere</div><h2>Scrierile pe receiver sunt oprite</h2></div>
+<div><p class="lead"><b>Cauză.</b> Vezi „Scrierile pe receiver sunt oprite în Setări, deci nu s-a trimis nimic.” sau „Scrierile AVR sunt oprite pe acest dispozitiv.” Un comutator din secțiunea ascunsă Debug din Despre oprește orice scriere. Este pornit implicit, deci cineva l-a oprit.</p><ol class="steps"><li><b>Deschide Despre.</b> Setări > <b>Despre NexusDeck</b>.</li><li><b>Deblochează Debug.</b> Atinge de șapte ori linia versiunii.</li><li><b>Pornește la loc scrierile.</b> Găsește comutatorul scrierilor pe receiver în Debug și pornește-l, apoi încearcă din nou.</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> Cât timp scrierile sunt oprite, butonul de trimitere Dirac Live este ascuns și el. Mai multe la <a href="/ro/guide/about/">Despre, informații legale și rapoarte de blocare</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Trimitere</div><h2>Trimitere eșuată sau receiverul este blocat</h2></div>
+<div><p class="lead"><b>Cauză.</b> O trimitere rulează pas cu pas și poate dura minute. Se poate opri cu <b>Trimitere eșuată</b> dacă rețeaua cade, receiverul trece în standby sau dă un răspuns pe care aplicația nu îl poate citi. Un receiver poate rămâne și afișând „Audyssey App, use mobile”.</p><ol class="steps"><li><b>Citește mesajul.</b> Spune ce a fost și ce nu a fost scris. Copia de rezervă a presetării făcută înainte de trimitere este în istoricul copiilor tale de rezervă.</li><li><b>Dacă receiverul este blocat,</b> oprește-l și pornește-l de la receiver.</li><li><b>Verifică fișierul.</b> O trimitere care eșuează imediat cu o eroare de parsare poate proveni dintr-un .ady mai vechi căruia îi lipsesc câmpuri. Deschide-l în MultEQ Editor și exportă-l din nou.</li><li><b>Trimite din nou.</b> Dacă eșuează de două ori, trimite <a href="/ro/guide/logs-and-support/">Toate jurnalele relevante</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Copii de rezervă</div><h2>Restaurare indisponibilă pentru o copie de rezervă a unei presetări</h2></div>
+<div class="feat"><div><p class="lead"><b>Cauză.</b> Fiecare copie de rezervă a unei presetări arată în prezent <b>Restaurare indisponibilă</b>. Atinge-o și aplicația spune „Această copie de rezervă nu poate fi scrisă înapoi fără a inventa valori. Nu se trimite nimic la receiver. Necunoscut:” urmat de o listă, precum coduri de canal pe care receiverul le raportează într-un fel și le primește în altul, dimensiuni de difuzoare care nu sunt stocate și setări Audyssey care nu sunt stocate în copia de rezervă.</p><ol class="steps"><li><b>Citește lista.</b> Fiecare linie numește o valoare și de ce nu este cunoscută.</li><li><b>Atinge OK.</b> Nu se trimite nimic.</li><li><b>Setează valorile pe receiver.</b> Folosește copia de rezervă ca înregistrare a ce conținea presetarea. Schimbă nivelul, distanța și crossoverul cu AVR Maestro sau cu meniul propriu al receiverului.</li></ol></div>
+<div class="shots one"><img alt="Dialogul Restaurare indisponibilă care listează valorile pe care aplicația nu le poate scrie înapoi, precum coduri de canal, dimensiuni de difuzoare, distanțe și Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Ce poate merge prost.</b> Aceasta nu este o defecțiune. Aplicația refuză să scrie valori pe care ar trebui să le inventeze. Vezi <a href="/ro/guide/preset-backups/">Copii de rezervă ale presetărilor</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>Portul Dirac Live nu a răspuns sau captura a eșuat</h2></div>
+<div><p class="lead"><b>Cauză.</b> O trimitere Dirac Live folosește propriul port Dirac Live al receiverului, pe care aplicația îl găsește la rulare. Poți vedea „Receiverul nu a răspuns pe portul lui Dirac Live. Pornește-l și încearcă din nou.” sau „Captura nu a trecut verificările, deci nu s-a trimis nimic.”</p><ol class="steps"><li><b>Pornește receiverul</b> și așteaptă până se inițializează complet, apoi încearcă din nou.</li><li><b>Verifică captura.</b> Trebuie să fie propria ta trimitere Dirac Live înregistrată, un fișier pcap sau pcapng. Înregistrează-o din nou dacă nu trece verificările.</li><li><b>Nu reîncerca o confirmare oprită.</b> Aplicația spune „Nu reîncerca o trimitere oprită la pasul de confirmare. Așteaptă ca receiverul să se stabilizeze, apoi citește slotul.”</li></ol></div>
+<div class="note"><b>Ce poate merge prost.</b> Rezultatul trimiterii spune Păstrat, Nepăstrat sau Necunoscut. Doar Păstrat înseamnă salvat; după Nepăstrat sau Necunoscut, citește slotul de pe cardul Dirac Live înainte de a trimite din nou. Receiverul poate ignora și o schimbare de presetare până la 2 minute după o trimitere. Vezi <a href="/ro/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Un fișier este refuzat la import</h2></div>
+<div><p class="lead"><b>Cauză.</b> Aplicația citește curbe .ady și .oca și măsurători .frd, REW .txt, .liveproject și .mqx, până la 100 MB. Orice altceva este refuzat fără să se importe nimic.</p><ol class="steps"><li><b>REW .mdat.</b> „NexusDeck nu citește proiecte REW .mdat.” În REW, exportă măsurătoarea ca .frd sau text, apoi importă-o.</li><li><b>Tip greșit.</b> „Format de fișier nerecunoscut.” Verifică extensia față de <a href="/ro/guide/library-and-import/">Bibliotecă și import</a>.</li><li><b>Prea mare.</b> Mesajul numește dimensiunea și limita. Exportă un fișier mai mic.</li><li><b>A patra curbă pe Free.</b> „NexusDeck Free păstrează trei fișiere de curbe, plus proba.” Elimină una sau deblochează Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tot blocat</div><h2>Tot blocat</h2></div>
+<div><p class="lead"><b>Cauză.</b> Mesajul nu este pe această pagină sau o remediere nu a funcționat.</p><ol class="steps"><li><b>Colectează jurnale.</b> Setări > Despre NexusDeck > Asistență și comunitate > <b>Toate jurnalele relevante</b>.</li><li><b>Trimite-le.</b> Atinge <b>E-mail</b> și descrie ce ai făcut și mesajul exact.</li><li><b>Sau întreabă comunitatea</b> cu <b>Comunitatea Discord</b>. Pașii sunt la <a href="/ro/guide/logs-and-support/">Jurnale și asistență</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Întrebări frecvente</div>
       <h2>Întrebări și răspunsuri</h2>
     </div>
-    <details open><summary>De ce a spus o trimitere că nu s-a trimis nimic?</summary><div class="body">Aplicația refuză să trimită când nu poate fi sigură că este sigur, de exemplu când receiverul este în standby sau nu și-a raportat modelul. Citește mesajul, remediază cauza și încearcă din nou.</div></details>
-    <details><summary>De ce este Speaker Preset 2 blocat?</summary><div class="body">Pe Free, trimiterile merg doar către Speaker Preset 1, iar curbele editate merg doar către Preset 1. Pro deblochează orice Speaker Preset pentru trimiterile de fișiere.</div></details>
-    <details><summary>Am folosit toate cele 15 trimiteri gratuite. Pot primi mai multe?</summary><div class="body">Numărul este un total pe viață și supraviețuiește reinstalării. Pro elimină limita. Vezi <a href="/ro/guide/free-and-pro/">Free și Pro</a>.</div></details>
-    <details><summary>Unde primesc ajutor?</summary><div class="body">Settings > About > Support and Community conține Discord Community și o arhivă zip cu jurnale pe care o poți partaja.</div></details>
+    <details open><summary>De ce scanarea nu îmi găsește receiverul?</summary><div class="body">Poate fi în altă rețea sau nu se anunță singur. Pornește controlul prin rețea pe receiver sau adaugă-l după adresa IP.</div></details>
+    <details><summary>De ce fișierul meu este Blocat pentru receiver?</summary><div class="body">A fost făcut pentru alt model sau altă versiune MultEQ. Receiverul refuză un fișier făcut pentru alt șasiu. Trimite un fișier făcut pentru acest receiver.</div></details>
+    <details><summary>De ce nu pot restaura o copie de rezervă a unei presetări?</summary><div class="body">Fiecare copie de rezervă a unei presetări arată Restaurare indisponibilă în prezent, deoarece scrierea ei înapoi ar însemna să inventăm valori pe care receiverul nu le-a raportat.</div></details>
+    <details><summary>Ce înseamnă eroarea de port Dirac Live?</summary><div class="body">Receiverul nu a răspuns pe portul lui Dirac Live. Pornește-l, așteaptă până se inițializează complet și încearcă din nou.</div></details>
+    <details><summary>De ce sunt trimiterile în pauză pe Free?</summary><div class="body">Numărul trimiterilor gratuite nu a putut fi citit. Atinge Verifică din nou; aplicația nu tratează niciodată un număr necitit ca zero.</div></details>
+    <details><summary>Cum primesc ajutor pentru o defecțiune?</summary><div class="body">Exportă Toate jurnalele relevante din Despre și trimite-le prin e-mail la asistență, cu mesajul exact.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continuă lectura</div><h2>Ghiduri conexe</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ro/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Setări</h3><p>Temă, accent, dimensiunea textului, limbă, cardul Pro, receiverul demo, dosare și etichete și Șterge toate datele.</p></a>
+      <a class="gcard" href="/ro/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Despre, informații legale și rapoarte de blocare</h3><p>Ecranul Despre: versiunea, formatele acceptate, linkurile de asistență, notificarea mărcilor comerciale și raportarea erorilor.</p></a>
+      <a class="gcard" href="/ro/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Jurnale și asistență</h3><p>Trimite Toate jurnalele relevante cu Descarcă, Partajează sau E-mail, vezi ce conține zip-ul și contactează asistența.</p></a>
+      <a class="gcard" href="/ro/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Confidențialitate și date</h3><p>Fără cont, fără reclame. Ce rămâne pe dispozitivul tău, ce poate pleca de pe el și cum funcționează rapoartele de blocare.</p></a>
+    </div>
   </div>
 </section>
 
@@ -332,9 +404,9 @@
       <a href="/ro/guide/privacy-and-data/">Confidențialitate și date</a>
       <a href="https://www.miyarahub.com/privacy.html">Politica de confidențialitate</a>
       <a href="https://www.miyarahub.com/terms.html">Termenii de utilizare</a>
-      <a href="/ro/legal/">Informații juridice și mărci comerciale</a>
+      <a href="/ro/legal/">Informații legale și mărci comerciale</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată, aprobată sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau de orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate denumirile sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck și receiverele și platformele cu care funcționează.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck este o aplicație independentă și nu este afiliată cu, aprobată de sau sponsorizată de Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft sau orice altă companie ori dezvoltator menționat pe acest site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon și Marantz sunt mărci comerciale înregistrate ale Sound United LLC. Dirac și Dirac Live sunt mărci comerciale înregistrate ale Dirac Research AB. Apple, iPhone, iPad, Mac, macOS și App Store sunt mărci comerciale ale Apple Inc. Google Play, Android și Firebase sunt mărci comerciale ale Google LLC. Microsoft, Windows și Microsoft Store sunt mărci comerciale ale grupului de companii Microsoft. A1 Evo, AcoustiX și REW sunt instrumente create de dezvoltatori independenți. Toate numele sunt folosite doar pentru a identifica fișierele pe care le citește NexusDeck, precum și receiverele și platformele cu care funcționează.</div>
   </div>
 </footer>
 

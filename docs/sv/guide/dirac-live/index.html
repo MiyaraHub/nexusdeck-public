@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dirac Live-slots och sändningar - NexusDeck</title>
-<meta name="description" content="Vad NexusDeck gör med Dirac Live: läser slots, växlar med återläsning och spelar upp din egen inspelade sändning. Ett skickat set är mellanlagrat, inte sparat." />
+<title>Dirac Live-platser, byte och sändning av inspelning | NexusDeck</title>
+<meta name="description" content="Läs Dirac Live-platserna på din receiver, byt med Ändra Dirac Live och spela upp din egen inspelade sändning. Resultatet säger behölls, behölls inte eller okänt." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Dirac Live-slots och sändningar - NexusDeck" />
-<meta property="og:description" content="Vad NexusDeck gör med Dirac Live: läser slots, växlar med återläsning och spelar upp din egen inspelade sändning. Ett skickat set är mellanlagrat, inte sparat." />
+<meta property="og:title" content="Dirac Live-platser, byte och sändning av inspelning | NexusDeck" />
+<meta property="og:description" content="Läs Dirac Live-platserna på din receiver, byt med Ändra Dirac Live och spela upp din egen inspelade sändning. Resultatet säger behölls, behölls inte eller okänt." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/dirac-live/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Dirac Live-slots och sändningar - NexusDeck" />
-<meta name="twitter:description" content="Vad NexusDeck gör med Dirac Live: läser slots, växlar med återläsning och spelar upp din egen inspelade sändning. Ett skickat set är mellanlagrat, inte sparat." />
+<meta name="twitter:title" content="Dirac Live-platser, byte och sändning av inspelning | NexusDeck" />
+<meta name="twitter:description" content="Läs Dirac Live-platserna på din receiver, byt med Ändra Dirac Live och spela upp din egen inspelade sändning. Resultatet säger behölls, behölls inte eller okänt." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/dirac-live/#article",
       "headline": "Dirac Live: läs, växla, spela upp din egen sändning",
-      "description": "Vad NexusDeck gör med Dirac Live: läser slots, växlar med återläsning och spelar upp din egen inspelade sändning. Ett skickat set är mellanlagrat, inte sparat.",
+      "description": "Läs Dirac Live-platserna på din receiver, byt med Ändra Dirac Live och spela upp din egen inspelade sändning. Resultatet säger behölls, behölls inte eller okänt.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "sv"
+      "inLanguage": "sv",
+      "image": "https://nexusdeck.app/screenshots/slots-01-card.webp"
     }
   ]
 }
@@ -162,12 +163,12 @@
       "name": "Kan NexusDeck skapa ett Dirac Live-filter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nej. Dirac Live-filter kommer från programmet Dirac Live. Appen läser bara slots, växlar mellan dem och spelar upp din egen inspelade sändning."
+        "text": "Nej. Dirac Live-filter görs av programmet Dirac Live på en dator. Appen läser platser, byter mellan dem och spelar upp din egen inspelade sändning."
       }
     },
     {
       "@type": "Question",
-      "name": "Vad behöver jag för en Dirac-sändning?",
+      "name": "Vad behöver jag för att skicka en Dirac-inspelning?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "En pcap- eller pcapng-inspelning av din egen Dirac Live-sändning till mottagaren. Appen kontrollerar den innan den skickar något."
@@ -175,19 +176,81 @@
     },
     {
       "@type": "Question",
-      "name": "Varför försvinner ett skickat filter?",
+      "name": "Sparas en skickad filteruppsättning?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ett skickat set är mellanlagrat, inte sparat. Mottagaren släpper det när högtalarpresetten byts."
+        "text": "Bara när resultatet säger behölls. Sändningen skriver filteruppsättningen till den valda platsen, väljer den platsen och läser tillbaka den. Resultatet säger behölls, behölls inte eller okänt. På en Cinema 30, Högtalarförval 1, låg en behållen plats kvar genom två förvalsbyten fram och tillbaka och 70 sekunder i standby."
       }
     },
     {
       "@type": "Question",
-      "name": "Skriver den över mina Dirac-filter när jag skickar en kurva?",
+      "name": "Ska jag försöka igen med en sändning som stoppade vid bekräftelsesteget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bara om du går med på det. Appen frågar först, och Cancel lämnar filtren orörda."
+        "text": "Nej. Vänta tills receivern har lugnat sig och läs sedan platsen på kortet Dirac Live."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Raderar en Audyssey-kurva mina Dirac-filter när jag skickar den?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bara om du går med på det. Appen frågar först Radera Dirac Live på Speaker Preset, och Avbryt lämnar filtren ifred."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Använder en Dirac-sändning en gratis sändning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. I NexusDeck Free räknas en Dirac-inspelningssändning mot de 15 gratis sändningarna."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/dirac-live/#howto",
+  "name": "Så skickar du en inspelad Dirac Live-inspelning till en plats",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna arket",
+      "text": "På Högtalarinställningar, tryck på Skicka en Dirac-inspelning på kortet DIRAC LIVE."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Välj inspelningen",
+      "text": "Tryck på Välj inspelningsfil och välj din pcap- eller pcapng-inspelning."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Välj en plats",
+      "text": "Under Skicka till plats trycker du på en av de platser som receivern visar, till exempel Slot 1."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Läs anteckningarna",
+      "text": "Arket namnger Speaker Preset och säger att platsen ersätts."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Tryck på Skicka",
+      "text": "Förloppet lyder Skickar N av totalt. Försök inte igen med en sändning som stoppade vid bekräftelsesteget."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Läs resultatet",
+      "text": "Appen säger om uppsättningen behölls, behölls inte eller är okänd."
     }
   ]
 }
@@ -227,6 +290,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -240,26 +304,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Dirac Live</div>
-    <div class="eyebrow">Dirac Live</div>
+    <div class="eyebrow">Dirac Live och Audyssey</div>
     <h1>Dirac Live: läs, växla, <span class="g">spela upp din egen sändning</span></h1>
-    <p>NexusDeck läser Dirac Live-slots, växlar mellan dem och spelar upp en sändning som du själv spelat in. Den bygger inget Dirac-filter och redigerar inget.</p>
+    <p>Kortet DIRAC LIVE under Högtalarinställningar läser platserna, byter mellan dem och spelar upp en Dirac Live-sändning som du spelat in. NexusDeck bygger inget Dirac-filter och redigerar inget.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad appen gör</div><h2>Tre saker, ingen filterbyggnad</h2></div>
-<p class="lead">Dirac Live-filter skapas av programmet Dirac Live på en dator. Appen skapar dem inte och ändrar dem inte.</p><table class="t"><thead><tr><th>Åtgärd</th><th>Vad som händer</th></tr></thead><tbody><tr><td>Läs</td><td>Visar de slots som mottagaren listar och om en slot innehåller ett filter</td></tr><tr><td>Växla</td><td><b>Change Dirac Live</b> öppnar "Choose what Dirac Live uses". Mottagarens svar läses tillbaka</td></tr><tr><td>Spela upp</td><td><b>Send a Dirac capture</b> spelar upp en sändning som du har spelat in</td></tr></tbody></table><p class="lead">En Dirac .liveproject-fil kan bara visas. Dess mätningar läses, dess filter läses inte.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Översikt</div><h2>Vad NexusDeck gör med Dirac Live</h2></div>
+<div><div><p class="lead">Dirac Live-filter görs av programmet Dirac Live på en dator. NexusDeck gör tre saker med dem: läser platserna receivern listar, byter mellan dem med en återläsning och spelar upp en Dirac Live-sändning som du spelat in själv.</p>
+<p>Kortets egna ord: "Dirac Live-filter görs av programmet Dirac Live på en dator. Den här appen kan byta mellan platserna receivern listar och spela upp en Dirac Live-sändning som du spelat in, den ändrar aldrig filtren."</p>
+<ol class="steps"><li><b>Öppna Förinställningar.</b> Tryck på fliken <b>Förinställningar</b>. Se <a href="/sv/guide/presets-and-backups/">Fliken Förinställningar</a>.</li><li><b>Öppna Högtalarinställningar.</b> Tryck på raden <b>Högtalarinställningar</b>. Se <a href="/sv/guide/speaker-settings/">Högtalarinställningar</a>.</li><li><b>Scrolla längst ner.</b> Kortet <b>DIRAC LIVE</b> ligger under högtalartabellen, ovanför kortet <a href="/sv/guide/audyssey-settings/">AUDYSSEY</a>.</li></ol>
+<p>Skärmbilderna på den här sidan kommer från den inbyggda demoreceivern.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Kortet visas bara när receivern listar Dirac Live. Om du inte ser det rapporterade din receiver inte Dirac Live. NexusDeck bygger inget Dirac-filter och redigerar inget.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Växla</div><h2>Välj bland det mottagaren listar</h2></div>
-<p class="lead">Arket säger "This picks one of the choices the receiver lists. No Dirac filter is sent or changed." Tryck på <b>Use this</b>. Appen rapporterar sedan "Dirac Live is now {state}. The receiver confirmed it." Om mottagaren rapporterar något annat säger appen det. En slot vars innehåll inte kunde läsas erbjuds inte.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kortet</div><h2>Kortet DIRAC LIVE</h2></div>
+<div class="feat rev"><div><p class="lead">Kortet visar vad Dirac Live använder nu, sedan en rad per plats.</p>
+<ol class="steps"><li><b>Läs tillståndet.</b> Till exempel "Av", eller platsen som används.</li><li><b>Läs platserna.</b> Varje lyder "Plats {slot}, {name}". Om receivern inte ger något namn lyder den "inget namn rapporterat". Om namnet inte kunde läsas, "namnet lästes inte".</li><li><b>Uppdatera.</b> Uppdateringsikonen, "Läs Dirac Live från receivern igen", läser kortet igen.</li></ol>
+<p>Platser tillhör Speaker Preset som används. För att se den andra förinställningens platser, byt först. Se <a href="/sv/guide/switch-speaker-preset/">Byt högtalarförinställning</a>.</p></div>
+<div class="shots one"><img alt="Närbild av Dirac Live-platslistan med tre namnlösa platser och raden om att appen aldrig ändrar filtren" srcset="/screenshots/slots-01-card-662.webp 662w, /screenshots/slots-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "namnet lästes inte" betyder att receivern inte svarade på namnfrågan. Tryck på uppdatera. Om det består, kontrollera att receivern är på och nåbar, se <a href="/sv/guide/troubleshooting/">Felsökning</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Spela upp din egen sändning</div><h2>Vad du behöver ge</h2></div>
-<p class="lead">Spela in en Dirac Live-sändning från Dirac Live-programvaran till din mottagare och spara den som en pcap- eller pcapng-paketinspelning. Välj den med <b>Choose capture file</b>. Appen behåller inspelningen på din enhet och kontrollerar den först. Den måste innehålla en komplett filtersändning, annars skickas ingenting.</p><p class="lead">Arket har titeln "Send a Dirac Live capture". Välj en slot under <b>Send to slot</b>. Den skickar till den högtalarpreset som mottagaren står på och ersätter det som den sloten innehåller. Appen spelar upp inspelningen som den spelades in och skriver om bara slotfälten. Den hittar mottagarens Dirac Live-port under körning.</p><p class="lead">Det sista bekräftelsesteget görs aldrig om. Om en sändning stannar där, vänta tills mottagaren har lugnat sig och läs sloten.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Växla</div><h2>Ändra Dirac Live</h2></div>
+<div class="feat"><div><p class="lead"><b>Ändra Dirac Live</b> väljer ett av alternativen receivern listar, som en plats eller av. Arket säger: "Det här väljer ett av alternativen receivern listar. Inget Dirac-filter skickas eller ändras."</p>
+<ol class="steps"><li><b>Tryck på Ändra Dirac Live.</b> Arket "Välj vad Dirac Live använder" öppnas.</li><li><b>Välj ett alternativ.</b> Bara alternativ som receivern rapporterar listas.</li><li><b>Tryck på Använd detta.</b> Appen skickar bytet och frågar sedan receivern igen vad Dirac Live använder.</li><li><b>Läs resultatet.</b> Ett meddelande säger vad receivern bekräftade.</li></ol></div>
+<div class="shots one"><img alt="Arket Välj vad Dirac Live använder på demon som säger att ingen plats håller ett Dirac Live-filter, med en knapp Stäng" srcset="/screenshots/slots-02-change-sheet-662.webp 662w, /screenshots/slots-02-change-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-02-change-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om ingen plats håller ett filter finns det inget att välja: "Receivern rapporterar inget Dirac Live-filter på någon plats i Speaker Preset som används, så det finns ingen plats att välja här." Tryck på <b>Stäng</b>. Demon visar detta, eftersom den inte behåller några filter.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mellanlagrat, inte sparat</div><h2>Vad resultatet betyder</h2></div>
-<p class="lead">Mottagaren håller ett skickat filterset för tillfället men sparar det inte. Den släpper setet när högtalarpresetten byts. Efter sändningen väljer appen sloten och läser tillbaka den, och talar sedan om vilket av dessa som hände.</p><ul><li>"Sent and kept": mottagaren läser Dirac Live på den sloten och sloten innehåller fortfarande ditt set.</li><li>"Not kept": sloten valdes inte, eller innehåller inte längre setet.</li><li>"Not known whether it was kept": mottagaren svarade inte.</li></ul><p class="lead">Mottagaren kan ignorera ett byte av högtalarpreset i upp till 2 minuter efteråt.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Resultat</div><h2>Vad ett byte rapporterar</h2></div>
+<div><div><p class="lead">Efter ett byte läser appen Dirac Live igen och citerar receivern.</p>
+<ol class="steps"><li><b>Bekräftat.</b> "Dirac Live är nu {state}. Receivern bekräftade det."</li><li><b>Ingen ändring behövdes.</b> "Dirac Live var redan {state}, så inget skickades."</li><li><b>Annat svar.</b> "Bad om Dirac Live {requested}, men receivern rapporterar {reported}."</li><li><b>Inget svar.</b> "Bad om Dirac Live {requested}, men receivern svarade inte när den frågades igen, så vad den använder nu är inte känt."</li></ol></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om resultatet är "inte känt", tryck på uppdatera på kortet innan du ändrar något annat.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Raderingsskydd och Free</div><h2>Skydd och begränsningar</h2></div>
-<p class="lead">Före varje kurvsändning läser appen målpresetens Dirac-slots. Om en innehåller ett filter frågar den "Erase Dirac Live on Speaker Preset {preset}?" och du väljer <b>Cancel</b> eller <b>Erase and send</b>. Cancel skriver ingenting och räknar ingenting. Se <a href="/sv/guide/send-to-receiver/">Skicka till mottagare</a>.</p><p class="lead">En Dirac-sändning följer reglerna för Free: endast preset 1, räknad bland de 15.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Innan du skickar</div><h2>Vad du behöver för att skicka en Dirac-inspelning</h2></div>
+<div><div><p class="lead"><b>Skicka en Dirac-inspelning</b> spelar upp en sändning som du spelat in själv. Arket säger: "Det här spelar upp en Dirac Live-sändning som du spelat in själv, exakt som den spelades in. Filtren ändras eller görs inte här."</p>
+<ol class="steps"><li><b>Gör filtret i Dirac Live.</b> Använd programmet Dirac Live på en dator, som vanligt.</li><li><b>Spela in dess sändning.</b> Fånga nätverkstrafiken för den sändningen till din receiver som en pcap- eller pcapng-fil.</li><li><b>Lägg filen på den här enheten.</b> Appen behåller den valda inspelningen på enheten för senare sändningar.</li></ol>
+<p>Appen hittar receiverns Dirac Live-port själv. Bara inspelningens platsfält ändras, så den hamnar på platsen du väljer.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> En inspelning som inte klarar appens kontroller skickas inte: "Inspelningen klarade inte sina kontroller, så inget skickades." Om filen inte kan behållas säger appen "Inspelningen kunde inte behållas på den här enheten."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Skicka</div><h2>Skicka en Dirac-inspelning, steg för steg</h2></div>
+<div class="feat rev"><div><p class="lead">Varje sändning ersätter en plats i den Speaker Preset som receivern står på.</p>
+<ol class="steps"><li><b>Tryck på Skicka en Dirac-inspelning.</b> Arket "Skicka en Dirac Live-inspelning" öppnas.</li><li><b>Tryck på Välj inspelningsfil.</b> Välj pcap- eller pcapng-filen. Arket visar "{name}: {calls} skrivanrop". <b>Välj en annan fil</b> byter den.</li><li><b>Välj en plats.</b> Under <b>Skicka till plats</b> trycker du på en av de platser som receivern visar, till exempel <b>Slot 1</b>.</li><li><b>Läs anteckningarna.</b> "Receivern står på Speaker Preset 1. Filtren går till plats 1 i den förinställningen." och "Det här ersätter det plats 1 håller nu."</li><li><b>Tryck på Skicka.</b> Förloppet lyder "Skickar {sent} av {total}". En inspelning innehåller hundratals anrop.</li></ol></div>
+<div class="shots one"><img alt="Dirac-inspelningsarket noterar att plats 1 i Speaker Preset 1 ersätts och att förinställningen sedan använder Dirac Live, med en knapp Skicka" srcset="/screenshots/slots-03-send-sheet-662.webp 662w, /screenshots/slots-03-send-sheet.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/slots-03-send-sheet.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> "Receivern svarade inte på sin Dirac Live-port. Slå på den och försök igen." Arket varnar också: "Efter sändningen väljer appen Plats 1 för Dirac Live på Speaker Preset 1 så att receivern behåller den. Den förinställningen använder sedan Dirac Live i stället för Audyssey."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Efter sändningen</div><h2>Behölls, behölls inte eller okänt</h2></div>
+<div><div><p class="lead">Sändningen skriver filteruppsättningen till den plats du valde och väljer sedan den platsen, med receiverns eget Dirac Live-kommando, och läser tillbaka valet. Resultatskärmen säger vilket av tre fall som inträffade. Bara Behölls betyder sparat.</p>
+<ol class="steps"><li><b>Behållen.</b> "Skickad och behållen. Receivern läser Dirac Live på Plats {slot}, och Plats {slot} håller fortfarande filteruppsättningen du skickade."</li><li><b>Inte behållen.</b> Till exempel "Inte behållen. Plats {slot} håller inte längre filteruppsättningen du skickade." eller "Inte behållen. Receivern står på Speaker Preset {now}, och filteruppsättningen gick till Speaker Preset {sentTo}, så platsen valdes inte."</li><li><b>Okänt.</b> "Inte känt om den behölls. Receivern svarade inte på om Plats {slot} är vald och fortfarande håller filteruppsättningen du skickade."</li></ol></div>
+</div>
+<div class="note"><b>Vad som kan gå fel.</b> "Efteråt kan receivern ignorera ett byte av Högtalarförval i upp till 2 minuter." Det Högtalarförvalet använder nu Dirac Live i stället för Audyssey. Uppmätt på en Cinema 30, Högtalarförval 1: en behållen plats låg kvar genom två byten av Högtalarförval fram och tillbaka och 70 sekunder i standby. Inte uppmätt: att dra ur receivern, ljud, eller vilken korrigering du hör.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Bekräftelsesteg</div><h2>Försök inte igen efter bekräftelsesteget</h2></div>
+<div><div><p class="lead">Det sista steget i en Dirac-sändning bekräftar filteruppsättningen. Appen upprepar det aldrig på egen hand, och det ska inte du heller.</p>
+<ol class="steps"><li><b>Om en sändning stoppade vid bekräftelsesteget,</b> tryck inte på Skicka igen.</li><li><b>Vänta.</b> Arket säger: "Försök inte igen med en sändning som stoppade vid bekräftelsesteget. Vänta tills receivern har lugnat sig och läs sedan platsen."</li><li><b>Läs platsen.</b> Tryck på uppdatera på kortet DIRAC LIVE och kontrollera vad platsen håller.</li></ol></div>
+</div>
+<div class="note"><b>Vad som kan gå fel.</b> Appen försöker aldrig själv om bekräftelsesteget. Om uppsättningen behölls står på resultatskärmen, se avsnittet ovan.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kurvsändningar</div><h2>Dirac Live och en sändning av en Audyssey-kurva</h2></div>
+<div><div><p class="lead">Att skicka en .ady- eller .oca-fil till en förinställning som använder Dirac Live raderar Dirac Live på den förinställningen. Appen frågar först: "Radera Dirac Live på Speaker Preset {preset}?" med <b>Radera och skicka</b>.</p>
+<ol class="steps"><li><b>Läs varningen.</b> "NexusDeck behåller ingen kopia av Dirac Live-filter. För att få tillbaka dem, skicka dem igen från programmet Dirac Live."</li><li><b>Välj.</b> <b>Radera och skicka</b> går vidare, efter den vanliga <a href="/sv/guide/preset-backups/">säkerhetskopian av förinställningen</a>. Avbryt lämnar filtren ifred.</li></ol>
+<p>Hela sändningen finns under <a href="/sv/guide/send-to-receiver/">Skicka en kurva</a>.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om appen inte kunde kontrollera säger den "Dirac Live på Speaker Preset {preset} kontrollerades inte". Se det som en anledning att titta efter innan du skickar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free och gränser</div><h2>Free, Pro och det som inte erbjuds</h2></div>
+<div class="feat rev"><div><p class="lead">En Dirac-inspelningssändning räknas mot de 15 gratis sändningarna. Att byta plats skickar inga filter.</p>
+<ol class="steps"><li><b>Ingen filterbyggnad eller redigering.</b> Använd programmet Dirac Live.</li><li><b>Inget automatiskt förinställningsbyte.</b> Appen byter aldrig förinställning på egen hand efter en Dirac-sändning.</li><li><b>Ingen sändning medan skrivning är avstängd.</b> Sändknappen är dold.</li><li><b>Projektfiler.</b> En .liveproject visar bara mätningar, se <a href="/sv/guide/measurements/">Mätningar</a>.</li></ol>
+<p>Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p></div>
+<div class="shots one"><img alt="Högtalarinställningar för demon med kortet DIRAC LIVE ovanför kortet AUDYSSEY längst ner på skärmen" srcset="/screenshots/eqcard-01-card-662.webp 662w, /screenshots/eqcard-01-card.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/eqcard-01-card.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om knappen du väntar dig saknas, kontrollera att receiverskrivning är på och att receivern listar Dirac Live.</div>
 </div></section>
 
 <section id="faq">
@@ -268,10 +383,21 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Kan NexusDeck skapa ett Dirac Live-filter?</summary><div class="body">Nej. Dirac Live-filter kommer från programmet Dirac Live. Appen läser bara slots, växlar mellan dem och spelar upp din egen inspelade sändning.</div></details>
-    <details><summary>Vad behöver jag för en Dirac-sändning?</summary><div class="body">En pcap- eller pcapng-inspelning av din egen Dirac Live-sändning till mottagaren. Appen kontrollerar den innan den skickar något.</div></details>
-    <details><summary>Varför försvinner ett skickat filter?</summary><div class="body">Ett skickat set är mellanlagrat, inte sparat. Mottagaren släpper det när högtalarpresetten byts.</div></details>
-    <details><summary>Skriver den över mina Dirac-filter när jag skickar en kurva?</summary><div class="body">Bara om du går med på det. Appen frågar först, och Cancel lämnar filtren orörda.</div></details>
+    <details open><summary>Kan NexusDeck skapa ett Dirac Live-filter?</summary><div class="body">Nej. Dirac Live-filter görs av programmet Dirac Live på en dator. Appen läser platser, byter mellan dem och spelar upp din egen inspelade sändning.</div></details>
+    <details><summary>Vad behöver jag för att skicka en Dirac-inspelning?</summary><div class="body">En pcap- eller pcapng-inspelning av din egen Dirac Live-sändning till mottagaren. Appen kontrollerar den innan den skickar något.</div></details>
+    <details><summary>Sparas en skickad filteruppsättning?</summary><div class="body">Bara när resultatet säger behölls. Sändningen skriver filteruppsättningen till den valda platsen, väljer den platsen och läser tillbaka den. Resultatet säger behölls, behölls inte eller okänt. På en Cinema 30, Högtalarförval 1, låg en behållen plats kvar genom två förvalsbyten fram och tillbaka och 70 sekunder i standby.</div></details>
+    <details><summary>Ska jag försöka igen med en sändning som stoppade vid bekräftelsesteget?</summary><div class="body">Nej. Vänta tills receivern har lugnat sig och läs sedan platsen på kortet Dirac Live.</div></details>
+    <details><summary>Raderar en Audyssey-kurva mina Dirac-filter när jag skickar den?</summary><div class="body">Bara om du går med på det. Appen frågar först Radera Dirac Live på Speaker Preset, och Avbryt lämnar filtren ifred.</div></details>
+    <details><summary>Använder en Dirac-sändning en gratis sändning?</summary><div class="body">Ja. I NexusDeck Free räknas en Dirac-inspelningssändning mot de 15 gratis sändningarna.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/audyssey-settings/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Audyssey-inställningar</h3><p>Ändra MultEQ-kurva, Dynamic EQ och referensnivå för Dynamic EQ, var och en återläst från receivern.</p></a>
+    </div>
   </div>
 </section>
 
@@ -299,9 +425,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

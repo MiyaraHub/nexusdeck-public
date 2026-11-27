@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Solução de problemas - NexusDeck</title>
-<meta name="description" content="Resolva problemas comuns do NexusDeck: um receiver que não é encontrado, um envio bloqueado, um receiver em standby, envios gratuitos esgotados e detalhes do receiver ilegíveis." />
+<title>Solução de problemas de envios, pareamento e Dirac Live | NexusDeck</title>
+<meta name="description" content="Resolva problemas do NexusDeck pela mensagem que você vê: receptor não encontrado, arquivo Bloqueado, standby, envios gratuitos bloqueados, Restauração indisponível e erros de porta do Dirac Live." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Solução de problemas - NexusDeck" />
-<meta property="og:description" content="Resolva problemas comuns do NexusDeck: um receiver que não é encontrado, um envio bloqueado, um receiver em standby, envios gratuitos esgotados e detalhes do receiver ilegíveis." />
+<meta property="og:title" content="Solução de problemas de envios, pareamento e Dirac Live | NexusDeck" />
+<meta property="og:description" content="Resolva problemas do NexusDeck pela mensagem que você vê: receptor não encontrado, arquivo Bloqueado, standby, envios gratuitos bloqueados, Restauração indisponível e erros de porta do Dirac Live." />
 <meta property="og:url" content="https://nexusdeck.app/pt-br/guide/troubleshooting/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Solução de problemas - NexusDeck" />
-<meta name="twitter:description" content="Resolva problemas comuns do NexusDeck: um receiver que não é encontrado, um envio bloqueado, um receiver em standby, envios gratuitos esgotados e detalhes do receiver ilegíveis." />
+<meta name="twitter:title" content="Solução de problemas de envios, pareamento e Dirac Live | NexusDeck" />
+<meta name="twitter:description" content="Resolva problemas do NexusDeck pela mensagem que você vê: receptor não encontrado, arquivo Bloqueado, standby, envios gratuitos bloqueados, Restauração indisponível e erros de porta do Dirac Live." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Uma biblioteca de arquivos de calibração para receivers AV Denon e Marantz.",
+      "description": "Uma biblioteca de calibração para arquivos .ady, .oca, Dirac Live e MultEQ-X, para receptores AV Denon e Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/troubleshooting/#article",
       "headline": "Solução de problemas",
-      "description": "Resolva problemas comuns do NexusDeck: um receiver que não é encontrado, um envio bloqueado, um receiver em standby, envios gratuitos esgotados e detalhes do receiver ilegíveis.",
+      "description": "Resolva problemas do NexusDeck pela mensagem que você vê: receptor não encontrado, arquivo Bloqueado, standby, envios gratuitos bloqueados, Restauração indisponível e erros de porta do Dirac Live.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pt-BR"
+      "inLanguage": "pt-BR",
+      "image": "https://nexusdeck.app/screenshots/connect-05-nothing-answered.webp"
     }
   ]
 }
@@ -159,35 +160,91 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Por que um envio disse que nada foi enviado?",
+      "name": "Por que a busca não encontra o meu receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O app se recusa a enviar quando não tem certeza de que é seguro, por exemplo quando o receiver está em standby ou não informou o modelo. Leia a mensagem, corrija a causa e tente de novo."
+        "text": "Ele pode estar em outra rede ou não estar se anunciando. Ative o controle de rede no receptor ou adicione-o por endereço IP."
       }
     },
     {
       "@type": "Question",
-      "name": "Por que o Preset de alto-falantes 2 está bloqueado?",
+      "name": "Por que o meu arquivo está Bloqueado para o receptor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No Free, os envios vão somente para o Preset de alto-falantes 1, e as curvas editadas vão somente para o Preset 1. O Pro desbloqueia qualquer Preset de alto-falantes para envios de arquivos."
+        "text": "Ele foi feito para outro modelo ou versão do MultEQ. O receptor recusa um arquivo feito para outro chassi. Envie um arquivo feito para este receptor."
       }
     },
     {
       "@type": "Question",
-      "name": "Usei todos os 15 envios gratuitos. Posso ter mais?",
+      "name": "Por que não consigo restaurar um backup de predefinição?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A contagem é um total vitalício e sobrevive a uma reinstalação. O Pro remove o limite. Veja Free e Pro."
+        "text": "Todo backup de predefinição mostra Restauração indisponível hoje, porque gravá-lo de volta exigiria inventar valores que o receptor não informou."
       }
     },
     {
       "@type": "Question",
-      "name": "Onde consigo ajuda?",
+      "name": "O que significa o erro de porta do Dirac Live?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ajustes > Sobre > Suporte e comunidade tem a Comunidade no Discord e um zip de logs que você pode compartilhar."
+        "text": "O receptor não respondeu na porta do Dirac Live. Ligue-o, espere até ele iniciar por completo e tente de novo."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que os envios estão pausados no Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A contagem de envios gratuitos não pôde ser lida. Toque em Verificar de novo; o app nunca trata uma contagem não lida como zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como obtenho ajuda com uma falha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use Exportar todos os logs relevantes em Sobre e envie-os por e-mail ao suporte com a mensagem exata."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/troubleshooting/#howto",
+  "name": "Como resolver um receptor NexusDeck que não é encontrado",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Confira a rede",
+      "text": "Coloque o dispositivo na mesma rede Wi-Fi do receptor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Ative o controle de rede",
+      "text": "Defina o controle de rede ou o standby de rede como ligado na configuração de rede do receptor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Busque de novo",
+      "text": "Toque em Buscar de novo na folha Adicionar receptor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Adicione por endereço IP",
+      "text": "Digite o endereço do receptor e toque em Adicionar por endereço IP."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Confira o endereço",
+      "text": "Se nada respondeu, compare o endereço com a tela de informações de rede do receptor."
     }
   ]
 }
@@ -227,6 +284,7 @@
     <a class="brand" href="/pt-br/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Pesquisar no guia..." data-i18n-empty="Nenhum resultado para" data-i18n-language="Idioma">
+      <a href="/pt-br/features/">Recursos</a>
       <a href="/pt-br/guide/">Guia do Usuário</a>
       <a href="/pt-br/guide/free-and-pro/">Grátis e Pro</a>
       <a href="/pt-br/guide/supported-receivers/">Receptores</a>
@@ -242,58 +300,58 @@
     <div class="crumb"><a href="/pt-br/">Início</a> &rsaquo; <a href="/pt-br/guide/">Guia do usuário</a> &rsaquo; Solução de problemas</div>
     <div class="eyebrow">Ajustes e ajuda</div>
     <h1>Solução de <span class="g">problemas</span></h1>
-    <p>Encontre a mensagem que você vê e leia o que ela significa e o que fazer. Cada linha aqui vem do texto do próprio app.</p>
+    <p>Encontre a mensagem que você vê e leia a causa e a correção numerada. Toda mensagem citada aqui é o texto do próprio app.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Encontrando o receiver</div><h2>Problemas de busca e pareamento</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>O que você vê</th><th>O que fazer</th></tr></thead>
-      <tbody>
-        <tr><td>Nenhum receiver respondeu à busca</td><td>Adicione-o por endereço IP. Ele pode estar em outra rede ou não se anunciar.</td></tr>
-        <tr><td>Nada no endereço respondeu como um receiver Denon ou Marantz</td><td>Verifique o endereço e se este dispositivo está na mesma rede.</td></tr>
-        <tr><td>A busca e a entrada de IP falham no iOS</td><td>Permita Rede Local em Ajustes do iOS > Privacidade e Segurança > Rede Local.</td></tr>
-        <tr><td>Apenas uma das duas buscas pôde ser executada</td><td>O Android pode estar bloqueando respostas multicast. Adicione o receiver por endereço IP.</td></tr>
-        <tr><td>O NexusDeck Free pareia um receiver, além do de demonstração</td><td>Desbloqueie o Pro para parear mais.</td></tr>
-        <tr><td>O receiver parou de responder</td><td>Use Atualizar detalhes do receiver, ou Encontrar este receiver no menu do receiver. Verifique se o Network Standby está ativado.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Envios</div><h2>Por que nada foi enviado</h2></div>
-    <table class="t" style="margin-top:14px">
-      <thead><tr><th>O que você vê</th><th>O que fazer</th></tr></thead>
-      <tbody>
-        <tr><td>O receiver está em standby. Nada foi enviado.</td><td>Ligue-o e tente de novo. O NexusDeck não acorda um receiver.</td></tr>
-        <tr><td>As gravações no receiver estão desativadas em Ajustes, então nada foi enviado.</td><td>As gravações vêm ativadas por padrão. A chave fica no menu de depuração de Sobre.</td></tr>
-        <tr><td>O receiver não informou a sua versão do MultEQ</td><td>Atualize o receiver em Conectar e tente de novo.</td></tr>
-        <tr><td>O modelo não foi lido, então não se sabe se eles correspondem</td><td>Atualize o receiver e tente de novo.</td></tr>
-        <tr><td>Um arquivo .oca está bloqueado</td><td>O receiver não tem estrutura de filtro conhecida. Envie um arquivo .ady no lugar.</td></tr>
-        <tr><td>Enviar ao Preset de alto-falantes 2 é um recurso Pro</td><td>Envie ao Preset de alto-falantes 1, ou desbloqueie o Pro.</td></tr>
-      </tbody>
-    </table>
-    <p class="lead" style="margin-top:18px">Veja <a href="/pt-br/guide/send-to-receiver/">Enviar ao seu receiver</a> para o fluxo completo.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Limites</div><h2>Envios gratuitos e a contagem</h2></div>
-    <p class="lead">O Free permite 15 envios durante a vida útil do app, somente para o Preset de alto-falantes 1. Os envios do Dirac Live também contam. O receiver de demonstração nunca usa um. Se a contagem não puder ser lida, o envio é pausado e nunca assumido como zero. Toque em Verificar de novo ou em Restaurar compras em Ajustes se o seu status do Pro parecer errado.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="section-head"><div class="eyebrow">Ainda travado</div><h2>Obter suporte</h2></div>
-    <p class="lead">Abra Ajustes > Sobre > Suporte e comunidade e exporte <b>Todos os logs relevantes</b>. Endereços de rede, endereços MAC, números de série e nomes de rede ficam sempre ocultos no zip. O menu do receiver também tem uma <b>Sonda de diagnóstico</b>. Ela executa as verificações de energia e de alcance, e você escolhe para onde o relatório vai.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Encontrando o receiver</div><h2>A busca não encontra nenhum receptor</h2></div>
+<div><p class="lead"><b>Causa.</b> Você vê "Nenhum receptor respondeu à busca. Ele pode estar em outra rede ou não estar se anunciando. Adicione-o por endereço IP abaixo." A busca escuta receptores Denon e Marantz que se anunciam. Um receptor em outra rede, ou com o controle de rede desativado, não responde. Em alguns celulares o Android bloqueia respostas multicast, e o app diz que apenas uma das duas buscas pôde ser executada.</p><ol class="steps"><li><b>Confira a rede.</b> Coloque o celular ou tablet na mesma rede Wi-Fi do receptor, não em uma rede de convidados.</li><li><b>Ative o controle de rede.</b> No receptor, defina o controle de rede ou o standby de rede como ligado no menu de configuração de rede, para que ele responda em standby.</li><li><b>Toque em Buscar de novo.</b> Espere a busca terminar.</li><li><b>Adicione por endereço IP.</b> Leia o endereço na tela de informações de rede do receptor, digite-o em <b>Endereço IP</b> e toque em <b>Adicionar por endereço IP</b>.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> No iPhone ou iPad, se você respondeu Não permitir ao acesso à Rede Local, ative o NexusDeck em Ajustes do iOS > Privacidade e segurança > Rede Local. Se a busca nem conseguiu começar, vá direto à etapa 4. Os passos completos estão em <a href="/pt-br/guide/connect-a-receiver/">Conectar um receptor</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Encontrando o receiver</div><h2>Nada respondeu no endereço que você digitou</h2></div>
+<div class="feat"><div><p class="lead"><b>Causa.</b> Você vê "Nada em {address} respondeu como um receptor Denon ou Marantz. Confira o endereço e se este dispositivo está na mesma rede." Antes de parear, o app pede ao endereço as informações do dispositivo. Nada respondeu como um receptor Denon ou Marantz ali: um endereço digitado errado, um receptor que mudou de endereço ou outro dispositivo nesse endereço.</p><ol class="steps"><li><b>Confira o endereço.</b> Compare-o dígito por dígito com a tela de informações de rede do próprio receptor.</li><li><b>Confira a rede.</b> O dispositivo que executa o NexusDeck precisa estar na mesma rede.</li><li><b>Digite de novo e toque em Adicionar por endereço IP.</b> Se você digitou um nome em vez de números e vê "Isso não é um endereço IP nem um nome de host.", digite o endereço numérico.</li></ol></div>
+<div class="shots one"><img alt="Folha Adicionar receptor mostrando uma mensagem vermelha de que nada no endereço digitado respondeu como um receptor Denon ou Marantz" srcset="/screenshots/connect-05-nothing-answered-662.webp 662w, /screenshots/connect-05-nothing-answered.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/connect-05-nothing-answered.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Um receptor já pareado que mudou de endereço pode ser encontrado de novo com <b>Encontrar este receptor</b> no menu dele em Conectar. O app só move um endereço guardado quando há correspondência exata de MAC ou de número de série.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Energia</div><h2>O receptor está em standby ou a energia dele não pode ser lida</h2></div>
+<div><p class="lead"><b>Causa.</b> Um envio, uma leitura de predefinição ou um backup exige o receptor ligado. Você pode ver "O receptor está em standby", "O receptor está em standby. Nada foi enviado. Ligue-o e tente de novo." ou "Não foi possível ler se o receptor está ligado (telnet, porta 23). Nada foi enviado. Confira se ele está na rede e tente de novo."</p><ol class="steps"><li><b>Toque em Ligar</b> quando o app oferecer, ou ligue o receptor com o controle remoto.</li><li><b>Espere ele iniciar.</b> Se você vir "O receptor não informou que ligou em {seconds} segundos. Nada mais foi enviado.", espere um pouco mais.</li><li><b>Confira a barra superior.</b> O status de energia deve mostrar <b>Ligado</b>. <b>Offline</b> ou <b>Desconhecido</b> significa que o app não consegue alcançá-lo, então confira a rede.</li><li><b>Tente de novo.</b> Repita o envio ou a leitura.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Uma pílula de predefinição com "Preset ?" significa "O receptor não respondeu qual predefinição de alto-falantes está ativa. Ele pode estar fora da rede ou ocupado." Espere e use <b>Atualizar detalhes do receptor</b> na página dele em Conectar.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviando</div><h2>Um arquivo está Bloqueado para outro modelo de receptor</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Causa.</b> Na lista de arquivos você vê uma linha Bloqueado como "Bloqueado: este arquivo é para o Marantz SR8012, mas o AVR pareado é o CINEMA 30 (DEMO). O AVR recusará o envio na verificação de chassi no nível do protocolo." Um arquivo .ady é feito para um modelo de receptor. O próprio receptor confere isso e recusa um arquivo feito para outro chassi.</p><ol class="steps"><li><b>Escolha o arquivo certo.</b> Envie um arquivo feito para o receptor que você tem.</li><li><b>Ou faça um novo.</b> Como diz a mensagem, execute o app de calibração neste receptor e exporte uma nova calibração.</li><li><b>Importe.</b> Adicione o novo arquivo na aba Curvas e depois envie.</li></ol></div>
+<div class="shots one"><img alt="Lista de arquivos de Enviar para a Preset 1 em que um .ady feito para um Marantz SR8012 mostra uma linha Bloqueado, acima de arquivos para o CINEMA 30" srcset="/screenshots/send-01-pick-file-662.webp 662w, /screenshots/send-01-pick-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/send-01-pick-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> A captura demo mostra também o arquivo de amostra, "Nenhum, um arquivo de amostra que não pode ser enviado". Ele nunca é enviado a nenhum receptor. Veja <a href="/pt-br/guide/send-to-receiver/">Enviar ao receptor</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviando</div><h2>Bloqueado pela versão do MultEQ, por um .oca ou por um valor não lido</h2></div>
+<div><p class="lead"><b>Causa.</b> A folha de envio mostra uma destas: "Bloqueado: o arquivo é para {tier} (versão de interface {n}); o AVR informa {tier} (versão de interface {n}).", "Bloqueado: {receiver} não informou a versão do MultEQ, então não se sabe se este arquivo serve." ou "Bloqueado: o modelo do arquivo ({model}) ou o do receptor ({model}) não foi lido, então não se sabe se coincidem." O app nunca presume. Quando não consegue provar que o arquivo serve, o Envio fica desativado. Um .oca vai apenas para um receptor MultEQ XT32, porque o app não conhece outro layout de filtros.</p><ol class="steps"><li><b>Atualize o receptor.</b> Em Conectar, abra o receptor e toque em <b>Atualizar detalhes do receptor</b>. Você vê "Detalhes do receptor lidos de novo. Hora da última sincronização atualizada."</li><li><b>Abra a folha de envio de novo.</b> Se o veredito agora disser Compatível, envie.</li><li><b>Se o nível realmente for diferente,</b> use um arquivo feito para a versão do MultEQ deste receptor.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Um veredito AVISO, como uma versão de interface de firmware diferente ou não informada, ainda deixa você enviar após uma confirmação. Confira o resultado no receptor depois.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviando</div><h2>Limites do Free: Preset 2, envios esgotados, um segundo receptor</h2></div>
+<div><p class="lead"><b>Causa.</b> O Free envia apenas para a Speaker Preset 1, 15 vezes durante toda a vida útil do app. Você pode ver "Enviar para a Speaker Preset 2 é um recurso Pro.", "Você usou todos os 15 envios gratuitos." ou "A contagem de envios gratuitos não pôde ser lida, então o envio está pausado." O Free também pareia um receptor, além do demo.</p><ol class="steps"><li><b>Para uma contagem ilegível,</b> toque em <b>Verificar de novo</b> após um instante. O app nunca trata uma contagem não lida como zero.</li><li><b>Para a Preset 2 ou uma contagem esgotada,</b> envie ao receptor demo para praticar, o que nunca gasta um envio, ou desbloqueie o Pro.</li><li><b>Para um segundo receptor,</b> remova o primeiro pelo menu dele em Conectar e depois pareie o outro.</li><li><b>Se você já comprou o Pro,</b> toque em <b>Restaurar compras</b> nas Configurações.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Falhas da loja citam o próprio motivo, como "A loja não encontrou nenhuma compra do Pro nesta conta, então o Pro não foi restaurado." Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviando</div><h2>As gravações no receptor estão desativadas</h2></div>
+<div><p class="lead"><b>Causa.</b> Você vê "As gravações no receptor estão desativadas em Configurações, então nada foi enviado." ou "As gravações no AVR estão desativadas neste dispositivo." Um interruptor na seção Depuração oculta de Sobre bloqueia toda gravação. Ele vem ativado por padrão, então alguém o desativou.</p><ol class="steps"><li><b>Abra Sobre.</b> Configurações > <b>Sobre o NexusDeck</b>.</li><li><b>Desbloqueie a Depuração.</b> Toque na linha da versão sete vezes.</li><li><b>Reative as gravações.</b> Encontre o interruptor de gravações no receptor em Depuração, ative-o e tente de novo.</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> Com as gravações desativadas, o botão de envio do Dirac Live também fica oculto. Mais em <a href="/pt-br/guide/about/">Sobre, informações legais e relatórios de falhas</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Enviando</div><h2>O envio falhou ou o receptor travou</h2></div>
+<div><p class="lead"><b>Causa.</b> Um envio roda etapa por etapa e pode levar minutos. Ele pode parar com <b>Falha no envio</b> se a rede cair, se o receptor entrar em standby ou se ele der uma resposta que o app não consegue ler. Um receptor também pode ficar mostrando "Audyssey App, use mobile".</p><ol class="steps"><li><b>Leia a mensagem.</b> Ela diz o que foi e o que não foi gravado. O backup da predefinição feito antes do envio está no seu histórico de backups.</li><li><b>Se o receptor travou,</b> desligue-o e ligue-o no próprio receptor.</li><li><b>Confira o arquivo.</b> Um envio que falha na hora com um erro de leitura pode vir de um .ady antigo com campos faltando. Abra-o no MultEQ Editor e exporte de novo.</li><li><b>Envie de novo.</b> Se falhar duas vezes, envie <a href="/pt-br/guide/logs-and-support/">Todos os logs relevantes</a>.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Backups</div><h2>Restauração indisponível em um backup de predefinição</h2></div>
+<div class="feat"><div><p class="lead"><b>Causa.</b> Todo backup de predefinição mostra hoje <b>Restauração indisponível</b>. Toque nele e o app diz "Este backup não pode ser gravado de volta sem inventar valores. Nada é enviado ao receptor. Não se sabe:" seguido de uma lista, como códigos de canal que o receptor informa de um jeito e aceita de outro, tamanhos de alto-falante que não são guardados e configurações do Audyssey não guardadas com o backup.</p><ol class="steps"><li><b>Leia a lista.</b> Cada linha nomeia um valor e por que ele não é conhecido.</li><li><b>Toque em OK.</b> Nada é enviado.</li><li><b>Defina os valores no receptor.</b> Use o backup como registro do que a predefinição continha. Altere nível, distância e crossover com o AVR Maestro ou com o menu do próprio receptor.</li></ol></div>
+<div class="shots one"><img alt="Caixa de diálogo Restauração indisponível listando valores que o app não pode gravar de volta, como códigos de canal, tamanhos de alto-falante, distâncias e Dynamic EQ" srcset="/screenshots/backups-03-restore-unavailable-662.webp 662w, /screenshots/backups-03-restore-unavailable.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backups-03-restore-unavailable.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>O que pode dar errado.</b> Isso não é uma falha. O app se recusa a gravar valores que teria de inventar. Veja <a href="/pt-br/guide/preset-backups/">Backups de predefinições</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dirac Live</div><h2>A porta do Dirac Live não respondeu ou a captura falhou</h2></div>
+<div><p class="lead"><b>Causa.</b> Um envio do Dirac Live usa a porta do Dirac Live do próprio receptor, que o app encontra em tempo de execução. Você pode ver "O receptor não respondeu na porta do Dirac Live. Ligue-o e tente de novo." ou "A captura falhou nas verificações, então nada foi enviado."</p><ol class="steps"><li><b>Ligue o receptor</b> e espere até ele iniciar por completo, depois tente de novo.</li><li><b>Confira a captura.</b> Ela precisa ser um envio do Dirac Live gravado por você, um arquivo pcap ou pcapng. Grave de novo se ela falhar nas verificações.</li><li><b>Não repita um commit interrompido.</b> O app diz "Não repita um envio que parou na etapa de commit. Espere o receptor se estabilizar e leia a slot."</li></ol></div>
+<div class="note"><b>O que pode dar errado.</b> O resultado do envio diz Mantido, Não mantido ou Desconhecido. Só Mantido significa salvo; após Não mantido ou Desconhecido, leia o slot no cartão do Dirac Live antes de enviar de novo. O receptor também pode ignorar uma troca de predefinição por até 2 minutos após um envio. Veja <a href="/pt-br/guide/dirac-live/">Dirac Live</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importação</div><h2>Um arquivo é recusado na importação</h2></div>
+<div><p class="lead"><b>Causa.</b> O app lê curvas .ady e .oca e medições .frd, .txt do REW, .liveproject e .mqx, até 100 MB. Qualquer outra coisa é recusada e nada é importado.</p><ol class="steps"><li><b>.mdat do REW.</b> "O NexusDeck não lê projetos .mdat do REW." No REW, exporte a medição como .frd ou texto e importe isso.</li><li><b>Tipo errado.</b> "Formato de arquivo não reconhecido." Confira a extensão em <a href="/pt-br/guide/library-and-import/">Biblioteca e importação</a>.</li><li><b>Grande demais.</b> A mensagem cita o tamanho e o limite. Exporte um arquivo menor.</li><li><b>Uma quarta curva no Free.</b> "O NexusDeck Free guarda três arquivos de curva, mais a amostra." Remova um ou desbloqueie o Pro.</li></ol></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ainda travado</div><h2>Ainda travado</h2></div>
+<div><p class="lead"><b>Causa.</b> A mensagem não está nesta página ou uma correção não funcionou.</p><ol class="steps"><li><b>Colete os logs.</b> Configurações > Sobre o NexusDeck > Suporte e comunidade > <b>Todos os logs relevantes</b>.</li><li><b>Envie-os.</b> Toque em <b>E-mail</b> e descreva o que você fez e a mensagem exata.</li><li><b>Ou pergunte à comunidade</b> com <b>Discord Community</b>. Os passos estão em <a href="/pt-br/guide/logs-and-support/">Logs e suporte</a>.</li></ol></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -301,10 +359,24 @@
       <div class="eyebrow">Perguntas frequentes</div>
       <h2>Perguntas e respostas</h2>
     </div>
-    <details open><summary>Por que um envio disse que nada foi enviado?</summary><div class="body">O app se recusa a enviar quando não tem certeza de que é seguro, por exemplo quando o receiver está em standby ou não informou o modelo. Leia a mensagem, corrija a causa e tente de novo.</div></details>
-    <details><summary>Por que o Preset de alto-falantes 2 está bloqueado?</summary><div class="body">No Free, os envios vão somente para o Preset de alto-falantes 1, e as curvas editadas vão somente para o Preset 1. O Pro desbloqueia qualquer Preset de alto-falantes para envios de arquivos.</div></details>
-    <details><summary>Usei todos os 15 envios gratuitos. Posso ter mais?</summary><div class="body">A contagem é um total vitalício e sobrevive a uma reinstalação. O Pro remove o limite. Veja <a href="/pt-br/guide/free-and-pro/">Free e Pro</a>.</div></details>
-    <details><summary>Onde consigo ajuda?</summary><div class="body">Ajustes > Sobre > Suporte e comunidade tem a Comunidade no Discord e um zip de logs que você pode compartilhar.</div></details>
+    <details open><summary>Por que a busca não encontra o meu receptor?</summary><div class="body">Ele pode estar em outra rede ou não estar se anunciando. Ative o controle de rede no receptor ou adicione-o por endereço IP.</div></details>
+    <details><summary>Por que o meu arquivo está Bloqueado para o receptor?</summary><div class="body">Ele foi feito para outro modelo ou versão do MultEQ. O receptor recusa um arquivo feito para outro chassi. Envie um arquivo feito para este receptor.</div></details>
+    <details><summary>Por que não consigo restaurar um backup de predefinição?</summary><div class="body">Todo backup de predefinição mostra Restauração indisponível hoje, porque gravá-lo de volta exigiria inventar valores que o receptor não informou.</div></details>
+    <details><summary>O que significa o erro de porta do Dirac Live?</summary><div class="body">O receptor não respondeu na porta do Dirac Live. Ligue-o, espere até ele iniciar por completo e tente de novo.</div></details>
+    <details><summary>Por que os envios estão pausados no Free?</summary><div class="body">A contagem de envios gratuitos não pôde ser lida. Toque em Verificar de novo; o app nunca trata uma contagem não lida como zero.</div></details>
+    <details><summary>Como obtenho ajuda com uma falha?</summary><div class="body">Use Exportar todos os logs relevantes em Sobre e envie-os por e-mail ao suporte com a mensagem exata.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Continue lendo</div><h2>Guias relacionados</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pt-br/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Configurações</h3><p>Tema, cor de destaque, tamanho do texto, idioma, o cartão Pro, o receptor demo, pastas e tags e Apagar todos os dados.</p></a>
+      <a class="gcard" href="/pt-br/guide/about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Sobre, aviso legal e relatórios de falhas</h3><p>A tela Sobre: versão, formatos compatíveis, links de suporte, o aviso de marca registrada e o relatório de falhas.</p></a>
+      <a class="gcard" href="/pt-br/guide/logs-and-support/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Logs e suporte</h3><p>Envie Todos os logs relevantes com Baixar, Compartilhar ou E-mail, veja o que o zip contém e fale com o suporte.</p></a>
+      <a class="gcard" href="/pt-br/guide/privacy-and-data/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div><h3>Privacidade e dados</h3><p>Sem conta, sem anúncios. O que fica no seu dispositivo, o que pode sair dele e como funcionam os relatórios de falhas.</p></a>
+    </div>
   </div>
 </section>
 
@@ -334,7 +406,7 @@
       <a href="https://www.miyarahub.com/terms.html">Termos de uso</a>
       <a href="/pt-br/legal/">Aviso legal e marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um aplicativo independente e não é afiliado, endossado nem patrocinado pela Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft nem por qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas comerciais da Apple Inc. Google Play, Android e Firebase são marcas comerciais da Google LLC. Microsoft, Windows e Microsoft Store são marcas comerciais do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receivers e plataformas com os quais funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. O NexusDeck é um app independente e não é afiliado, endossado nem patrocinado por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ou qualquer outra empresa ou desenvolvedor citado neste site. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon e Marantz são marcas registradas da Sound United LLC. Dirac e Dirac Live são marcas registradas da Dirac Research AB. Apple, iPhone, iPad, Mac, macOS e App Store são marcas da Apple Inc. Google Play, Android e Firebase são marcas da Google LLC. Microsoft, Windows e Microsoft Store são marcas do grupo de empresas Microsoft. A1 Evo, AcoustiX e REW são ferramentas de desenvolvedores independentes. Todos os nomes são usados apenas para identificar os arquivos que o NexusDeck lê e os receptores e plataformas com os quais ele funciona.</div>
   </div>
 </footer>
 

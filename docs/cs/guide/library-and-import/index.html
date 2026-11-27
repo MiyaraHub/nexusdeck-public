@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Import křivek a procházení knihovny - NexusDeck</title>
-<meta name="description" content="Importujte kalibrační soubory .ady a .oca na kartu Křivky v NexusDeck, zjistěte, které soubory se přijímají, a nejprve vyzkoušejte ukázkovou křivku a demo přijímač." />
+<title>Import křivek a založení knihovny křivek | NexusDeck</title>
+<meta name="description" content="Importujte křivky .ady a .oca na kartu Křivky v NexusDeck, otevřete soubory měření k porovnání, zjistěte, proč se .mdat odmítá, a seznamte se s limitem tří souborů ve Free." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Import křivek a procházení knihovny - NexusDeck" />
-<meta property="og:description" content="Importujte kalibrační soubory .ady a .oca na kartu Křivky v NexusDeck, zjistěte, které soubory se přijímají, a nejprve vyzkoušejte ukázkovou křivku a demo přijímač." />
+<meta property="og:title" content="Import křivek a založení knihovny křivek | NexusDeck" />
+<meta property="og:description" content="Importujte křivky .ady a .oca na kartu Křivky v NexusDeck, otevřete soubory měření k porovnání, zjistěte, proč se .mdat odmítá, a seznamte se s limitem tří souborů ve Free." />
 <meta property="og:url" content="https://nexusdeck.app/cs/guide/library-and-import/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Import křivek a procházení knihovny - NexusDeck" />
-<meta name="twitter:description" content="Importujte kalibrační soubory .ady a .oca na kartu Křivky v NexusDeck, zjistěte, které soubory se přijímají, a nejprve vyzkoušejte ukázkovou křivku a demo přijímač." />
+<meta name="twitter:title" content="Import křivek a založení knihovny křivek | NexusDeck" />
+<meta name="twitter:description" content="Importujte křivky .ady a .oca na kartu Křivky v NexusDeck, otevřete soubory měření k porovnání, zjistěte, proč se .mdat odmítá, a seznamte se s limitem tří souborů ve Free." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Knihovna kalibračních souborů pro AV přijímače Denon a Marantz.",
+      "description": "Kalibrační knihovna pro soubory .ady, .oca, Dirac Live a MultEQ-X, určená pro AV přijímače Denon a Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-and-import/#article",
-      "headline": "Importujte soubory a procházejte křivky",
-      "description": "Importujte kalibrační soubory .ady a .oca na kartu Křivky v NexusDeck, zjistěte, které soubory se přijímají, a nejprve vyzkoušejte ukázkovou křivku a demo přijímač.",
+      "headline": "Import souborů a založení knihovny",
+      "description": "Importujte křivky .ady a .oca na kartu Křivky v NexusDeck, otevřete soubory měření k porovnání, zjistěte, proč se .mdat odmítá, a seznamte se s limitem tří souborů ve Free.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "cs",
-      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+      "image": "https://nexusdeck.app/screenshots/library-01-first-start.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Jaké soubory mohu importovat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Křivky ve formátech .ady a .oca a měření pouze k zobrazení ve formátech .frd, REW .txt, Dirac .liveproject a MultEQ-X .mqx. Soubor .mdat se odmítne."
+        "text": "Křivky ve formátech .ady a .oca a měření k otevření a porovnání ve formátech .frd, REW .txt, Dirac Live .liveproject a MultEQ-X .mqx. Projekt REW .mdat se odmítá."
       }
     },
     {
@@ -179,16 +179,66 @@
       "name": "Co když importuji soubor dvakrát?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck porovná obsah souborů a uvede \"Tato křivka už je ve vaší knihovně.\" Druhou kopii nepřidá."
+        "text": "Aplikace zobrazí Již v knihovně a druhou kopii nepřidá. Opakované měření se zeptá, zda Přeskočit, nebo Importovat kopii."
       }
     },
     {
       "@type": "Question",
-      "name": "Mohu to vyzkoušet bez přijímače?",
+      "name": "Kolik křivek mohu uchovávat ve verzi Free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ano. Funkce Vyzkoušet demo přijímač přidá simulovaný Marantz CINEMA 30, který se nedotýká žádné sítě."
+        "text": "Tři soubory křivek plus ukázku. Měření se nepočítají. Pro uchovává neomezený počet."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Mohu importovat z e-mailu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ne. Nejdřív přílohu uložte do zařízení a pak použijte Importovat. Neexistuje import z e-mailu ani z webu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existuje limit velikosti?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano. Soubory nad 100 MB se nečtou a nic se neimportuje."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#howto",
+  "name": "Jak importovat kalibrační soubor do NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Uložte soubor do zařízení",
+      "text": "Uložte soubor .ady nebo .oca do složky, ke které máte přístup, například Stažené soubory."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Klepněte na Importovat",
+      "text": "Otevřete kartu Křivky a klepněte na kulaté tlačítko Importovat vpravo dole."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Vyberte soubor",
+      "text": "V systémovém výběru souborů přejděte do složky a klepněte na soubor."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Počkejte na oznámení",
+      "text": "Objeví se řádek Importováno následovaný názvem a nový řádek se zobrazí v seznamu."
     }
   ]
 }
@@ -228,6 +278,7 @@
     <a class="brand" href="/cs/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Nabídka" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Hledat v příručce..." data-i18n-empty="Žádné výsledky pro" data-i18n-language="Jazyk">
+      <a href="/cs/features/">Funkce</a>
       <a href="/cs/guide/">Uživatelská příručka</a>
       <a href="/cs/guide/free-and-pro/">Zdarma a Pro</a>
       <a href="/cs/guide/supported-receivers/">Přijímače</a>
@@ -241,39 +292,82 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/cs/">Domů</a> &rsaquo; <a href="/cs/guide/">Uživatelská příručka</a> &rsaquo; Knihovna a import</div>
-    <div class="eyebrow">Knihovna</div>
-    <h1>Importujte soubory a <span class="g">procházejte křivky</span></h1>
-    <p>Karta Křivky je vaše knihovna. Přinášíte soubory vytvořené jinými nástroji a NexusDeck je drží v jednom seznamu.</p>
+    <div class="eyebrow">Vaše knihovna</div>
+    <h1>Import souborů a <span class="g">založení knihovny</span></h1>
+    <p>Karta Křivky uchovává kalibrační soubory vytvořené jinými nástroji. Klepněte na Importovat, vyberte soubor a přidá se do seznamu.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Karta Křivky</div>
-      <h2>Váš seznam křivek</h2>
-    </div>
-<p class="lead">Otevřete kartu <strong>Křivky</strong>. Každý řádek ukazuje název křivky, pak zdrojový nástroj, počet kanálů a datum importu. Pokud jste křivku ohodnotili, na řádku se objeví hvězdička. Klepnutím na řádek otevřete jeho <a href="/cs/guide/curve-page-and-charts/">stránku křivky</a>.</p><p class="lead">Dlouhým stisknutím řádku vyberete více křivek a můžete s nimi pracovat společně.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Karta Křivky v NexusDeck se seznamem knihovny" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Karta Křivky</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Import</div>
-      <h2>Přineste soubor</h2>
-    </div>
-<p class="lead">Klepněte na <strong>Importovat</strong> a vyberte soubor. NexusDeck ho roztřídí podle přípony a podle obsahu souboru.</p><table class="t" style="margin-top:14px"><thead><tr><th>Soubor</th><th>Co to je</th><th>Co NexusDeck dělá</th></tr></thead><tbody><tr><td>.ady</td><td>Křivka Audyssey</td><td>Uloží ji jako křivku</td></tr><tr><td>.oca</td><td>Křivka A1 Evo nebo AcoustiX</td><td>Uloží ji jako křivku</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Měření</td><td>Uchová je jen k zobrazení. Viz <a href="/cs/guide/measurements/">Měření</a></td></tr><tr><td>.mdat</td><td>Nepodporováno</td><td>Při importu se odmítne</td></tr></tbody></table><ul><li>Limit je 100 MB na soubor. Větší soubor se odmítne se zprávou, která to říká.</li><li>Importujte stejný soubor dvakrát a NexusDeck vám řekne, že tam už je. Kontroluje bajty souboru, ne název.</li><li>NexusDeck ukáže, který nástroj soubor vytvořil: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica nebo REW.</li><li>V Androidu můžete soubor .ady, .oca, .liveproject nebo .mqx sdílet do aplikace. Ve Windows můžete soubor otevřít pomocí NexusDeck nebo ho přetáhnout na okno.</li></ul><p class="lead">Odmítnutý soubor uvede důvod a do knihovny se nic nepřidá.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">První spuštění</div>
-      <h2>Ukázková křivka a demo přijímač</h2>
-    </div>
-<p class="lead">Při prvním spuštění obsahuje knihovna jednu křivku označenou <strong>Ukázka</strong>. Je vymyšlená, aby ukázala, jak aplikace funguje, a není to měření. Nelze ji odeslat, můžete ji smazat a nepočítá se do limitu verze Free tří souborů křivek.</p><p class="lead">Karta <strong>Začínáme</strong> vás provede třemi kroky: <strong>Přidejte křivku</strong>, <strong>Připojte přijímač</strong> a <strong>Odešlete ji do předvolby reproduktorů</strong>. Klepnutím na <strong>Rozumím</strong> ji skryjete.</p><p class="lead">Nemáte přijímač po ruce? Zvolte <strong>Vyzkoušet demo přijímač</strong>. Je to simulovaný Marantz CINEMA 30, který žije uvnitř aplikace. Nepoužívá síť, nic nedosáhne skutečného přijímače a jeho změny se po zavření aplikace zapomenou. Nespotřebuje váš slot přijímače ve verzi Free. Viz <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Karta Křivky</div><h2>Co uvidíte při prvním spuštění</h2></div>
+<div class="feat"><div><p class="lead">Karta <b>Křivky</b> je vaše knihovna. V telefonu je druhou kartou dole, na tabletu je v boční liště. Otevřete ji, když chcete přidat kalibrační soubor, najít některý, který už máte, nebo otevřít křivku, abyste si ji přečetli či odeslali.</p>
+<p>Na čerstvé instalaci karta obsahuje jeden soubor, pole hledání zní <b>Hledat 1 křivku</b> a pod ním jsou filtrační štítky <b>Vše</b>, <b>.ady</b>, <b>.oca</b> a <b>S hvězdičkou</b>, za nimi vaše štítky složek. Pod seznamem jsou karta <b>Začínáme</b> a nadpis <b>Měření</b>. Kulaté tlačítko <b>Importovat</b> se vznáší vpravo dole.</p>
+<ol class="steps"><li><b>Otevřete kartu.</b> Klepněte na <b>Křivky</b> v liště karet.</li><li><b>Přečtěte si kartu Začínáme.</b> Uvádí tři kroky: <b>Přidejte křivku</b>, <b>Připojte přijímač</b> a <b>Odešlete ji do předvolby reproduktorů</b>. Klepnutím na <b>Rozumím</b> ji skryjete.</li><li><b>Prohlédněte si ukázku.</b> Řádek <b>Ukázka NexusDeck (vymyšlená)</b> nese označení <b>Ukázka</b>. Klepněte na něj a uvidíte, jak vypadá stránka křivky, než cokoli importujete.</li></ol>
+<p>Snímky obrazovky na této stránce pocházejí z vestavěného ukázkového přijímače, zobrazeného jako Marantz CINEMA 30 (DEMO). Jak přidat ukázku nebo vlastní přijímač, viz <a href="/cs/guide/connect-a-receiver/">Připojení přijímače</a>.</p></div>
+<div class="shots one"><img alt="Karta Křivky při prvním spuštění jen s ukázkovým souborem NexusDeck, kartou Začínáme se třemi kroky a tlačítkem Importovat" srcset="/screenshots/library-01-first-start-662.webp 662w, /screenshots/library-01-first-start.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-01-first-start.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Pokud karta Začínáme zmizela, zavřeli jste ji. Vraťte ji z Nastavení, Nápověda. Karta zůstává do prvního dokončeného odeslání do skutečného přijímače; odeslání do ukázky krok 3 nedokončí.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ukázkový soubor</div><h2>Ukázková křivka</h2></div>
+<div class="feat rev"><div><p class="lead">Ukázka je tu proto, abyste mohli vyzkoušet všechny obrazovky, než budete mít vlastní soubor. Její podtitulek zní <b>Vymyšleno, aby se ukázalo, jak aplikace funguje, nejde o měření</b>.</p>
+<ul><li>Nelze ji odeslat do přijímače. Řádek jejího cílového přijímače zní <b>Žádný, ukázkový soubor, který nelze odeslat</b>.</li><li>Můžete ji smazat jako každou jinou křivku, z nabídky stránky křivky nebo pomocí <a href="/cs/guide/select-many/">výběru více křivek</a>.</li><li>Nezapočítává se do limitu tří souborů křivek ve verzi Free.</li><li>Její název se řídí jazykem aplikace, dokud ji nepřejmenujete.</li></ul></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Ukázka je vymyšlená. Nehodnoťte podle ní svou místnost a nečekejte, že na ní bude fungovat tlačítko Odeslat.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Import souboru s křivkou</h2></div>
+<div class="feat"><div><p class="lead">Import zkopíruje soubor do knihovny. Použijte jej pro soubor .ady z MultEQ Editor nebo soubor .oca z A1 Evo či AcoustiX. NexusDeck křivky nevytváří; uchovává soubory vytvořené jinými nástroji.</p>
+<ol class="steps"><li><b>Uložte soubor do zařízení.</b> Uložte jej do složky, ke které máte přístup, například Stažené soubory.</li><li><b>Klepněte na Importovat.</b> Je to kulaté tlačítko vpravo dole. Pokud jste smazali všechny křivky, obrazovka zobrazí <b>Zatím žádné křivky</b> a nabídne <b>Přidat křivku</b>, což dělá totéž.</li><li><b>Vyberte soubor.</b> Otevře se systémový výběr souborů. Přejděte do složky a klepněte na soubor. Výběr zobrazuje každý soubor, proto zkontrolujte příponu.</li><li><b>Počkejte na oznámení.</b> Krátký řádek zní <b>Importováno „název“</b> a nový řádek se zobrazí v seznamu.</li></ol>
+<p>Stejné tlačítko <b>Importovat</b> přijímá i soubory měření. NexusDeck se podívá na název souboru a u projektu MultEQ-X na jeho obsah a sám jej zařadí jako křivku nebo jako měření.</p></div>
+<div class="shots one"><img alt="Systémový výběr souborů otevřený ve Stažených souborech, složka NexusDeck, se soubory .ady, .oca a .mqx s velikostmi a časy" srcset="/screenshots/import-01-picker-662.webp 662w, /screenshots/import-01-picker.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-01-picker.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Pokud výběr zavřete bez zvolení souboru, aplikace zobrazí <b>Import zrušen.</b> a nic se nezmění. Pokud výběr u souboru neposkytne umístění, aplikace oznámí, že soubor nelze přečíst. Zkopírujte soubor do složky v zařízení a vyberte jej znovu.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">První soubor</div><h2>Po prvním importu</h2></div>
+<div class="feat rev"><div><p class="lead">Jakmile je křivka v knihovně, změní se knihovna i karta Začínáme.</p>
+<ol class="steps"><li><b>Najděte nový řádek.</b> Zobrazuje štítek formátu (<b>ADY</b> nebo <b>OCA</b>), název, pak zdrojový nástroj, počet kanálů a datum importu, například <b>Audyssey MultEQ Editor - 13 kanálů - 26. 11.</b>.</li><li><b>Zkontrolujte kartu.</b> Krok 1, <b>Přidejte křivku</b>, nyní zobrazuje <b>Hotovo</b>.</li><li><b>Zvolte další krok.</b> Klepnutím na řádek otevřete jeho <a href="/cs/guide/curve-page-and-charts/">stránku křivky</a> nebo klepněte na <b>Otevřít Připojit</b> a spárujte přijímač.</li></ol>
+<p>Pole hledání nyní počítá dvě křivky. Název pochází ze souboru; chcete-li jasnější, přejmenujte jej z nabídky stránky křivky.</p></div>
+<div class="shots one"><img alt="Karta Křivky po prvním importu, řádek Living Room - Main Seat nad ukázkou a Přidejte křivku označené jako Hotovo" srcset="/screenshots/import-02-first-file-662.webp 662w, /screenshots/import-02-first-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-02-first-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Pokud stejnou křivku importujete dvakrát, oznámení zní <b>Již v knihovně: „název“</b>. Druhá kopie se nevytvoří. NexusDeck porovnává soubor, ne jeho název, takže přejmenování kopie nepomůže.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Druhy souborů</div><h2>Jaké druhy souborů lze importovat</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck zařadí každý soubor do jedné ze dvou skupin: křivky, které může přijmout přijímač, a měření, která lze jen zobrazit.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Soubor</th><th>Vytvořeno v</th><th>Zařazeno jako</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey MultEQ Editor</td><td>Křivka, lze odeslat</td></tr><tr><td>.oca</td><td>A1 Evo nebo AcoustiX</td><td>Křivka, lze odeslat do přijímače XT32</td></tr><tr><td>.frd</td><td>Měřicí nástroje</td><td>Měření, otevřít a porovnat</td></tr><tr><td>.txt</td><td>Export z REW</td><td>Měření, otevřít a porovnat</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Měření, otevřít a porovnat</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Měření, otevřít a porovnat</td></tr><tr><td>.mdat</td><td>Projekt REW</td><td>Odmítnuto</td></tr></tbody></table>
+<p>Více se dočtete v <a href="/cs/guide/measurements/">Měření</a> a <a href="/cs/guide/supported-receivers/">Podporované přijímače</a>.</p></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Soubor s příponou, kterou NexusDeck nezná, je odmítnut se zprávou <b>Formát souboru nebyl rozpoznán. Podporováno: .ady, .oca</b>. Měření se špatným rozložením je odmítnuto s důvodem, například řádek, který nešlo přečíst jako čísla.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Odmítnuto</div><h2>Když je import odmítnut</h2></div>
+<div class="feat rev"><div><p class="lead">Odmítnutý soubor se nikdy neimportuje napůl. Zpráva uvede proč a knihovna zůstane, jaká byla.</p>
+<ul><li><b>REW .mdat.</b> <b>NexusDeck nečte projekty REW .mdat. V REW exportujte měření jako .frd nebo jako text a pak importujte tento soubor.</b></li><li><b>Příliš velký.</b> Soubory nad 100 MB se nečtou. Zpráva uvádí název souboru a jeho velikost.</li><li><b>Není projekt.</b> Soubor s názvem .liveproject nebo .mqx, který se nepřečte jako projekt, je odmítnut a nic se neimportuje.</li><li><b>Stejné měření znovu.</b> Aplikace se zeptá <b>Již importováno</b> a nabídne <b>Přeskočit</b> nebo <b>Importovat kopii</b>.</li><li><b>Cokoli jiného.</b> Zpráva začíná <b>Import se nezdařil:</b> a uvede důvod.</li></ul></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Pokud soubor stále selhává, otevřete jej znovu v nástroji, který jej vytvořil, uložte nebo exportujte jej načisto a importujte novou kopii. Stále váznete? Viz <a href="/cs/guide/troubleshooting/">Řešení potíží</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Seznam</div><h2>Čtení seznamu knihovny</h2></div>
+<div class="feat"><div><p class="lead">Když je v knihovně několik souborů, seznam zobrazuje jeden řádek na křivku, nejnovější první, dokud křivku neohodnotíte. Ohodnocené křivky zobrazují počet hvězdiček vpravo na řádku.</p>
+<ol class="steps"><li><b>Projděte řádky.</b> Štítek na první pohled odliší .ady od .oca.</li><li><b>Otevřete křivku.</b> Klepnutím na řádek otevřete její <a href="/cs/guide/curve-page-and-charts/">stránku křivky</a>.</li><li><b>Pracujte s více najednou.</b> Dlouhým stisknutím řádku zahájíte výběr. Viz <a href="/cs/guide/select-many/">Výběr více křivek</a>.</li><li><b>Najděte rychle.</b> Pište do pole hledání nebo klepněte na štítek. Viz <a href="/cs/guide/browse-and-search/">Procházení, hledání a řazení</a>.</li></ol>
+<p>Nadpis <b>Měření</b> je pod křivkami. Uvádí <b>Uchováno pro zobrazení. Měření není křivka a nikdy se neodesílá do přijímače.</b></p></div>
+<div class="shots one"><img alt="Seznam knihovny se čtyřmi křivkami a ukázkou, štítky ADY a OCA, zdrojovým nástrojem, počtem kanálů, datem a hodnocením 4 hvězdičky" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Seznam zobrazuje název, který ukládá NexusDeck, ne název souboru na disku. Pokud si dva řádky jsou podobné, otevřete každý a zkontrolujte zdrojový nástroj a datum importu na jeho <a href="/cs/guide/curve-details/">stránce Podrobnosti</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limit verze Free</div><h2>Tři soubory křivek ve verzi Free</h2></div>
+<div class="feat rev"><div><p class="lead">NexusDeck Free uchovává tři soubory křivek plus ukázku. Měření se nepočítají.</p>
+<ol class="steps"><li><b>Importujte čtvrtou křivku.</b> Místo jejího přidání aplikace otevře list <b>NexusDeck Pro</b>.</li><li><b>Přečtěte si horní řádek.</b> Uvádí <b>NexusDeck Free uchovává tři soubory křivek plus ukázku. Jeden odeberte, nebo odemkněte Pro, abyste mohli uchovávat více.</b></li><li><b>Vyberte.</b> Klepněte na <b>Zavřít</b> a smažte křivku, kterou již nepotřebujete, nebo klepněte na <b>Odemknout Pro</b>. Pokud jste Pro již koupili, klepněte na <b>Obnovit nákupy</b>.</li></ol>
+<p>List také uvádí, co dalšího Pro přidává. Úplná tabulka je na stránce <a href="/cs/guide/free-and-pro/">Free a Pro</a>.</p></div>
+<div class="shots one"><img alt="List NexusDeck Pro s textem, že Free uchovává tři soubory křivek plus ukázku, s tabulkou Free a Pro a tlačítkem Odemknout Pro" srcset="/screenshots/free-10-import-limit-662.webp 662w, /screenshots/free-10-import-limit.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-10-import-limit.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Soubor, který jste zkusili, se nepřidá, dokud je limit dosažen. Smazání ukázky místo neuvolní, protože ukázka žádné nezabírala. Pokud plánujete některé smazat, nejdřív si křivky zálohujte; viz <a href="/cs/guide/library-backup/">Záloha knihovny</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Další cesty dovnitř</div><h2>Otevření souboru z jiné aplikace</h2></div>
+<div class="feat"><div><p class="lead">Tlačítko Importovat funguje na všech platformách. Některé platformy také umožňují, aby jiná aplikace předala soubor do NexusDeck.</p>
+<ul><li><b>Android.</b> Sdílejte soubor .ady, .oca, .liveproject nebo .mqx do NexusDeck, nebo jej otevřete v NexusDeck.</li><li><b>Windows.</b> Otevřete soubor v NexusDeck, nebo jej přetáhněte na okno.</li><li><b>iPhone a iPad.</b> Použijte <b>Importovat</b>. Otevření souboru v NexusDeck z jiné aplikace není na iOS ověřeno a nemusí nic importovat.</li></ul></div>
+</div>
+<div class="note"><b>Co se může pokazit.</b> Neexistuje import z e-mailu ani z webu. Nejdřív přílohu nebo stažený soubor uložte do zařízení a pak použijte <b>Importovat</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Omezení</div><h2>Co knihovna nedělá</h2></div>
+<div class="feat rev"><div><ul><li>Nevytváří, neměří ani nepřepočítává křivku. Uchovává soubory vytvořené jinými nástroji.</li><li>Nikdy neodesílá měření. Do přijímače lze odeslat jen křivky .ady a .oca; viz <a href="/cs/guide/send-to-receiver/">Odeslání do přijímače</a>.</li><li>Nemění soubor, který jste importovali. Poznámky, hodnocení, složky, štítky a úpravy se ukládají vedle něj.</li><li>Smazání křivky ji odstraní jen z knihovny. Původní soubor ve vašem zařízení se nedotkne.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +375,26 @@
       <div class="eyebrow">Časté dotazy</div>
       <h2>Otázky a odpovědi</h2>
     </div>
-    <details open><summary>Jaké soubory mohu importovat?</summary><div class="body">Křivky ve formátech .ady a .oca a měření pouze k zobrazení ve formátech .frd, REW .txt, Dirac .liveproject a MultEQ-X .mqx. Soubor .mdat se odmítne.</div></details>
+    <details open><summary>Jaké soubory mohu importovat?</summary><div class="body">Křivky ve formátech .ady a .oca a měření k otevření a porovnání ve formátech .frd, REW .txt, Dirac Live .liveproject a MultEQ-X .mqx. Projekt REW .mdat se odmítá.</div></details>
     <details><summary>Vytváří NexusDeck křivky?</summary><div class="body">Ne. Ukládá, zobrazuje, porovnává a odesílá soubory vytvořené jinými nástroji, jako jsou MultEQ Editor, A1 Evo a AcoustiX.</div></details>
-    <details><summary>Co když importuji soubor dvakrát?</summary><div class="body">NexusDeck porovná obsah souborů a uvede "Tato křivka už je ve vaší knihovně." Druhou kopii nepřidá.</div></details>
-    <details><summary>Mohu to vyzkoušet bez přijímače?</summary><div class="body">Ano. Funkce <strong>Vyzkoušet demo přijímač</strong> přidá simulovaný Marantz CINEMA 30, který se nedotýká žádné sítě.</div></details>
+    <details><summary>Co když importuji soubor dvakrát?</summary><div class="body">Aplikace zobrazí Již v knihovně a druhou kopii nepřidá. Opakované měření se zeptá, zda Přeskočit, nebo Importovat kopii.</div></details>
+    <details><summary>Kolik křivek mohu uchovávat ve verzi Free?</summary><div class="body">Tři soubory křivek plus ukázku. Měření se nepočítají. Pro uchovává neomezený počet.</div></details>
+    <details><summary>Mohu importovat z e-mailu?</summary><div class="body">Ne. Nejdřív přílohu uložte do zařízení a pak použijte Importovat. Neexistuje import z e-mailu ani z webu.</div></details>
+    <details><summary>Existuje limit velikosti?</summary><div class="body">Ano. Soubory nad 100 MB se nečtou a nic se neimportuje.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Čtěte dál</div><h2>Související příručky</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/cs/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Procházení, vyhledávání a řazení</h3><p>Vyhledávání, filtrační štítky, pořadí řazení, filtr hodnocení a zobrazení mřížky nebo seznamu na kartě Křivky.</p></a>
+      <a class="gcard" href="/cs/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Výběr více křivek</h3><p>Dlouhým stisknutím vyberte více křivek a pak je najednou porovnejte, odstraňte, přesuňte do složky nebo označte štítkem.</p></a>
+      <a class="gcard" href="/cs/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Složky, štítky, hodnocení a poznámky</h3><p>Zařaďte křivku do složky, označte ji štítkem, ohodnoťte ji a napište poznámky na její stránce Podrobnosti.</p></a>
+      <a class="gcard" href="/cs/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Stránka křivky a grafy</h3><p>Stránka křivky: graf, štítky kanálů, odeslání, porovnání, úprava zesílení, export, sdílení a Curve Studio.</p></a>
+      <a class="gcard" href="/cs/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Podrobnosti křivky</h3><p>Stránka Podrobnosti: údaje o souboru, vaše karty a graf filtru, impulsu a skupinového zpoždění pro každý kanál.</p></a>
+      <a class="gcard" href="/cs/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Měření</h3><p>Prohlížejte měření .frd, text REW, Dirac .liveproject a MultEQ-X .mqx a prohlížejte a porovnávejte jejich křivky.</p></a>
+    </div>
   </div>
 </section>
 
@@ -314,7 +424,7 @@
       <a href="https://www.miyarahub.com/terms.html">Podmínky použití</a>
       <a href="/cs/legal/">Právní informace a ochranné známky</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není spojena se společnostmi Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na tomto webu, ani jimi není schválena či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy slouží pouze k označení souborů, které NexusDeck čte, a receiverů a platforem, se kterými funguje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck je nezávislá aplikace a není nijak spojena se společnostmi ani vývojáři Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani s žádnou jinou společností či vývojářem uvedeným na těchto stránkách, nebo jimi podporována či sponzorována. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon a Marantz jsou registrované ochranné známky společnosti Sound United LLC. Dirac a Dirac Live jsou registrované ochranné známky společnosti Dirac Research AB. Apple, iPhone, iPad, Mac, macOS a App Store jsou ochranné známky společnosti Apple Inc. Google Play, Android a Firebase jsou ochranné známky společnosti Google LLC. Microsoft, Windows a Microsoft Store jsou ochranné známky skupiny společností Microsoft. A1 Evo, AcoustiX a REW jsou nástroje nezávislých vývojářů. Všechny názvy se používají pouze k označení souborů, které NexusDeck čte, a přijímačů a platforem, se kterými funguje.</div>
   </div>
 </footer>
 

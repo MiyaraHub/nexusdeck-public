@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Demó vevőkészülék: próbáld ki a NexusDecket AVR nélkül | NexusDeck</title>
+<meta name="description" content="Add hozzá a beépített demó vevőkészüléket, egy alkalmazáson belüli CINEMA 30 készüléket. Nézd meg, mi működik rajta, miért nem használnak fel ingyenes küldést a küldései, és hogyan távolíthatod el a Beállításokban." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="hu_HU" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Demó vevőkészülék: próbáld ki a NexusDecket AVR nélkül | NexusDeck" />
+<meta property="og:description" content="Add hozzá a beépített demó vevőkészüléket, egy alkalmazáson belüli CINEMA 30 készüléket. Nézd meg, mi működik rajta, miért nem használnak fel ingyenes küldést a küldései, és hogyan távolíthatod el a Beállításokban." />
+<meta property="og:url" content="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Demó vevőkészülék: próbáld ki a NexusDecket AVR nélkül | NexusDeck" />
+<meta name="twitter:description" content="Add hozzá a beépített demó vevőkészüléket, egy alkalmazáson belüli CINEMA 30 készüléket. Nézd meg, mi működik rajta, miért nem használnak fel ingyenes küldést a küldései, és hogyan távolíthatod el a Beállításokban." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Kalibrációs könyvtár .ady, .oca, Dirac Live és MultEQ-X fájlokhoz, Denon és Marantz AV-vevőkészülékekhez.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "hu"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "A demó vevőkészülék",
+      "description": "Add hozzá a beépített demó vevőkészüléket, egy alkalmazáson belüli CINEMA 30 készüléket. Nézd meg, mi működik rajta, miért nem használnak fel ingyenes küldést a küldései, és hogyan távolíthatod el a Beállításokban.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "hu",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "A demó vevőkészülék küld valamit a hálózatomra?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem. Az alkalmazáson belül él. A címsora ezt olvassa: \"ezen az alkalmazáson belül, nincs hálózat\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A demóra küldés felhasználja a 15 ingyenes küldésemet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem. A demóra küldés kihagyja az ingyenes küldések számlálóját, és minden hangszóró-előbeállításon nyitva van."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A demó megtartja, amit küldök?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A távolságokat és a szinteket megtartja, a szűrőket nem, és az alkalmazás bezárásakor mindent elfelejt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miért nincs Smart Select a demón?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A demó egy valódi CINEMA 30 mentett válaszait játssza vissza, és ezek a válaszok nem tartalmaznak bemenetet, hangerőt vagy hangzásmódot, így nincs mit menteni vagy előhívni."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A demó beleszámít a Free vevőkészülék-korlátba?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem. A NexusDeck Free egy vevőkészüléket párosít, plusz a demót."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hogyan távolítom el?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Koppints a Beállításokban a \"Demó vevőkészülék eltávolítása\" elemre, vagy a vevőkészülék oldalának menüjében az Eltávolítás elemre."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Hogyan próbáld ki a NexusDecket a demó vevőkészülékkel",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "A Csatlakozás megnyitása",
+      "text": "Koppints a Csatlakozás fülre. Ha semmi sincs párosítva, ez látszik: Még nincs vevőkészülék."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "A demó hozzáadása",
+      "text": "Koppints a Demó vevőkészülék kipróbálása elemre, vagy használd a Beállítások Demó vevőkészülék szakaszát."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Használd",
+      "text": "Ha egy másik vevőkészülék van használatban, koppints a Használd elemre a megerősítésen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Próbálj ki egy küldést",
+      "text": "Nyiss meg egy görbét, és küldd el a demó egy hangszóró-előbeállítására. Nem használ fel ingyenes küldést."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Távolítsd el",
+      "text": "Ha végeztél, koppints a Beállításokban a Demó vevőkészülék eltávolítása elemre."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kezdőlap",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Felhasználói útmutató",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "A demó vevőkészülék",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Ugrás a tartalomhoz</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/hu/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Keresés az útmutatóban..." data-i18n-empty="Nincs találat erre:" data-i18n-language="Nyelv">
+      <a href="/hu/features/">Funkciók</a>
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/guide/free-and-pro/">Ingyenes és Pro</a>
+      <a href="/hu/guide/supported-receivers/">Készülékek</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/" class="cta">Letöltés</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/hu/">Kezdőlap</a> &rsaquo; <a href="/hu/guide/">Felhasználói útmutató</a> &rsaquo; A demó vevőkészülék</div>
+    <div class="eyebrow">Első lépések</div>
+    <h1>A <span class="g">demó vevőkészülék</span></h1>
+    <p>Egy Marantz CINEMA 30, amely egy valódi készülék kiolvasásaiból épült az alkalmazásba. Semmi sem kerül elküldésre a hálózatodra, és amit módosítasz, azt az alkalmazás bezárásakor elfelejti.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mi ez?</div><h2>Egy vevőkészülék az alkalmazáson belül</h2></div>
+<div class="feat"><div><p class="lead">A demó vevőkészülék lehetővé teszi, hogy minden képernyőt kipróbálj, mielőtt támogatott vevőkészüléked lenne, vagy anélkül, hogy a sajátodhoz nyúlnál. A Beállítások így írja le: "Egy Marantz&reg; CINEMA 30 ezen az alkalmazáson belül, egy valódi készülék kiolvasásaiból építve. Semmi sem kerül elküldésre vevőkészülékre vagy a hálózatodra, és amit módosítasz rajta, azt az alkalmazás bezárásakor elfelejti." Az útmutató képernyőképei ebből származnak.</p><ol class="steps"><li><b>Ismerd fel.</b> <b>Marantz CINEMA 30 (DEMO)</b> néven szerepel, a <b>ezen az alkalmazáson belül, nincs hálózat</b> címsorral.</li><li><b>Nézd a badge-et.</b> A vevőkészülék-lap <b>DEMO</b> badge-et mutat hozzá, a valódi vevőkészülékhez pedig <b>LIVE</b> badge-et.</li><li><b>Használd az Előbeállítások fület.</b> Ha a demó van használatban, a fül két hangszóró-előbeállítást, Mentéseket, Előbeállítások összehasonlítását és Hangszóróbeállításokat mutat.</li></ol></div><div class="shots one"><img alt="Telefonos Előbeállítások fül a használatban lévő demó vevőkészülékkel, aktív 2. előbeállítással, az 1. előbeállítás Aktívvá tétele gombjával, valamint a Mentések, Összehasonlítás és Hangszóróbeállítások sorokkal" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A demó egy valódi CINEMA 30 mentett kiolvasásaiból válaszol. Nem a te vevőkészülékeden fut, ezért az értékei semmit sem mondanak a szobádról. Az alkalmazás bezárásakor elvész, amit módosítottál rajta.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Különböztesd meg</div><h2>Hogyan különböztesd meg a demót a valódi vevőkészüléktől</h2></div>
+<div><p class="lead">Az alkalmazás mindenhol megjelöli a demót, ahol megjelenik, így mindig tudod, mikor megy a küldés egyáltalán nem vevőkészülékre.</p><ol class="steps"><li><b>Csatlakozás fül.</b> A sora ezt olvassa: <b>ezen az alkalmazáson belül, nincs hálózat</b>, utána az aktív előbeállítással.</li><li><b>Vevőkészülék-lap.</b> A <b>DEMO</b> badge tippje: "Az alkalmazásba épített demó vevőkészülék. Semmi sem kerül elküldésre a hálózaton." A valódi vevőkészülék <b>LIVE</b> jelölést mutat.</li><li><b>Vevőkészülék oldala.</b> A kártya így kezdődik: <b>Beépített demó válaszolt</b>. Lásd: <a href="/hu/guide/receiver-page/">Vevőkészülék részletei</a>.</li><li><b>Küldési és mentési célok.</b> A demó neve: "Marantz CINEMA 30 (DEMO, ezen az alkalmazáson belül, nincs hálózat)".</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Ha egy lap vagy oldal ezek egyik jelölését sem mutatja, valódi vevőkészüléket nézel. Küldés előtt ellenőrizd a vevőkészülék-badge-et a <a href="/hu/guide/top-bar/">felső sávban</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hozzáadás</div><h2>A demó hozzáadása a Csatlakozás fülről</h2></div>
+<div class="feat rev"><div><p class="lead">A leggyorsabb út az üres Csatlakozás fül, vagy az Első lépések kártya az Előbeállításokon és a Görbéken.</p><ol class="steps"><li><b>Nyisd meg a Csatlakozást.</b> Koppints a <b>Csatlakozás</b> fülre. Ha semmi sincs párosítva, ez látszik: <b>Még nincs vevőkészülék</b>.</li><li><b>Koppints a Demó vevőkészülék kipróbálása elemre.</b> A <b>Készülékem keresése</b> alatt van. Az Első lépések kártyán ugyanez a gomb van.</li><li><b>Olvasd el az üzenetet.</b> "Demó vevőkészülék hozzáadva. Az alkalmazáson belül él; semmi sem kerül elküldésre valódi vevőkészülékre."</li><li><b>Nyisd meg az Előbeállításokat.</b> A demó most használatban van. Az Első lépések kártyán a 2. lépés ezt mutatja: <b>Párosítsd a saját vevőkészülékedet</b>.</li></ol></div><div class="shots one"><img alt="Telefonos Előbeállítások fül közvetlenül a demó hozzáadása után, a Demó vevőkészülék hozzáadva üzenettel, és az Első lépések 2. lépésével, amely ezt olvassa: Párosítsd a saját vevőkészülékedet" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> Ha a demó már párosítva van, ezt látod: "A demó vevőkészülék már szerepel a listádon." Ha nem sikerül, ezt: "A demó vevőkészüléket nem sikerült hozzáadni." Próbáld újra a Beállítások Demó vevőkészülék szakaszából.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hozzáadás a Beállításokból</div><h2>A demó hozzáadása vagy eltávolítása a Beállításokban</h2></div>
+<div class="feat"><div><p class="lead">A Beállításokban van egy <b>Demó vevőkészülék</b> szakasz. A demó leírását és egy gombot mutat. Ha nincs demó párosítva, a gomb <b>Demó vevőkészülék kipróbálása</b>. Ha a demó párosítva van, <b>Demó vevőkészülék eltávolítása</b>.</p><ol class="steps"><li><b>Nyisd meg a Beállításokat.</b> Koppints a fogaskerékre a felső sáv jobb oldalán.</li><li><b>Görgess a Demó vevőkészülékhez.</b> A NexusDeck Pro szakasz után következik.</li><li><b>Koppints a gombra.</b> A hozzáadás ugyanazt az üzenetet mutatja, mint a Csatlakozás. Az eltávolítás ezt mutatja: "Demó vevőkészülék eltávolítva."</li></ol></div><div class="shots one"><img alt="Telefonos Beállítások Free verzióban a NexusDeck Pro táblázattal, alatta a Demó vevőkészülék kártyával és a Demó vevőkészülék eltávolítása gombbal" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A Free csomag egy vevőkészüléket párosít, plusz a demót. A demó ebben a számlálásban soha nem veszi át a saját vevőkészüléked helyét. Lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a> és <a href="/hu/guide/settings-and-about/">Beállítások és Névjegy</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Már párosítva</div><h2>Amikor a saját vevőkészüléked van használatban</h2></div>
+<div><p class="lead">Ha akkor adod hozzá a demót, amikor egy másik vevőkészülék van használatban, a demó nem veszi át a helyét. Az ezt megerősítő üzenetben van egy <b>Használd</b> gomb.</p><ol class="steps"><li><b>Add hozzá a demót.</b> Használd a Beállításokat vagy a Csatlakozás fület.</li><li><b>Koppints a Használd elemre.</b> Ezt látod: "A demó vevőkészülék most a használatban lévő vevőkészülék."</li><li><b>Válts vissza.</b> Nyisd meg a vevőkészülék-badge-et a felső sávban, és válaszd a saját vevőkészülékedet, vagy használd a <b>Ezen vevőkészülék használata</b> elemet a során a Csatlakozásban. Lásd: <a href="/hu/guide/top-bar/">Felső sáv és vevőkészülék-lap</a>.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Mielőtt bármit elküldesz, ellenőrizd, melyik vevőkészülék van használatban. A küldési lap a demót listázza először, "Marantz CINEMA 30 (DEMO, ezen az alkalmazáson belül, nincs hálózat)" néven, a valódi vevőkészülékeket pedig LIVE jelöléssel.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mi működik</div><h2>Mit tehetsz a demón</h2></div>
+<div><p class="lead">A feltöltések, az előbeállítás-váltás, a Frissítés és a Dirac Live kártya ugyanazt a kódot futtatja a demón, mint egy valódi vevőkészüléken. Küldhetsz görbét, megnézheted a keletkező mentést, megnyithatod az Előbeállítások összehasonlítását, és olvashatod a Hangszóróbeállításokat.</p><ol class="steps"><li><b>Küldj görbét.</b> Nyiss meg egy fájlt, és küldd el egy hangszóró-előbeállításra. A megerősítő szöveg szerint a küldés az alkalmazáson belül marad, és nem ér el egyetlen vevőkészüléket sem. Lásd: <a href="/hu/guide/send-to-receiver/">Görbe küldése vevőkészülékre</a>.</li><li><b>Nézd meg a mentést.</b> Minden .ady vagy .oca küldés előbb mentést készít. Nyisd meg a <b>Mentések</b> részt az Előbeállítások fülön. Lásd: <a href="/hu/guide/presets-and-backups/">Hangszóró-előbeállítások és mentések</a>.</li><li><b>Olvasd a hangszórókat.</b> A <b>Hangszóróbeállítások</b> a demó értékeit mutatja, "A beépített demóból" jelöléssel. Lásd: <a href="/hu/guide/speaker-settings/">Hangszóróbeállítások</a>.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> A demó megtartja a távolságokat és a szinteket, de a szűrőket nem. Az elküldött görbe nem szűrőként tárolódik, és az alkalmazás bezárásakor minden elfelejtődik.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ingyenes küldések</div><h2>A demóra küldések nem használják fel az ingyenes küldéseidet</h2></div>
+<div><p class="lead">A NexusDeck Free élete során 15 küldést enged, csak az 1. hangszóró-előbeállításra. A demó vevőkészülékre küldés kihagyja ezt a számlálót. Az 1. előbeállítás korlátját is kihagyja, így a demó minden hangszóró-előbeállításon nyitva van.</p><ol class="steps"><li><b>Gyakorolj szabadon.</b> Küldj a demó 1. vagy 2. előbeállítására, ahányszor csak szeretnél.</li><li><b>Nézd a számlálót.</b> A Beállítások mutatja, hány a 15 ingyenes küldésből fel van használva. A demóra küldés ezt nem változtatja.</li><li><b>Küldj a saját vevőkészülékedre.</b> Minden befejezett, valódi vevőkészülékre küldés egyszer számít Free verzióban.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> Az Első lépések 3. lépését egy demóra küldés nem jelöli késznek. A valódi vevőkészüléked megtartja a Free korlátokat. Lásd: <a href="/hu/guide/free-and-pro/">Free és Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nincs a demón</div><h2>Mit nem kínál a demó</h2></div>
+<div class="feat rev"><div><p class="lead">Egyes funkciókhoz valódi vevőkészülék kell, és a demóhoz nem érhetők el: a Diagnosztikai vizsgálat, a <b>Készülékem megtalálása</b> és a Quick / Smart Select. A Smart Select megnyitása a demón ezt mutatja: "A Smart Select nem érhető el a demó vevőkészüléken".</p><ol class="steps"><li><b>Olvasd el az okot.</b> "A demó vevőkészülék egy valódi CINEMA 30 mentett válaszait játssza vissza. Ezek a válaszok nem tartalmaznak bemenetet, hangerőt vagy hangzásmódot, így itt nincs mit menteni vagy előhívni."</li><li><b>Párosítsd a sajátodat.</b> Koppints a <b>Párosítsd a saját vevőkészülékedet</b> elemre a Csatlakozásra lépéshez. Lásd: <a href="/hu/guide/connect-a-receiver/">Vevőkészülék csatlakoztatása</a>.</li></ol></div><div class="shots one"><img alt="Telefonos Smart Select képernyő a demóhoz, amely elmagyarázza, hogy nem érhető el a demó vevőkészüléken, egy Párosítsd a saját vevőkészülékedet gombbal" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mi romolhat el.</b> A hangszóró-előbeállítás váltása a felső sávból a demó használata mellett is Pro funkció. Free verzióban az előbeállítás-badge a Pro lapot nyitja meg. A demó semmilyen Pro funkciót nem old fel.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Távolítsd el</div><h2>A demó vevőkészülék eltávolítása</h2></div>
+<div><p class="lead">A demót bármikor eltávolíthatod. Az eltávolítás semmit sem változtat egyetlen valódi vevőkészüléken sem.</p><ol class="steps"><li><b>A Beállításokból.</b> Nyisd meg a fogaskereket, és koppints a <b>Demó vevőkészülék eltávolítása</b> elemre a Demó vevőkészülék szakaszban.</li><li><b>Vagy a vevőkészülék oldaláról.</b> A Csatlakozásban nyisd meg a demó sorát a Párosított vevőkészülékek alatt, nyisd meg a menüt, és koppints az <b>Eltávolítás</b> elemre. Lásd: <a href="/hu/guide/receiver-page/">Vevőkészülék részletei</a>.</li><li><b>Ellenőrizd az üzenetet.</b> Ezt látod: "Demó vevőkészülék eltávolítva." Ugyanúgy add vissza, ahogy hozzáadtad.</li></ol></div>
+<div class="note"><b>Mi romolhat el.</b> A demón készített mentések az eltávolítás után nem nyithatók meg, akkor sem, ha újra hozzáadod. Soha nem voltak valódi vevőkészüléken.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Gyakori kérdések</div>
+      <h2>Kérdések és válaszok</h2>
+    </div>
+    <details open><summary>A demó vevőkészülék küld valamit a hálózatomra?</summary><div class="body">Nem. Az alkalmazáson belül él. A címsora ezt olvassa: "ezen az alkalmazáson belül, nincs hálózat".</div></details>
+    <details><summary>A demóra küldés felhasználja a 15 ingyenes küldésemet?</summary><div class="body">Nem. A demóra küldés kihagyja az ingyenes küldések számlálóját, és minden hangszóró-előbeállításon nyitva van.</div></details>
+    <details><summary>A demó megtartja, amit küldök?</summary><div class="body">A távolságokat és a szinteket megtartja, a szűrőket nem, és az alkalmazás bezárásakor mindent elfelejt.</div></details>
+    <details><summary>Miért nincs Smart Select a demón?</summary><div class="body">A demó egy valódi CINEMA 30 mentett válaszait játssza vissza, és ezek a válaszok nem tartalmaznak bemenetet, hangerőt vagy hangzásmódot, így nincs mit menteni vagy előhívni.</div></details>
+    <details><summary>A demó beleszámít a Free vevőkészülék-korlátba?</summary><div class="body">Nem. A NexusDeck Free egy vevőkészüléket párosít, plusz a demót.</div></details>
+    <details><summary>Hogyan távolítom el?</summary><div class="body">Koppints a Beállításokban a "Demó vevőkészülék eltávolítása" elemre, vagy a vevőkészülék oldalának menüjében az Eltávolítás elemre.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Olvasson tovább</div><h2>Kapcsolódó útmutatók</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/hu/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Telepítés és első indítás</h3><p>Telepítsd az alkalmazást, válaszolj az összeomlási jelentés kérdésére, és használd az Első lépések kártyát és a Súgót.</p></a>
+      <a class="gcard" href="/hu/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>A négy fül</h3><p>Előbeállítások, Görbék, Mentés és Csatlakozás, a fogaskerék, a felső sáv, és hogyan változik az elrendezés táblagépen.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Minden kalibráció egy helyen</h2>
+    <p class="lead" style="margin:0 auto 26px">A NexusDeck Androidra, iPhone-ra, iPadre, Macre és Windowsra érkezik. Nézze meg, hol tart az egyes áruház.</p>
+    <div class="badges">
+      <a class="store" href="/hu/download/#google-play" data-store="google-play"><span class="sk">Hamarosan itt:</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/hu/download/#app-store" data-store="app-store"><span class="sk">Hamarosan itt:</span><span class="sn">App Store</span></a>
+      <a class="store" href="/hu/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Hamarosan itt:</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/hu/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Hamarosan itt:</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/hu/guide/">Felhasználói útmutató</a>
+      <a href="/hu/faq/">GYIK</a>
+      <a href="/hu/download/">Letöltés</a>
+      <a href="/hu/guide/troubleshooting/">Hibaelhárítás</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Támogatás</a>
+      <a href="/hu/guide/privacy-and-data/">Adatvédelem és adatok</a>
+      <a href="https://www.miyarahub.com/privacy.html">Adatvédelmi irányelvek</a>
+      <a href="https://www.miyarahub.com/terms.html">Felhasználási feltételek</a>
+      <a href="/hu/legal/">Jogi információk és védjegyek</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. A NexusDeck független alkalmazás, és nem áll kapcsolatban a Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft vagy az oldalon említett bármely más vállalattal vagy fejlesztővel, azok nem támogatják és nem szponzorálják. Az Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon és Marantz a Sound United LLC bejegyzett védjegyei. A Dirac és a Dirac Live a Dirac Research AB bejegyzett védjegyei. Az Apple, iPhone, iPad, Mac, macOS és App Store az Apple Inc. védjegyei. A Google Play, Android és Firebase a Google LLC védjegyei. A Microsoft, Windows és Microsoft Store a Microsoft vállalatcsoport védjegyei. Az A1 Evo, AcoustiX és REW független fejlesztők eszközei. Minden név kizárólag azon fájlok, vevőkészülékek és platformok azonosítására szolgál, amelyekkel a NexusDeck dolgozik.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

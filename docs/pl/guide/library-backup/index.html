@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kopia zapasowa i przywracanie biblioteki - NexusDeck</title>
-<meta name="description" content="Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro." />
+<title>Kopia zapasowa i przywracanie biblioteki krzywych | NexusDeck</title>
+<meta name="description" content="Na karcie Kopia zapasowa w NexusDeck, Utwórz kopię teraz zapisuje plik .ndbackup, Przywróć z kopii scala lub zastępuje bibliotekę, a Zapisane kopie wyświetla kopie presetów." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Kopia zapasowa i przywracanie biblioteki - NexusDeck" />
-<meta property="og:description" content="Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro." />
+<meta property="og:title" content="Kopia zapasowa i przywracanie biblioteki krzywych | NexusDeck" />
+<meta property="og:description" content="Na karcie Kopia zapasowa w NexusDeck, Utwórz kopię teraz zapisuje plik .ndbackup, Przywróć z kopii scala lub zastępuje bibliotekę, a Zapisane kopie wyświetla kopie presetów." />
 <meta property="og:url" content="https://nexusdeck.app/pl/guide/library-backup/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kopia zapasowa i przywracanie biblioteki - NexusDeck" />
-<meta name="twitter:description" content="Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro." />
+<meta name="twitter:title" content="Kopia zapasowa i przywracanie biblioteki krzywych | NexusDeck" />
+<meta name="twitter:description" content="Na karcie Kopia zapasowa w NexusDeck, Utwórz kopię teraz zapisuje plik .ndbackup, Przywróć z kopii scala lub zastępuje bibliotekę, a Zapisane kopie wyświetla kopie presetów." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Biblioteka plików kalibracji dla amplitunerów AV Denon i Marantz.",
+      "description": "Biblioteka kalibracji dla plików .ady, .oca, Dirac Live i MultEQ-X, przeznaczona dla amplitunerów AV Denon i Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-backup/#article",
       "headline": "Zrób kopię biblioteki w jednym pliku",
-      "description": "Utwórz kopię biblioteki NexusDeck w jednym pliku .ndbackup i przywróć ją przez Merge lub Replace. Kopia zapasowa i przywracanie to funkcja Pro.",
+      "description": "Na karcie Kopia zapasowa w NexusDeck, Utwórz kopię teraz zapisuje plik .ndbackup, Przywróć z kopii scala lub zastępuje bibliotekę, a Zapisane kopie wyświetla kopie presetów.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -146,7 +146,8 @@
       "about": {
         "@id": "https://nexusdeck.app/#app"
       },
-      "inLanguage": "pl"
+      "inLanguage": "pl",
+      "image": "https://nexusdeck.app/screenshots/backuptab-01-top.webp"
     }
   ]
 }
@@ -159,10 +160,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Jaki plik tworzy kopia zapasowa?",
+      "name": "Jaki plik tworzy Utwórz kopię teraz?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Plik .ndbackup zawierający Twoje pliki, pomiary, notatki, foldery i tagi."
+        "text": "Plik .ndbackup zawierający każdą zaimportowaną krzywą bajt w bajt, każdy pomiar, metadane biblioteki, foldery i tagi, edycje krzywych, nazwy presetów oraz kopie zapasowe presetów."
       }
     },
     {
@@ -170,24 +171,78 @@
       "name": "Jaka jest różnica między Merge a Replace?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Merge zachowuje bibliotekę i dodaje to, co nowe. Replace najpierw czyści bibliotekę, a potem odbudowuje ją z kopii."
+        "text": "Scalenie zachowuje lokalną bibliotekę i dodaje wszystko, co nowe. Zastąpienie najpierw usuwa z tego urządzenia każdą krzywą, pomiar, folder i tag, a potem odbudowuje bibliotekę z kopii. Zastąpienia nie można cofnąć."
       }
     },
     {
       "@type": "Question",
-      "name": "Czy kopia zapasowa jest darmowa?",
+      "name": "Czy kopia zapasowa biblioteki jest bezpłatna?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie. Eksport i przywracanie plików .ndbackup należą do Pro."
+        "text": "Nie. Eksport i przywracanie plików .ndbackup to funkcja Pro. Kopia tworzona przed każdym wysłaniem jest dostępna w Free i Pro."
       }
     },
     {
       "@type": "Question",
-      "name": "Czy kopia zawiera moje pomiary?",
+      "name": "Czy mogę przywrócić kopię zapasową presetu głośników do amplitunera?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tak, łącznie z projektami Dirac Live i MultEQ-X."
+        "text": "Na razie nie. Każda kopia presetu pokazuje Przywracanie niedostępne wraz z listą wartości, których aplikacja nie może zapisać z powrotem. Przywrócenie biblioteki tylko wprowadza rekordy kopii z powrotem do aplikacji."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Dlaczego nazwy presetów nie zostały zastosowane po przywróceniu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wymagają sparowanego amplitunera tego samego modelu. Sparuj go w Połącz, a potem przywróć ponownie przez Scal."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-backup/#howto",
+  "name": "Jak utworzyć kopię zapasową i przywrócić bibliotekę NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Otwórz Kopię zapasową",
+      "text": "Dotknij Kopia zapasowa na dolnym pasku lub bocznym pasku."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Dotknij Utwórz kopię teraz",
+      "text": "Na karcie EKSPORTUJ BIBLIOTEKĘ dotknij Utwórz kopię teraz i przeczytaj okno Eksportuj bibliotekę."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Wyeksportuj plik",
+      "text": "Dodaj opcjonalną notatkę, dotknij Eksportuj .ndbackup i w arkuszu udostępniania wybierz, dokąd trafi plik."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Rozpocznij przywracanie",
+      "text": "Dotknij Przywróć z kopii i wybierz Scal z .ndbackup lub Zastąp przez .ndbackup."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Wybierz i potwierdź",
+      "text": "Wybierz plik .ndbackup, sprawdź podgląd Przywrócić tę kopię? i dotknij Przywróć."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Przeczytaj raport",
+      "text": "Sprawdź liczby oraz to, czy nazwy presetów i kopie presetów zostały zastosowane."
     }
   ]
 }
@@ -212,7 +267,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Kopia zapasowa biblioteki",
+      "name": "Zakładka Kopia zapasowa",
       "item": "https://nexusdeck.app/guide/library-backup/"
     }
   ]
@@ -227,6 +282,7 @@
     <a class="brand" href="/pl/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Przeszukaj przewodnik..." data-i18n-empty="Brak wyników dla" data-i18n-language="Język">
+      <a href="/pl/features/">Funkcje</a>
       <a href="/pl/guide/">Przewodnik użytkownika</a>
       <a href="/pl/guide/free-and-pro/">Bezpłatna i Pro</a>
       <a href="/pl/guide/supported-receivers/">Amplitunery</a>
@@ -239,40 +295,52 @@
 
 <div class="hero">
   <div class="wrap">
-    <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Kopia zapasowa biblioteki</div>
+    <div class="crumb"><a href="/pl/">Strona główna</a> &rsaquo; <a href="/pl/guide/">Przewodnik użytkownika</a> &rsaquo; Karta Kopia zapasowa</div>
     <div class="eyebrow">Kopia zapasowa</div>
     <h1>Zrób kopię biblioteki <span class="g">w jednym pliku</span></h1>
-    <p>Jeden plik .ndbackup zawiera krzywe, pomiary, foldery i tagi. Kopia zapasowa i przywracanie należą do Pro.</p>
+    <p>Karta Kopia zapasowa zapisuje krzywe, pomiary, foldery, tagi i kopie presetów w jednym pliku .ndbackup i odczytuje go z powrotem przez Scal lub Zastąp. Obie funkcje są częścią Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Kopia zapasowa</div>
-      <h2>Zrób kopię teraz</h2>
-    </div>
-<p class="lead">Otwórz kartę <strong>Backup</strong> i dotknij <strong>Back up now</strong>. Możesz też użyć <strong>Export library</strong> i <strong>Export .ndbackup</strong>, a potem udostępnić plik na dysk, e-mailem lub w dowolnej chmurze.</p><p class="lead">Plik zawiera:</p><ul><li>Każdy zaimportowany plik, bajt po bajcie.</li><li>Każdy pomiar, w tym projekty Dirac Live i MultEQ-X.</li><li>Szczegóły biblioteki, takie jak wyświetlana nazwa, narzędzie źródłowe i notatki.</li><li>Twoje foldery i tagi.</li><li>Wersję formatu, aby późniejsza aplikacja mogła go przywrócić.</li><li>Kopie zapasowe presetów amplitunera.</li></ul><p class="lead"><strong>Saved backups</strong> wymienia kopie przechowywane na urządzeniu. Gdy plik jest gotowy, aplikacja pokazuje <strong>Backup ready at</strong> i miejsce, w którym jest.</p><p class="lead">Jeśli plik nie został udostępniony, aplikacja o tym informuje i ostrzega, że plik może być niekompletny. W obu przypadkach biblioteka nie jest zmieniana.</p><p class="lead">Ustawienia mają opcję <strong>Delete all data</strong>. Usuwa bibliotekę, foldery, tagi, pomiary i pliki kopii zapasowych, więc najpierw zachowaj kopię .ndbackup na dysku lub w chmurze. Zrób kopię także przed użyciem Replace.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Przywracanie</div>
-      <h2>Merge lub Replace</h2>
-    </div>
-<p class="lead">Dotknij <strong>Pick .ndbackup</strong> i wybierz plik. Przywracanie najpierw pyta i pokazuje, co się zmieni. Komunikat <strong>Restore this backup?</strong> pokazuje, kiedy utworzono kopię.</p><ul><li><strong>Merge from .ndbackup</strong> zachowuje lokalną bibliotekę i dodaje wszystko, co nowe.</li><li><strong>Replace with .ndbackup</strong> najpierw czyści wszystko. Komunikat <strong>Replace library?</strong> ostrzega, że tego nie można cofnąć.</li></ul><p class="lead">Jeśli przywracanie się nie zakończy, aplikacja o tym informuje. Przy Replace biblioteka mogła już zostać opróżniona lub przywrócona tylko częściowo.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Presety amplitunera</div>
-      <h2>Kopie zapasowe presetów</h2>
-    </div>
-<p class="lead">Kopie presetów pobrane z amplitunera są przechowywane na tym urządzeniu i podróżują wewnątrz pliku .ndbackup. Przywrócenie umieszcza je z powrotem na sparowanym amplitunerze tego samego modelu.</p><p class="lead">Kopia zapasowa i przywracanie to funkcja Pro. Bez Pro biblioteka na urządzeniu nie jest zmieniana. Zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zakładka Kopia zapasowa</div><h2>Co zawiera karta Kopia zapasowa</h2></div>
+<div class="feat"><div><p class="lead">Kopia zapasowa to trzecia z czterech kart. Zawiera trzy rzeczy: kartę <b>EKSPORTUJ BIBLIOTEKĘ</b>, która zapisuje całą bibliotekę w jednym pliku .ndbackup, listę <b>ZAPISANE KOPIE</b> z najnowszą kopią presetu głośników używanego amplitunera oraz dwa wiersze na dole, <b>Otwórz kopie presetów</b> i <b>Przywróć z kopii</b>. Zrzuty ekranu na tej stronie pochodzą z wbudowanego amplitunera demonstracyjnego, pokazanego jako Marantz CINEMA 30 (DEMO).</p><ol class="steps"><li><b>Otwórz kartę.</b> Dotknij <b>Kopia zapasowa</b> na dolnym pasku w telefonie albo na bocznym pasku w tablecie lub szerokim oknie.</li><li><b>Przeczytaj górną kartę.</b> <b>EKSPORTUJ BIBLIOTEKĘ</b> brzmi „Krzywe, pomiary, foldery, tagi i kopie presetów w jednym pliku” i zawiera przycisk <b>Utwórz kopię teraz</b>.</li><li><b>Sprawdź listę.</b> <b>ZAPISANE KOPIE</b> pokazuje jeden wiersz na Speaker Preset używanego amplitunera, z czasem jego najnowszej kopii.</li><li><b>Idź dalej.</b> Użyj <b>Otwórz kopie presetów</b>, aby zobaczyć pełną historię, albo <b>Przywróć z kopii</b>, aby wczytać plik .ndbackup z powrotem.</li></ol></div>
+<div class="shots one"><img alt="Karta Kopia zapasowa z kartą Eksportuj bibliotekę, przyciskiem Utwórz kopię teraz, dwoma zapisanymi wierszami Speaker Preset i wierszem Otwórz kopie presetów" srcset="/screenshots/backuptab-01-top-662.webp 662w, /screenshots/backuptab-01-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-01-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Systemowy przycisk wstecz na karcie Kopia zapasowa zwraca do Presetów, a nie do ekranu, z którego przyszedłeś. Dwie różne rzeczy nazywają się tu kopią zapasową: plik .ndbackup to kopia biblioteki, a kopia presetu to kopia ustawień Speaker Preset amplitunera. Są wyjaśnione na tej stronie i na stronie <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Eksport</div><h2>Utwórz kopię teraz: eksport biblioteki</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Utwórz kopię teraz</b> zapisuje jeden plik .ndbackup i przekazuje go do arkusza udostępniania urządzenia, więc możesz zapisać go na dysku, w folderze chmury lub w innej aplikacji. Użyj tego przed przejściem na nowy telefon, przed <a href="/pl/guide/settings-and-about/">Usuń wszystkie dane</a> albo w dowolnym momencie, gdy dodasz pliki, których nie chcesz stracić.</p><ol class="steps"><li><b>Dotknij Utwórz kopię teraz.</b> Znajduje się na karcie <b>EKSPORTUJ BIBLIOTEKĘ</b> u góry karty.</li><li><b>Przeczytaj okno.</b> <b>Eksportuj bibliotekę</b> informuje, że „Spakuje każdą krzywą, pomiar, folder i tag do pliku .ndbackup”, i wymienia, co jest zawarte.</li><li><b>Dodaj notatkę, jeśli chcesz.</b> Pole <b>Notatka do tej kopii (opcjonalnie)</b> przyjmuje do 280 znaków. Licznik pod nim pokazuje, ile zostało.</li><li><b>Dotknij Eksportuj .ndbackup.</b> Aplikacja pokazuje „Kopia gotowa w” z lokalizacją pliku, a potem otwiera arkusz udostępniania. <b>Anuluj</b> zamyka okno bez zapisywania czegokolwiek.</li><li><b>Wybierz, dokąd trafi.</b> W arkuszu udostępniania wybierz dysk, aplikację chmurową, aplikację pocztową lub menedżer plików.</li></ol></div>
+<div class="shots one"><img alt="Okno Eksportuj bibliotekę z listą zawartości .ndbackup, notatką o kopiach presetów, pustym polem notatki i przyciskiem Eksportuj .ndbackup" srcset="/screenshots/backuptab-02-export-662.webp 662w, /screenshots/backuptab-02-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-02-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli udostępnianie się nie zakończy, aplikacja informuje „Kopia nie została udostępniona, a jej plik może być niekompletny. Twoja biblioteka nie została zmieniona.” Uruchom <b>Utwórz kopię teraz</b> ponownie. Na iPhonie, iPadzie i Macu okno wymienia także AirDrop jako miejsce wysłania pliku.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zawartość</div><h2>Co zawiera plik .ndbackup</h2></div>
+<div><p class="lead">Okno <b>Eksportuj bibliotekę</b> wymienia zawartość słowami aplikacji. Każda pozycja jest kopią; eksport nie zmienia biblioteki na urządzeniu.</p><table class="t" style="margin-top:14px"><thead><tr><th>Wiersz w oknie</th><th>Co obejmuje</th></tr></thead><tbody><tr><td>Każdy zaimportowany plik, bajt w bajt</td><td>Twoje krzywe .ady i .oca dokładnie takie, jak zaimportowane</td></tr><tr><td>Każdy pomiar, w tym projekty Dirac Live i MultEQ-X</td><td>Pliki .frd, REW .txt, .liveproject i .mqx z <a href="/pl/guide/measurements/">Pomiary</a></td></tr><tr><td>Metadane biblioteki (nazwa wyświetlana, narzędzie źródłowe, notatki)</td><td>Nazwy i notatki ustawione na <a href="/pl/guide/curve-page-and-charts/">stronie krzywej</a></td></tr><tr><td>Twoje foldery i tagi</td><td>Wszystko z <a href="/pl/guide/folders-tags-search/">Foldery, tagi i wyszukiwanie</a></td></tr><tr><td>Wersja formatu, aby późniejsza aplikacja mogła ją przywrócić</td><td>Pozwala nowszemu NexusDeck odczytać starszą kopię</td></tr></tbody></table><p style="margin-top:14px">Edycje krzywych podróżują z krzywą, do której należą, więc cięcia wzmocnienia zapisane w <a href="/pl/guide/edit-gains/">Edytuj wzmocnienia</a> wracają razem z plikiem. Nazwy presetów głośników i kopie presetów także są zapisywane, według modelu amplitunera. Pod listą okno informuje: „Są przechowywane na tym urządzeniu i zapisywane także w powyższym eksporcie .ndbackup. Przywrócenie umieszcza je z powrotem na sparowanym amplitunerze tego samego modelu.” To sformułowanie aplikacji. W praktyce przywrócenie biblioteki wprowadza te rekordy kopii z powrotem na listę w aplikacji dla sparowanego amplitunera tego samego modelu. Nie zapisuje niczego w amplitunerze, a zapisanie kopii presetu z powrotem w amplitunerze nie jest dziś dostępne.</p></div>
+<div class="note"><b>Co może pójść nie tak.</b> Plik .ndbackup zawiera pliki, a nie Twój zakup. Pro jest powiązane z kontem w sklepie i wraca przez <b>Przywróć zakupy</b>, zobacz <a href="/pl/guide/free-and-pro/">Free i Pro</a>. Licznik bezpłatnych wysłań również nie jest w pliku.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Zapisane kopie</div><h2>Lista Zapisane kopie</h2></div>
+<div><p class="lead"><b>ZAPISANE KOPIE</b> to krótki widok używanego amplitunera. Każdy Speaker Preset dostaje jeden wiersz z najnowszą kopią, na przykład „Speaker Preset 1” oraz znacznik czasu i „zapisano ustawienia głośników”. Aplikacja tworzy ją przed każdym wysłaniem pliku .ady lub .oca, a Ty możesz utworzyć własną przez <b>Utwórz kopię teraz</b> na ekranie kopii presetów.</p><ol class="steps"><li><b>Wybierz amplituner.</b> Lista dotyczy amplitunera wskazanego na górnym pasku. Dotknij nazwy, aby wybrać inny, gdy sparowano więcej niż jeden.</li><li><b>Przeczytaj wiersze.</b> Każdy wiersz podaje preset i czas zapisu.</li><li><b>Przeczytaj element przywracania.</b> Dziś każda kopia presetu pokazuje <b>Przywracanie niedostępne</b>. Dotknij go, aby zobaczyć listę wartości, których aplikacja nie może zapisać z powrotem bez ich zmyślania.</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Bez sparowanego amplitunera karta informuje „Nie sparowano jeszcze amplitunera. Aplikacja zapisuje kopię ustawień Speaker Preset przed każdym wysłaniem.” Przy amplitunerze bez żadnych wysłań informuje „Brak kopii. Aplikacja zapisuje jedną przed każdym wysłaniem do tego amplitunera.” Wiersz stopki „Przywracanie najpierw pyta i pokazuje, co się zmieni.” opisuje, jak przywracanie ma działać; nie oznacza, że przywracanie jest oferowane. Zobacz <a href="/pl/guide/troubleshooting/">Rozwiązywanie problemów</a> dla Przywracanie niedostępne.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Historia</div><h2>Otwórz kopie presetów</h2></div>
+<div><p class="lead"><b>Otwórz kopie presetów</b> otwiera pełną historię kopii używanego amplitunera. Jej wartość pokazuje, ile jest zapisanych, na przykład „6 zapisanych”. Ten sam ekran otwiera się z Presety > <b>Kopie</b> i z menu amplitunera w Połącz.</p><ol class="steps"><li><b>Dotknij Otwórz kopie presetów.</b> Wiersz pojawia się tylko wtedy, gdy amplituner jest sparowany.</li><li><b>Przeglądaj historię.</b> Każda kopia pokazuje preset, czas i, po wysłaniu, który plik z biblioteki go zastąpił.</li><li><b>Utwórz kopię teraz.</b> Użyj <b>Utwórz kopię teraz</b> na tym ekranie, aby zapisać aktywny preset bez niczego wysyłania. Brzmi „Zapisuje ustawienia aktywnego presetu głośników. Nic nie jest wysyłane, a preset nie jest zmieniany.”</li></ol></div>
+<div class="note"><b>Co może pójść nie tak.</b> Kopia presetu jest odczytywana z amplitunera, więc amplituner musi być włączony i połączony. Nie wybudza amplitunera ze stanu gotowości. Usunięcie amplitunera z aplikacji oznacza, że jego kopii presetów nie można już tutaj otworzyć, nawet po ponownym sparowaniu. Szczegóły na stronie <a href="/pl/guide/presets-and-backups/">Presety i kopie zapasowe</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Przywracanie</div><h2>Przywróć z kopii: Scal lub Zastąp</h2></div>
+<div class="feat"><div><p class="lead"><b>Przywróć z kopii</b> wczytuje plik .ndbackup do biblioteki. Użyj <b>Scal</b>, aby dodać kopię do tego, co masz, i <b>Zastąp</b>, aby urządzenie dokładnie odpowiadało kopii, na przykład w nowym telefonie.</p><ol class="steps"><li><b>Dotknij Przywróć z kopii.</b> To ostatni wiersz na karcie.</li><li><b>Wybierz tryb.</b> Okno informuje „Scal zachowuje lokalną bibliotekę i dodaje wszystko, co nowe. Zastąp najpierw wszystko usuwa.” Dotknij <b>Scal z .ndbackup</b> lub <b>Zastąp przez .ndbackup</b>.</li><li><b>Potwierdź Zastąp.</b> Zastąp pyta „Zastąpić bibliotekę?” i ostrzega, że „usuwa każdą krzywą, pomiar, folder i tag na tym urządzeniu i odbudowuje bibliotekę z kopii. Tego nie można cofnąć.” Dotknij <b>Zastąp</b>, aby kontynuować.</li><li><b>Wybierz plik.</b> Selektor plików otwiera się z tytułem <b>Wybierz .ndbackup</b>.</li><li><b>Sprawdź podgląd.</b> <b>Przywrócić tę kopię?</b> pokazuje, kiedy ją utworzono i ile zawiera krzywych, pomiarów, folderów i tagów. Dotknij <b>Przywróć</b> albo <b>Anuluj</b>, aby przerwać.</li></ol></div>
+<div class="shots one"><img alt="Okno Przywróć z kopii z przyciskiem Scal z .ndbackup nad czerwonym przyciskiem Zastąp przez .ndbackup i Anuluj" srcset="/screenshots/backuptab-03-restore-662.webp 662w, /screenshots/backuptab-03-restore.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/backuptab-03-restore.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Co może pójść nie tak.</b> Jeśli przywracanie zatrzyma się w połowie, aplikacja o tym informuje. Po Scal: „Przywracanie nie zostało ukończone. Część kopii mogła już zostać dodana do biblioteki.” Po Zastąp: „Przywracanie nie zostało ukończone. Biblioteka mogła zostać już opróżniona lub przywrócona tylko częściowo.” Zachowaj plik .ndbackup, dopóki nie sprawdzisz biblioteki.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Wynik</div><h2>Co mówi raport z przywracania</h2></div>
+<div><p class="lead">Gdy przywracanie się kończy, aplikacja pokazuje jednowierszowy raport. Przeczytaj go przed zamknięciem karty; to jedyne podsumowanie tego, co zostało wczytane.</p><ul><li><b>Liczby.</b> „Zaimportowano {n}, pominięto {n}, +{n} folderów, +{n} tagów.”</li><li><b>Nazwy presetów.</b> „Przywrócono nazwy presetów: {n}.” lub „Nie zastosowano nazw presetów, brak sparowanego amplitunera tego modelu: {models}.”</li><li><b>Kopie presetów.</b> „Przywrócono kopie presetów amplitunera: {n}.” lub „Nie zastosowano kopii presetów amplitunera, brak sparowanego amplitunera tego modelu: {models}.”</li></ul></div>
+<div class="note"><b>Co może pójść nie tak.</b> Nazwy i kopie presetów wymagają sparowanego amplitunera tego samego modelu. Najpierw sparuj go w <a href="/pl/guide/connect-a-receiver/">Połącz</a>, a potem przywróć ponownie przez Scal.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Za darmo</div><h2>Kopia zapasowa biblioteki w Free</h2></div>
+<div><p class="lead">W NexusDeck Free karta Kopia zapasowa wygląda tak samo, a <b>ZAPISANE KOPIE</b> i <b>Otwórz kopie presetów</b> działają jak wyżej. <b>Utwórz kopię teraz</b>, <b>Scal z .ndbackup</b> i <b>Zastąp przez .ndbackup</b> mają ikonę kłódki, ponieważ pliki .ndbackup to funkcja Pro.</p><ol class="steps"><li><b>Dotknij Utwórz kopię teraz lub Przywróć z kopii.</b> Zamiast tego otwiera się arkusz <b>NexusDeck Pro</b>.</li><li><b>Przeczytaj powód.</b> Brzmi „Eksport i przywracanie plików .ndbackup to funkcja Pro. Twoja biblioteka na tym urządzeniu nie została zmieniona.” i pokazuje tabelę Free i Pro.</li><li><b>Odblokuj lub zamknij.</b> Dotknij <b>Odblokuj Pro - $19.99</b>, <b>Przywróć zakupy</b>, jeśli Pro zostało już kupione, albo <b>Zamknij</b>.</li></ol></div>
+<div class="gallery"><figure><img alt="Karta Kopia zapasowa w Free z zablokowanym przyciskiem Utwórz kopię teraz i zapisanymi kopiami presetów dla amplitunera demonstracyjnego" srcset="/screenshots/free-11-backup-tab-662.webp 662w, /screenshots/free-11-backup-tab.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-11-backup-tab.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Krok 1: karta Kopia zapasowa w Free. Przyciski mają kłódkę.</figcaption></figure><figure><img alt="Arkusz NexusDeck Pro z informacją, że eksport i przywracanie .ndbackup to Pro, z tabelą Free i Pro oraz Odblokuj Pro - $19.99" srcset="/screenshots/free-13-export-locked-662.webp 662w, /screenshots/free-13-export-locked.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-13-export-locked.webp" width="1324" height="2425" loading="lazy" decoding="async" /><figcaption>Krok 2: arkusz NexusDeck Pro, który otwiera się zamiast tego.</figcaption></figure></div>
+<div class="note"><b>Co może pójść nie tak.</b> Kłódka dotyczy tylko plików .ndbackup. Kopia, którą aplikacja zapisuje przed każdym wysłaniem, jest tworzona w Free i Pro jednakowo. Pełna tabela jest na stronie <a href="/pl/guide/free-and-pro/">Free i Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ograniczenia</div><h2>Czego karta Kopia zapasowa nie robi</h2></div>
+<div><p class="lead">Kilku rzeczy, których czytelnik mógłby oczekiwać, tu nie ma.</p><ul><li>Nie tworzy kopii według harmonogramu ani samodzielnie w chmurze. Każdy plik .ndbackup tworzysz Ty przez <b>Utwórz kopię teraz</b>.</li><li>Nie przywraca presetu głośników do amplitunera. Dziś każda kopia presetu pokazuje <b>Przywracanie niedostępne</b>.</li><li>Nie zmienia Twoich plików. Eksport je kopiuje, a Scal tylko dodaje.</li><li>Nie przenosi Pro ani licznika bezpłatnych wysłań. Zobacz <a href="/pl/guide/privacy-and-data/">Prywatność i dane</a>, gdzie znajduje się licznik.</li></ul></div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -280,10 +348,20 @@
       <div class="eyebrow">Częste pytania</div>
       <h2>Pytania i odpowiedzi</h2>
     </div>
-    <details open><summary>Jaki plik tworzy kopia zapasowa?</summary><div class="body">Plik .ndbackup zawierający Twoje pliki, pomiary, notatki, foldery i tagi.</div></details>
-    <details><summary>Jaka jest różnica między Merge a Replace?</summary><div class="body">Merge zachowuje bibliotekę i dodaje to, co nowe. Replace najpierw czyści bibliotekę, a potem odbudowuje ją z kopii.</div></details>
-    <details><summary>Czy kopia zapasowa jest darmowa?</summary><div class="body">Nie. Eksport i przywracanie plików .ndbackup należą do Pro.</div></details>
-    <details><summary>Czy kopia zawiera moje pomiary?</summary><div class="body">Tak, łącznie z projektami Dirac Live i MultEQ-X.</div></details>
+    <details open><summary>Jaki plik tworzy Utwórz kopię teraz?</summary><div class="body">Plik .ndbackup zawierający każdą zaimportowaną krzywą bajt w bajt, każdy pomiar, metadane biblioteki, foldery i tagi, edycje krzywych, nazwy presetów oraz kopie zapasowe presetów.</div></details>
+    <details><summary>Jaka jest różnica między Merge a Replace?</summary><div class="body">Scalenie zachowuje lokalną bibliotekę i dodaje wszystko, co nowe. Zastąpienie najpierw usuwa z tego urządzenia każdą krzywą, pomiar, folder i tag, a potem odbudowuje bibliotekę z kopii. Zastąpienia nie można cofnąć.</div></details>
+    <details><summary>Czy kopia zapasowa biblioteki jest bezpłatna?</summary><div class="body">Nie. Eksport i przywracanie plików .ndbackup to funkcja Pro. Kopia tworzona przed każdym wysłaniem jest dostępna w Free i Pro.</div></details>
+    <details><summary>Czy mogę przywrócić kopię zapasową presetu głośników do amplitunera?</summary><div class="body">Na razie nie. Każda kopia presetu pokazuje Przywracanie niedostępne wraz z listą wartości, których aplikacja nie może zapisać z powrotem. Przywrócenie biblioteki tylko wprowadza rekordy kopii z powrotem do aplikacji.</div></details>
+    <details><summary>Dlaczego nazwy presetów nie zostały zastosowane po przywróceniu?</summary><div class="body">Wymagają sparowanego amplitunera tego samego modelu. Sparuj go w Połącz, a potem przywróć ponownie przez Scal.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Czytaj dalej</div><h2>Powiązane przewodniki</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/pl/guide/settings-and-about/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Ustawienia</h3><p>Motyw, kolor akcentu, rozmiar tekstu, język, karta Pro, odbiornik demo, foldery i tagi oraz Usuń wszystkie dane.</p></a>
+    </div>
   </div>
 </section>
 
@@ -313,7 +391,7 @@
       <a href="https://www.miyarahub.com/terms.html">Warunki korzystania</a>
       <a href="/pl/legal/">Informacje prawne i znaki towarowe</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązany z firmami Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani z żadną inną firmą czy deweloperem wymienionym w tej witrynie, ani przez nie zatwierdzony lub sponsorowany. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi firmy Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi firmy Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi firmy Apple Inc. Google Play, Android i Firebase są znakami towarowymi firmy Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy są używane wyłącznie w celu wskazania plików, które odczytuje NexusDeck, oraz amplitunerów i platform, z którymi aplikacja współpracuje.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck jest niezależną aplikacją i nie jest powiązana z Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ani żadną inną firmą lub deweloperem wymienionym na tej stronie, ani przez nich popierana czy sponsorowana. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon i Marantz są zastrzeżonymi znakami towarowymi Sound United LLC. Dirac i Dirac Live są zastrzeżonymi znakami towarowymi Dirac Research AB. Apple, iPhone, iPad, Mac, macOS i App Store są znakami towarowymi Apple Inc. Google Play, Android i Firebase są znakami towarowymi Google LLC. Microsoft, Windows i Microsoft Store są znakami towarowymi grupy firm Microsoft. A1 Evo, AcoustiX i REW to narzędzia niezależnych twórców. Wszystkie nazwy służą wyłącznie do wskazania plików, które odczytuje NexusDeck, oraz odbiorników i platform, z którymi współpracuje.</div>
   </div>
 </footer>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Importera kurvor och bläddra i biblioteket - NexusDeck</title>
-<meta name="description" content="Importera kalibreringsfilerna .ady och .oca till fliken Kurvor i NexusDeck, se vilka filer som accepteras och prova exempelkurvan och demomottagaren först." />
+<title>Importera kurvor och starta ditt kurvbibliotek | NexusDeck</title>
+<meta name="description" content="Importera .ady- och .oca-kurvor till fliken Kurvor i NexusDeck, öppna mätfiler för att jämföra, varför .mdat avvisas och gränsen på tre filer i Free." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Importera kurvor och bläddra i biblioteket - NexusDeck" />
-<meta property="og:description" content="Importera kalibreringsfilerna .ady och .oca till fliken Kurvor i NexusDeck, se vilka filer som accepteras och prova exempelkurvan och demomottagaren först." />
+<meta property="og:title" content="Importera kurvor och starta ditt kurvbibliotek | NexusDeck" />
+<meta property="og:description" content="Importera .ady- och .oca-kurvor till fliken Kurvor i NexusDeck, öppna mätfiler för att jämföra, varför .mdat avvisas och gränsen på tre filer i Free." />
 <meta property="og:url" content="https://nexusdeck.app/sv/guide/library-and-import/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Importera kurvor och bläddra i biblioteket - NexusDeck" />
-<meta name="twitter:description" content="Importera kalibreringsfilerna .ady och .oca till fliken Kurvor i NexusDeck, se vilka filer som accepteras och prova exempelkurvan och demomottagaren först." />
+<meta name="twitter:title" content="Importera kurvor och starta ditt kurvbibliotek | NexusDeck" />
+<meta name="twitter:description" content="Importera .ady- och .oca-kurvor till fliken Kurvor i NexusDeck, öppna mätfiler för att jämföra, varför .mdat avvisas och gränsen på tre filer i Free." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Ett bibliotek för kalibreringsfiler till AV-mottagare från Denon och Marantz.",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-and-import/#article",
-      "headline": "Importera filer och bläddra bland dina kurvor",
-      "description": "Importera kalibreringsfilerna .ady och .oca till fliken Kurvor i NexusDeck, se vilka filer som accepteras och prova exempelkurvan och demomottagaren först.",
+      "headline": "Importera filer och starta ditt bibliotek",
+      "description": "Importera .ady- och .oca-kurvor till fliken Kurvor i NexusDeck, öppna mätfiler för att jämföra, varför .mdat avvisas och gränsen på tre filer i Free.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "sv",
-      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+      "image": "https://nexusdeck.app/screenshots/library-01-first-start.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Vilka filer kan jag importera?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Kurvor i .ady och .oca, och mätningar som bara kan visas i .frd, REW .txt, Dirac .liveproject och MultEQ-X .mqx. En .mdat-fil avvisas."
+        "text": "Kurvor i .ady och .oca, och mätningar att öppna och jämföra i .frd, REW .txt, Dirac Live .liveproject och MultEQ-X .mqx. Ett REW .mdat-projekt avvisas."
       }
     },
     {
@@ -179,16 +179,66 @@
       "name": "Vad händer om jag importerar en fil två gånger?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck jämför filinnehållet och säger \"This curve is already in your library.\" Det lägger inte till någon andra kopia."
+        "text": "Appen säger Finns redan i biblioteket och lägger inte till en andra kopia. En upprepad mätning frågar om du vill Hoppa över eller Importera en kopia."
       }
     },
     {
       "@type": "Question",
-      "name": "Kan jag prova utan mottagare?",
+      "name": "Hur många kurvor kan jag behålla på Free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Try a demo receiver lägger till en simulerad Marantz CINEMA 30 som inte rör något nätverk."
+        "text": "Tre kurvfiler, plus exemplet. Mätningar räknas inte. Pro behåller obegränsat många."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Kan jag importera från e-post?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Spara bilagan på enheten först och använd sedan Importera. Det finns ingen import från e-post eller webben."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Finns det en storleksgräns?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Filer över 100 MB läses inte och inget importeras."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#howto",
+  "name": "Så importerar du en kalibreringsfil till NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Lägg filen på enheten",
+      "text": "Spara .ady- eller .oca-filen i en mapp du kommer åt, till exempel Hämtade filer."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Tryck på Importera",
+      "text": "Öppna fliken Kurvor och tryck på den runda knappen Importera nere till höger."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Välj filen",
+      "text": "Bläddra till mappen i systemets filväljare och tryck på filen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Vänta på meddelandet",
+      "text": "En rad säger Importerade följt av namnet, och den nya raden dyker upp i listan."
     }
   ]
 }
@@ -228,6 +278,7 @@
     <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
       <a href="/sv/guide/">Användarguide</a>
       <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
       <a href="/sv/guide/supported-receivers/">Mottagare</a>
@@ -241,39 +292,82 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Bibliotek och import</div>
-    <div class="eyebrow">Biblioteket</div>
-    <h1>Importera filer och <span class="g">bläddra bland dina kurvor</span></h1>
-    <p>Fliken Kurvor är ditt bibliotek. Du för in filer som skapats av andra verktyg, och NexusDeck håller dem i en lista.</p>
+    <div class="eyebrow">Ditt bibliotek</div>
+    <h1>Importera filer och <span class="g">starta ditt bibliotek</span></h1>
+    <p>Fliken Kurvor håller de kalibreringsfiler som andra verktyg har gjort. Tryck på Importera, välj en fil så läggs den till i listan.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Fliken Kurvor</div>
-      <h2>Din lista med kurvor</h2>
-    </div>
-<p class="lead">Öppna fliken <strong>Curves</strong>. Varje rad visar kurvans namn, sedan källverktyget, antalet kanaler och importdatumet. En stjärna visas på raden när du har betygsatt kurvan. Tryck på en rad för att öppna dess <a href="/sv/guide/curve-page-and-charts/">kurvsida</a>.</p><p class="lead">Tryck och håll på en rad för att markera flera kurvor och agera på dem tillsammans.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="NexusDecks flik Kurvor med bibliotekslistan" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Fliken Kurvor</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Importera</div>
-      <h2>För in en fil</h2>
-    </div>
-<p class="lead">Tryck på <strong>Import</strong> och välj en fil. NexusDeck sorterar den efter filändelse och efter vad som finns i filen.</p><table class="t" style="margin-top:14px"><thead><tr><th>Fil</th><th>Vad det är</th><th>Vad NexusDeck gör</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey-kurva</td><td>Lagrar den som en kurva</td></tr><tr><td>.oca</td><td>Kurva från A1 Evo eller AcoustiX</td><td>Lagrar den som en kurva</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Mätningar</td><td>Behåller dem bara för visning. Se <a href="/sv/guide/measurements/">Mätningar</a></td></tr><tr><td>.mdat</td><td>Stöds inte</td><td>Avvisas vid import</td></tr></tbody></table><ul><li>Gränsen är 100 MB per fil. En större fil avvisas med ett meddelande som säger det.</li><li>Importerar du samma fil två gånger säger NexusDeck att den redan finns. Det kontrollerar filens byte, inte namnet.</li><li>NexusDeck visar vilket verktyg som skapade filen: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica eller REW.</li><li>På Android kan du dela en .ady-, .oca-, .liveproject- eller .mqx-fil till appen. På Windows kan du öppna en fil med NexusDeck eller släppa den i fönstret.</li></ul><p class="lead">En avvisad fil visar varför, och ingenting läggs till i ditt bibliotek.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Första körningen</div>
-      <h2>Exempelkurvan och demomottagaren</h2>
-    </div>
-<p class="lead">Vid första körningen innehåller biblioteket en kurva märkt <strong>Sample</strong>. Den är påhittad för att visa hur appen fungerar och är ingen mätning. Den kan inte skickas, du kan ta bort den, och den räknas inte med i Free-gränsen på tre kurvfiler.</p><p class="lead">Kortet <strong>Get started</strong> leder dig genom tre steg: <strong>Add a curve</strong>, <strong>Connect your receiver</strong> och <strong>Send it to a Speaker Preset</strong>. Tryck på <strong>Got it</strong> för att dölja det.</p><p class="lead">Ingen mottagare till hands? Välj <strong>Try a demo receiver</strong>. Det är en simulerad Marantz CINEMA 30 som finns inuti appen. Den använder inget nätverk, ingenting når en riktig mottagare, och dess ändringar glöms när appen stängs. Den använder inte din Free-mottagarplats. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Fliken Kurvor</div><h2>Vad du ser vid första start</h2></div>
+<div class="feat"><div><p class="lead">Fliken <b>Kurvor</b> är ditt bibliotek. Den är den andra fliken längst ned på en telefon, eller i sidofältet på en surfplatta. Öppna den när du vill hämta in en kalibreringsfil, hitta en du redan har eller öppna en kurva för att läsa eller skicka den.</p>
+<p>Vid en nyinstallation innehåller fliken en fil, sökrutan visar <b>Sök i 1 kurva</b> och filterchipsen <b>Alla</b>, <b>.ady</b>, <b>.oca</b> och <b>Stjärnmärkta</b> sitter under den, följda av dina mappchips. Under listan finns kortet <b>Kom igång</b> och rubriken <b>Mätningar</b>. Den runda knappen <b>Importera</b> svävar nere till höger.</p>
+<ol class="steps"><li><b>Öppna fliken.</b> Tryck på <b>Kurvor</b> i flikfältet.</li><li><b>Läs kortet Kom igång.</b> Det listar tre steg: <b>Lägg till en kurva</b>, <b>Anslut din receiver</b> och <b>Skicka den till en Speaker Preset</b>. Tryck på <b>Uppfattat</b> för att dölja det.</li><li><b>Titta på exemplet.</b> Raden <b>NexusDeck-exempel (påhittat)</b> har märket <b>Exempel</b>. Tryck på den för att se hur en kurvsida ser ut innan du har importerat något.</li></ol>
+<p>Skärmbilderna på den här sidan kommer från den inbyggda demoreceivern, som visas som Marantz CINEMA 30 (DEMO). Se <a href="/sv/guide/connect-a-receiver/">Anslut en receiver</a> för hur du lägger till demon eller din egen receiver.</p></div>
+<div class="shots one"><img alt="Fliken Kurvor vid första start med bara NexusDeck-exempelfilen, kortet Kom igång med tre steg och knappen Importera" srcset="/screenshots/library-01-first-start-662.webp 662w, /screenshots/library-01-first-start.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-01-first-start.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om kortet Kom igång är borta har du stängt det. Hämta tillbaka det från Inställningar, Hjälp. Kortet finns kvar tills din första slutförda sändning till en riktig receiver; en sändning till demon slutför inte steg 3.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Exempelfil</div><h2>Exempelkurvan</h2></div>
+<div class="feat rev"><div><p class="lead">Exemplet finns där så att du kan prova varje skärm innan du har en egen fil. Dess underrubrik lyder <b>Påhittat för att visa hur appen fungerar, inte en mätning</b>.</p>
+<ul><li>Den kan inte skickas till en receiver. Raden för målreceiver lyder <b>Ingen, en exempelfil som inte kan skickas</b>.</li><li>Du kan ta bort den som vilken annan kurva som helst, från menyn på kurvsidan eller med <a href="/sv/guide/select-many/">välj flera kurvor</a>.</li><li>Den räknas inte mot gränsen på tre kurvfiler i Free.</li><li>Namnet följer appens språk tills du byter namn på den.</li></ul></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Exemplet är påhittat. Bedöm inte ditt rum efter det och förvänta dig inte att en Skicka-knapp fungerar på det.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Importera</div><h2>Importera en kurvfil</h2></div>
+<div class="feat"><div><p class="lead">Importera kopierar en fil till biblioteket. Använd det för en .ady-fil från MultEQ Editor eller en .oca-fil från A1 Evo eller AcoustiX. NexusDeck skapar inga kurvor; appen behåller de filer som andra verktyg har gjort.</p>
+<ol class="steps"><li><b>Lägg filen på enheten.</b> Spara den i en mapp du kommer åt, till exempel Hämtade filer.</li><li><b>Tryck på Importera.</b> Det är den runda knappen nere till höger. Om du har tagit bort alla kurvor står det <b>Inga kurvor ännu</b> på skärmen och den erbjuder <b>Lägg till kurva</b>, som gör samma sak.</li><li><b>Välj filen.</b> Systemets filväljare öppnas. Bläddra till mappen och tryck på filen. Väljaren listar alla filer, så kontrollera filändelsen.</li><li><b>Vänta på meddelandet.</b> En kort rad säger <b>Importerade "namn"</b> och den nya raden dyker upp i listan.</li></ol>
+<p>Samma knapp <b>Importera</b> tar även mätfiler. NexusDeck tittar på filnamnet, och för ett MultEQ-X-projekt på innehållet, och sorterar in den som en kurva eller en mätning på egen hand.</p></div>
+<div class="shots one"><img alt="Systemets filväljare öppen på Hämtade filer, mappen NexusDeck, med .ady-, .oca- och .mqx-filer med storlekar och tider" srcset="/screenshots/import-01-picker-662.webp 662w, /screenshots/import-01-picker.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-01-picker.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om du stänger väljaren utan att välja säger appen <b>Importen avbröts.</b> och inget ändras. Om väljaren inte ger någon plats för en fil säger appen att den inte kunde läsas. Kopiera filen till en mapp på enheten och välj den igen.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Första filen</div><h2>Efter din första import</h2></div>
+<div class="feat rev"><div><p class="lead">När en kurva väl är inne ändras både biblioteket och kortet Kom igång.</p>
+<ol class="steps"><li><b>Hitta den nya raden.</b> Den visar ett formatmärke (<b>ADY</b> eller <b>OCA</b>), namnet och sedan källverktyget, antalet kanaler och importdatumet, till exempel <b>Audyssey MultEQ Editor - 13 kanaler - 26 nov</b>.</li><li><b>Kontrollera kortet.</b> Steg 1, <b>Lägg till en kurva</b>, visar nu <b>Klart</b>.</li><li><b>Välj nästa steg.</b> Tryck på raden för att öppna dess <a href="/sv/guide/curve-page-and-charts/">kurvsida</a>, eller tryck på <b>Öppna Anslut</b> för att para ihop en receiver.</li></ol>
+<p>Sökrutan räknar nu två kurvor. Namnet kommer från filen; byt namn från menyn på kurvsidan om du vill ha ett tydligare.</p></div>
+<div class="shots one"><img alt="Fliken Kurvor efter den första importen, med raden Vardagsrum - Huvudplats ovanför exemplet och Lägg till en kurva markerat som Klart" srcset="/screenshots/import-02-first-file-662.webp 662w, /screenshots/import-02-first-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-02-first-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Importerar du samma kurva två gånger säger meddelandet <b>Finns redan i biblioteket: "namn"</b>. Ingen andra kopia skapas. NexusDeck jämför filen, inte dess namn, så att byta namn på en kopia hjälper inte.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Filtyper</div><h2>Vilka typer av filer som kan importeras</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck sorterar varje fil i en av två grupper: kurvor, som en receiver kan ta emot, och mätningar, som du bara kan titta på.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Fil</th><th>Gjord av</th><th>Sorteras som</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey MultEQ Editor</td><td>Kurva, kan skickas</td></tr><tr><td>.oca</td><td>A1 Evo eller AcoustiX</td><td>Kurva, kan skickas till en XT32-receiver</td></tr><tr><td>.frd</td><td>Mätverktyg</td><td>Mätning, öppna och jämför</td></tr><tr><td>.txt</td><td>REW-export</td><td>Mätning, öppna och jämför</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Mätning, öppna och jämför</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Mätning, öppna och jämför</td></tr><tr><td>.mdat</td><td>REW-projekt</td><td>Avvisas</td></tr></tbody></table>
+<p>Läs mer i <a href="/sv/guide/measurements/">Mätningar</a> och <a href="/sv/guide/supported-receivers/">Receivrar som stöds</a>.</p></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> En fil med en ändelse som NexusDeck inte känner till avvisas med <b>Filformatet känns inte igen. Stöds: .ady, .oca</b>. En mätning med ogiltigt format avvisas med en orsak, till exempel en rad som inte gick att läsa som tal.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Avvisas</div><h2>När en import avvisas</h2></div>
+<div class="feat rev"><div><p class="lead">En avvisad fil importeras aldrig till hälften. Meddelandet säger varför och biblioteket förblir som det var.</p>
+<ul><li><b>REW .mdat.</b> <b>NexusDeck läser inte REW .mdat-projekt. Exportera mätningen som .frd eller som text i REW och importera sedan den filen.</b></li><li><b>För stor.</b> Filer över 100 MB läses inte. Meddelandet anger filens namn och storlek.</li><li><b>Inget projekt.</b> En fil med namnet .liveproject eller .mqx som inte går att läsa som ett sådant avvisas och inget importeras.</li><li><b>Samma mätning igen.</b> Appen frågar <b>Redan importerad</b> och erbjuder <b>Hoppa över</b> eller <b>Importera en kopia</b>.</li><li><b>Allt annat.</b> Meddelandet börjar med <b>Importen misslyckades:</b> och anger orsaken.</li></ul></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Om en fil fortsätter att misslyckas, öppna den igen i verktyget som gjorde den, spara eller exportera den på nytt och importera den nya kopian. Fortfarande fast? Se <a href="/sv/guide/troubleshooting/">Felsökning</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Listan</div><h2>Läsa bibliotekslistan</h2></div>
+<div class="feat"><div><p class="lead">När några filer är inne visar listan en rad per kurva, nyaste först tills du betygsätter en kurva. Betygsatta kurvor visar sitt stjärnantal till höger på raden.</p>
+<ol class="steps"><li><b>Skumma raderna.</b> Märket visar direkt skillnaden mellan .ady och .oca.</li><li><b>Öppna en kurva.</b> Tryck på en rad för att öppna dess <a href="/sv/guide/curve-page-and-charts/">kurvsida</a>.</li><li><b>Agera på flera.</b> Tryck länge på en rad för att starta ett urval. Se <a href="/sv/guide/select-many/">Välj flera kurvor</a>.</li><li><b>Hitta en snabbt.</b> Skriv i sökrutan eller tryck på ett chip. Se <a href="/sv/guide/browse-and-search/">Bläddra, sök och sortera</a>.</li></ol>
+<p>Rubriken <b>Mätningar</b> sitter under kurvorna. Där står <b>Sparas här för visning. En mätning är inte en kurva och skickas aldrig till en receiver.</b></p></div>
+<div class="shots one"><img alt="Bibliotekslista med fyra kurvor och exemplet, ADY- och OCA-märken, källverktyg, antal kanaler, datum och ett betyg på 4 stjärnor" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Listan visar namnet som NexusDeck lagrar, inte filnamnet på disken. Om två rader ser likadana ut, öppna var och en och kontrollera källverktyget och importdatumet på dess <a href="/sv/guide/curve-details/">Detaljsida</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free-gräns</div><h2>Tre kurvfiler på Free</h2></div>
+<div class="feat rev"><div><p class="lead">NexusDeck Free behåller tre kurvfiler, plus exemplet. Mätningar räknas inte.</p>
+<ol class="steps"><li><b>Importera en fjärde kurva.</b> I stället för att lägga till den öppnar appen bladet <b>NexusDeck Pro</b>.</li><li><b>Läs översta raden.</b> Där står <b>NexusDeck Free behåller tre kurvfiler, plus exemplet. Ta bort en, eller lås upp Pro för att behålla fler.</b></li><li><b>Välj.</b> Tryck på <b>Stäng</b> och ta bort en kurva du inte behöver längre, eller tryck på <b>Lås upp Pro</b>. Om du har köpt Pro tidigare, tryck på <b>Återställ köp</b>.</li></ol>
+<p>Bladet listar också vad mer Pro ger. Hela tabellen finns på <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</p></div>
+<div class="shots one"><img alt="Bladet NexusDeck Pro som säger att Free behåller tre kurvfiler plus exemplet, med tabellen Free och Pro och knappen Lås upp Pro" srcset="/screenshots/free-10-import-limit-662.webp 662w, /screenshots/free-10-import-limit.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-10-import-limit.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Filen du försökte med läggs inte till medan gränsen är nådd. Att ta bort exemplet frigör ingen plats, eftersom exemplet aldrig använde någon. Säkerhetskopiera dina kurvor först om du tänker ta bort några; se <a href="/sv/guide/library-backup/">Bibliotekssäkerhetskopia</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Andra vägar in</div><h2>Öppna en fil från en annan app</h2></div>
+<div class="feat"><div><p class="lead">Knappen Importera fungerar på alla plattformar. Vissa plattformar låter också en annan app lämna över en fil till NexusDeck.</p>
+<ul><li><b>Android.</b> Dela en .ady-, .oca-, .liveproject- eller .mqx-fil till NexusDeck, eller öppna den med NexusDeck.</li><li><b>Windows.</b> Öppna en fil med NexusDeck, eller dra den till fönstret.</li><li><b>iPhone och iPad.</b> Använd <b>Importera</b>. Att öppna en fil i NexusDeck från en annan app är inte beprövat på iOS och kan importera ingenting.</li></ul></div>
+</div>
+<div class="note"><b>Vad kan gå fel.</b> Det finns ingen import från e-post och ingen import från webben. Spara bilagan eller nedladdningen på enheten först och använd sedan <b>Importera</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Begränsningar</div><h2>Vad biblioteket inte gör</h2></div>
+<div class="feat rev"><div><ul><li>Det skapar, mäter eller räknar inte om någon kurva. Det behåller de filer som andra verktyg har gjort.</li><li>Det skickar aldrig en mätning. Bara .ady- och .oca-kurvor kan gå till en receiver; se <a href="/sv/guide/send-to-receiver/">Skicka till en receiver</a>.</li><li>Det ändrar inte filen du importerade. Anteckningar, betyg, mappar, taggar och redigeringar lagras bredvid den.</li><li>Att ta bort en kurva tar bara bort den från biblioteket. Originalfilen på din enhet berörs inte.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +375,26 @@
       <div class="eyebrow">Vanliga frågor</div>
       <h2>Frågor och svar</h2>
     </div>
-    <details open><summary>Vilka filer kan jag importera?</summary><div class="body">Kurvor i .ady och .oca, och mätningar som bara kan visas i .frd, REW .txt, Dirac .liveproject och MultEQ-X .mqx. En .mdat-fil avvisas.</div></details>
+    <details open><summary>Vilka filer kan jag importera?</summary><div class="body">Kurvor i .ady och .oca, och mätningar att öppna och jämföra i .frd, REW .txt, Dirac Live .liveproject och MultEQ-X .mqx. Ett REW .mdat-projekt avvisas.</div></details>
     <details><summary>Skapar NexusDeck kurvor?</summary><div class="body">Nej. Det lagrar, visar, jämför och skickar filer som skapats av andra verktyg som MultEQ Editor, A1 Evo och AcoustiX.</div></details>
-    <details><summary>Vad händer om jag importerar en fil två gånger?</summary><div class="body">NexusDeck jämför filinnehållet och säger "This curve is already in your library." Det lägger inte till någon andra kopia.</div></details>
-    <details><summary>Kan jag prova utan mottagare?</summary><div class="body">Ja. <strong>Try a demo receiver</strong> lägger till en simulerad Marantz CINEMA 30 som inte rör något nätverk.</div></details>
+    <details><summary>Vad händer om jag importerar en fil två gånger?</summary><div class="body">Appen säger Finns redan i biblioteket och lägger inte till en andra kopia. En upprepad mätning frågar om du vill Hoppa över eller Importera en kopia.</div></details>
+    <details><summary>Hur många kurvor kan jag behålla på Free?</summary><div class="body">Tre kurvfiler, plus exemplet. Mätningar räknas inte. Pro behåller obegränsat många.</div></details>
+    <details><summary>Kan jag importera från e-post?</summary><div class="body">Nej. Spara bilagan på enheten först och använd sedan Importera. Det finns ingen import från e-post eller webben.</div></details>
+    <details><summary>Finns det en storleksgräns?</summary><div class="body">Ja. Filer över 100 MB läses inte och inget importeras.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Bläddra, sök och sortera</h3><p>Sökning, filterchips, sorteringsordning, betygsfilter samt rutnäts- eller listvy på fliken Kurvor.</p></a>
+      <a class="gcard" href="/sv/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Markera flera kurvor</h3><p>Tryck länge för att markera flera kurvor, och jämför, radera, flytta till en mapp eller tagga dem på en gång.</p></a>
+      <a class="gcard" href="/sv/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Mappar, taggar, betyg och anteckningar</h3><p>Lägg en kurva i en mapp, tagga den, betygsätt den och skriv anteckningar på dess detaljsida.</p></a>
+      <a class="gcard" href="/sv/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Kurvsida och diagram</h3><p>Kurvsidan: diagram, kanalchips, skicka, jämför, redigera förstärkning, exportera, dela och Curve Studio.</p></a>
+      <a class="gcard" href="/sv/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Kurvdetaljer</h3><p>Detaljsidan: filfakta, dina kort och ett diagram för filter, impuls och gruppfördröjning per kanal.</p></a>
+      <a class="gcard" href="/sv/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Mätningar</h3><p>Visa .frd-, REW-text-, Dirac .liveproject- och MultEQ-X .mqx-mätningar, och visa och jämför deras kurvor.</p></a>
+    </div>
   </div>
 </section>
 
@@ -312,9 +422,9 @@
       <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
       <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
       <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
-      <a href="/sv/legal/">Juridisk information och varumärken</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte ansluten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoftkoncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används endast för att identifiera de filer som NexusDeck läser samt de receivrar och plattformar den fungerar med.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
   </div>
 </footer>
 

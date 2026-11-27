@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Editar ganancias de la curva - NexusDeck</title>
-<meta name="description" content="Recorta la ganancia de una curva Audyssey almacenada en NexusDeck: de 0 a -12 dB, hasta 16 puntos por canal, guardado junto a tu archivo, que nunca cambia." />
+<title>Edita las ganancias de una curva paso a paso en NexusDeck | NexusDeck</title>
+<meta name="description" content="Edita una curva .ady o .oca guardada en NexusDeck: añade, ajusta y copia recortes de 0 a -12 dB, guarda la edición junto al archivo, reábrela o descarta los cambios." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Editar ganancias de la curva - NexusDeck" />
-<meta property="og:description" content="Recorta la ganancia de una curva Audyssey almacenada en NexusDeck: de 0 a -12 dB, hasta 16 puntos por canal, guardado junto a tu archivo, que nunca cambia." />
+<meta property="og:title" content="Edita las ganancias de una curva paso a paso en NexusDeck | NexusDeck" />
+<meta property="og:description" content="Edita una curva .ady o .oca guardada en NexusDeck: añade, ajusta y copia recortes de 0 a -12 dB, guarda la edición junto al archivo, reábrela o descarta los cambios." />
 <meta property="og:url" content="https://nexusdeck.app/es/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Editar ganancias de la curva - NexusDeck" />
-<meta name="twitter:description" content="Recorta la ganancia de una curva Audyssey almacenada en NexusDeck: de 0 a -12 dB, hasta 16 puntos por canal, guardado junto a tu archivo, que nunca cambia." />
+<meta name="twitter:title" content="Edita las ganancias de una curva paso a paso en NexusDeck | NexusDeck" />
+<meta name="twitter:description" content="Edita una curva .ady o .oca guardada en NexusDeck: añade, ajusta y copia recortes de 0 a -12 dB, guarda la edición junto al archivo, reábrela o descarta los cambios." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Una biblioteca de archivos de calibración para receptores AV Denon y Marantz.",
+      "description": "Una biblioteca de calibración para archivos .ady, .oca, Dirac Live y MultEQ-X, para receptores AV de Denon y Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Recorta la ganancia de una curva almacenada, junto al archivo",
-      "description": "Recorta la ganancia de una curva Audyssey almacenada en NexusDeck: de 0 a -12 dB, hasta 16 puntos por canal, guardado junto a tu archivo, que nunca cambia.",
+      "description": "Edita una curva .ady o .oca guardada en NexusDeck: añade, ajusta y copia recortes de 0 a -12 dB, guarda la edición junto al archivo, reábrela o descarta los cambios.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "es",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "¿Editar cambia mi archivo original?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. La edición se guarda junto al archivo en esta app, y el archivo almacenado queda intacto."
+        "text": "No. La edición se guarda en esta app junto a la curva, y el archivo guardado nunca cambia. Eliminar la curva elimina sus ediciones."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "¿Puedo subir una frecuencia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Las ediciones son solo recortes, de 0 dB hasta -12 dB, entre 20 Hz y 20 kHz."
+        "text": "No. Las ediciones son solo recortes, de 0 dB hasta -12 dB, entre 20 Hz y 20 kHz. Un punto empujado por encima de 0 dB se detiene en 0 dB."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Por qué el editor dice que no se puede construir el filtro?",
+      "name": "¿Cuánto sigue el filtro editado mis puntos?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El filtro construido debe seguir tus puntos con una diferencia de 0.5 dB como máximo. El mensaje indica el motivo. Aun así puedes guardar la edición."
+        "text": "La línea de estado lo indica para cada edición, por ejemplo «Sigue tus puntos con un margen de 0.01 dB de 20 Hz a 20 kHz». Si no se puede crear el filtro, da el motivo y la edición aún se puede guardar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuántos puntos admite un canal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Como máximo 16 puntos por canal, separados al menos 1/12 de octava."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "¿Puedo editar un canal de subwoofer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. La app no envía filtros de subwoofer, así que esos canales no se pueden editar."
+        "text": "No. La app no envía filtros de subwoofer, así que los canales de subwoofer están bloqueados en el editor."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué pasa si salgo sin guardar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La app pregunta «¿Descartar los cambios?». Seguir editando te devuelve al editor, y Descartar elimina los cambios desde el último guardado."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Cómo editar las ganancias de una curva guardada",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Abre el editor",
+      "text": "Abre una curva y toca Editar ganancias, o abre Ediciones y toca Nueva edición."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Añade un punto",
+      "text": "Toca dos veces la gráfica o toca Añadir punto. Un punto nuevo empieza en -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Ajusta el punto",
+      "text": "Selecciónalo y toca 0.5 dB menos o 0.5 dB más, o arrástralo. Quitar punto lo elimina."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Edita otros canales",
+      "text": "Toca un chip de canal, o copia los puntos del canal actual a un grupo de canales."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Ponle nombre a la edición",
+      "text": "Escribe un nombre en Nombre de la edición, o conserva el nombre predeterminado."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Guarda",
+      "text": "Toca Guardar. La app dice que la edición se guardó en esta app y vuelve a la curva."
     }
   ]
 }
@@ -228,7 +290,8 @@
     <a class="brand" href="/es/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menú" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Buscar en la guía..." data-i18n-empty="Sin resultados para" data-i18n-language="Idioma">
-      <a href="/es/guide/">Guía del usuario</a>
+      <a href="/es/features/">Funciones</a>
+      <a href="/es/guide/">Guía de usuario</a>
       <a href="/es/guide/free-and-pro/">Gratis y Pro</a>
       <a href="/es/guide/supported-receivers/">Receptores</a>
       <a href="/es/faq/">Preguntas frecuentes</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/es/">Inicio</a> &rsaquo; <a href="/es/guide/">Guía del usuario</a> &rsaquo; Editar ganancias de la curva</div>
     <div class="eyebrow">Editor de curvas</div>
     <h1>Recorta la ganancia de una curva almacenada, <span class="g">junto al archivo</span></h1>
-    <p>El editor de curvas te permite bajar la respuesta de un canal hasta 12 dB. Tu edición se guarda junto al archivo. El archivo en sí nunca cambia.</p>
+    <p>El editor de curvas coloca recortes de hasta 12 dB en un filtro que tu archivo guardado ya contiene. La edición se guarda en esta app, y el archivo nunca cambia.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Qué hace el editor</div><h2>Solo recortes, en un filtro que el archivo ya contiene</h2></div>
-<p class="lead">NexusDeck no crea curvas ni mide nada. El editor aplica recortes de ganancia a un filtro que tu archivo almacenado ya contiene. Nunca construye una curva a partir de una medición, nunca añade un filtro que el archivo no tenga y nunca sustituye el archivo almacenado.</p><table class="t"><thead><tr><th>Límite</th><th>Valor</th></tr></thead><tbody><tr><td>Ganancia</td><td>De 0 dB hasta -12 dB. La leyenda dice "Ediciones permitidas: de 0 dB a -12 dB"</td></tr><tr><td>Frecuencia</td><td>De 20 Hz a 20 kHz</td></tr><tr><td>Puntos por canal</td><td>Como máximo 16</td></tr><tr><td>Separación</td><td>Los puntos están separados al menos 1/12 de octava</td></tr><tr><td>Deshacer</td><td>50 pasos</td></tr></tbody></table><p class="lead">Si intentas subir, el editor dice "No se permiten subidas" y detiene el punto en la parte alta del rango. Si arrastras un punto fuera del rango, queda en el valor permitido más cercano.</p><div class="gallery"><figure><img alt="La pantalla Editar curva en un teléfono, con un gráfico de la respuesta almacenada y los controles de edición" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>El editor de curvas en un teléfono.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Empieza aquí</div><h2>Qué hace el editor de curvas</h2></div>
+<div class="feat"><div><p class="lead">El editor de curvas coloca recortes de ganancia en un filtro que tu archivo .ady o .oca guardado ya contiene. Úsalo cuando un canal tiene un pico que quieres bajar sin ejecutar una calibración nueva.</p>
+<p>NexusDeck no mide, y no crea curvas. El editor nunca crea una curva a partir de una medición, nunca añade un filtro que el archivo no tenga y nunca cambia el archivo guardado. Tu edición se guarda en esta app, junto al archivo.</p>
+<ul><li>Solo recortes, de 0 dB hasta -12 dB. La leyenda dice <b>Ediciones permitidas: de 0 dB a -12 dB</b>.</li><li>De 20 Hz a 20 kHz.</li><li>Como máximo 16 puntos por canal, separados al menos 1/12 de octava.</li><li>Los canales de subwoofer están bloqueados: «Esta app no envía filtros de subwoofer, así que no se pueden editar».</li></ul>
+<ol class="steps"><li><b>Abre una curva.</b> En la <a href="/es/guide/library-and-import/">pestaña Curvas</a>, abre un archivo .ady o .oca.</li><li><b>Empieza una edición.</b> Toca <b>Editar ganancias</b>, o abre la fila <b>Ediciones</b> y toca <b>Nueva edición</b>.</li></ol></div>
+<div class="shots one"><img alt="Pantalla Nueva edición de Frontal izquierdo sin puntos todavía, el consejo de girar arriba y Guardar desactivado hasta que exista un punto" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Si no se puede editar ningún canal, el editor dice «Ningún canal de este archivo se puede editar» y da cada motivo. Una disposición de filtro que la app no conoce se bloquea con «Este filtro tiene una disposición que la app no conoce, así que no se puede editar». Las capturas de esta página provienen del receptor de demostración integrado, «Marantz CINEMA 30 (DEMO)».</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Haz una edición</div><h2>Coloca puntos y da forma al recorte</h2></div>
-<ol><li>Abre una curva de la biblioteca y elige editarla. La pantalla se titula "Editar curva".</li><li>Toca dos veces el gráfico para añadir un punto, o pulsa <b>Añadir punto</b>. Un punto nuevo empieza en -3 dB en el hueco libre más ancho.</li><li>Arrastra un punto, o usa <b>0.5 dB abajo</b> y <b>0.5 dB arriba</b>. El paso fino es de 0.1 dB.</li><li>Usa <b>Quitar punto</b> para eliminar un punto, o <b>Borrar</b> en un canal para empezar de nuevo ese canal.</li><li>Escribe un nombre en <b>Nombre de la edición</b> y guarda. El nombre predeterminado es "{name} edit".</li></ol><p class="lead">La leyenda del gráfico distingue "Almacenado en el archivo", "Tu cambio de ganancia" y "Vista previa: respuesta almacenada más tus puntos". Pellizca para ampliar y, con zoom, arrastra el gráfico vacío para moverte. En un teléfono, gíralo de lado para un gráfico a pantalla completa.</p><p class="lead">Los botones <b>Copiar</b> copian los puntos de un canal a un grupo o a todos los demás canales. Un selector de <b>Curva de referencia</b> dibuja una segunda curva solo para comparar. No se guarda con la edición.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nueva edición</div><h2>La pantalla de edición</h2></div>
+<div class="feat rev"><div><p class="lead">Una edición nueva se abre en el primer canal, con el título <b>Nueva edición</b>. La gráfica muestra tres líneas, y la línea de estado bajo la gráfica te dice si se puede crear el filtro editado.</p>
+<ul><li><b>Guardado en el archivo</b>: el filtro tal como lo contiene el archivo.</li><li><b>Tu cambio de ganancia</b>: los recortes que colocas.</li><li><b>Vista previa: respuesta guardada más tus puntos</b>: las dos juntas.</li></ul>
+<p>En un teléfono, la parte superior de la pantalla muestra «Gira para ver todo: pon el teléfono de lado y la gráfica llena la pantalla». Toca <b>Cerrar</b> para ocultar el consejo. Hasta que añades un punto, <b>Guardar</b> está desactivado y la pantalla dice «Añade al menos un punto antes de guardar». La línea de estado dice «No hay puntos en Frontal izquierdo, así que no hay ningún filtro editado que crear».</p>
+<ol class="steps"><li><b>Lee la pista.</b> «Toca dos veces la gráfica para añadir un punto. Arrastra un punto para moverlo. Solo recortes, hasta -12 dB. Pellizca para ampliar. Con zoom, arrastra la gráfica vacía para desplazarte».</li><li><b>Comprueba el canal.</b> La fila de chips bajo la gráfica muestra en qué canal estás.</li></ol></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «El archivo guardado no coincide con su registro en la biblioteca, así que no se puede editar. Importa el archivo de nuevo» significa que el archivo del dispositivo cambió después de importarlo. Impórtalo de nuevo desde la <a href="/es/guide/library-and-import/">biblioteca</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dónde se guarda</div><h2>Junto al archivo, nunca dentro</h2></div>
-<p class="lead">La edición se guarda en esta app junto a la curva, ligada a ese archivo exacto. Si importas una versión modificada del archivo, la edición anterior no se aplica y la app avisa de que se hizo sobre una versión distinta. Eliminar una curva elimina sus ediciones. Las ediciones viajan en la exportación de la copia de seguridad de la biblioteca.</p><p class="lead">Guardar no escribe nada en un receptor. Los botones de envío normales usan la curva tal como está almacenada, sin tus ediciones. Para enviar una edición, consulta <a href="/es/guide/send-an-edit/">Enviar una edición</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Puntos</div><h2>Añade un punto</h2></div>
+<div class="feat"><div><p class="lead">Un punto es un recorte en una frecuencia. El editor crea un filtro que sigue tus puntos y lo comprueba sobre la marcha.</p>
+<ol class="steps"><li><b>Toca dos veces la gráfica</b> donde quieras el recorte, o toca <b>Añadir punto</b>. Un punto nuevo empieza en -3 dB.</li><li><b>Lee el punto.</b> La lista bajo <b>PUNTOS EN FRONTAL IZQUIERDO (1)</b> lo muestra, por ejemplo «632 Hz, -3.0 dB», y lo marca como «Seleccionado».</li><li><b>Lee la línea de estado.</b> Cuando se puede crear el filtro dice «Se puede crear el filtro editado. Sigue tus puntos con un margen de 0.01 dB de 20 Hz a 20 kHz. No se ha enviado a un receptor».</li></ol>
+<p>La cifra de esa línea indica cuánto sigue tus puntos el filtro creado en esta edición. Mientras arrastras, la línea dice «El filtro se vuelve a crear cuando sueltas el punto».</p></div>
+<div class="shots one"><img alt="Frontal izquierdo con un punto en 632 Hz y -3.0 dB, y la línea de estado que dice que el filtro sigue los puntos con un margen de 0.01 dB" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «Un canal admite como máximo 16 puntos» cuando el canal está lleno. «Demasiado cerca de otro punto. Los puntos están separados al menos 1/12 de octava» cuando un punto nuevo cae junto a uno que ya tienes. «No se puede crear el filtro editado» da un motivo, y la edición aún se puede guardar.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">La comprobación de construcción</div><h2>El editor te dice si la edición se puede enviar</h2></div>
-<p class="lead">Mientras editas, la app intenta construir el filtro editado y muestra el resultado. Cuando puede, indica que el filtro sigue tus puntos dentro de un número de dB indicado y que no se ha enviado. Cuando no puede, da el motivo, y aun así puedes guardar la edición.</p><p class="lead">La comprobación es estricta. El filtro construido se rechaza si difiere de tus puntos en más de 0.5 dB en cualquier lugar, o si suena más de 0.25 dB más fuerte que el filtro almacenado.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ajuste fino</div><h2>Mueve, ajusta y quita un punto</h2></div>
+<div class="feat rev"><div><p class="lead">Una vez seleccionado un punto, los botones bajo la lista lo cambian por pasos. Úsalos cuando arrastrar es demasiado brusco en una pantalla pequeña.</p>
+<ol class="steps"><li><b>Selecciona el punto.</b> Tócalo en la gráfica o en la lista. Sin nada seleccionado, la lista dice «Toca un punto en la gráfica o en la lista para seleccionarlo. Las flechas lo mueven entonces 0.5 dB».</li><li><b>Ajústalo.</b> Toca <b>0.5 dB menos</b> o <b>0.5 dB más</b>.</li><li><b>O arrástralo</b> por la gráfica para cambiar a la vez la frecuencia y la profundidad.</li><li><b>Quítalo.</b> Toca <b>Quitar punto</b>, o toca <b>Borrar Frontal izquierdo</b> para empezar ese canal de nuevo.</li><li><b>Da un paso atrás.</b> Usa <b>Deshacer</b> y <b>Rehacer</b> en la barra sobre la gráfica. Tras un zoom con pellizco, <b>Mostrar toda la curva</b> recupera el rango completo.</li></ol></div>
+<div class="shots one"><img alt="El punto de Frontal izquierdo ajustado de -3.0 dB a -4.0 dB, aún seleccionado, con 0.5 dB menos, 0.5 dB más y Quitar punto debajo" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Nunca se coloca un aumento. Si empujas un punto por encima de 0 dB, el editor dice «No se permiten aumentos. Las ediciones solo recortan, de 0 dB a -12 dB, así que el punto se detiene en 0 dB». Si arrastras más allá de -12 dB, la nota dice que el punto se colocó en el valor más cercano.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lo que no se puede editar</div><h2>Bloqueos que puedes encontrar</h2></div>
-<ul><li>Canales de subwoofer. La app no envía filtros de subwoofer, así que no se pueden editar.</li><li>Un filtro con una estructura que la app no conoce.</li><li>Un archivo que ya no coincide con su registro de la biblioteca. Importa el archivo de nuevo.</li><li>La muestra integrada se puede editar y guardar, pero nunca se envía a un receptor.</li></ul><p class="lead">Salir con cambios sin guardar pregunta antes "¿Descartar cambios?".</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Canales</div><h2>Edita otro canal</h2></div>
+<div class="feat"><div><p class="lead">Cada canal tiene sus propios puntos. La fila de chips bajo la gráfica cambia de canal, y un chip muestra su número de puntos, como <b>Frontal izquierdo (1)</b>.</p>
+<ol class="steps"><li><b>Toca un chip de canal</b>, por ejemplo <b>Central</b>.</li><li><b>Añade puntos</b> del mismo modo. El encabezado cambia a <b>FILTRO CENTRAL</b> y la lista a <b>PUNTOS EN CENTRAL</b>.</li><li><b>Vuelve</b> a cualquier chip para seguir trabajando en ese canal.</li></ol>
+<p>Un selector de <b>Curva de referencia</b> puede dibujar otra curva de la biblioteca detrás de esta. «La curva de referencia se dibuja solo para comparar. No se guarda con la edición». Para comparar dos archivos completos, usa <a href="/es/guide/compare-curves/">Comparar</a>.</p></div>
+<div class="shots one"><img alt="Central seleccionado en los chips de canal con un punto en 632 Hz, mientras el chip Frontal izquierdo sigue mostrando su propio número de puntos" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Un canal bloqueado muestra su motivo en una línea, por ejemplo un subwoofer. Si el archivo de referencia no tiene ese canal, el editor lo dice y no dibuja referencia ahí.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nombre y copia</div><h2>Ponle nombre a la edición y copia puntos</h2></div>
+<div class="feat rev"><div><p class="lead">Bajo la lista de puntos están el campo <b>Nombre de la edición</b>, los botones de copia y el botón de enviar. Desplázate hacia abajo para llegar a ellos.</p>
+<ol class="steps"><li><b>Ponle nombre.</b> El nombre predeterminado es el nombre de la curva más «edición», aquí «Living Room - Main Seat edición». Escribe encima, o toca <b>Borrar nombre</b>. Un contador muestra los caracteres restantes.</li><li><b>Copia puntos.</b> Toca un botón de copia para poner los puntos del canal actual en otros canales: <b>Copiar Frontal izquierdo a Frontal I/D</b>, <b>Copiar Frontal izquierdo a Central</b>, <b>Copiar Frontal izquierdo a Envolventes</b>, <b>Copiar Frontal izquierdo a Alturas</b> o <b>Copiar Frontal izquierdo a todos los demás canales</b>.</li><li><b>Envía, si quieres.</b> <b>Enviar esta edición al Preset 1</b> se explica en <a href="/es/guide/send-an-edit/">Enviar una edición</a>.</li></ol></div>
+<div class="shots one"><img alt="Parte inferior del editor con el campo Nombre de la edición, los botones de copia de Frontal izquierdo para cada grupo y Enviar esta edición al Preset 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «Ponle un nombre a la edición antes de guardar» si el nombre está vacío. «No hay puntos en este canal que copiar» si el canal desde el que copias no tiene ninguno.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Guarda</div><h2>Guarda la edición</h2></div>
+<div class="feat"><div><p class="lead">Guardar conserva la edición en esta app, junto a la curva. No escribe nada en un receptor y no cambia el archivo.</p>
+<ol class="steps"><li><b>Toca Guardar</b> arriba a la derecha. Necesita un nombre y al menos un punto.</li><li><b>Lee el aviso.</b> La app dice «Se guardó "Living Room - Main Seat edición" en esta app» y cierra el editor.</li><li><b>Revisa la página de la curva.</b> La fila <b>Ediciones</b> ahora muestra un número de 1.</li></ol>
+<p>El botón normal <b>Enviar al Preset 1</b> de la página de la curva sigue enviando el archivo tal como está guardado, sin tus ediciones. Consulta <a href="/es/guide/send-to-receiver/">Enviar al receptor</a>.</p></div>
+<div class="shots one"><img alt="Página de la curva tras guardar, con la fila Ediciones que muestra 1 y los botones Enviar al Preset 1, Comparar, Editar ganancias y Exportar" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «La edición no se guardó» o «No se guardó:» con un motivo significa que no se almacenó nada. Tus puntos siguen en pantalla, así que inténtalo de nuevo. Eliminar la curva de la biblioteca también elimina sus ediciones.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lista de ediciones</div><h2>Busca, abre o elimina una edición</h2></div>
+<div class="feat rev"><div><p class="lead">La fila <b>Ediciones</b> de la página de la curva abre la lista de ediciones guardadas para esa curva. Cada fila da el nombre, el número de puntos por canal y cuándo se guardó.</p>
+<p>La lista empieza con el aviso: «Una edición es un conjunto de recortes de ganancia que colocas en esta curva. Las ediciones se guardan en esta app. Un .ady o .oca editado solo se puede enviar al Speaker Preset 1, como un filtro calculado, no medido».</p>
+<ol class="steps"><li><b>Toca Ediciones</b> en la página de la curva.</li><li><b>Lee una fila</b>, por ejemplo «2 puntos: FL 1, C 1».</li><li><b>Ábrela</b> tocando la fila, o empieza otra con <b>Nueva edición</b>.</li><li><b>Elimínala</b> con <b>Eliminar edición</b>. El cuadro <b>¿Eliminar edición?</b> dice que la edición «se quitará de esta app. El archivo de la curva no se toca».</li></ol></div>
+<div class="shots one"><img alt="Hoja de ediciones con una edición guardada de dos puntos, FL 1 y C 1, su hora de guardado, Eliminar edición y Nueva edición" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «No se cargaron las ediciones» significa que no se pudo leer la lista; ciérrala y ábrela de nuevo. Una lista vacía dice «Aún no hay ediciones de esta curva».</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Reabrir</div><h2>Reabre una edición guardada</h2></div>
+<div class="feat"><div><p class="lead">Una edición guardada se abre con el título <b>Editar curva</b>, con cada punto donde lo dejaste. La pantalla dice «Nada ha cambiado desde que se guardó esta edición» y Guardar no tiene nada que hacer.</p>
+<ol class="steps"><li><b>Abre la edición</b> desde la lista Ediciones.</li><li><b>Mira los chips.</b> Los canales con puntos muestran un número, aquí <b>Frontal izquierdo (1)</b> y <b>Central (1)</b>.</li><li><b>Cámbiala</b> y toca <b>Guardar</b>, o sal con Atrás si no cambió nada.</li></ol></div>
+<div class="shots one"><img alt="Edición guardada reabierta como Editar curva, con Frontal izquierdo y Central con un punto cada uno y la nota de que nada ha cambiado" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> «Esta edición se hizo sobre una versión distinta del archivo de la curva, así que sus puntos no se aplican aquí» aparece cuando la curva se importó de nuevo con una forma cambiada. Una edición está ligada al archivo exacto sobre el que se hizo.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Salir</div><h2>Descartar cambios</h2></div>
+<div class="feat rev"><div><p class="lead">Si sales del editor con cambios sin guardar, la app pregunta antes.</p>
+<ol class="steps"><li><b>Toca Atrás</b> con cambios sin guardar.</li><li><b>Lee el cuadro.</b> «¿Descartar los cambios?» con «Los cambios de esta edición no se han guardado».</li><li><b>Elige.</b> <b>Seguir editando</b> te devuelve al editor. <b>Descartar</b> sale y elimina los cambios desde el último guardado.</li></ol></div>
+<div class="shots one"><img alt="Cuadro Descartar cambios en una tableta que dice que los cambios de esta edición no se han guardado, con Seguir editando y Descartar" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Qué puede salir mal.</b> Descartar no se puede deshacer. Una versión guardada de la edición, si la hay, queda como estaba.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tableta</div><h2>Vertical y horizontal en una tableta</h2></div>
+<div class="feat"><div><p class="lead">En una tableta el editor usa los mismos controles con más espacio. En vertical, la gráfica queda sobre la lista de puntos y el campo de nombre, como en un teléfono.</p>
+<ol class="steps"><li><b>Sostenla en vertical</b> para el diseño apilado.</li><li><b>Gírala de lado</b> para la vista completa. La gráfica llena el lado izquierdo y un panel lateral contiene la lista de puntos, los botones de ajuste, <b>CONFIGURACIÓN DE LA CURVA</b>, el nombre de la edición y un selector de <b>Canal</b>.</li><li><b>Lee la nota del panel lateral:</b> «Las ediciones se guardan solo en esta app. Enviar usa la curva tal como está guardada, sin tus ediciones».</li></ol></div>
+<div class="gallery"><figure><img alt="Editor en tableta en vertical con la gráfica sobre la lista de puntos de Frontal izquierdo, los botones de ajuste y el campo del nombre de la edición" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Paso 1: vertical.</figcaption></figure><figure><img alt="Vista completa en tableta en horizontal con la gráfica a la izquierda y un panel lateral con puntos, configuración de la curva y selector de canal" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Paso 2: vista completa en horizontal.</figcaption></figure></div></div>
+<div class="note"><b>Qué puede salir mal.</b> La vista completa necesita el dispositivo girado de lado. Para el paso siguiente, consulta <a href="/es/guide/send-an-edit/">Enviar una edición</a> y <a href="/es/guide/undo-an-edit/">Deshacer un envío editado</a>. Los límites de Free y Pro están en <a href="/es/guide/free-and-pro/">Free y Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Preguntas frecuentes</div>
       <h2>Preguntas y respuestas</h2>
     </div>
-    <details open><summary>¿Editar cambia mi archivo original?</summary><div class="body">No. La edición se guarda junto al archivo en esta app, y el archivo almacenado queda intacto.</div></details>
-    <details><summary>¿Puedo subir una frecuencia?</summary><div class="body">No. Las ediciones son solo recortes, de 0 dB hasta -12 dB, entre 20 Hz y 20 kHz.</div></details>
-    <details><summary>¿Por qué el editor dice que no se puede construir el filtro?</summary><div class="body">El filtro construido debe seguir tus puntos con una diferencia de 0.5 dB como máximo. El mensaje indica el motivo. Aun así puedes guardar la edición.</div></details>
-    <details><summary>¿Puedo editar un canal de subwoofer?</summary><div class="body">No. La app no envía filtros de subwoofer, así que esos canales no se pueden editar.</div></details>
+    <details open><summary>¿Editar cambia mi archivo original?</summary><div class="body">No. La edición se guarda en esta app junto a la curva, y el archivo guardado nunca cambia. Eliminar la curva elimina sus ediciones.</div></details>
+    <details><summary>¿Puedo subir una frecuencia?</summary><div class="body">No. Las ediciones son solo recortes, de 0 dB hasta -12 dB, entre 20 Hz y 20 kHz. Un punto empujado por encima de 0 dB se detiene en 0 dB.</div></details>
+    <details><summary>¿Cuánto sigue el filtro editado mis puntos?</summary><div class="body">La línea de estado lo indica para cada edición, por ejemplo «Sigue tus puntos con un margen de 0.01 dB de 20 Hz a 20 kHz». Si no se puede crear el filtro, da el motivo y la edición aún se puede guardar.</div></details>
+    <details><summary>¿Cuántos puntos admite un canal?</summary><div class="body">Como máximo 16 puntos por canal, separados al menos 1/12 de octava.</div></details>
+    <details><summary>¿Puedo editar un canal de subwoofer?</summary><div class="body">No. La app no envía filtros de subwoofer, así que los canales de subwoofer están bloqueados en el editor.</div></details>
+    <details><summary>¿Qué pasa si salgo sin guardar?</summary><div class="body">La app pregunta «¿Descartar los cambios?». Seguir editando te devuelve al editor, y Descartar elimina los cambios desde el último guardado.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Sigue leyendo</div><h2>Guías relacionadas</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/es/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Enviar una edición</h3><p>Envía una edición guardada al Speaker Preset 1 como filtro calculado, confirma y mira cómo termina.</p></a>
+      <a class="gcard" href="/es/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Deshacer un envío editado</h3><p>Deshaz un envío editado enviando de nuevo el archivo guardado al Preset 1. Cuenta como un envío.</p></a>
+      <a class="gcard" href="/es/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Enviar al receptor</h3><p>Envía un .ady o .oca guardado a un Speaker Preset: elige, comprueba, confirma y mira cómo termina.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Términos de uso</a>
       <a href="/es/legal/">Aviso legal y marcas registradas</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una aplicación independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que lee NexusDeck y los receptores y plataformas con los que funciona.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck es una app independiente y no está afiliada, respaldada ni patrocinada por Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft ni ninguna otra empresa o desarrollador mencionado en este sitio. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon y Marantz son marcas registradas de Sound United LLC. Dirac y Dirac Live son marcas registradas de Dirac Research AB. Apple, iPhone, iPad, Mac, macOS y App Store son marcas de Apple Inc. Google Play, Android y Firebase son marcas de Google LLC. Microsoft, Windows y Microsoft Store son marcas del grupo de empresas Microsoft. A1 Evo, AcoustiX y REW son herramientas de desarrolladores independientes. Todos los nombres se usan únicamente para identificar los archivos que NexusDeck lee y los receptores y plataformas con los que funciona.</div>
   </div>
 </footer>
 

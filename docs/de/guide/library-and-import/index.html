@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kurven importieren und die Bibliothek durchsuchen - NexusDeck</title>
-<meta name="description" content="Importieren Sie .ady- und .oca-Kalibrierdateien in den NexusDeck-Tab Kurven, sehen Sie, welche Dateien akzeptiert werden, und probieren Sie zuerst die Beispielkurve und den Demo-Receiver aus." />
+<title>Kurven importieren und die Kurvenbibliothek anlegen | NexusDeck</title>
+<meta name="description" content="Importieren Sie .ady- und .oca-Kurven in den NexusDeck-Tab Kurven, öffnen Sie Messdateien zum Vergleichen, erfahren Sie, warum .mdat abgelehnt wird, und lernen Sie das Free-Limit von drei Dateien kennen." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Kurven importieren und die Bibliothek durchsuchen - NexusDeck" />
-<meta property="og:description" content="Importieren Sie .ady- und .oca-Kalibrierdateien in den NexusDeck-Tab Kurven, sehen Sie, welche Dateien akzeptiert werden, und probieren Sie zuerst die Beispielkurve und den Demo-Receiver aus." />
+<meta property="og:title" content="Kurven importieren und die Kurvenbibliothek anlegen | NexusDeck" />
+<meta property="og:description" content="Importieren Sie .ady- und .oca-Kurven in den NexusDeck-Tab Kurven, öffnen Sie Messdateien zum Vergleichen, erfahren Sie, warum .mdat abgelehnt wird, und lernen Sie das Free-Limit von drei Dateien kennen." />
 <meta property="og:url" content="https://nexusdeck.app/de/guide/library-and-import/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kurven importieren und die Bibliothek durchsuchen - NexusDeck" />
-<meta name="twitter:description" content="Importieren Sie .ady- und .oca-Kalibrierdateien in den NexusDeck-Tab Kurven, sehen Sie, welche Dateien akzeptiert werden, und probieren Sie zuerst die Beispielkurve und den Demo-Receiver aus." />
+<meta name="twitter:title" content="Kurven importieren und die Kurvenbibliothek anlegen | NexusDeck" />
+<meta name="twitter:description" content="Importieren Sie .ady- und .oca-Kurven in den NexusDeck-Tab Kurven, öffnen Sie Messdateien zum Vergleichen, erfahren Sie, warum .mdat abgelehnt wird, und lernen Sie das Free-Limit von drei Dateien kennen." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Eine Bibliothek für Kalibrierdateien von Denon- und Marantz-AV-Receivern.",
+      "description": "Eine Kalibrierungsbibliothek für .ady-, .oca-, Dirac Live- und MultEQ-X-Dateien, für AV-Receiver von Denon und Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/library-and-import/#article",
-      "headline": "Dateien importieren und Ihre Kurven durchsuchen",
-      "description": "Importieren Sie .ady- und .oca-Kalibrierdateien in den NexusDeck-Tab Kurven, sehen Sie, welche Dateien akzeptiert werden, und probieren Sie zuerst die Beispielkurve und den Demo-Receiver aus.",
+      "headline": "Dateien importieren und die Bibliothek anlegen",
+      "description": "Importieren Sie .ady- und .oca-Kurven in den NexusDeck-Tab Kurven, öffnen Sie Messdateien zum Vergleichen, erfahren Sie, warum .mdat abgelehnt wird, und lernen Sie das Free-Limit von drei Dateien kennen.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "de",
-      "image": "https://nexusdeck.app/screenshots/phone-library.webp"
+      "image": "https://nexusdeck.app/screenshots/library-01-first-start.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Welche Dateien kann ich importieren?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Kurven als .ady und .oca sowie Messungen nur zur Ansicht als .frd, REW .txt, Dirac .liveproject und MultEQ-X .mqx. Eine .mdat-Datei wird abgelehnt."
+        "text": "Kurven in .ady und .oca sowie Messungen zum Öffnen und Vergleichen in .frd, REW .txt, Dirac Live .liveproject und MultEQ-X .mqx. Ein REW-.mdat-Projekt wird abgelehnt."
       }
     },
     {
@@ -179,16 +179,66 @@
       "name": "Was, wenn ich eine Datei zweimal importiere?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck vergleicht den Dateiinhalt und sagt \"Diese Kurve ist bereits in Ihrer Bibliothek.\" Eine zweite Kopie wird nicht angelegt."
+        "text": "Die App meldet Bereits in der Bibliothek und legt keine zweite Kopie an. Bei einer wiederholten Messung fragt sie, ob Sie Überspringen oder eine Kopie importieren möchten."
       }
     },
     {
       "@type": "Question",
-      "name": "Kann ich es ohne Receiver ausprobieren?",
+      "name": "Wie viele Kurven kann ich mit Free behalten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Mit Demo-Receiver ausprobieren fügen Sie einen simulierten Marantz CINEMA 30 hinzu, der kein Netzwerk berührt."
+        "text": "Drei Kurvendateien plus das Beispiel. Messungen zählen nicht. Pro behält unbegrenzt viele."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich aus E-Mails importieren?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Speichern Sie den Anhang zuerst auf dem Gerät und nutzen Sie dann Importieren. Es gibt keinen E-Mail- oder Web-Import."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Gibt es ein Größenlimit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Dateien über 100 MB werden nicht gelesen, und es wird nichts importiert."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/library-and-import/#howto",
+  "name": "So importieren Sie eine Kalibrierdatei in NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Datei auf das Gerät legen",
+      "text": "Speichern Sie die .ady- oder .oca-Datei in einem Ordner, auf den Sie zugreifen können, zum Beispiel Downloads."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Auf Importieren tippen",
+      "text": "Öffnen Sie den Tab Kurven und tippen Sie unten rechts auf die runde Schaltfläche Importieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Die Datei auswählen",
+      "text": "Navigieren Sie in der System-Dateiauswahl zum Ordner und tippen Sie auf die Datei."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Auf die Meldung warten",
+      "text": "Eine Zeile meldet Importiert mit dem Namen, und die neue Zeile erscheint in der Liste."
     }
   ]
 }
@@ -228,6 +278,7 @@
     <a class="brand" href="/de/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menü" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Handbuch durchsuchen..." data-i18n-empty="Keine Treffer für" data-i18n-language="Sprache">
+      <a href="/de/features/">Funktionen</a>
       <a href="/de/guide/">Benutzerhandbuch</a>
       <a href="/de/guide/free-and-pro/">Kostenlos und Pro</a>
       <a href="/de/guide/supported-receivers/">Receiver</a>
@@ -241,39 +292,82 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/de/">Startseite</a> &rsaquo; <a href="/de/guide/">Benutzerhandbuch</a> &rsaquo; Bibliothek und Import</div>
-    <div class="eyebrow">Die Bibliothek</div>
-    <h1>Dateien importieren und <span class="g">Ihre Kurven durchsuchen</span></h1>
-    <p>Der Tab Kurven ist Ihre Bibliothek. Sie bringen Dateien aus anderen Tools mit, und NexusDeck hält sie in einer Liste.</p>
+    <div class="eyebrow">Ihre Bibliothek</div>
+    <h1>Dateien importieren und <span class="g">die Bibliothek anlegen</span></h1>
+    <p>Der Tab Kurven bewahrt die Kalibrierdateien auf, die andere Tools erzeugt haben. Tippen Sie auf Importieren, wählen Sie eine Datei, und sie landet in der Liste.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Tab Kurven</div>
-      <h2>Ihre Kurvenliste</h2>
-    </div>
-<p class="lead">Öffnen Sie den Tab <strong>Kurven</strong>. Jede Zeile zeigt den Kurvennamen, dann das Quelltool, die Kanalzahl und das Importdatum. Ein Stern erscheint in der Zeile, wenn Sie die Kurve bewertet haben. Tippen Sie auf eine Zeile, um ihre <a href="/de/guide/curve-page-and-charts/">Kurvenseite</a> zu öffnen.</p><p class="lead">Halten Sie eine Zeile gedrückt, um mehrere Kurven auszuwählen und gemeinsam zu bearbeiten.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Der NexusDeck-Tab Kurven mit der Bibliotheksliste" srcset="/screenshots/phone-library-414.webp 414w, /screenshots/phone-library.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-library.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Der Tab Kurven</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Import</div>
-      <h2>Eine Datei hereinholen</h2>
-    </div>
-<p class="lead">Tippen Sie auf <strong>Importieren</strong> und wählen Sie eine Datei. NexusDeck sortiert sie nach Endung und nach dem Inhalt der Datei.</p><table class="t" style="margin-top:14px"><thead><tr><th>Datei</th><th>Was die App ist</th><th>Was NexusDeck tut</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey-Kurve</td><td>Speichert sie als Kurve</td></tr><tr><td>.oca</td><td>A1-Evo- oder AcoustiX-Kurve</td><td>Speichert sie als Kurve</td></tr><tr><td>.frd, REW .txt, Dirac .liveproject, MultEQ-X .mqx</td><td>Messungen</td><td>Hält sie nur zur Ansicht. Siehe <a href="/de/guide/measurements/">Messungen</a></td></tr><tr><td>.mdat</td><td>Nicht unterstützt</td><td>Beim Import abgelehnt</td></tr></tbody></table><ul><li>Das Limit liegt bei 100 MB pro Datei. Eine größere Datei wird mit einer entsprechenden Meldung abgelehnt.</li><li>Importieren Sie dieselbe Datei zweimal, sagt NexusDeck, dass sie schon da ist. Es prüft die Bytes der Datei, nicht den Namen.</li><li>NexusDeck zeigt, welches Tool die Datei erstellt hat: Audyssey MultEQ Editor, MultEQ-X, A1 Evo, AcoustiX, Acoustica oder REW.</li><li>Unter Android können Sie eine .ady-, .oca-, .liveproject- oder .mqx-Datei an die App teilen. Unter Windows können Sie eine Datei mit NexusDeck öffnen oder auf das Fenster ziehen.</li></ul><p class="lead">Eine abgelehnte Datei nennt den Grund, und Ihrer Bibliothek wird nichts hinzugefügt.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Erster Start</div>
-      <h2>Die Beispielkurve und der Demo-Receiver</h2>
-    </div>
-<p class="lead">Beim ersten Start enthält die Bibliothek eine Kurve mit der Markierung <strong>Beispiel</strong>. Sie ist erfunden, um die Funktionsweise der App zu zeigen, und keine Messung. Sie lässt sich nicht senden, Sie können sie löschen, und sie zählt nicht zum Free-Limit von drei Kurvendateien.</p><p class="lead">Die Karte <strong>Erste Schritte</strong> führt Sie durch drei Schritte: <strong>Kurve hinzufügen</strong>, <strong>Receiver verbinden</strong> und <strong>An ein Speaker-Preset senden</strong>. Tippen Sie auf <strong>Verstanden</strong>, um sie auszublenden.</p><p class="lead">Kein Receiver zur Hand? Wählen Sie <strong>Demo-Receiver ausprobieren</strong>. Es ist ein simulierter Marantz CINEMA 30, der in der App lebt. Er nutzt kein Netzwerk, nichts erreicht einen echten Receiver, und seine Änderungen werden beim Schließen der App vergessen. Er belegt nicht Ihren Free-Receiver-Platz. Siehe <a href="/de/guide/free-and-pro/">Free und Pro</a>.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tab Kurven</div><h2>Was Sie beim ersten Start sehen</h2></div>
+<div class="feat"><div><p class="lead">Der Tab <b>Kurven</b> ist Ihre Bibliothek. Auf dem Smartphone ist er der zweite Tab unten, auf dem Tablet steht er in der Seitenleiste. Öffnen Sie ihn, wenn Sie eine Kalibrierdatei hereinholen, eine vorhandene finden oder eine Kurve zum Lesen oder Senden öffnen möchten.</p>
+<p>Nach einer Neuinstallation enthält der Tab eine Datei, das Suchfeld zeigt <b>1 Kurve durchsuchen</b>, und darunter stehen die Filter-Chips <b>Alle</b>, <b>.ady</b>, <b>.oca</b> und <b>Mit Stern</b>, gefolgt von Ihren Ordner-Chips. Unter der Liste folgen die Karte <b>Erste Schritte</b> und die Überschrift <b>Messungen</b>. Die runde Schaltfläche <b>Importieren</b> schwebt unten rechts.</p>
+<ol class="steps"><li><b>Den Tab öffnen.</b> Tippen Sie in der Tab-Leiste auf <b>Kurven</b>.</li><li><b>Die Karte Erste Schritte lesen.</b> Sie nennt drei Schritte: <b>Eine Kurve hinzufügen</b>, <b>Receiver verbinden</b> und <b>An ein Lautsprecher-Preset senden</b>. Tippen Sie auf <b>Verstanden</b>, um sie auszublenden.</li><li><b>Das Beispiel ansehen.</b> Die Zeile <b>NexusDeck-Beispiel (erfunden)</b> trägt das Etikett <b>Beispiel</b>. Tippen Sie darauf, um zu sehen, wie eine Kurvenseite aussieht, bevor Sie etwas importieren.</li></ol>
+<p>Die Screenshots auf dieser Seite stammen vom integrierten Demo-Receiver, angezeigt als Marantz CINEMA 30 (DEMO). Wie Sie die Demo oder Ihren eigenen Receiver hinzufügen, steht unter <a href="/de/guide/connect-a-receiver/">Einen Receiver verbinden</a>.</p></div>
+<div class="shots one"><img alt="Tab Kurven beim ersten Start mit nur der NexusDeck-Beispieldatei, der Karte Erste Schritte mit drei Schritten und der Schaltfläche Importieren" srcset="/screenshots/library-01-first-start-662.webp 662w, /screenshots/library-01-first-start.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-01-first-start.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Ist die Karte Erste Schritte verschwunden, haben Sie sie ausgeblendet. Holen Sie sie über Einstellungen, Hilfe zurück. Die Karte bleibt bis zu Ihrem ersten abgeschlossenen Senden an einen echten Receiver; ein Senden an die Demo schließt Schritt 3 nicht ab.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Beispieldatei</div><h2>Die Beispielkurve</h2></div>
+<div class="feat rev"><div><p class="lead">Das Beispiel ist da, damit Sie jeden Bildschirm ausprobieren können, bevor Sie eine eigene Datei haben. Sein Untertitel lautet <b>Erfunden, um zu zeigen, wie die App funktioniert, keine Messung</b>.</p>
+<ul><li>Es kann nicht an einen Receiver gesendet werden. Die Zeile zum Ziel-Receiver lautet <b>Keiner, eine Beispieldatei, die nicht gesendet werden kann</b>.</li><li>Sie können es wie jede andere Kurve löschen, über das Menü der Kurvenseite oder mit <a href="/de/guide/select-many/">mehrere Kurven auswählen</a>.</li><li>Es zählt nicht zum Free-Limit von drei Kurvendateien.</li><li>Sein Name folgt der App-Sprache, bis Sie es umbenennen.</li></ul></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Das Beispiel ist erfunden. Beurteilen Sie Ihren Raum nicht danach und erwarten Sie nicht, dass eine Senden-Schaltfläche dafür funktioniert.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Eine Kurvendatei importieren</h2></div>
+<div class="feat"><div><p class="lead">Importieren kopiert eine Datei in die Bibliothek. Nutzen Sie es für eine .ady-Datei aus MultEQ Editor oder eine .oca-Datei aus A1 Evo oder AcoustiX. NexusDeck erstellt keine Kurven; es bewahrt die Dateien auf, die andere Tools erzeugt haben.</p>
+<ol class="steps"><li><b>Die Datei auf das Gerät legen.</b> Speichern Sie sie in einem Ordner, auf den Sie zugreifen können, zum Beispiel Downloads.</li><li><b>Auf Importieren tippen.</b> Es ist die runde Schaltfläche unten rechts. Haben Sie alle Kurven gelöscht, zeigt der Bildschirm <b>Noch keine Kurven</b> und bietet <b>Kurve hinzufügen</b> an, was dasselbe tut.</li><li><b>Die Datei auswählen.</b> Die System-Dateiauswahl öffnet sich. Navigieren Sie zum Ordner und tippen Sie auf die Datei. Die Auswahl listet jede Datei auf, prüfen Sie also die Dateiendung.</li><li><b>Auf die Meldung warten.</b> Eine kurze Zeile meldet <b>„Name“ importiert</b>, und die neue Zeile erscheint in der Liste.</li></ol>
+<p>Dieselbe Schaltfläche <b>Importieren</b> nimmt auch Messdateien an. NexusDeck sieht sich den Dateinamen an, bei einem MultEQ-X-Projekt auch den Inhalt, und legt die Datei selbst als Kurve oder als Messung ab.</p></div>
+<div class="shots one"><img alt="Geöffnete System-Dateiauswahl im Ordner Downloads, Unterordner NexusDeck, mit .ady-, .oca- und .mqx-Dateien samt Größen und Zeiten" srcset="/screenshots/import-01-picker-662.webp 662w, /screenshots/import-01-picker.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-01-picker.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Schließen Sie die Auswahl, ohne etwas zu wählen, meldet die App <b>Import abgebrochen.</b> und nichts ändert sich. Liefert die Auswahl keinen Speicherort für eine Datei, meldet die App, dass sie nicht gelesen werden konnte. Kopieren Sie die Datei in einen Ordner auf dem Gerät und wählen Sie sie erneut.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Erste Datei</div><h2>Nach dem ersten Import</h2></div>
+<div class="feat rev"><div><p class="lead">Sobald eine Kurve drin ist, ändern sich die Bibliothek und die Karte Erste Schritte.</p>
+<ol class="steps"><li><b>Die neue Zeile finden.</b> Sie zeigt ein Formatetikett (<b>ADY</b> oder <b>OCA</b>), den Namen, dann das Quell-Tool, die Kanalzahl und das Importdatum, zum Beispiel <b>Audyssey MultEQ Editor - 13 Kanäle - 26. Nov.</b>.</li><li><b>Die Karte prüfen.</b> Schritt 1, <b>Eine Kurve hinzufügen</b>, zeigt jetzt <b>Erledigt</b>.</li><li><b>Den nächsten Schritt wählen.</b> Tippen Sie auf die Zeile, um ihre <a href="/de/guide/curve-page-and-charts/">Kurvenseite</a> zu öffnen, oder auf <b>Verbinden öffnen</b>, um einen Receiver zu koppeln.</li></ol>
+<p>Das Suchfeld zählt jetzt zwei Kurven. Der Name stammt aus der Datei; benennen Sie sie im Menü der Kurvenseite um, wenn Sie einen klareren möchten.</p></div>
+<div class="shots one"><img alt="Tab Kurven nach dem ersten Import, die Zeile Wohnzimmer - Hauptplatz über dem Beispiel und Eine Kurve hinzufügen als Erledigt markiert" srcset="/screenshots/import-02-first-file-662.webp 662w, /screenshots/import-02-first-file.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/import-02-first-file.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Importieren Sie dieselbe Kurve zweimal, meldet die App <b>Bereits in der Bibliothek: „Name“</b>. Es entsteht keine zweite Kopie. NexusDeck vergleicht die Datei, nicht ihren Namen, daher hilft Umbenennen einer Kopie nicht.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Dateiarten</div><h2>Welche Dateiarten sich importieren lassen</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck sortiert jede Datei in eine von zwei Gruppen: Kurven, die ein Receiver annehmen kann, und Messungen, die Sie nur ansehen können.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>Datei</th><th>Erstellt von</th><th>Abgelegt als</th></tr></thead><tbody><tr><td>.ady</td><td>Audyssey MultEQ Editor</td><td>Kurve, kann gesendet werden</td></tr><tr><td>.oca</td><td>A1 Evo oder AcoustiX</td><td>Kurve, kann an einen XT32-Receiver gesendet werden</td></tr><tr><td>.frd</td><td>Messtools</td><td>Messung, öffnen und vergleichen</td></tr><tr><td>.txt</td><td>REW-Export</td><td>Messung, öffnen und vergleichen</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Messung, öffnen und vergleichen</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Messung, öffnen und vergleichen</td></tr><tr><td>.mdat</td><td>REW-Projekt</td><td>Abgelehnt</td></tr></tbody></table>
+<p>Mehr dazu unter <a href="/de/guide/measurements/">Messungen</a> und <a href="/de/guide/supported-receivers/">Unterstützte Receiver</a>.</p></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Eine Datei mit einer NexusDeck unbekannten Endung wird mit <b>Dateiformat nicht erkannt. Unterstützt: .ady, .oca</b> abgelehnt. Eine Messung mit fehlerhaftem Aufbau wird mit einem Grund abgelehnt, zum Beispiel einer Zeile, die sich nicht als Zahlen lesen ließ.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Abgelehnt</div><h2>Wenn ein Import abgelehnt wird</h2></div>
+<div class="feat rev"><div><p class="lead">Eine abgelehnte Datei wird nie halb importiert. Die Meldung nennt den Grund, und die Bibliothek bleibt, wie sie war.</p>
+<ul><li><b>REW .mdat.</b> <b>NexusDeck liest keine REW-.mdat-Projekte. Exportieren Sie die Messung in REW als .frd oder als Text und importieren Sie dann diese Datei.</b></li><li><b>Zu groß.</b> Dateien über 100 MB werden nicht gelesen. Die Meldung nennt die Datei und ihre Größe.</li><li><b>Kein Projekt.</b> Eine Datei namens .liveproject oder .mqx, die sich nicht als solches lesen lässt, wird abgelehnt, und es wird nichts importiert.</li><li><b>Dieselbe Messung erneut.</b> Die App fragt <b>Bereits importiert</b> und bietet <b>Überspringen</b> oder <b>Kopie importieren</b> an.</li><li><b>Alles andere.</b> Die Meldung beginnt mit <b>Import fehlgeschlagen:</b> und nennt den Grund.</li></ul></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Schlägt eine Datei immer wieder fehl, öffnen Sie sie erneut im Tool, das sie erstellt hat, speichern oder exportieren Sie sie neu und importieren Sie die neue Kopie. Klappt es immer noch nicht? Siehe <a href="/de/guide/troubleshooting/">Fehlerbehebung</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Die Liste</div><h2>Die Bibliotheksliste lesen</h2></div>
+<div class="feat"><div><p class="lead">Mit einigen Dateien zeigt die Liste eine Zeile pro Kurve, die neueste zuerst, bis Sie eine Kurve bewerten. Bewertete Kurven zeigen ihre Sternezahl rechts in der Zeile.</p>
+<ol class="steps"><li><b>Die Zeilen überfliegen.</b> Das Etikett zeigt auf einen Blick, ob es .ady oder .oca ist.</li><li><b>Eine Kurve öffnen.</b> Tippen Sie auf eine Zeile, um ihre <a href="/de/guide/curve-page-and-charts/">Kurvenseite</a> zu öffnen.</li><li><b>Mehrere bearbeiten.</b> Halten Sie eine Zeile gedrückt, um eine Auswahl zu beginnen. Siehe <a href="/de/guide/select-many/">Mehrere Kurven auswählen</a>.</li><li><b>Schnell finden.</b> Tippen Sie ins Suchfeld oder auf einen Chip. Siehe <a href="/de/guide/browse-and-search/">Durchsuchen, suchen und sortieren</a>.</li></ol>
+<p>Die Überschrift <b>Messungen</b> steht unter den Kurven. Sie lautet <b>Hier zur Ansicht aufbewahrt. Eine Messung ist keine Kurve und wird nie an einen Receiver gesendet.</b></p></div>
+<div class="shots one"><img alt="Bibliotheksliste mit vier Kurven und dem Beispiel, ADY- und OCA-Etiketten, Quell-Tool, Kanalzahl, Datum und einer Bewertung mit 4 Sternen" srcset="/screenshots/library-02-list-662.webp 662w, /screenshots/library-02-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/library-02-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Die Liste zeigt den Namen, den NexusDeck speichert, nicht den Dateinamen auf dem Datenträger. Sehen zwei Zeilen gleich aus, öffnen Sie jede und prüfen Sie Quell-Tool und Importdatum auf ihrer <a href="/de/guide/curve-details/">Detailseite</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Free-Limit</div><h2>Drei Kurvendateien mit Free</h2></div>
+<div class="feat rev"><div><p class="lead">NexusDeck Free behält drei Kurvendateien plus das Beispiel. Messungen zählen nicht.</p>
+<ol class="steps"><li><b>Eine vierte Kurve importieren.</b> Statt sie hinzuzufügen, öffnet die App das Blatt <b>NexusDeck Pro</b>.</li><li><b>Die obere Zeile lesen.</b> Sie lautet <b>NexusDeck Free behält drei Kurvendateien plus das Beispiel. Entfernen Sie eine oder schalten Sie Pro frei, um mehr zu behalten.</b></li><li><b>Wählen.</b> Tippen Sie auf <b>Schließen</b> und löschen Sie eine nicht mehr benötigte Kurve, oder tippen Sie auf <b>Pro freischalten</b>. Haben Sie Pro schon gekauft, tippen Sie auf <b>Käufe wiederherstellen</b>.</li></ol>
+<p>Das Blatt listet auch auf, was Pro noch bietet. Die vollständige Tabelle steht unter <a href="/de/guide/free-and-pro/">Free und Pro</a>.</p></div>
+<div class="shots one"><img alt="Blatt NexusDeck Pro mit dem Hinweis, dass Free drei Kurvendateien plus das Beispiel behält, mit der Tabelle Free und Pro und der Schaltfläche Pro freischalten" srcset="/screenshots/free-10-import-limit-662.webp 662w, /screenshots/free-10-import-limit.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-10-import-limit.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Die versuchte Datei wird nicht hinzugefügt, solange das Limit erreicht ist. Das Löschen des Beispiels gibt keinen Platz frei, weil das Beispiel nie einen belegt hat. Sichern Sie Ihre Kurven zuerst, wenn Sie welche löschen wollen; siehe <a href="/de/guide/library-backup/">Bibliothekssicherung</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Weitere Wege hinein</div><h2>Eine Datei aus einer anderen App öffnen</h2></div>
+<div class="feat"><div><p class="lead">Die Schaltfläche Importieren funktioniert auf jeder Plattform. Auf manchen Plattformen kann auch eine andere App eine Datei an NexusDeck übergeben.</p>
+<ul><li><b>Android.</b> Teilen Sie eine .ady-, .oca-, .liveproject- oder .mqx-Datei mit NexusDeck oder öffnen Sie sie mit NexusDeck.</li><li><b>Windows.</b> Öffnen Sie eine Datei mit NexusDeck oder ziehen Sie sie auf das Fenster.</li><li><b>iPhone und iPad.</b> Nutzen Sie <b>Importieren</b>. Eine Datei aus einer anderen App in NexusDeck zu öffnen ist unter iOS nicht belegt und importiert womöglich nichts.</li></ul></div>
+</div>
+<div class="note"><b>Was schiefgehen kann.</b> Es gibt keinen E-Mail-Import und keinen Web-Import. Speichern Sie den Anhang oder Download zuerst auf dem Gerät und nutzen Sie dann <b>Importieren</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Grenzen</div><h2>Was die Bibliothek nicht tut</h2></div>
+<div class="feat rev"><div><ul><li>Sie erstellt, misst oder berechnet keine Kurve. Sie bewahrt die Dateien auf, die andere Tools erzeugt haben.</li><li>Sie sendet nie eine Messung. Nur .ady- und .oca-Kurven können an einen Receiver gehen; siehe <a href="/de/guide/send-to-receiver/">An einen Receiver senden</a>.</li><li>Sie ändert die importierte Datei nicht. Notizen, Bewertungen, Ordner, Tags und Bearbeitungen werden daneben gespeichert.</li><li>Das Löschen einer Kurve entfernt sie nur aus der Bibliothek. Die Originaldatei auf Ihrem Gerät bleibt unberührt.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +375,26 @@
       <div class="eyebrow">Häufige Fragen</div>
       <h2>Fragen und Antworten</h2>
     </div>
-    <details open><summary>Welche Dateien kann ich importieren?</summary><div class="body">Kurven als .ady und .oca sowie Messungen nur zur Ansicht als .frd, REW .txt, Dirac .liveproject und MultEQ-X .mqx. Eine .mdat-Datei wird abgelehnt.</div></details>
+    <details open><summary>Welche Dateien kann ich importieren?</summary><div class="body">Kurven in .ady und .oca sowie Messungen zum Öffnen und Vergleichen in .frd, REW .txt, Dirac Live .liveproject und MultEQ-X .mqx. Ein REW-.mdat-Projekt wird abgelehnt.</div></details>
     <details><summary>Erstellt NexusDeck Kurven?</summary><div class="body">Nein. Es speichert, zeigt, vergleicht und sendet Dateien, die andere Tools wie MultEQ Editor, A1 Evo und AcoustiX erstellt haben.</div></details>
-    <details><summary>Was, wenn ich eine Datei zweimal importiere?</summary><div class="body">NexusDeck vergleicht den Dateiinhalt und sagt "Diese Kurve ist bereits in Ihrer Bibliothek." Eine zweite Kopie wird nicht angelegt.</div></details>
-    <details><summary>Kann ich es ohne Receiver ausprobieren?</summary><div class="body">Ja. Mit <strong>Demo-Receiver ausprobieren</strong> fügen Sie einen simulierten Marantz CINEMA 30 hinzu, der kein Netzwerk berührt.</div></details>
+    <details><summary>Was, wenn ich eine Datei zweimal importiere?</summary><div class="body">Die App meldet Bereits in der Bibliothek und legt keine zweite Kopie an. Bei einer wiederholten Messung fragt sie, ob Sie Überspringen oder eine Kopie importieren möchten.</div></details>
+    <details><summary>Wie viele Kurven kann ich mit Free behalten?</summary><div class="body">Drei Kurvendateien plus das Beispiel. Messungen zählen nicht. Pro behält unbegrenzt viele.</div></details>
+    <details><summary>Kann ich aus E-Mails importieren?</summary><div class="body">Nein. Speichern Sie den Anhang zuerst auf dem Gerät und nutzen Sie dann Importieren. Es gibt keinen E-Mail- oder Web-Import.</div></details>
+    <details><summary>Gibt es ein Größenlimit?</summary><div class="body">Ja. Dateien über 100 MB werden nicht gelesen, und es wird nichts importiert.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Weiterlesen</div><h2>Verwandte Anleitungen</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/de/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Durchsuchen und sortieren</h3><p>Suche, Filter-Chips, Sortierung, Bewertungsfilter und Raster- oder Listenansicht im Tab Kurven.</p></a>
+      <a class="gcard" href="/de/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Mehrere Kurven auswählen</h3><p>Mit langem Drücken wählen Sie mehrere Kurven aus und können sie dann zusammen vergleichen, löschen, in einen Ordner verschieben oder taggen.</p></a>
+      <a class="gcard" href="/de/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Ordner, Tags, Bewertung und Notizen</h3><p>Legen Sie eine Kurve in einen Ordner, taggen Sie sie, bewerten Sie sie und schreiben Sie Notizen auf ihrer Detailseite.</p></a>
+      <a class="gcard" href="/de/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Kurvenseite und Diagramme</h3><p>Die Kurvenseite: Diagramm, Kanal-Chips, Senden, Vergleichen, Gains bearbeiten, Exportieren, Teilen und Curve Studio.</p></a>
+      <a class="gcard" href="/de/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Kurvendetails</h3><p>Die Detailseite: Dateifakten, Ihre Karten und ein Diagramm für Filter, Impuls und Gruppenlaufzeit je Kanal.</p></a>
+      <a class="gcard" href="/de/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Messungen</h3><p>Messungen in .frd, REW-Text, Dirac .liveproject und MultEQ-X .mqx ansehen sowie ihre Kurven anzeigen und vergleichen.</p></a>
+    </div>
   </div>
 </section>
 
@@ -314,7 +424,7 @@
       <a href="https://www.miyarahub.com/terms.html">Nutzungsbedingungen</a>
       <a href="/de/legal/">Rechtliches und Marken</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder einem anderen auf dieser Website genannten Unternehmen oder Entwickler und wird von diesen weder unterstützt noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken der Sound United LLC. Dirac und Dirac Live sind eingetragene Marken der Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken der Apple Inc. Google Play, Android und Firebase sind Marken der Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden ausschließlich verwendet, um die Dateien, die NexusDeck liest, sowie die Receiver und Plattformen zu bezeichnen, mit denen es funktioniert.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck ist eine unabhängige App und steht in keiner Verbindung zu Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft oder anderen auf dieser Website genannten Unternehmen oder Entwicklern und wird weder von ihnen empfohlen noch gesponsert. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon und Marantz sind eingetragene Marken von Sound United LLC. Dirac und Dirac Live sind eingetragene Marken von Dirac Research AB. Apple, iPhone, iPad, Mac, macOS und App Store sind Marken von Apple Inc. Google Play, Android und Firebase sind Marken von Google LLC. Microsoft, Windows und Microsoft Store sind Marken der Microsoft-Unternehmensgruppe. A1 Evo, AcoustiX und REW sind Werkzeuge unabhängiger Entwickler. Alle Namen werden nur verwendet, um die Dateien zu bezeichnen, die NexusDeck liest, sowie die Receiver und Plattformen, mit denen es funktioniert.</div>
   </div>
 </footer>
 

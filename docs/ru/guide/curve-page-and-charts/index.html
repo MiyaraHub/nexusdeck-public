@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Страница кривой, графики и экспорт - NexusDeck</title>
-<meta name="description" content="Откройте кривую в NexusDeck, чтобы прочитать её частотную характеристику, переключать каналы, смотреть импульсную характеристику и групповую задержку, экспортировать PNG или CSV и делиться файлом." />
+<title>Страница кривой, графики, экспорт и Curve Studio | NexusDeck</title>
+<meta name="description" content="Читайте кривую в NexusDeck: выберите канал или наложение всех каналов, отправляйте, сравнивайте, правьте усиление, экспортируйте PNG или CSV, делитесь файлом и пользуйтесь Curve Studio." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Страница кривой, графики и экспорт - NexusDeck" />
-<meta property="og:description" content="Откройте кривую в NexusDeck, чтобы прочитать её частотную характеристику, переключать каналы, смотреть импульсную характеристику и групповую задержку, экспортировать PNG или CSV и делиться файлом." />
+<meta property="og:title" content="Страница кривой, графики, экспорт и Curve Studio | NexusDeck" />
+<meta property="og:description" content="Читайте кривую в NexusDeck: выберите канал или наложение всех каналов, отправляйте, сравнивайте, правьте усиление, экспортируйте PNG или CSV, делитесь файлом и пользуйтесь Curve Studio." />
 <meta property="og:url" content="https://nexusdeck.app/ru/guide/curve-page-and-charts/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Страница кривой, графики и экспорт - NexusDeck" />
-<meta name="twitter:description" content="Откройте кривую в NexusDeck, чтобы прочитать её частотную характеристику, переключать каналы, смотреть импульсную характеристику и групповую задержку, экспортировать PNG или CSV и делиться файлом." />
+<meta name="twitter:title" content="Страница кривой, графики, экспорт и Curve Studio | NexusDeck" />
+<meta name="twitter:description" content="Читайте кривую в NexusDeck: выберите канал или наложение всех каналов, отправляйте, сравнивайте, правьте усиление, экспортируйте PNG или CSV, делитесь файлом и пользуйтесь Curve Studio." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Библиотека файлов калибровки для AV-ресиверов Denon и Marantz.",
+      "description": "Библиотека калибровочных файлов .ady, .oca, Dirac Live и MultEQ-X для AV-ресиверов Denon и Marantz.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#article",
       "headline": "Читайте кривую канал за каналом",
-      "description": "Откройте кривую в NexusDeck, чтобы прочитать её частотную характеристику, переключать каналы, смотреть импульсную характеристику и групповую задержку, экспортировать PNG или CSV и делиться файлом.",
+      "description": "Читайте кривую в NexusDeck: выберите канал или наложение всех каналов, отправляйте, сравнивайте, правьте усиление, экспортируйте PNG или CSV, делитесь файлом и пользуйтесь Curve Studio.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "ru",
-      "image": "https://nexusdeck.app/screenshots/phone-curve.webp"
+      "image": "https://nexusdeck.app/screenshots/curve-01-detail-top.webp"
     }
   ]
 }
@@ -163,15 +163,7 @@
       "name": "Меняет ли сглаживание мой файл?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Нет. Сглаживание только для отображения и никогда не сохраняется в хранимый файл."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Где посмотреть импульсную характеристику и групповую задержку?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "На странице «Подробности» кривой .ady. Они вычисляются из сохранённой характеристики."
+        "text": "Нет. Сглаживание меняет только рисунок. Файл и то, что отправляет кнопка «Отправить на пресет», остаются как сохранено."
       }
     },
     {
@@ -179,16 +171,80 @@
       "name": "Что отправляет «Поделиться файлом»?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Исходный сохранённый файл без изменений."
+        "text": "Сохранённый файл, байт в байт такой, как вы его импортировали. Ваши правки в нём отсутствуют."
       }
     },
     {
       "@type": "Question",
-      "name": "Можно ли экспортировать график?",
+      "name": "Как увидеть все каналы сразу?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. Экспортируйте изображение графика в PNG или CSV с выбранными вами разделителем и набором точек."
+        "text": "Нажмите чип «Все». Подпись станет «Наложение всех каналов»."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Что можно экспортировать?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PNG графика или CSV нарисованной кривой с разделителем-запятой, точкой с запятой или табуляцией и необязательными столбцами."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Почему на кнопке отправки написано Preset 2?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Она следует за Speaker Preset, на котором находится ресивер. Отправка на Preset 2 - это Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Где импульсная характеристика и групповая задержка?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "На странице сведений, по одному графику на канал. Нажмите на строку «Сведения» на странице кривой."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/curve-page-and-charts/#howto",
+  "name": "Как экспортировать график кривой в CSV в NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Откройте кривую",
+      "text": "Нажмите на кривую на вкладке «Кривые»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Выберите, что экспортировать",
+      "text": "Нажмите на чип канала или «Все» для всех каналов."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Нажмите «Экспорт»",
+      "text": "Выберите «Поделиться данными как CSV»."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Задайте формат",
+      "text": "Выберите «Запятая», «Точка с запятой» или «Табуляция» и необязательные столбцы."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Скопируйте или поделитесь",
+      "text": "Проверьте предпросмотр, затем скопируйте CSV или поделитесь файлом."
     }
   ]
 }
@@ -228,6 +284,7 @@
     <a class="brand" href="/ru/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Меню" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Поиск по руководству..." data-i18n-empty="Нет совпадений для" data-i18n-language="Язык">
+      <a href="/ru/features/">Возможности</a>
       <a href="/ru/guide/">Руководство пользователя</a>
       <a href="/ru/guide/free-and-pro/">Бесплатно и Pro</a>
       <a href="/ru/guide/supported-receivers/">Ресиверы</a>
@@ -241,48 +298,77 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/ru/">Главная</a> &rsaquo; <a href="/ru/guide/">Руководство пользователя</a> &rsaquo; Страница кривой и графики</div>
-    <div class="eyebrow">Библиотека</div>
+    <div class="eyebrow">Ваша библиотека</div>
     <h1>Читайте кривую <span class="g">канал за каналом</span></h1>
-    <p>Нажмите на кривую, и откроется её страница. График, кнопки каналов и остальные кнопки находятся там.</p>
+    <p>Нажмите на кривую, и откроется её страница: график фильтра, по одному чипу на канал и все действия для этого файла.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Страница кривой</div>
-      <h2>График и его кнопки</h2>
-    </div>
-<p class="lead">Страница кривой рисует частотную характеристику. У каждого канала своя кнопка. Нажмите на неё, чтобы включить или выключить этот канал.</p><p class="lead">Правки, сделанные через <strong>Правку усиления</strong>, сохраняются рядом с кривой. Исходный файл не меняется.</p><p class="lead">Кнопки: <strong>Отправить</strong>, <strong>Сравнить</strong>, <strong>Правка усиления</strong> и <strong>Экспорт</strong>. Дальше ведут две строки: <strong>Правки</strong> и <strong>Подробности</strong>. Об отправке см. <a href="/ru/guide/send-to-receiver/">«Отправка»</a>. О правках см. <a href="/ru/guide/edit-gains/">«Правка»</a>.</p><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="Страница кривой NexusDeck с графиком частотной характеристики и кнопками каналов" srcset="/screenshots/phone-curve-414.webp 414w, /screenshots/phone-curve.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-curve.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Страница кривой</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Подробности</div>
-      <h2>Что содержит страница «Подробности»</h2>
-    </div>
-<ul><li>Имя, программа-источник, каналы, дата импорта и сведения о файле.</li><li>Ваша оценка, заметки, папка и теги. См. <a href="/ru/guide/folders-tags-search/">«Папки, теги и поиск»</a>.</li><li>Карточка для каждого канала с его статистикой.</li><li><strong>Поделиться файлом</strong> отправляет исходный сохранённый файл.</li><li>Переименование и удаление. Перед удалением нужно подтверждение.</li></ul><p class="lead">Для кривой .ady страница также предлагает <strong>Импульс</strong> и <strong>Групповую задержку</strong>. Обе вычисляются из сохранённой характеристики и предназначены только для просмотра.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Студия</div>
-      <h2>Подробное чтение графика</h2>
-    </div>
-<p class="lead">Curve Studio открывается из строки <strong>Сравнение и Batch Map</strong> на вкладке «Кривые». У него логарифмическая ось частот и ось dB. Коснитесь графика или проведите по нему, чтобы поставить курсор. Показание содержит частоту и уровень или <strong>нет данных</strong>, если у кривой там нет точки.</p><p class="lead">Сглаживание предлагает доли октавы от 1 до 48, прямоугольное окно или гауссово, а также переключатель необработанной трассы. Сглаживание меняет только то, что вы видите на экране. В файл оно никогда не сохраняется.</p><p class="lead">Подписи вдоль оси отмечают диапазоны: <strong>САБ-БАС</strong>, <strong>БАС</strong>, <strong>СРЕДНИЕ</strong>, <strong>ПРИСУТСТВИЕ</strong> и <strong>БЛЕСК</strong>.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Экспорт</div>
-      <h2>Вынесите график наружу</h2>
-    </div>
-<ul><li><strong>Поделиться графиком как PNG</strong> создаёт изображение графика.</li><li><strong>CSV</strong> запрашивает разделитель (<strong>Запятая</strong>, <strong>Точка с запятой</strong> или <strong>Табуляция</strong>) и точки: <strong>Каждая точка</strong>, <strong>Полосы ISO 31</strong> или <strong>96 логарифмических шагов</strong>.</li></ul>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Страница кривой</div><h2>Откройте кривую</h2></div>
+<div class="feat"><div><p class="lead">Нажмите на любую кривую на вкладке <b>Кривые</b>, и откроется её страница. Здесь вы читаете фильтр, отправляете файл, начинаете правку, экспортируете график или делитесь файлом. Всё нужное для одной кривой находится на этом экране.</p>
+<ol class="steps"><li><b>Нажмите на кривую.</b> Заголовок страницы - название кривой, здесь <b>Living Room - Main Seat</b>.</li><li><b>Прочитайте график.</b> Он рисует фильтр для одного канала от 20 Hz до 20 kHz. Подпись называет канал и даёт экстремумы, например <b>FRONT LEFT</b>, <b>Как нарисовано: максимум -1.1 dB на 135 Hz, минимум -20.1 dB на 36.7 Hz</b>.</li><li><b>Используйте кнопки ниже.</b> Кнопка отправки, затем <b>Сравнить</b>, <b>Править усиление</b> и <b>Экспорт</b>, затем строки <b>Правки</b> и <b>Сведения</b>.</li></ol>
+<p>Скриншоты на этой странице сделаны на встроенном демо-ресивере, отображаемом как Marantz CINEMA 30 (DEMO).</p></div>
+<div class="shots one"><img alt="Страница кривой Living Room - Main Seat с графиком фильтра Front Left, чипами каналов, «Отправить на Preset 1», «Сравнить», «Править усиление» и «Экспорт»" srcset="/screenshots/curve-01-detail-top-662.webp 662w, /screenshots/curve-01-detail-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-01-detail-top.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> Если файл не удалось прочитать, страница сообщает об этом вместо графика, и ничего не рисуется. Устаревшая запись .mdat из версии 0.5.0 показывает <b>Формат не поддерживается</b>; новые импорты должны быть .ady или .oca.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Каналы</div><h2>Выберите канал или смотрите все</h2></div>
+<div class="feat rev"><div><p class="lead">Чипы под графиком выбирают, что рисуется. По одному чипу на канал, в порядке колонок с сабвуферами в конце, и чип <b>Все</b> первым.</p>
+<ol class="steps"><li><b>Нажмите на чип канала</b>, например <b>Center</b>. График и его подпись переключатся на этот канал.</li><li><b>Нажмите «Все».</b> Подпись станет <b>НАЛОЖЕНИЕ ВСЕХ КАНАЛОВ</b>, и каждый канал будет нарисован на одном графике.</li><li><b>Прокрутите чипы вбок</b>, чтобы добраться до остальных каналов файла с 13 каналами.</li></ol>
+<p>Порядок на экране только для чтения. Файл сохраняет свой порядок каналов.</p></div>
+<div class="shots one"><img alt="Страница кривой с включённым чипом «Все», рисующим все каналы файла вместе под подписью «Наложение всех каналов»" srcset="/screenshots/curve-02-all-channels-662.webp 662w, /screenshots/curve-02-all-channels.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-02-all-channels.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> Каждая серия - это цвет и штрих, поэтому два канала никогда не делят одну линию. В наложении самая высокая и самая низкая линия не показывается, потому что принадлежит одному каналу.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Отправка</div><h2>Кнопка отправки</h2></div>
+<div class="feat"><div><p class="lead">Широкая кнопка под графиком отправляет этот сохранённый файл на используемый ресивер. Она называет Speaker Preset, в который будет запись, например <b>Отправить на Preset 1</b>, и следует за пресетом, на котором находится ресивер. Когда активный пресет неизвестен, она предлагает Preset 1.</p>
+<ol class="steps"><li><b>Проверьте ресивер.</b> Верхняя панель называет используемый ресивер.</li><li><b>Нажмите кнопку отправки.</b> Откроется окно загрузки и сверит файл с ресивером.</li><li><b>Подтвердите.</b> Пока вы не подтвердите, ничего не записывается. Весь процесс описан на странице <a href="/ru/guide/send-to-receiver/">Отправка на ресивер</a>.</li></ol></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> На образце кнопки нет, потому что его нельзя отправить. Если ресивер не подключён, заметка гласит <b>Ресивер пока не подключён. Сначала подключите его на вкладке «Подключение».</b> (см. <a href="/ru/guide/connect-a-receiver/">Подключение ресивера</a>). В Free отправка на Speaker Preset 2 открывает окно Pro; см. <a href="/ru/guide/free-and-pro/">Free и Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Сравнение</div><h2>Сравнение</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Сравнить</b> открывает Curve Studio в режиме сравнения с этим файлом как A. Нажмите на файл в списке, чтобы поместить его в B. «Сравнить» - это Pro.</p>
+<p>Анализ A и B, курсор и средние по полосам описаны на странице <a href="/ru/guide/compare-curves/">Сравнение кривых</a>.</p></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Править усиление</div><h2>Править усиление</h2></div>
+<div class="feat"><div><p class="lead"><b>Править усиление</b> открывает редактор кривых, где вы ставите срезы усиления на фильтр, который уже есть в файле. Только срезы, от 0 dB до -12 dB. Правка сохраняется рядом с кривой, а файл никогда не меняется.</p>
+<p>Как ставить, двигать и сохранять точки, описано на странице <a href="/ru/guide/edit-gains/">Править усиление</a>. Отправка правки, только на Speaker Preset 1, описана на странице <a href="/ru/guide/send-an-edit/">Отправка правки</a>.</p></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> <b>Править усиление</b> отключено на образце. Редактор не создаёт новую кривую по измерению и никогда не добавляет фильтр, которого нет в файле.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Экспорт</div><h2>Экспорт графика или данных</h2></div>
+<div class="feat rev"><div><p class="lead"><b>Экспорт</b> передаёт нарисованное другому приложению. Используйте его, чтобы выложить график на форуме или загрузить числа в таблицу.</p>
+<ol class="steps"><li><b>Сначала выберите канал</b> или <b>Все</b>. Экспорт следует за тем, что на графике.</li><li><b>Нажмите «Экспорт».</b> Окно предлагает <b>Поделиться графиком как PNG</b> и <b>Поделиться данными как CSV</b>.</li><li><b>Для картинки</b> нажмите <b>Поделиться графиком как PNG</b>. Откроется ваше меню отправки с изображением.</li><li><b>Для чисел</b> нажмите <b>Поделиться данными как CSV</b>. Откроется диалог <b>Экспорт нарисованной кривой</b>. Выберите <b>РАЗДЕЛИТЕЛЬ</b>: <b>Запятая</b>, <b>Точка с запятой</b> или <b>Табуляция</b>. Включите любые <b>НЕОБЯЗАТЕЛЬНЫЕ СТОЛБЦЫ</b>. Проверьте предпросмотр, затем скопируйте его или поделитесь файлом.</li></ol></div>
+<div class="shots one"><img alt="Окно экспорта, открытое со страницы кривой, с вариантами «Поделиться графиком как PNG» и «Поделиться данными как CSV»" srcset="/screenshots/curve-04-export-662.webp 662w, /screenshots/curve-04-export.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-04-export.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> Если график ещё не дорисован, приложение сообщает <b>График ещё не готов, повторите попытку.</b> Числа в CSV всегда используют десятичную точку, какой бы ни был разделитель. Если между 20 Hz и 20 kHz ничего нет, диалог сообщает <b>Нечего экспортировать между 20 Hz и 20 kHz</b>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Правки и сведения</div><h2>Строки «Правки» и «Сведения»</h2></div>
+<div class="feat"><div><ul><li><b>Правки</b> показывает, сколько сохранённых правок у этой кривой, например <b>0</b>. Нажмите на неё, чтобы открыть карточку «Правки», где можно открыть правку или начать новую. В карточке сказано <b>Правка - это набор срезов усиления, которые вы ставите на эту кривую. Правки сохраняются в этом приложении. Изменённый .ady или .oca можно отправить только на Speaker Preset 1, как вычисленный фильтр, а не измеренный.</b></li><li><b>Сведения</b>, <b>Цель, заметки, каналы</b>, открывают страницу сведений: факты о файле, оценку, заметки, папку и теги и график по каналам. См. <a href="/ru/guide/curve-details/">Сведения о кривой</a> и <a href="/ru/guide/folders-tags-search/">Папки, теги, оценки и заметки</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">«Поделиться» и меню</div><h2>Поделиться файлом, переименовать и удалить</h2></div>
+<div class="feat rev"><div><p class="lead">На верхней панели страницы кривой есть <b>Поделиться файлом</b> и <b>Показать меню</b>.</p>
+<ol class="steps"><li><b>Поделитесь файлом.</b> Нажмите <b>Поделиться файлом</b>. В ваше меню отправки попадёт сохранённый файл, байт в байт такой, как вы его импортировали. Правок в нём нет.</li><li><b>Откройте меню.</b> Нажмите <b>Показать меню</b>, три точки. В нём <b>Переименовать</b> и <b>Удалить</b>.</li><li><b>Переименовать.</b> Нажмите <b>Переименовать</b>, введите новое имя в <b>Переименовать кривую</b> и сохраните. Меняется только название в библиотеке.</li><li><b>Удалить.</b> Нажмите <b>Удалить</b>. Диалог <b>Удалить кривую?</b> сообщает, что кривая будет удалена из вашей библиотеки, а исходный файл на вашем устройстве не затрагивается. Если у кривой есть правки, диалог говорит, что они удаляются тоже.</li></ol></div>
+<div class="shots one"><img alt="Страница кривой с меню, открытым через три точки, с пунктами «Переименовать» и «Удалить»" srcset="/screenshots/curve-03-menu-662.webp 662w, /screenshots/curve-03-menu.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/curve-03-menu.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> У удаления нет отмены. Чтобы сохранить копию, сначала поделитесь файлом или сделайте <a href="/ru/guide/library-backup/">резервную копию библиотеки</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Curve Studio</div><h2>Curve Studio, режим «Кривая»</h2></div>
+<div class="feat"><div><p class="lead">Curve Studio - это более крупный верстак. Откройте его с вкладки «Кривые»: <b>Дополнительные действия</b>, <b>Сравнить и Batch Map</b>. Его переключатель гласит <b>Кривая</b>, <b>Сравнение</b> и <b>Batch Map</b>. Режим «Кривая» рисует один файл с большим числом элементов управления, чем страница кривой.</p>
+<ol class="steps"><li><b>Прочитайте заголовок.</b> <b>КРИВАЯ</b> называет файл, а <b>ОТПРАВКА НА РЕСИВЕР</b> называет используемый ресивер, здесь <b>Marantz CINEMA 30 (DEMO, внутри этого приложения, без сети)</b>.</li><li><b>Выберите канал</b> чипами или <b>Все</b>. Проведите по графику, чтобы увидеть значение; там, где в файле ничего нет, показывается «нет данных».</li><li><b>Сгладьте рисунок.</b> В разделе <b>СГЛАЖИВАНИЕ, ТОЛЬКО НА ЭКРАНЕ</b> выберите <b>Выкл.</b> или долю, например <b>1/3 окт.</b>. Включите <b>Показывать и сохранённую кривую</b>, чтобы сохранённая кривая рисовалась пунктиром позади.</li><li><b>Отправка.</b> <b>Отправить на Preset 1</b> и <b>Отправить на Preset 2</b> находятся под графиком.</li></ol></div>
+<div class="shots one"><img alt="Curve Studio в режиме «Кривая» с графиком фильтра, кнопками «Отправить на Preset 1» и «Отправить на Preset 2», чипами каналов и вариантами сглаживания" srcset="/screenshots/studio-01-curve-662.webp 662w, /screenshots/studio-01-curve.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/studio-01-curve.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> Сглаживание меняет только рисунок. Файл и то, что отправляет кнопка «Отправить на Preset», остаются как сохранено. Batch Map находится на вкладке <a href="/ru/guide/batch-map/">Batch Map</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Планшет</div><h2>Две панели на планшете</h2></div>
+<div class="feat rev"><div><p class="lead">В окне шириной 760 dp или больше вкладка «Кривые» делится на две части. Список библиотеки остаётся слева, а страница кривой открывается справа.</p>
+<ol class="steps"><li><b>Нажмите на кривую</b> в левой панели. Её страница заполнит правую панель с тем же графиком, чипами и кнопками, что и на телефоне.</li><li><b>Нажмите на другую кривую</b>, чтобы переключиться, не возвращаясь назад.</li><li><b>Используйте верхнюю панель</b> правой части для <b>Поделиться файлом</b> и меню.</li></ol></div>
+<div class="shots one"><img alt="Двухпанельный вид на планшете: список кривых слева, справа открыта кривая Living Room - Main Seat с кнопкой «Отправить на Preset 2»" srcset="/screenshots/tablet-02-library-detail-662.webp 662w, /screenshots/tablet-02-library-detail.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-02-library-detail.webp" width="1324" height="1784" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>Что может пойти не так.</b> Кнопка отправки следует за активным пресетом ресивера. На этом снимке демо-ресивер находится на Speaker Preset 2, поэтому кнопка гласит <b>Отправить на Preset 2</b>, а это Pro.</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -290,10 +376,26 @@
       <div class="eyebrow">Частые вопросы</div>
       <h2>Вопросы и ответы</h2>
     </div>
-    <details open><summary>Меняет ли сглаживание мой файл?</summary><div class="body">Нет. Сглаживание только для отображения и никогда не сохраняется в хранимый файл.</div></details>
-    <details><summary>Где посмотреть импульсную характеристику и групповую задержку?</summary><div class="body">На странице «Подробности» кривой .ady. Они вычисляются из сохранённой характеристики.</div></details>
-    <details><summary>Что отправляет «Поделиться файлом»?</summary><div class="body">Исходный сохранённый файл без изменений.</div></details>
-    <details><summary>Можно ли экспортировать график?</summary><div class="body">Да. Экспортируйте изображение графика в PNG или CSV с выбранными вами разделителем и набором точек.</div></details>
+    <details open><summary>Меняет ли сглаживание мой файл?</summary><div class="body">Нет. Сглаживание меняет только рисунок. Файл и то, что отправляет кнопка «Отправить на пресет», остаются как сохранено.</div></details>
+    <details><summary>Что отправляет «Поделиться файлом»?</summary><div class="body">Сохранённый файл, байт в байт такой, как вы его импортировали. Ваши правки в нём отсутствуют.</div></details>
+    <details><summary>Как увидеть все каналы сразу?</summary><div class="body">Нажмите чип «Все». Подпись станет «Наложение всех каналов».</div></details>
+    <details><summary>Что можно экспортировать?</summary><div class="body">PNG графика или CSV нарисованной кривой с разделителем-запятой, точкой с запятой или табуляцией и необязательными столбцами.</div></details>
+    <details><summary>Почему на кнопке отправки написано Preset 2?</summary><div class="body">Она следует за Speaker Preset, на котором находится ресивер. Отправка на Preset 2 - это Pro.</div></details>
+    <details><summary>Где импульсная характеристика и групповая задержка?</summary><div class="body">На странице сведений, по одному графику на канал. Нажмите на строку «Сведения» на странице кривой.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Читайте дальше</div><h2>Связанные руководства</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/ru/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Библиотека и импорт</h3><p>Вкладка «Кривые», кнопка «Импорт», какие файлы импортируются и лимит Free в три файла кривых.</p></a>
+      <a class="gcard" href="/ru/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Просмотр, поиск и сортировка</h3><p>Поиск, чипы фильтров, порядок сортировки, фильтр по оценке и вид сеткой или списком на вкладке «Кривые».</p></a>
+      <a class="gcard" href="/ru/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Выбор нескольких кривых</h3><p>Долгое нажатие выделяет несколько кривых, затем их можно сравнить, удалить, переместить в папку или пометить тегом разом.</p></a>
+      <a class="gcard" href="/ru/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Папки, теги, оценки и заметки</h3><p>Положите кривую в папку, пометьте тегом, оцените и напишите заметки на странице её сведений.</p></a>
+      <a class="gcard" href="/ru/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Сведения о кривой</h3><p>Страница сведений: факты о файле, ваши карточки и график фильтра, импульса и групповой задержки для каждого канала.</p></a>
+      <a class="gcard" href="/ru/guide/measurements/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Измерения</h3><p>Просмотр измерений .frd, текста REW, Dirac .liveproject и MultEQ-X .mqx, а также просмотр и сравнение их кривых.</p></a>
+    </div>
   </div>
 </section>
 
@@ -323,7 +425,7 @@
       <a href="https://www.miyarahub.com/terms.html">Условия использования</a>
       <a href="/ru/legal/">Правовая информация и товарные знаки</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - независимое приложение, не связанное с Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft и любой другой компанией или разработчиком, упомянутыми на этом сайте, не одобренное и не спонсируемое ими. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon и Marantz являются зарегистрированными товарными знаками Sound United LLC. Dirac и Dirac Live являются зарегистрированными товарными знаками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS и App Store являются товарными знаками Apple Inc. Google Play, Android и Firebase являются товарными знаками Google LLC. Microsoft, Windows и Microsoft Store являются товарными знаками группы компаний Microsoft. A1 Evo, AcoustiX и REW - инструменты независимых разработчиков. Все названия используются только для обозначения файлов, которые читает NexusDeck, а также ресиверов и платформ, с которыми он работает.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck - независимое приложение, не связанное с Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft и любыми другими компаниями и разработчиками, упомянутыми на этом сайте, и не одобренное и не спонсируемое ими. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon и Marantz являются зарегистрированными товарными знаками Sound United LLC. Dirac и Dirac Live являются зарегистрированными товарными знаками Dirac Research AB. Apple, iPhone, iPad, Mac, macOS и App Store являются товарными знаками Apple Inc. Google Play, Android и Firebase являются товарными знаками Google LLC. Microsoft, Windows и Microsoft Store являются товарными знаками группы компаний Microsoft. A1 Evo, AcoustiX и REW - инструменты независимых разработчиков. Все названия используются только для указания файлов, которые читает NexusDeck, а также ресиверов и платформ, с которыми он работает.</div>
   </div>
 </footer>
 

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>View Measurements and Dirac Projects - NexusDeck</title>
-<meta name="description" content="NexusDeck lets you view .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements. They are view only, never sent, and .mdat is refused." />
+<title>View Measurements and MultEQ-X Projects | NexusDeck</title>
+<meta name="description" content="View .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements in NexusDeck: speakers, mic positions and targets; .mdat is refused." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="View Measurements and Dirac Projects - NexusDeck" />
-<meta property="og:description" content="NexusDeck lets you view .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements. They are view only, never sent, and .mdat is refused." />
+<meta property="og:title" content="View Measurements and MultEQ-X Projects | NexusDeck" />
+<meta property="og:description" content="View .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements in NexusDeck: speakers, mic positions and targets; .mdat is refused." />
 <meta property="og:url" content="https://nexusdeck.app/guide/measurements/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="View Measurements and Dirac Projects - NexusDeck" />
-<meta name="twitter:description" content="NexusDeck lets you view .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements. They are view only, never sent, and .mdat is refused." />
+<meta name="twitter:title" content="View Measurements and MultEQ-X Projects | NexusDeck" />
+<meta name="twitter:description" content="View .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements in NexusDeck: speakers, mic positions and targets; .mdat is refused." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "A calibration file library for Denon and Marantz AV receivers.",
+      "description": "A calibration library for .ady, .oca, Dirac Live and MultEQ-X files, for Denon and Marantz AV receivers.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -129,8 +129,8 @@
     {
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/measurements/#article",
-      "headline": "Measurements to view, not to send",
-      "description": "NexusDeck lets you view .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements. They are view only, never sent, and .mdat is refused.",
+      "headline": "Measurements to open and compare",
+      "description": "View .frd, REW text, Dirac Live .liveproject and MultEQ-X .mqx measurements in NexusDeck: speakers, mic positions and targets; .mdat is refused.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "en",
-      "image": "https://nexusdeck.app/screenshots/phone-measurements.webp"
+      "image": "https://nexusdeck.app/screenshots/measure-01-imported.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Can I send a measurement to my receiver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Measurements are view only and are never sent."
+        "text": "No. A measurement holds no filters, so there is nothing in it to send. A file to send is an .ady or .oca."
       }
     },
     {
@@ -171,7 +171,7 @@
       "name": "Why is .mdat refused?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NexusDeck does not support .mdat. The import says so and adds nothing."
+        "text": "NexusDeck does not read REW .mdat projects. Export the measurement from REW as .frd or as text, then import that file."
       }
     },
     {
@@ -179,7 +179,7 @@
       "name": "Can it read the filters in a Dirac .liveproject?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It reads the project's measurements, not its filters."
+        "text": "No. It reads the project's measured responses. The filters are stored in a form the app cannot read."
       }
     },
     {
@@ -187,8 +187,64 @@
       "name": "Does a MultEQ-X .mqx file become a curve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It holds measurements, settings and targets but no filters, so it is viewed and never converted."
+        "text": "No. It holds measurements, speaker settings and targets but no correction filters, so it is viewed and never converted."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the .mqx sample rate say worked out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The file does not state it. The app works out 48 kHz from the measured speaker distances and says so."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do measurements count toward the Free limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The Free limit is three curve files, plus the sample. Measurements are not counted."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/measurements/#howto",
+  "name": "How to view a MultEQ-X project in NexusDeck",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Import the .mqx",
+      "text": "Tap Import on the Curves tab and pick the MultEQ-X project file."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Open it",
+      "text": "Scroll to the Measurements heading and tap the project row."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Read the project card",
+      "text": "Check Channels, Mic positions, Mic correction and Sample rate."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Pick a speaker",
+      "text": "Tap a chip under Speaker to draw that speaker."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Choose position and target",
+      "text": "Tap a Microphone position chip or All, and a Target curve chip, Reference or Flat."
     }
   ]
 }
@@ -228,6 +284,7 @@
     <a class="brand" href="/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Menu" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Search the guide..." data-i18n-empty="No matches for" data-i18n-language="Language">
+      <a href="/features/">Features</a>
       <a href="/guide/">User Guide</a>
       <a href="/guide/free-and-pro/">Free and Pro</a>
       <a href="/guide/supported-receivers/">Receivers</a>
@@ -241,39 +298,66 @@
 <div class="hero">
   <div class="wrap">
     <div class="crumb"><a href="/">Home</a> &rsaquo; <a href="/guide/">User Guide</a> &rsaquo; Measurements</div>
-    <div class="eyebrow">The library</div>
-    <h1>Measurements <span class="g">to view, not to send</span></h1>
-    <p>A measurement is not a curve. NexusDeck keeps it so you can look at it, and never sends it to a receiver.</p>
+    <div class="eyebrow">Your library</div>
+    <h1>Measurements <span class="g">to open and compare</span></h1>
+    <p>A measurement is not a curve. NexusDeck keeps it under its own heading so you can chart it, and compare it with Pro.</p>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">What counts</div>
-      <h2>Formats you can view</h2>
-    </div>
-<table class="t" style="margin-top:14px"><thead><tr><th>File</th><th>From</th><th>What you get</th></tr></thead><tbody><tr><td>.frd</td><td>Measurement tools</td><td>Frequency, magnitude and, if present, phase</td></tr><tr><td>REW .txt</td><td>REW</td><td>Frequency, magnitude and, if present, phase</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>The project's measurements. Filters are not read</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Measurements, settings and targets. No filters</td></tr><tr><td>.mdat</td><td>-</td><td>Refused on import</td></tr></tbody></table><div class="gallery" style="grid-template-columns:repeat(1,1fr);max-width:320px;margin:26px auto 0"><figure><img alt="The NexusDeck Measurements list" srcset="/screenshots/phone-measurements-414.webp 414w, /screenshots/phone-measurements.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-measurements.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>The Measurements list</figcaption></figure></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">In the app</div>
-      <h2>Open, rename, delete</h2>
-    </div>
-<p class="lead">The list reads: <strong>Kept here to view. A measurement is not a curve and is never sent to a receiver.</strong></p><p class="lead">Each tile opens the viewer for its format: one for .frd and REW text, one for Dirac Live projects and one for MultEQ-X projects.</p><p class="lead">Import a measurement that holds the same data as one you already have and NexusDeck asks whether to import a second copy.</p><p class="lead">Opening a tile only shows the measurement. Nothing on your receiver changes while you look.</p><p class="lead">The tile menu has <strong>Rename</strong> and <strong>Delete</strong>. If a file cannot be read, the refusal names the fault and nothing is added.</p>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Limits</div>
-      <h2>What it does not do</h2>
-    </div>
-<ul><li>It never sends a measurement. A <code>.mqx</code> file holds no filters, so there is nothing to send, and NexusDeck never converts it.</li><li>It does not read the filters out of a Dirac Live .liveproject.</li><li>It does not build a curve from a measurement.</li><li>Imports are capped at 100 MB per file.</li><li>It never writes anything to your receiver from a measurement.</li></ul><p class="lead">Measurements are included in a <a href="/guide/library-backup/">library backup</a>.</p><p class="lead">A measurement records what a microphone heard in your room. A curve is a calibration file a receiver can take. NexusDeck keeps the two apart, so a measurement is never mistaken for something it can send.</p><p class="lead">Rename a measurement to tell captures apart, for example by room or by date.</p><p class="lead">REW, Dirac Live and MultEQ-X are products of other companies. NexusDeck is not affiliated with them.</p>
-  </div>
-</section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Measurements</div><h2>The Measurements heading</h2></div>
+<div class="feat"><div><p class="lead">A measurement records what a microphone heard in your room. A curve is a calibration file a receiver can take. NexusDeck keeps the two apart: curves at the top of the <b>Curves</b> tab, measurements under their own <b>Measurements</b> heading at the end of the list.</p>
+<ol class="steps"><li><b>Scroll to the end</b> of the Curves tab.</li><li><b>Read the heading.</b> It says <b>Kept here to view. A measurement is not a curve and is never sent to a receiver.</b></li><li><b>Find your file.</b> Each row gives the name, the kind and a short summary, for example <b>Living Room Measurements.mqx</b>, <b>MultEQ-X project · 20 channels, 3 microphone positions</b>, and the import time.</li><li><b>Open it.</b> Tap the row to open its viewer.</li></ol>
+<p>The screenshots on this page come from the built-in demo receiver, shown as Marantz CINEMA 30 (DEMO), with a MultEQ-X project imported.</p></div>
+<div class="shots one"><img alt="Curves tab scrolled to the Measurements heading with Living Room Measurements.mqx listed as a MultEQ-X project, 20 channels, 3 mic positions" srcset="/screenshots/measure-01-imported-662.webp 662w, /screenshots/measure-01-imported.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-01-imported.webp" width="1324" height="2425" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> Measurement rows have no send control, by design. They also do not count toward the Free limit of three curve files; see <a href="/guide/free-and-pro/">Free and Pro</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Import</div><h2>Import a measurement</h2></div>
+<div class="feat rev"><div><p class="lead">Measurements come in through the same <b>Import</b> button as curves. NexusDeck files them under Measurements on its own.</p>
+<table class="t" style="margin-top:14px"><thead><tr><th>File</th><th>From</th><th>What you see</th></tr></thead><tbody><tr><td>.frd</td><td>Measurement tools</td><td>One frequency response, with phase if the file has it</td></tr><tr><td>.txt</td><td>REW export</td><td>One frequency response, with phase if the file has it</td></tr><tr><td>.liveproject</td><td>Dirac Live</td><td>Measured responses per speaker and mic position. Filters are not read</td></tr><tr><td>.mqx</td><td>MultEQ-X</td><td>Responses, targets and speaker settings. The file holds no filters</td></tr><tr><td>.mdat</td><td>REW project</td><td>Refused</td></tr></tbody></table>
+<ol class="steps"><li><b>Tap Import</b> on the Curves tab.</li><li><b>Pick the file</b> in the system file picker. A MultEQ-X project is recognized by its content.</li><li><b>Wait for the notice.</b> The new row appears under Measurements.</li></ol></div>
+</div>
+<div class="note"><b>What can go wrong.</b> A REW .mdat project is refused with <b>NexusDeck does not read REW .mdat projects. In REW, export the measurement as .frd or as text, then import that file.</b> A file that does not read as a project says so, for example <b>This file does not read as a MultEQ-X project, so nothing was imported.</b> More on <a href="/guide/library-and-import/">Library and import</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Duplicates</div><h2>The same measurement twice</h2></div>
+<div class="feat"><div><p class="lead">NexusDeck compares the data, not the name. Import a measurement that holds the same data as one you have and it asks first.</p>
+<ol class="steps"><li><b>Read the dialog.</b> It is titled <b>Already imported</b> and names both files.</li><li><b>Choose.</b> <b>Skip</b> keeps the one you have. <b>Import a copy</b> adds a second one.</li></ol></div>
+</div>
+<div class="note"><b>What can go wrong.</b> After <b>Skip</b> the notice reads <b>Not imported: "name" is already in your measurements.</b> Nothing else changes.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">MultEQ-X</div><h2>Open a MultEQ-X project</h2></div>
+<div class="feat rev"><div><p class="lead">The MultEQ-X viewer shows what MultEQ-X measured: one response for each speaker at each microphone position, before any correction. What comes next for MultEQ-X projects is on the <a href="/features/#coming-soon">Coming soon</a> list.</p>
+<ol class="steps"><li><b>Tap the .mqx row</b> under Measurements. The viewer is titled with the file name and has <b>Share file</b> in the top bar.</li><li><b>Read the MULTEQ-X PROJECT card.</b> It lists <b>Channels</b> (20), <b>Mic positions</b> (3), <b>Mic correction</b> (ACM1H), <b>Sample rate</b> and <b>Notes</b> from the project.</li><li><b>Pick a speaker.</b> Tap a chip under <b>Speaker</b>, from <b>Front Left</b> to <b>Subwoofer</b>. The chart below draws it.</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X project viewer with 20 channels, 3 mic positions, ACM1H mic correction, inferred 48 kHz sample rate and the speaker chips" srcset="/screenshots/measure-02-mqx-view-662.webp 662w, /screenshots/measure-02-mqx-view.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-02-mqx-view.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> The sample rate row reads <b>48 kHz, not written in the file; worked out from the measured speaker distances</b>. The file does not state it, so the app says how it got the number. If some responses cannot be read, the viewer says how many are not shown.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Chart controls</div><h2>Mic positions and target curve</h2></div>
+<div class="feat"><div><p class="lead">Under the chart, two rows of chips choose what is drawn for the speaker you picked.</p>
+<ol class="steps"><li><b>Pick a microphone position.</b> Under <b>Microphone position</b>, tap one, for example <b>MLP M</b>, <b>MLP R</b> or <b>MLP L</b>, or <b>All</b> to draw every position together.</li><li><b>Pick a target curve.</b> Under <b>Target curve</b>, tap <b>Reference</b> or <b>Flat</b> to draw the project's target for that mode.</li><li><b>Change speaker</b> with the chips above to draw another one.</li></ol></div>
+<div class="shots one"><img alt="MultEQ-X viewer chart with Microphone position chips MLP M, MLP R, MLP L and All, and Target curve chips Reference and Flat" srcset="/screenshots/measure-03-mqx-chart-662.webp 662w, /screenshots/measure-03-mqx-chart.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/measure-03-mqx-chart.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div>
+</div>
+<div class="note"><b>What can go wrong.</b> If the project holds no target for that speaker in that mode, the viewer says <b>This project holds no target curve points for this speaker in this mode.</b> Target filters set in MultEQ-X are not drawn, and the viewer says how many.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Speaker settings</div><h2>Speaker settings in the project</h2></div>
+<div class="feat rev"><div><p class="lead">The viewer also lists the <b>Speaker settings in the project</b>: <b>Trim</b>, <b>Distance</b>, <b>Crossover</b> and <b>Speaker size</b> (<b>Small</b>, <b>Large</b> or <b>None</b>) for each speaker, and the trim and distance for each subwoofer.</p>
+<p>They are the values saved in the MultEQ-X project. They are read from the file, not from your receiver.</p></div>
+</div>
+<div class="note"><b>What can go wrong.</b> A size the app does not know reads <b>Not recognized</b> with the raw value. A subwoofer value the file does not tie to a subwoofer reads <b>Unknown: the file does not say which subwoofer this belongs to</b>. NexusDeck never writes these to a receiver; AVR Maestro is the app for changing speaker settings. See <a href="/guide/speaker-settings/">Speaker settings</a>.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Other viewers</div><h2>.frd, REW text and Dirac Live projects</h2></div>
+<div class="feat"><div><ul><li><b>.frd and REW .txt.</b> The viewer draws the one response in the file and lists <b>From the file</b>: <b>File name</b>, <b>Points</b>, <b>Range in file</b> and <b>Phase</b>, plus the lowest and highest level. A file with fewer than 2 points between 20 Hz and 20 kHz has nothing to draw, and the viewer says so.</li><li><b>Dirac Live .liveproject.</b> The viewer draws the measured response for each speaker at each microphone position. It says the correction filters in a Dirac Live project are stored in a form this app cannot read, so they are not shown and cannot be sent to a receiver. Whether the mic calibration is already applied is not known. Sending a recorded Dirac Live capture is a separate feature on the <a href="/guide/presets-and-backups/">Presets tab</a>; see <a href="/guide/dirac-live/">Dirac Live</a>.</li></ul></div>
+</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rename and delete</div><h2>Rename or delete a measurement</h2></div>
+<div class="feat rev"><div><ol class="steps"><li><b>Find the row</b> under Measurements.</li><li><b>Tap Show menu</b>, the three dots on the row.</li><li><b>Rename.</b> Tap <b>Rename</b> and type a new name in <b>Rename measurement</b>. Name it by room or date to tell captures apart.</li><li><b>Delete.</b> Tap <b>Delete</b> and confirm <b>Delete measurement?</b></li></ol></div>
+</div>
+<div class="note"><b>What can go wrong.</b> Delete removes the measurement from the library. Measurements travel in a <a href="/guide/library-backup/">library backup</a>, so make one first if you may want it back.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Limits</div><h2>What measurements never do</h2></div>
+<div class="feat"><div><ul><li>A measurement is never sent to a receiver, from any screen.</li><li>A .mqx holds no correction filters, because MultEQ-X computes those when it sends. So there is nothing in it to send, and NexusDeck never converts it into a curve.</li><li>NexusDeck does not build a curve from a measurement, and the curve editor works only on a stored .ady or .oca; see <a href="/guide/edit-gains/">Edit gains</a>.</li><li>Opening a measurement only shows it. Nothing on your receiver changes while you look.</li><li>To overlay two calibration files, use <a href="/guide/compare-curves/">Compare curves</a>; curves are read on the <a href="/guide/curve-page-and-charts/">curve page</a>.</li></ul></div>
+</div>
+</div></section>
 
 <section id="faq">
   <div class="wrap">
@@ -281,10 +365,26 @@
       <div class="eyebrow">Common questions</div>
       <h2>Questions, answered</h2>
     </div>
-    <details open><summary>Can I send a measurement to my receiver?</summary><div class="body">No. Measurements are view only and are never sent.</div></details>
-    <details><summary>Why is .mdat refused?</summary><div class="body">NexusDeck does not support .mdat. The import says so and adds nothing.</div></details>
-    <details><summary>Can it read the filters in a Dirac .liveproject?</summary><div class="body">No. It reads the project's measurements, not its filters.</div></details>
-    <details><summary>Does a MultEQ-X .mqx file become a curve?</summary><div class="body">No. It holds measurements, settings and targets but no filters, so it is viewed and never converted.</div></details>
+    <details open><summary>Can I send a measurement to my receiver?</summary><div class="body">No. A measurement holds no filters, so there is nothing in it to send. A file to send is an .ady or .oca.</div></details>
+    <details><summary>Why is .mdat refused?</summary><div class="body">NexusDeck does not read REW .mdat projects. Export the measurement from REW as .frd or as text, then import that file.</div></details>
+    <details><summary>Can it read the filters in a Dirac .liveproject?</summary><div class="body">No. It reads the project's measured responses. The filters are stored in a form the app cannot read.</div></details>
+    <details><summary>Does a MultEQ-X .mqx file become a curve?</summary><div class="body">No. It holds measurements, speaker settings and targets but no correction filters, so it is viewed and never converted.</div></details>
+    <details><summary>Why does the .mqx sample rate say worked out?</summary><div class="body">The file does not state it. The app works out 48 kHz from the measured speaker distances and says so.</div></details>
+    <details><summary>Do measurements count toward the Free limit?</summary><div class="body">No. The Free limit is three curve files, plus the sample. Measurements are not counted.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Keep reading</div><h2>Related guides</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/guide/library-and-import/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 19h16"/></svg></div><h3>Library and import</h3><p>The Curves tab, the Import button, which files import, and the Free limit of three curve files.</p></a>
+      <a class="gcard" href="/guide/browse-and-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Browse, search and sort</h3><p>Search, filter chips, sort order, rating filter, and grid or list view on the Curves tab.</p></a>
+      <a class="gcard" href="/guide/select-many/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>Select several curves</h3><p>Long-press to select several curves, then compare, delete, move to a folder or tag them at once.</p></a>
+      <a class="gcard" href="/guide/folders-tags-search/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Folders, tags, rating and notes</h3><p>Put a curve in a folder, tag it, rate it and write notes on its Details page.</p></a>
+      <a class="gcard" href="/guide/curve-page-and-charts/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17c3-8 5 4 8-4s5 2 10-6"/></svg></div><h3>Curve page and charts</h3><p>The curve page: chart, channel chips, send, compare, edit gains, export, share and Curve Studio.</p></a>
+      <a class="gcard" href="/guide/curve-details/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m8 12 2 2M11 9l2 2M14 6l2 2"/></svg></div><h3>Curve details</h3><p>The Details page: file facts, your cards, and a filter, impulse and group delay chart per channel.</p></a>
+    </div>
   </div>
 </section>
 

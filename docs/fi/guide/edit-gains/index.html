@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Muokkaa käyrän vahvistuksia - NexusDeck</title>
-<meta name="description" content="Leikkaa tallennetun Audyssey-käyrän vahvistusta NexusDeckissä: 0 - -12 dB, enintään 16 pistettä kanavaa kohden, tallennetaan tiedostosi viereen, joka ei koskaan muutu." />
+<title>Muokkaa käyrän vahvistuksia vaihe vaiheelta NexusDeckissä | NexusDeck</title>
+<meta name="description" content="Muokkaa tallennettua .ady- tai .oca-käyrää NexusDeckissä: lisää, hienosäädä ja kopioi leikkauksia välillä 0 - -12 dB, tallenna muokkaus tiedoston viereen, avaa se uudelleen tai hylkää muutokset." />
 <meta name="author" content="MiyaraHub Technologies LLC" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="theme-color" content="#ff6e40" />
@@ -74,8 +74,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-<meta property="og:title" content="Muokkaa käyrän vahvistuksia - NexusDeck" />
-<meta property="og:description" content="Leikkaa tallennetun Audyssey-käyrän vahvistusta NexusDeckissä: 0 - -12 dB, enintään 16 pistettä kanavaa kohden, tallennetaan tiedostosi viereen, joka ei koskaan muutu." />
+<meta property="og:title" content="Muokkaa käyrän vahvistuksia vaihe vaiheelta NexusDeckissä | NexusDeck" />
+<meta property="og:description" content="Muokkaa tallennettua .ady- tai .oca-käyrää NexusDeckissä: lisää, hienosäädä ja kopioi leikkauksia välillä 0 - -12 dB, tallenna muokkaus tiedoston viereen, avaa se uudelleen tai hylkää muutokset." />
 <meta property="og:url" content="https://nexusdeck.app/fi/guide/edit-gains/" />
 <meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta property="og:image:type" content="image/png" />
@@ -83,8 +83,8 @@
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Muokkaa käyrän vahvistuksia - NexusDeck" />
-<meta name="twitter:description" content="Leikkaa tallennetun Audyssey-käyrän vahvistusta NexusDeckissä: 0 - -12 dB, enintään 16 pistettä kanavaa kohden, tallennetaan tiedostosi viereen, joka ei koskaan muutu." />
+<meta name="twitter:title" content="Muokkaa käyrän vahvistuksia vaihe vaiheelta NexusDeckissä | NexusDeck" />
+<meta name="twitter:description" content="Muokkaa tallennettua .ady- tai .oca-käyrää NexusDeckissä: lisää, hienosäädä ja kopioi leikkauksia välillä 0 - -12 dB, tallenna muokkaus tiedoston viereen, avaa se uudelleen tai hylkää muutokset." />
 <meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
 <meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
 <link rel="icon" href="/assets/favicon.ico" sizes="any" />
@@ -120,7 +120,7 @@
       "@id": "https://nexusdeck.app/#website",
       "url": "https://nexusdeck.app/",
       "name": "NexusDeck",
-      "description": "Kalibrointitiedostojen kirjasto Denon- ja Marantz-AV-vastaanottimille.",
+      "description": "Kalibrointikirjasto .ady-, .oca-, Dirac Live- ja MultEQ-X-tiedostoille, Denon- ja Marantz-AV-vastaanottimille.",
       "publisher": {
         "@id": "https://nexusdeck.app/#organization"
       },
@@ -130,7 +130,7 @@
       "@type": "TechArticle",
       "@id": "https://nexusdeck.app/guide/edit-gains/#article",
       "headline": "Leikkaa tallennetun käyrän vahvistusta tiedoston vieressä",
-      "description": "Leikkaa tallennetun Audyssey-käyrän vahvistusta NexusDeckissä: 0 - -12 dB, enintään 16 pistettä kanavaa kohden, tallennetaan tiedostosi viereen, joka ei koskaan muutu.",
+      "description": "Muokkaa tallennettua .ady- tai .oca-käyrää NexusDeckissä: lisää, hienosäädä ja kopioi leikkauksia välillä 0 - -12 dB, tallenna muokkaus tiedoston viereen, avaa se uudelleen tai hylkää muutokset.",
       "datePublished": "2026-11-26",
       "dateModified": "2026-11-26",
       "author": {
@@ -147,7 +147,7 @@
         "@id": "https://nexusdeck.app/#app"
       },
       "inLanguage": "fi",
-      "image": "https://nexusdeck.app/screenshots/phone-edit.webp"
+      "image": "https://nexusdeck.app/screenshots/editor-01-open.webp"
     }
   ]
 }
@@ -163,7 +163,7 @@
       "name": "Muuttaako muokkaus alkuperäistä tiedostoani?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ei. Muokkaus tallennetaan tiedoston viereen tässä sovelluksessa, ja tallennettu tiedosto pysyy koskemattomana."
+        "text": "Ei. Muokkaus tallennetaan tähän sovellukseen käyrän viereen, eikä tallennettua tiedostoa koskaan muuteta. Käyrän poistaminen poistaa sen muokkaukset."
       }
     },
     {
@@ -171,15 +171,23 @@
       "name": "Voinko korostaa taajuutta?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ei. Muokkaukset ovat vain leikkauksia, 0 dB:stä alas -12 dB:iin, välillä 20 Hz - 20 kHz."
+        "text": "Ei. Muokkaukset ovat vain leikkauksia, 0 dB:stä alas -12 dB:hen, välillä 20 Hz - 20 kHz. Pisteen työntäminen yli 0 dB:n pysähtyy 0 dB:hen."
       }
     },
     {
       "@type": "Question",
-      "name": "Miksi editori sanoo, ettei suodatinta voi rakentaa?",
+      "name": "Kuinka tarkasti muokattu suodatin seuraa pisteitäni?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rakennetun suodattimen on seurattava pisteitäsi 0,5 dB:n tarkkuudella. Viesti nimeää syyn. Voit silti tallentaa muokkauksen."
+        "text": "Tilarivi kertoo sen jokaisesta muokkauksesta, esimerkiksi \"Se seuraa pisteitäsi 0.01 dB:n tarkkuudella välillä 20 Hz - 20 kHz.\" Jos suodatinta ei voi rakentaa, se antaa syyn ja muokkauksen voi silti tallentaa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Montako pistettä kanavalla voi olla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enintään 16 pistettä kanavaa kohti, vähintään 1/12 oktaavin välein."
       }
     },
     {
@@ -187,8 +195,62 @@
       "name": "Voinko muokata subwoofer-kanavaa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ei. Sovellus ei lähetä subwoofer-suodattimia, joten niitä kanavia ei voi muokata."
+        "text": "Ei. Sovellus ei lähetä subwoofer-suodattimia, joten subwoofer-kanavat on lukittu editorissa."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Mitä tapahtuu, jos poistun tallentamatta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sovellus kysyy \"Hylätäänkö muutokset?\". Jatka muokkausta palauttaa editoriin ja Hylkää pudottaa viimeisen tallennuksen jälkeiset muutokset."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/edit-gains/#howto",
+  "name": "Näin muokkaat tallennetun käyrän vahvistuksia",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Avaa editori",
+      "text": "Avaa käyrä ja napauta Muokkaa vahvistuksia tai avaa Muokkaukset ja napauta Uusi muokkaus."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Lisää piste",
+      "text": "Kaksoisnapauta kaaviota tai napauta Lisää piste. Uusi piste alkaa arvosta -3 dB."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Säädä pistettä",
+      "text": "Valitse se ja napauta 0.5 dB alas tai 0.5 dB ylös tai vedä sitä. Poista piste poistaa sen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Muokkaa muita kanavia",
+      "text": "Napauta kanavabadgea tai kopioi nykyisen kanavan pisteet kanavaryhmään."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Nimeä muokkaus",
+      "text": "Kirjoita nimi kohtaan Muokkauksen nimi tai pidä oletusnimi."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Tallenna",
+      "text": "Napauta Tallenna. Sovellus kertoo, että muokkaus tallennettiin tähän sovellukseen, ja palaa käyrälle."
     }
   ]
 }
@@ -228,6 +290,7 @@
     <a class="brand" href="/fi/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
     <button class="nav-toggle" aria-label="Valikko" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
     <nav id="m" data-i18n-search="Hae oppaasta..." data-i18n-empty="Ei osumia haulle" data-i18n-language="Kieli">
+      <a href="/fi/features/">Ominaisuudet</a>
       <a href="/fi/guide/">Käyttöopas</a>
       <a href="/fi/guide/free-and-pro/">Ilmainen ja Pro</a>
       <a href="/fi/guide/supported-receivers/">Vastaanottimet</a>
@@ -243,24 +306,82 @@
     <div class="crumb"><a href="/fi/">Etusivu</a> &rsaquo; <a href="/fi/guide/">Käyttöopas</a> &rsaquo; Muokkaa käyrän vahvistuksia</div>
     <div class="eyebrow">Käyräeditori</div>
     <h1>Leikkaa tallennetun käyrän vahvistusta <span class="g">tiedoston vieressä</span></h1>
-    <p>Käyräeditorilla voit vetää kanavan vastetta alas enintään 12 dB. Muokkauksesi tallennetaan tiedoston viereen. Itse tiedosto ei koskaan muutu.</p>
+    <p>Käyräeditori asettaa enintään 12 dB:n leikkauksia suodattimeen, jonka tallennettu tiedostosi jo sisältää. Muokkaus tallennetaan tähän sovellukseen, eikä itse tiedostoa koskaan muuteta.</p>
   </div>
 </div>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mitä editori tekee</div><h2>Vain leikkauksia suodattimeen, jonka tiedosto jo sisältää</h2></div>
-<p class="lead">NexusDeck ei tee käyriä eikä mittaa mitään. Editori soveltaa vahvistusleikkauksia suodattimeen, jonka tallennettu tiedostosi jo sisältää. Se ei koskaan rakenna käyrää mittauksesta, ei koskaan lisää suodatinta, jota tiedosto ei sisällä, eikä koskaan korvaa tallennettua tiedostoa.</p><table class="t"><thead><tr><th>Raja</th><th>Arvo</th></tr></thead><tbody><tr><td>Vahvistus</td><td>0 dB:stä alas -12 dB:iin. Selite kuuluu "Sallitut muokkaukset: 0 dB - -12 dB"</td></tr><tr><td>Taajuus</td><td>20 Hz - 20 kHz</td></tr><tr><td>Pisteitä kanavaa kohden</td><td>Enintään 16</td></tr><tr><td>Välistys</td><td>Pisteet ovat vähintään 1/12 oktaavin päässä toisistaan</td></tr><tr><td>Kumoa</td><td>50 askelta</td></tr></tbody></table><p class="lead">Jos yrität korostaa, editori sanoo "Korostukset eivät ole sallittuja" ja pysäyttää pisteen alueen yläreunaan. Jos vedät pisteen alueen ulkopuolelle, se asettuu lähimpään sallittuun arvoon.</p><div class="gallery"><figure><img alt="Muokkaa käyrää -näyttö puhelimessa, jossa kaavio tallennetusta vasteesta ja muokkaussäätimet" srcset="/screenshots/phone-edit-414.webp 414w, /screenshots/phone-edit.webp 828w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/phone-edit.webp" width="828" height="1472" decoding="async" loading="lazy" /><figcaption>Käyräeditori puhelimessa.</figcaption></figure></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Aloita tästä</div><h2>Mitä käyräeditori tekee</h2></div>
+<div class="feat"><div><p class="lead">Käyräeditori asettaa vahvistusleikkauksia suodattimeen, jonka tallennettu .ady- tai .oca-tiedostosi jo sisältää. Käytä sitä, kun yhdellä kanavalla on huippu, jonka haluat painaa alas ajamatta uutta kalibrointia.</p>
+<p>NexusDeck ei mittaa eikä tee käyriä. Editori ei koskaan rakenna käyrää mittauksesta, ei koskaan lisää suodatinta, jota tiedosto ei sisällä, eikä koskaan muuta tallennettua tiedostoa. Muokkauksesi tallennetaan tähän sovellukseen tiedoston viereen.</p>
+<ul><li>Vain leikkauksia, 0 dB:stä alas -12 dB:hen. Selitteessä lukee <b>Sallitut muokkaukset: 0 dB - -12 dB</b>.</li><li>Välillä 20 Hz - 20 kHz.</li><li>Enintään 16 pistettä kanavaa kohti, vähintään 1/12 oktaavin välein.</li><li>Subwoofer-kanavat on lukittu: "Tämä sovellus ei lähetä subwoofer-suodattimia, joten niitä ei voi muokata".</li></ul>
+<ol class="steps"><li><b>Avaa käyrä.</b> Avaa <a href="/fi/guide/library-and-import/">Käyrät-välilehdellä</a> .ady- tai .oca-tiedosto.</li><li><b>Aloita muokkaus.</b> Napauta <b>Muokkaa vahvistuksia</b> tai avaa <b>Muokkaukset</b>-rivi ja napauta <b>Uusi muokkaus</b>.</li></ol></div>
+<div class="shots one"><img alt="Uuden muokkauksen näyttö Front Leftille ilman pisteitä, kiertovihje ylhäällä ja Tallenna pois käytöstä, kunnes pisteitä on" srcset="/screenshots/editor-01-open-662.webp 662w, /screenshots/editor-01-open.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-01-open.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Jos mitään kanavaa ei voi muokata, editori sanoo "Mitään tämän tiedoston kanavaa ei voi muokata" ja antaa kunkin syyn. Suodatinasettelu, jota sovellus ei tunne, lukitaan viestillä "Tämän suodattimen asettelua sovellus ei tunne, joten sitä ei voi muokata". Tämän sivun kuvat ovat sisäänrakennetusta demovastaanottimesta, "Marantz CINEMA 30 (DEMO)".</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tee muokkaus</div><h2>Aseta pisteitä ja muotoile leikkaus</h2></div>
-<ol><li>Avaa käyrä kirjastosta ja valitse sen muokkaus. Näytön otsikko on "Muokkaa käyrää".</li><li>Kaksoisnapauta kaaviota lisätäksesi pisteen tai paina <b>Lisää piste</b>. Uusi piste alkaa tasolta -3 dB leveimmässä vapaassa välissä.</li><li>Vedä pistettä tai käytä <b>0,5 dB alas</b> ja <b>0,5 dB ylös</b>. Hienoaskel on 0,1 dB.</li><li>Käytä <b>Poista piste</b> yhden pisteen poistamiseen tai kanavan <b>Tyhjennä</b>-toimintoa aloittaaksesi kyseisen kanavan alusta.</li><li>Kirjoita nimi kenttään <b>Muokkauksen nimi</b> ja tallenna. Oletusnimi on "{name} edit".</li></ol><p class="lead">Kaavion selite erottaa "Tallennettu tiedostossa", "Vahvistusmuutoksesi" ja "Esikatselu: tallennettu vaste plus pisteesi". Zoomaa nipistämällä, ja zoomattuna liikuta näkymää vetämällä tyhjää kaaviota. Puhelimessa käännä se sivuttain saadaksesi kokoruudun kaavion.</p><p class="lead"><b>Kopioi</b>-painikkeet kopioivat kanavan pisteet ryhmään tai kaikkiin muihin kanaviin. <b>Vertailukäyrä</b>-valitsin piirtää toisen käyrän vain vertailua varten. Sitä ei tallenneta muokkauksen mukana.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Uusi muokkaus</div><h2>Muokkausnäyttö</h2></div>
+<div class="feat rev"><div><p class="lead">Uusi muokkaus avautuu ensimmäiselle kanavalle otsikolla <b>Uusi muokkaus</b>. Kaaviossa on kolme viivaa, ja kaavion alla oleva tilarivi kertoo, voiko muokatun suodattimen rakentaa.</p>
+<ul><li><b>Tallennettu tiedostoon</b>: suodatin sellaisena kuin tiedosto sen sisältää.</li><li><b>Vahvistusmuutoksesi</b>: asettamasi leikkaukset.</li><li><b>Esikatselu: tallennettu vaste ja pisteesi</b>: nämä kaksi yhdessä.</li></ul>
+<p>Puhelimella näytön yläosassa lukee "Kierrä nähdäksesi kaiken: käännä puhelin sivuttain, niin kaavio täyttää näytön." Napauta <b>Sulje</b> piilottaaksesi vihjeen. Kunnes lisäät pisteen, <b>Tallenna</b> on pois käytöstä ja näytössä lukee "Lisää vähintään yksi piste ennen tallennusta". Tilarivillä lukee "Front Leftillä ei ole pisteitä, joten muokattua suodatinta ei ole mitä rakentaa."</p>
+<ol class="steps"><li><b>Lue vihje.</b> "Kaksoisnapauta kaaviota lisätäksesi pisteen. Vedä pistettä siirtääksesi sitä. Vain leikkauksia, alas -12 dB:hen. Zoomaa nipistämällä. Zoomattuna vedä tyhjää kaaviota liikkuaksesi."</li><li><b>Tarkista kanava.</b> Kaavion alla oleva badge-rivi näyttää, millä kanavalla olet.</li></ol></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> "Tallennettu tiedosto ei vastaa kirjastomerkintäänsä, joten sitä ei voi muokata. Tuo tiedosto uudelleen" tarkoittaa, että laitteella oleva tiedosto muuttui tuonnin jälkeen. Tuo se uudelleen <a href="/fi/guide/library-and-import/">kirjastosta</a>.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Minne se tallennetaan</div><h2>Tiedoston vieressä, ei sen sisällä</h2></div>
-<p class="lead">Muokkaus tallennetaan tähän sovellukseen käyrän viereen, sidottuna täsmälleen kyseiseen tiedostoon. Jos tuot tiedoston muuttuneen version, vanha muokkaus ei päde ja sovellus kertoo sen tehdyn eri version perusteella. Käyrän poistaminen poistaa sen muokkaukset. Muokkaukset kulkevat mukana kirjaston varmuuskopion viennissä.</p><p class="lead">Tallentaminen ei kirjoita mitään vastaanottimeen. Tavalliset lähetyspainikkeet käyttävät käyrää sellaisena kuin se on tallennettu, ilman muokkauksiasi. Muokkauksen lähettämisestä katso <a href="/fi/guide/send-an-edit/">Lähetä muokkaus</a>.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Pisteet</div><h2>Lisää piste</h2></div>
+<div class="feat"><div><p class="lead">Piste on yksi leikkaus yhdellä taajuudella. Editori rakentaa suodattimen, joka seuraa pisteitäsi, ja tarkistaa sen sitä mukaa.</p>
+<ol class="steps"><li><b>Kaksoisnapauta kaaviota</b> kohdassa, johon haluat leikkauksen, tai napauta <b>Lisää piste</b>. Uusi piste alkaa arvosta -3 dB.</li><li><b>Lue piste.</b> Luettelo kohdassa <b>PISTEET KANAVALLA FRONT LEFT (1)</b> näyttää sen, esimerkiksi "632 Hz, -3.0 dB", ja merkitsee sen "Valittu".</li><li><b>Lue tilarivi.</b> Kun suodatin voidaan rakentaa, siinä lukee "Muokatun suodattimen voi rakentaa. Se seuraa pisteitäsi 0.01 dB:n tarkkuudella välillä 20 Hz - 20 kHz. Sitä ei ole lähetetty vastaanottimeen."</li></ol>
+<p>Rivin luku kertoo, kuinka tarkasti rakennettu suodatin seuraa pisteitäsi tässä muokkauksessa. Vetäessäsi rivillä lukee "Suodatin rakennetaan uudelleen, kun päästät pisteestä irti."</p></div>
+<div class="shots one"><img alt="Front Left, yksi piste kohdassa 632 Hz ja -3.0 dB, ja tilarivi, jonka mukaan suodatin seuraa pisteitä 0.01 dB:n tarkkuudella" srcset="/screenshots/editor-02-add-point-662.webp 662w, /screenshots/editor-02-add-point.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-02-add-point.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> "Kanavalla on enintään 16 pistettä", kun kanava on täynnä. "Liian lähellä toista pistettä. Pisteiden välissä on oltava vähintään 1/12 oktaavia", kun uusi piste osuu olemassa olevan viereen. "Muokattua suodatinta ei voi rakentaa" antaa syyn, ja muokkauksen voi silti tallentaa.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Rakennustarkistus</div><h2>Editori kertoo, voiko muokkauksen lähettää</h2></div>
-<p class="lead">Muokatessasi sovellus yrittää rakentaa muokatun suodattimen ja näyttää tuloksen. Kun se onnistuu, se kertoo suodattimen seuraavan pisteitäsi ilmoitetulla dB-tarkkuudella ja ettei sitä ole lähetetty. Kun se ei onnistu, se antaa syyn, ja voit silti tallentaa muokkauksen.</p><p class="lead">Tarkistus on tiukka. Rakennettu suodatin hylätään, jos se poikkeaa pisteistäsi missään yli 0,5 dB tai on yli 0,25 dB kovempi kuin tallennettu suodatin.</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Hienosäätö</div><h2>Siirrä, hienosäädä ja poista piste</h2></div>
+<div class="feat rev"><div><p class="lead">Kun piste on valittu, luettelon alla olevat painikkeet muuttavat sitä askelittain. Käytä niitä, kun vetäminen on liian karkeaa pienellä näytöllä.</p>
+<ol class="steps"><li><b>Valitse piste.</b> Napauta sitä kaaviossa tai luettelossa. Kun mitään ei ole valittu, luettelossa lukee "Napauta pistettä kaaviossa tai luettelossa valitaksesi sen. Nuolet siirtävät sitä sitten 0.5 dB."</li><li><b>Hienosäädä sitä.</b> Napauta <b>0.5 dB alas</b> tai <b>0.5 dB ylös</b>.</li><li><b>Tai vedä sitä</b> kaaviota pitkin muuttaaksesi sekä taajuutta että syvyyttä.</li><li><b>Poista se.</b> Napauta <b>Poista piste</b> tai napauta <b>Tyhjennä Front Left</b> aloittaaksesi kyseisen kanavan alusta.</li><li><b>Astu taaksepäin.</b> Käytä kaavion yläpuolella olevan palkin kohtia <b>Kumoa</b> ja <b>Tee uudelleen</b>. Nipistyszoomin jälkeen <b>Näytä koko käyrä</b> palauttaa koko alueen.</li></ol></div>
+<div class="shots one"><img alt="Front Leftin piste hienosäädetty arvosta -3.0 dB arvoon -4.0 dB, yhä valittuna, ja alla 0.5 dB alas, 0.5 dB ylös ja Poista piste" srcset="/screenshots/editor-03-nudged-662.webp 662w, /screenshots/editor-03-nudged.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-03-nudged.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Korotusta ei koskaan aseteta. Työnnä pistettä yli 0 dB:n, niin editori sanoo "Korotukset eivät ole sallittuja. Muokkaukset vain leikkaavat, 0 dB:stä -12 dB:hen, joten piste pysähtyy 0 dB:hen." Vedä yli -12 dB:n, niin huomautus kertoo, että piste asetettiin lähimpään arvoon.</div>
 </div></section>
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">Mitä ei voi muokata</div><h2>Lukitukset, joihin voit törmätä</h2></div>
-<ul><li>Subwoofer-kanavat. Sovellus ei lähetä subwoofer-suodattimia, joten niitä ei voi muokata.</li><li>Suodatin, jonka rakennetta sovellus ei tunne.</li><li>Tiedosto, joka ei enää vastaa kirjastotietuettaan. Tuo tiedosto uudelleen.</li><li>Sisäänrakennettua näytettä voi muokata ja tallentaa, mutta sitä ei koskaan lähetetä vastaanottimeen.</li></ul><p class="lead">Poistuminen tallentamattomien muutosten kanssa kysyy ensin "Hylätäänkö muutokset?"</p>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Kanavat</div><h2>Muokkaa toista kanavaa</h2></div>
+<div class="feat"><div><p class="lead">Jokaisella kanavalla on omat pisteensä. Kaavion alla oleva badge-rivi vaihtaa kanavaa, ja badge näyttää pisteidensä määrän, kuten <b>Front Left (1)</b>.</p>
+<ol class="steps"><li><b>Napauta kanavabadgea</b>, esimerkiksi <b>Center</b>.</li><li><b>Lisää pisteitä</b> samalla tavalla. Otsikko muuttuu muotoon <b>CENTER-SUODATIN</b> ja luettelo muotoon <b>PISTEET KANAVALLA CENTER</b>.</li><li><b>Palaa</b> mihin tahansa badgeen jatkaaksesi kyseisen kanavan parissa.</li></ol>
+<p><b>Vertailukäyrä</b>-valitsin voi piirtää toisen kirjastokäyrän tämän taakse. "Vertailukäyrä piirretään vain vertailua varten. Sitä ei tallenneta muokkauksen mukana." Vertaillaksesi kahta kokonaista tiedostoa käytä kohtaa <a href="/fi/guide/compare-curves/">Vertaa</a>.</p></div>
+<div class="shots one"><img alt="Center valittuna kanavabadgeissa yhdellä pisteellä kohdassa 632 Hz, kun Front Left -badge näyttää yhä oman pistemääränsä" srcset="/screenshots/editor-04-second-channel-662.webp 662w, /screenshots/editor-04-second-channel.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-04-second-channel.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Lukittu kanava näyttää syynsä rivinä, esimerkiksi subwoofer. Jos vertailutiedostossa ei ole sellaista kanavaa, editori sanoo sen eikä piirrä vertailua sinne.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Nimeä ja kopioi</div><h2>Nimeä muokkaus ja kopioi pisteet</h2></div>
+<div class="feat rev"><div><p class="lead">Pisteluettelon alla ovat <b>Muokkauksen nimi</b> -kenttä, kopiointipainikkeet ja lähetyspainike. Vieritä alas päästäksesi niihin.</p>
+<ol class="steps"><li><b>Nimeä se.</b> Oletusnimi on käyrän nimi plus "muokkaus", tässä "Living Room - Main Seat muokkaus". Kirjoita sen päälle tai napauta <b>Tyhjennä nimi</b>. Laskuri näyttää jäljellä olevat merkit.</li><li><b>Kopioi pisteet.</b> Napauta kopiointipainiketta asettaaksesi nykyisen kanavan pisteet muille kanaville: <b>Kopioi Front Left kohteeseen Front L/R</b>, <b>Kopioi Front Left kohteeseen Center</b>, <b>Kopioi Front Left kohteeseen Surroundit</b>, <b>Kopioi Front Left kohteeseen Heights</b> tai <b>Kopioi Front Left kaikille muille kanaville</b>.</li><li><b>Lähetä, jos haluat.</b> <b>Lähetä tämä muokkaus esiasetukseen 1</b> on käsitelty sivulla <a href="/fi/guide/send-an-edit/">Lähetä muokkaus</a>.</li></ol></div>
+<div class="shots one"><img alt="Editorin alaosa, jossa Muokkauksen nimi -kenttä, Front Leftin kopiointipainikkeet kullekin ryhmälle ja Lähetä tämä muokkaus esiasetukseen 1" srcset="/screenshots/editor-07-name-copy-send-662.webp 662w, /screenshots/editor-07-name-copy-send.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-07-name-copy-send.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> "Nimeä muokkaus ennen tallennusta", jos nimi on tyhjä. "Tällä kanavalla ei ole kopioitavia pisteitä", jos kanavalla, josta kopioit, ei ole yhtään.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tallenna</div><h2>Tallenna muokkaus</h2></div>
+<div class="feat"><div><p class="lead">Tallenna säilyttää muokkauksen tässä sovelluksessa käyrän vieressä. Se ei kirjoita mitään vastaanottimeen eikä muuta tiedostoa.</p>
+<ol class="steps"><li><b>Napauta Tallenna</b> oikeassa yläkulmassa. Se vaatii nimen ja vähintään yhden pisteen.</li><li><b>Lue ilmoitus.</b> Sovellus sanoo "Tallennettu \"Living Room - Main Seat muokkaus\" tähän sovellukseen" ja sulkee editorin.</li><li><b>Tarkista käyräsivu.</b> <b>Muokkaukset</b>-rivi näyttää nyt määrän 1.</li></ol>
+<p>Käyräsivun tavallinen <b>Lähetä esiasetukseen 1</b> -painike lähettää yhä tiedoston sellaisena kuin se on tallennettu, ilman muokkauksiasi. Katso <a href="/fi/guide/send-to-receiver/">Lähetä vastaanottimeen</a>.</p></div>
+<div class="shots one"><img alt="Käyräsivu tallennuksen jälkeen, Muokkaukset-rivillä 1 sekä Lähetä esiasetukseen 1-, Vertaa-, Muokkaa vahvistuksia- ja Vie-painikkeet" srcset="/screenshots/editor-05-save-662.webp 662w, /screenshots/editor-05-save.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-05-save.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> "Muokkausta ei tallennettu." tai "Ei tallennettu:" ja syy tarkoittaa, ettei mitään tallennettu. Pisteesi pysyvät näytöllä, joten yritä uudelleen. Käyrän poistaminen kirjastosta poistaa myös sen muokkaukset.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Muokkausluettelo</div><h2>Etsi, avaa tai poista muokkaus</h2></div>
+<div class="feat rev"><div><p class="lead">Käyräsivun <b>Muokkaukset</b>-rivi avaa luettelon kyseiselle käyrälle tallennetuista muokkauksista. Jokaisella rivillä on nimi, pisteiden määrä kanavaa kohti ja tallennusajankohta.</p>
+<p>Luettelo alkaa ilmoituksella: "Muokkaus on joukko vahvistusleikkauksia, jotka asetat tälle käyrälle. Muokkaukset tallennetaan tähän sovellukseen. Muokattu .ady tai .oca voidaan lähettää vain kaiutinesiasetukseen 1, laskettuna suodattimena, ei mitattuna."</p>
+<ol class="steps"><li><b>Napauta Muokkaukset</b> käyräsivulla.</li><li><b>Lue rivi</b>, esimerkiksi "2 pistettä: FL 1, C 1".</li><li><b>Avaa se</b> napauttamalla riviä tai aloita uusi kohdasta <b>Uusi muokkaus</b>.</li><li><b>Poista se</b> kohdalla <b>Poista muokkaus</b>. Ikkuna <b>Poistetaanko muokkaus?</b> kertoo, että muokkaus "poistetaan tästä sovelluksesta. Käyrätiedostoon ei kosketa."</li></ol></div>
+<div class="shots one"><img alt="Muokkaukset-näkymä, jossa yksi tallennettu muokkaus kahdella pisteellä, FL 1 ja C 1, sen tallennusaika, Poista muokkaus ja Uusi muokkaus" srcset="/screenshots/edits-01-list-662.webp 662w, /screenshots/edits-01-list.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/edits-01-list.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> "Muokkauksia ei ladattu." tarkoittaa, ettei luetteloa voitu lukea; sulje se ja avaa uudelleen. Tyhjässä luettelossa lukee "Tällä käyrällä ei ole vielä muokkauksia."</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Avaa uudelleen</div><h2>Avaa tallennettu muokkaus uudelleen</h2></div>
+<div class="feat"><div><p class="lead">Tallennettu muokkaus avautuu otsikolla <b>Muokkaa käyrää</b> ja jokainen piste jättämässäsi paikassa. Näytössä lukee "Mikään ei ole muuttunut tämän muokkauksen tallennuksen jälkeen", eikä Tallenna-painikkeella ole mitään tehtävää.</p>
+<ol class="steps"><li><b>Avaa muokkaus</b> Muokkaukset-luettelosta.</li><li><b>Tarkista badget.</b> Kanavat, joilla on pisteitä, näyttävät määrän, tässä <b>Front Left (1)</b> ja <b>Center (1)</b>.</li><li><b>Muuta sitä</b> ja napauta <b>Tallenna</b> tai poistu Takaisin-painikkeella, jos mikään ei muuttunut.</li></ol></div>
+<div class="shots one"><img alt="Tallennettu muokkaus avattuna uudelleen otsikolla Muokkaa käyrää, Front Leftillä ja Centerillä yksi piste kummallakin, ja huomautus, ettei mikään ole muuttunut" srcset="/screenshots/editor-06-reopen-662.webp 662w, /screenshots/editor-06-reopen.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-06-reopen.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> "Tämä muokkaus tehtiin käyrätiedoston toiselle versiolle, joten sen pisteitä ei käytetä täällä" näkyy, kun käyrä tuotiin uudelleen muuttuneessa muodossa. Muokkaus on sidottu täsmälleen siihen tiedostoon, jolle se tehtiin.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Poistuminen</div><h2>Hylkää muutokset</h2></div>
+<div class="feat rev"><div><p class="lead">Jos poistut editorista tallentamattomin muutoksin, sovellus kysyy ensin.</p>
+<ol class="steps"><li><b>Napauta Takaisin</b> tallentamattomien muutosten kanssa.</li><li><b>Lue ikkuna.</b> "Hylätäänkö muutokset?" ja "Tämän muokkauksen muutoksia ei ole tallennettu."</li><li><b>Valitse.</b> <b>Jatka muokkausta</b> palauttaa editoriin. <b>Hylkää</b> poistuu ja pudottaa viimeisen tallennuksen jälkeiset muutokset.</li></ol></div>
+<div class="shots one"><img alt="Hylkää muutokset -ikkuna tabletilla, jossa lukee, ettei tämän muokkauksen muutoksia ole tallennettu, sekä Jatka muokkausta ja Hylkää" srcset="/screenshots/editor-08-discard-662.webp 662w, /screenshots/editor-08-discard.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/editor-08-discard.webp" width="1324" height="860" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Hylkäystä ei voi kumota. Muokkauksen tallennettu versio, jos sellainen on, pysyy ennallaan.</div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Tabletti</div><h2>Pysty- ja vaaka-asento tabletilla</h2></div>
+<div class="feat"><div><p class="lead">Tabletilla editorissa on samat säätimet enemmän tilaa. Pystyasennossa kaavio on pisteluettelon ja nimikentän yläpuolella, kuten puhelimessa.</p>
+<ol class="steps"><li><b>Pidä se pystyssä</b> pinotun asettelun näkemiseksi.</li><li><b>Käännä se sivuttain</b> koko näkymää varten. Kaavio täyttää vasemman puolen, ja sivupaneelissa ovat pisteluettelo, hienosäätöpainikkeet, <b>KÄYRÄN ASETUKSET</b>, muokkauksen nimi ja <b>Kanava</b>-valitsin.</li><li><b>Lue sivupaneelin huomautus:</b> "Muokkaukset tallennetaan vain tähän sovellukseen. Lähetys käyttää käyrää sellaisena kuin se on tallennettu, ilman muokkauksiasi."</li></ol></div>
+<div class="gallery"><figure><img alt="Tabletin pystyeditori, jossa kaavio Front Leftin pisteluettelon yläpuolella, hienosäätöpainikkeet ja muokkauksen nimikenttä" srcset="/screenshots/tablet-03-editor-portrait-662.webp 662w, /screenshots/tablet-03-editor-portrait.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-03-editor-portrait.webp" width="1324" height="1784" loading="lazy" decoding="async" /><figcaption>Vaihe 1: pystyasento.</figcaption></figure><figure><img alt="Tabletin vaakasuuntainen koko näkymä, kaavio vasemmalla ja sivupaneeli, jossa pisteet, käyrän asetukset ja kanavavalitsin" srcset="/screenshots/tablet-04-editor-landscape-662.webp 662w, /screenshots/tablet-04-editor-landscape.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/tablet-04-editor-landscape.webp" width="1324" height="860" loading="lazy" decoding="async" /><figcaption>Vaihe 2: vaakasuuntainen koko näkymä.</figcaption></figure></div></div>
+<div class="note"><b>Mikä voi mennä pieleen.</b> Koko näkymä vaatii laitteen kääntämistä sivuttain. Seuraavaa vaihetta varten katso <a href="/fi/guide/send-an-edit/">Lähetä muokkaus</a> ja <a href="/fi/guide/undo-an-edit/">Kumoa muokatun lähetys</a>. Freen ja Pron rajat ovat sivulla <a href="/fi/guide/free-and-pro/">Free ja Pro</a>.</div>
 </div></section>
 
 <section id="faq">
@@ -269,10 +390,23 @@
       <div class="eyebrow">Usein kysyttyä</div>
       <h2>Kysymyksiä ja vastauksia</h2>
     </div>
-    <details open><summary>Muuttaako muokkaus alkuperäistä tiedostoani?</summary><div class="body">Ei. Muokkaus tallennetaan tiedoston viereen tässä sovelluksessa, ja tallennettu tiedosto pysyy koskemattomana.</div></details>
-    <details><summary>Voinko korostaa taajuutta?</summary><div class="body">Ei. Muokkaukset ovat vain leikkauksia, 0 dB:stä alas -12 dB:iin, välillä 20 Hz - 20 kHz.</div></details>
-    <details><summary>Miksi editori sanoo, ettei suodatinta voi rakentaa?</summary><div class="body">Rakennetun suodattimen on seurattava pisteitäsi 0,5 dB:n tarkkuudella. Viesti nimeää syyn. Voit silti tallentaa muokkauksen.</div></details>
-    <details><summary>Voinko muokata subwoofer-kanavaa?</summary><div class="body">Ei. Sovellus ei lähetä subwoofer-suodattimia, joten niitä kanavia ei voi muokata.</div></details>
+    <details open><summary>Muuttaako muokkaus alkuperäistä tiedostoani?</summary><div class="body">Ei. Muokkaus tallennetaan tähän sovellukseen käyrän viereen, eikä tallennettua tiedostoa koskaan muuteta. Käyrän poistaminen poistaa sen muokkaukset.</div></details>
+    <details><summary>Voinko korostaa taajuutta?</summary><div class="body">Ei. Muokkaukset ovat vain leikkauksia, 0 dB:stä alas -12 dB:hen, välillä 20 Hz - 20 kHz. Pisteen työntäminen yli 0 dB:n pysähtyy 0 dB:hen.</div></details>
+    <details><summary>Kuinka tarkasti muokattu suodatin seuraa pisteitäni?</summary><div class="body">Tilarivi kertoo sen jokaisesta muokkauksesta, esimerkiksi "Se seuraa pisteitäsi 0.01 dB:n tarkkuudella välillä 20 Hz - 20 kHz." Jos suodatinta ei voi rakentaa, se antaa syyn ja muokkauksen voi silti tallentaa.</div></details>
+    <details><summary>Montako pistettä kanavalla voi olla?</summary><div class="body">Enintään 16 pistettä kanavaa kohti, vähintään 1/12 oktaavin välein.</div></details>
+    <details><summary>Voinko muokata subwoofer-kanavaa?</summary><div class="body">Ei. Sovellus ei lähetä subwoofer-suodattimia, joten subwoofer-kanavat on lukittu editorissa.</div></details>
+    <details><summary>Mitä tapahtuu, jos poistun tallentamatta?</summary><div class="body">Sovellus kysyy "Hylätäänkö muutokset?". Jatka muokkausta palauttaa editoriin ja Hylkää pudottaa viimeisen tallennuksen jälkeiset muutokset.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Lue lisää</div><h2>Aiheeseen liittyvät oppaat</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/fi/guide/send-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Lähetä muokkaus</h3><p>Lähetä tallennettu muokkaus kaiutinesiasetukseen 1 laskettuna suodattimena, vahvista ja seuraa sen valmistumista.</p></a>
+      <a class="gcard" href="/fi/guide/undo-an-edit/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a8 8 0 1 0 8 8"/><path d="M12 8v4l3 2M17 3l3 1-1 3"/></svg></div><h3>Kumoa muokatun lähetys</h3><p>Kumoa muokatun lähetys lähettämällä tallennettu tiedosto uudelleen esiasetukseen 1. Se lasketaan lähetykseksi.</p></a>
+      <a class="gcard" href="/fi/guide/send-to-receiver/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 16-8-6 16-3-7z"/></svg></div><h3>Lähetä vastaanottimeen</h3><p>Lähetä tallennettu .ady tai .oca kaiutinesiasetukseen: valitse, tarkista, vahvista ja seuraa sen valmistumista.</p></a>
+    </div>
   </div>
 </section>
 
@@ -302,7 +436,7 @@
       <a href="https://www.miyarahub.com/terms.html">Käyttöehdot</a>
       <a href="/fi/legal/">Oikeudelliset tiedot ja tavaramerkit</a>
     </div>
-    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck on itsenäinen sovellus, eikä se ole sidoksissa Denoniin, Marantziin, Sound Unitediin, Audysseyyn, Dirac Researchiin, Appleen, Googleen, Microsoftiin tai mihinkään muuhun tällä sivustolla mainittuun yritykseen tai kehittäjään, eikä kukaan niistä tue tai sponsoroi sitä. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ja Marantz ovat Sound United LLC:n rekisteröityjä tavaramerkkejä. Dirac ja Dirac Live ovat Dirac Research AB:n rekisteröityjä tavaramerkkejä. Apple, iPhone, iPad, Mac, macOS ja App Store ovat Apple Inc.:n tavaramerkkejä. Google Play, Android ja Firebase ovat Google LLC:n tavaramerkkejä. Microsoft, Windows ja Microsoft Store ovat Microsoft-yhtiöryhmän tavaramerkkejä. A1 Evo, AcoustiX ja REW ovat riippumattomien kehittäjien työkaluja. Kaikkia nimiä käytetään vain tunnistamaan tiedostot, joita NexusDeck lukee, sekä vastaanottimet ja alustat, joiden kanssa se toimii.</div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck on itsenäinen sovellus, eikä Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft tai mikään muu tällä sivustolla mainittu yritys tai kehittäjä ole sen kanssa sidoksissa, tue sitä tai sponsoroi sitä. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon ja Marantz ovat Sound United LLC:n rekisteröityjä tavaramerkkejä. Dirac ja Dirac Live ovat Dirac Research AB:n rekisteröityjä tavaramerkkejä. Apple, iPhone, iPad, Mac, macOS ja App Store ovat Apple Inc.:n tavaramerkkejä. Google Play, Android ja Firebase ovat Google LLC:n tavaramerkkejä. Microsoft, Windows ja Microsoft Store ovat Microsoft-yhtiöryhmän tavaramerkkejä. A1 Evo, AcoustiX ja REW ovat itsenäisten kehittäjien työkaluja. Kaikkia nimiä käytetään vain kertomaan, mitä tiedostoja NexusDeck lukee ja minkä vastaanottimien ja alustojen kanssa se toimii.</div>
   </div>
 </footer>
 

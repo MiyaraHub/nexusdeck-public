@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Demoreceiver: prova NexusDeck utan en AVR | NexusDeck</title>
+<meta name="description" content="Lägg till den inbyggda demoreceivern, en CINEMA 30 inuti appen. Se vad som fungerar på den, varför sändningar till den inte använder gratis sändningar och hur du tar bort den i Inställningar." />
+<meta name="author" content="MiyaraHub Technologies LLC" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#ff6e40" />
+<link rel="canonical" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://nexusdeck.app/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ar" href="https://nexusdeck.app/ar/guide/demo-receiver/" />
+<link rel="alternate" hreflang="cs" href="https://nexusdeck.app/cs/guide/demo-receiver/" />
+<link rel="alternate" hreflang="da" href="https://nexusdeck.app/da/guide/demo-receiver/" />
+<link rel="alternate" hreflang="de" href="https://nexusdeck.app/de/guide/demo-receiver/" />
+<link rel="alternate" hreflang="el" href="https://nexusdeck.app/el/guide/demo-receiver/" />
+<link rel="alternate" hreflang="es" href="https://nexusdeck.app/es/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fi" href="https://nexusdeck.app/fi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="fr" href="https://nexusdeck.app/fr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="he" href="https://nexusdeck.app/he/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hi" href="https://nexusdeck.app/hi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="hu" href="https://nexusdeck.app/hu/guide/demo-receiver/" />
+<link rel="alternate" hreflang="id" href="https://nexusdeck.app/id/guide/demo-receiver/" />
+<link rel="alternate" hreflang="it" href="https://nexusdeck.app/it/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ja" href="https://nexusdeck.app/ja/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ko" href="https://nexusdeck.app/ko/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nb" href="https://nexusdeck.app/nb/guide/demo-receiver/" />
+<link rel="alternate" hreflang="nl" href="https://nexusdeck.app/nl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pl" href="https://nexusdeck.app/pl/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt" href="https://nexusdeck.app/pt/guide/demo-receiver/" />
+<link rel="alternate" hreflang="pt-BR" href="https://nexusdeck.app/pt-br/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ro" href="https://nexusdeck.app/ro/guide/demo-receiver/" />
+<link rel="alternate" hreflang="ru" href="https://nexusdeck.app/ru/guide/demo-receiver/" />
+<link rel="alternate" hreflang="sv" href="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<link rel="alternate" hreflang="th" href="https://nexusdeck.app/th/guide/demo-receiver/" />
+<link rel="alternate" hreflang="tr" href="https://nexusdeck.app/tr/guide/demo-receiver/" />
+<link rel="alternate" hreflang="uk" href="https://nexusdeck.app/uk/guide/demo-receiver/" />
+<link rel="alternate" hreflang="vi" href="https://nexusdeck.app/vi/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://nexusdeck.app/zh-hans/guide/demo-receiver/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://nexusdeck.app/zh-hant/guide/demo-receiver/" />
+<link rel="alternate" hreflang="x-default" href="https://nexusdeck.app/guide/demo-receiver/" />
+<!--/hreflang-->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="NexusDeck" />
+<meta property="og:locale" content="sv_SE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+<meta property="og:title" content="Demoreceiver: prova NexusDeck utan en AVR | NexusDeck" />
+<meta property="og:description" content="Lägg till den inbyggda demoreceivern, en CINEMA 30 inuti appen. Se vad som fungerar på den, varför sändningar till den inte använder gratis sändningar och hur du tar bort den i Inställningar." />
+<meta property="og:url" content="https://nexusdeck.app/sv/guide/demo-receiver/" />
+<meta property="og:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="NexusDeck, every room calibration in one library" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Demoreceiver: prova NexusDeck utan en AVR | NexusDeck" />
+<meta name="twitter:description" content="Lägg till den inbyggda demoreceivern, en CINEMA 30 inuti appen. Se vad som fungerar på den, varför sändningar till den inte använder gratis sändningar och hur du tar bort den i Inställningar." />
+<meta name="twitter:image" content="https://nexusdeck.app/assets/og-card.png" />
+<meta name="twitter:image:alt" content="NexusDeck, every room calibration in one library" />
+<link rel="icon" href="/assets/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/saira-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusdeck.app/#organization",
+      "name": "MiyaraHub Technologies LLC",
+      "url": "https://miyarahub.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nexusdeck.app/assets/logo-square.jpg",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/MiyaraHub"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusdeck.app/#website",
+      "url": "https://nexusdeck.app/",
+      "name": "NexusDeck",
+      "description": "Ett kalibreringsbibliotek för filer av typen .ady, .oca, Dirac Live och MultEQ-X, för AV-receivers från Denon och Marantz.",
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "inLanguage": "sv"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nexusdeck.app/guide/demo-receiver/#article",
+      "headline": "Demoreceivern",
+      "description": "Lägg till den inbyggda demoreceivern, en CINEMA 30 inuti appen. Se vad som fungerar på den, varför sändningar till den inte använder gratis sändningar och hur du tar bort den i Inställningar.",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "author": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://nexusdeck.app/#organization"
+      },
+      "mainEntityOfPage": "https://nexusdeck.app/guide/demo-receiver/",
+      "isPartOf": {
+        "@id": "https://nexusdeck.app/#website"
+      },
+      "about": {
+        "@id": "https://nexusdeck.app/#app"
+      },
+      "inLanguage": "sv",
+      "image": "https://nexusdeck.app/screenshots/presets-01-demo-top.webp"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Skickar demoreceivern något till mitt nätverk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Den finns inuti appen. Dess adressrad lyder \"inuti den här appen, inget nätverk\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Använder sändningar till demon mina 15 gratis sändningar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. En sändning till demon hoppar över räkningen av gratis sändningar, och den är öppen på varje Speaker Preset."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Behåller demon det jag skickar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Den behåller avstånd och trimning men inte filter, och den glömmer allt när appen stängs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Varför finns inte Smart Select på demon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Demon spelar upp svar som sparats från en riktig CINEMA 30, och de svaren innehåller inte ingång, volym eller ljudläge, så det finns inget att spara eller återkalla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Räknas demon mot receivergränsen i Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. NexusDeck Free parar ihop en receiver, plus demon."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hur tar jag bort den?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tryck på \"Ta bort demoreceivern\" i Inställningar, eller på Ta bort i menyn på dess receiversida."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "@id": "https://nexusdeck.app/guide/demo-receiver/#howto",
+  "name": "Så provar du NexusDeck med demoreceivern",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Öppna Anslut",
+      "text": "Tryck på fliken Anslut. När inget är ihopparat visar den Inga receivrar än."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Lägg till demon",
+      "text": "Tryck på Prova en demoreceiver, eller använd avsnittet Demoreceiver i Inställningar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Använd den",
+      "text": "Om en annan receiver används, tryck på Använd den i bekräftelsen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Prova en sändning",
+      "text": "Öppna en kurva och skicka den till en Speaker Preset på demon. Den använder ingen gratis sändning."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Ta bort den",
+      "text": "Tryck på Ta bort demoreceivern i Inställningar när du är klar."
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hem",
+      "item": "https://nexusdeck.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Användarguide",
+      "item": "https://nexusdeck.app/guide/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Demoreceivern",
+      "item": "https://nexusdeck.app/guide/demo-receiver/"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/sv/"><img class="brandmark" src="/assets/nexusdeck-icon-64.png" alt="NexusDeck" width="30" height="30" decoding="async" /> NexusDeck</a>
+    <button class="nav-toggle" aria-label="Meny" aria-controls="m" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('m').classList.toggle('open'))">&#9776;</button>
+    <nav id="m" data-i18n-search="Sök i guiden..." data-i18n-empty="Inga träffar för" data-i18n-language="Språk">
+      <a href="/sv/features/">Funktioner</a>
+      <a href="/sv/guide/">Användarguide</a>
+      <a href="/sv/guide/free-and-pro/">Gratis och Pro</a>
+      <a href="/sv/guide/supported-receivers/">Mottagare</a>
+      <a href="/sv/faq/">Vanliga frågor</a>
+      <a href="/sv/download/" class="cta">Ladda ner</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="/sv/">Hem</a> &rsaquo; <a href="/sv/guide/">Användarguide</a> &rsaquo; Demoreceivern</div>
+    <div class="eyebrow">Kom igång</div>
+    <h1><span class="g">Demoreceivern</span></h1>
+    <p>En Marantz CINEMA 30 inbyggd i appen från läsningar av en riktig. Inget skickas till ditt nätverk, och det du ändrar glöms när appen stängs.</p>
+  </div>
+</div>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad det är</div><h2>En receiver inuti appen</h2></div>
+<div class="feat"><div><p class="lead">Demoreceivern låter dig prova varje skärm innan du äger en receiver som stöds, eller utan att röra din egen. Inställningar beskriver den: "En Marantz&reg; CINEMA 30 inuti den här appen, byggd från läsningar av en riktig. Inget skickas till en receiver eller till ditt nätverk, och det du ändrar i den glöms när appen stängs." Skärmbilderna i den här guiden kommer från den.</p><ol class="steps"><li><b>Känn igen den.</b> Den listas som <b>Marantz CINEMA 30 (DEMO)</b>, med adressraden <b>inuti den här appen, inget nätverk</b>.</li><li><b>Kontrollera märket.</b> Receiverarket visar ett märke <b>DEMO</b> för den, och <b>LIVE</b> för en riktig receiver.</li><li><b>Använd fliken Förinställningar.</b> När demon används visar fliken två Speaker Presets, Säkerhetskopior, Jämför förinställningar och Högtalarinställningar.</li></ol></div><div class="shots one"><img alt="Fliken Förinställningar på telefon med demoreceivern i bruk, Preset 2 aktiv, Preset 1 med Gör aktiv och raderna Säkerhetskopior, Jämför och Högtalarinställningar" srcset="/screenshots/presets-01-demo-top-662.webp 662w, /screenshots/presets-01-demo-top.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/presets-01-demo-top.webp" width="1324" height="2425" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Demon svarar från sparade läsningar av en riktig CINEMA 30. Den är inte din receiver, så dess värden säger ingenting om ditt rum. När appen stängs är det du ändrat i den borta.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Skilj den åt</div><h2>Så skiljer du demon från en riktig receiver</h2></div>
+<div><p class="lead">Appen markerar demon överallt där den förekommer, så du alltid vet när en sändning inte går till någon receiver alls.</p><ol class="steps"><li><b>Fliken Anslut.</b> Dess rad lyder <b>inuti den här appen, inget nätverk</b>, följt av den aktiva förinställningen.</li><li><b>Receiverark.</b> Märket <b>DEMO</b> har verktygstipset "Demoreceiver inbyggd i den här appen. Inget skickas över nätverket." En riktig receiver visar <b>LIVE</b>.</li><li><b>Receiversida.</b> Kortet börjar med <b>Inbyggd demo svarade</b>. Se <a href="/sv/guide/receiver-page/">Receiverinformation</a>.</li><li><b>Mål för sändning och säkerhetskopia.</b> Demon heter "Marantz CINEMA 30 (DEMO, inuti den här appen, inget nätverk)".</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> Om ett ark eller en sida inte visar något av de här märkena tittar du på en riktig receiver. Kontrollera receiverchipet i <a href="/sv/guide/top-bar/">överraden</a> innan du skickar.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lägg till den</div><h2>Lägg till demon från fliken Anslut</h2></div>
+<div class="feat rev"><div><p class="lead">Det snabbaste sättet är den tomma fliken Anslut, eller kortet Kom igång på Förinställningar och Kurvor.</p><ol class="steps"><li><b>Öppna Anslut.</b> Tryck på fliken <b>Anslut</b>. När inget är ihopparat visar den <b>Inga receivrar än</b>.</li><li><b>Tryck på Prova en demoreceiver.</b> Den ligger under <b>Hitta min receiver</b>. Kortet Kom igång har samma knapp.</li><li><b>Läs meddelandet.</b> "Demoreceiver tillagd. Den finns inuti den här appen, inget skickas till en riktig receiver."</li><li><b>Öppna Förinställningar.</b> Demon används nu. På kortet Kom igång ändras steg 2 till <b>Para ihop din egen receiver</b>.</li></ol></div><div class="shots one"><img alt="Fliken Förinställningar på telefon direkt efter att demon lagts till, med meddelandet Demoreceiver tillagd och Kom igång steg 2 som lyder Para ihop din egen receiver" srcset="/screenshots/demo-01-added-662.webp 662w, /screenshots/demo-01-added.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/demo-01-added.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Om demon redan är ihopparad ser du "Demoreceivern finns redan i din lista." Om det misslyckas ser du "Demoreceivern kunde inte läggas till." Försök igen från avsnittet Demoreceiver i Inställningar.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Lägg till den från Inställningar</div><h2>Lägg till eller ta bort demon i Inställningar</h2></div>
+<div class="feat"><div><p class="lead">Inställningar har ett avsnitt <b>Demoreceiver</b>. Det visar beskrivningen av demon och en knapp. Utan ihopparad demo är knappen <b>Prova en demoreceiver</b>. Med demon ihopparad är den <b>Ta bort demoreceivern</b>.</p><ol class="steps"><li><b>Öppna Inställningar.</b> Tryck på kugghjulet till höger i överraden.</li><li><b>Scrolla till Demoreceiver.</b> Det kommer efter avsnittet NexusDeck Pro.</li><li><b>Tryck på knappen.</b> Att lägga till visar samma meddelande som på Anslut. Att ta bort visar "Demoreceiver borttagen."</li></ol></div><div class="shots one"><img alt="Inställningar på telefon i Free med tabellen NexusDeck Pro och under den kortet Demoreceiver med Ta bort demoreceivern" srcset="/screenshots/free-06-settings-pro-table-662.webp 662w, /screenshots/free-06-settings-pro-table.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-06-settings-pro-table.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Planen Free parar ihop en receiver, plus demon. Demon tar aldrig platsen för din egen receiver i den räkningen. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a> och <a href="/sv/guide/settings-and-about/">Inställningar och Om</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Redan ihopparad</div><h2>När din egen receiver används</h2></div>
+<div><p class="lead">Om du lägger till demon medan en annan receiver används tar demon inte över. Meddelandet som bekräftar det har en knapp <b>Använd den</b>.</p><ol class="steps"><li><b>Lägg till demon.</b> Använd Inställningar eller fliken Anslut.</li><li><b>Tryck på Använd den.</b> Du ser "Demoreceivern är nu receivern som används."</li><li><b>Byt tillbaka.</b> Öppna receiverchipet i överraden och välj din egen receiver, eller använd <b>Använd den här receivern</b> på dess rad i Anslut. Se <a href="/sv/guide/top-bar/">Överrad och receiverark</a>.</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> Kontrollera vilken receiver som används innan du skickar något. Sändarket listar demon först som "Marantz CINEMA 30 (DEMO, inuti den här appen, inget nätverk)", och riktiga receivrar markerade LIVE.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Vad som fungerar</div><h2>Vad du kan göra på demon</h2></div>
+<div><p class="lead">Uppladdningar, förinställningsbytet, Uppdatera och kortet Dirac Live kör samma kod mot demon som mot en riktig receiver. Du kan skicka en kurva, titta på säkerhetskopian den gör, öppna Jämför förinställningar och läsa Högtalarinställningar.</p><ol class="steps"><li><b>Skicka en kurva.</b> Öppna en fil och skicka den till en Speaker Preset. Bekräftelsetexten säger att sändningen stannar inuti appen och inte når någon receiver. Se <a href="/sv/guide/send-to-receiver/">Skicka en kurva till en receiver</a>.</li><li><b>Titta på säkerhetskopian.</b> Varje .ady- eller .oca-sändning sparar först en säkerhetskopia. Öppna <b>Säkerhetskopior</b> under Förinställningar. Se <a href="/sv/guide/presets-and-backups/">Högtalarförinställningar och säkerhetskopior</a>.</li><li><b>Läs högtalarna.</b> <b>Högtalarinställningar</b> visar demons värden, markerade "Från den inbyggda demon". Se <a href="/sv/guide/speaker-settings/">Högtalarinställningar</a>.</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> Demon behåller avstånd och trimning, men inte filter. En kurva du skickar lagras inte som ett filter, och allt glöms när appen stängs.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Gratis sändningar</div><h2>Demosändningar använder inte dina gratis sändningar</h2></div>
+<div><p class="lead">NexusDeck Free tillåter 15 sändningar under hela livslängden, bara till Speaker Preset 1. En sändning till demoreceivern hoppar över den räkningen. Den hoppar också över gränsen för Preset 1, så demon är öppen på varje Speaker Preset.</p><ol class="steps"><li><b>Öva fritt.</b> Skicka till Preset 1 eller Preset 2 på demon så ofta du vill.</li><li><b>Kontrollera räknaren.</b> Inställningar visar hur många av de 15 gratis sändningarna som är använda. En demosändning ändrar den inte.</li><li><b>Skicka till din egen receiver.</b> Varje avslutad sändning till en riktig receiver räknas en gång i Free.</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> Kom igång steg 3 markeras inte som klart av en demosändning. Din riktiga receiver behåller gränserna i Free. Se <a href="/sv/guide/free-and-pro/">Free och Pro</a>.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Inte på demon</div><h2>Vad demon inte erbjuder</h2></div>
+<div class="feat rev"><div><p class="lead">Vissa funktioner kräver en riktig receiver och erbjuds inte för demon: Diagnostiksonden, <b>Hitta den här receivern</b> och Quick / Smart Select. Att öppna Smart Select på demon visar "Smart Select finns inte på demoreceivern".</p><ol class="steps"><li><b>Läs orsaken.</b> "Demoreceivern spelar upp svar som sparats från en riktig CINEMA 30. De svaren innehåller inte ingång, volym eller ljudläge, så det finns inget att spara eller återkalla här."</li><li><b>Para ihop din egen.</b> Tryck på <b>Para ihop din egen receiver</b> för att gå till Anslut. Se <a href="/sv/guide/connect-a-receiver/">Anslut en receiver</a>.</li></ol></div><div class="shots one"><img alt="Skärmen Smart Select på telefon för demon som förklarar att den inte finns på demoreceivern, med knappen Para ihop din egen receiver" srcset="/screenshots/free-12-smart-select-662.webp 662w, /screenshots/free-12-smart-select.webp 1324w" sizes="(max-width: 700px) 70vw, 300px" src="/screenshots/free-12-smart-select.webp" width="1324" height="2425" loading="lazy" decoding="async" /></div></div>
+<div class="note"><b>Vad kan gå fel.</b> Att byta högtalarförinställning från överraden är fortfarande en Pro-funktion när demon används. I Free öppnar förinställningspillret Pro-arket. Ingenting med demon låser upp Pro-funktioner.</div>
+</div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Ta bort den</div><h2>Ta bort demoreceivern</h2></div>
+<div><p class="lead">Du kan ta bort demon när som helst. Att ta bort den ändrar ingenting på någon riktig receiver.</p><ol class="steps"><li><b>Från Inställningar.</b> Öppna kugghjulet och tryck på <b>Ta bort demoreceivern</b> i avsnittet Demoreceiver.</li><li><b>Eller från dess receiversida.</b> På Anslut, öppna demoraden under Ihopparade receivrar, öppna menyn och tryck på <b>Ta bort</b>. Se <a href="/sv/guide/receiver-page/">Receiverinformation</a>.</li><li><b>Kontrollera meddelandet.</b> Du ser "Demoreceiver borttagen." Lägg till den igen på samma sätt som du lade till den.</li></ol></div>
+<div class="note"><b>Vad kan gå fel.</b> Säkerhetskopior som gjorts på demon kan inte öppnas när den tagits bort, inte ens om du lägger till den igen. De fanns aldrig på en riktig receiver.</div>
+</div></section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Vanliga frågor</div>
+      <h2>Frågor och svar</h2>
+    </div>
+    <details open><summary>Skickar demoreceivern något till mitt nätverk?</summary><div class="body">Nej. Den finns inuti appen. Dess adressrad lyder "inuti den här appen, inget nätverk".</div></details>
+    <details><summary>Använder sändningar till demon mina 15 gratis sändningar?</summary><div class="body">Nej. En sändning till demon hoppar över räkningen av gratis sändningar, och den är öppen på varje Speaker Preset.</div></details>
+    <details><summary>Behåller demon det jag skickar?</summary><div class="body">Den behåller avstånd och trimning men inte filter, och den glömmer allt när appen stängs.</div></details>
+    <details><summary>Varför finns inte Smart Select på demon?</summary><div class="body">Demon spelar upp svar som sparats från en riktig CINEMA 30, och de svaren innehåller inte ingång, volym eller ljudläge, så det finns inget att spara eller återkalla.</div></details>
+    <details><summary>Räknas demon mot receivergränsen i Free?</summary><div class="body">Nej. NexusDeck Free parar ihop en receiver, plus demon.</div></details>
+    <details><summary>Hur tar jag bort den?</summary><div class="body">Tryck på "Ta bort demoreceivern" i Inställningar, eller på Ta bort i menyn på dess receiversida.</div></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Fortsätt läsa</div><h2>Relaterade guider</h2></div>
+    <div class="grid">
+      <a class="gcard" href="/sv/guide/install-and-first-launch/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></div><h3>Installation och första start</h3><p>Installera appen, svara på frågan om kraschrapporter och använd kortet Kom igång samt Hjälp.</p></a>
+      <a class="gcard" href="/sv/guide/app-tour/"><div class="ic"><svg class="fi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M9 19V5M14 19 18 5.5"/><path d="M3 19h18"/></svg></div><h3>De fyra flikarna</h3><p>Förinställningar, Kurvor, Säkerhetskopiering och Anslut, kugghjulet, överraden och hur layouten ändras på en surfplatta.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ha alla kalibreringar på ett ställe</h2>
+    <p class="lead" style="margin:0 auto 26px">NexusDeck kommer till Android, iPhone, iPad, Mac och Windows. Se hur långt varje butik har kommit.</p>
+    <div class="badges">
+      <a class="store" href="/sv/download/#google-play" data-store="google-play"><span class="sk">Kommer snart till</span><span class="sn">Google Play</span></a>
+      <a class="store" href="/sv/download/#app-store" data-store="app-store"><span class="sk">Kommer snart till</span><span class="sn">App Store</span></a>
+      <a class="store" href="/sv/download/#mac-app-store" data-store="mac-app-store"><span class="sk">Kommer snart till</span><span class="sn">Mac App Store</span></a>
+      <a class="store" href="/sv/download/#microsoft-store" data-store="microsoft-store"><span class="sk">Kommer snart till</span><span class="sn">Microsoft Store</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <a href="/sv/guide/">Användarguide</a>
+      <a href="/sv/faq/">Vanliga frågor</a>
+      <a href="/sv/download/">Ladda ner</a>
+      <a href="/sv/guide/troubleshooting/">Felsökning</a>
+      <a href="https://github.com/MiyaraHub/nexusdeck-public/issues">Support</a>
+      <a href="/sv/guide/privacy-and-data/">Integritet och data</a>
+      <a href="https://www.miyarahub.com/privacy.html">Integritetspolicy</a>
+      <a href="https://www.miyarahub.com/terms.html">Användarvillkor</a>
+      <a href="/sv/legal/">Juridik och varumärken</a>
+    </div>
+    <div class="legal">© 2026 MiyaraHub Technologies LLC. NexusDeck är en oberoende app och är inte knuten till, godkänd av eller sponsrad av Denon, Marantz, Sound United, Audyssey, Dirac Research, Apple, Google, Microsoft eller något annat företag eller någon annan utvecklare som nämns på den här webbplatsen. Audyssey, MultEQ, MultEQ-X, MultEQ Editor, Denon och Marantz är registrerade varumärken som tillhör Sound United LLC. Dirac och Dirac Live är registrerade varumärken som tillhör Dirac Research AB. Apple, iPhone, iPad, Mac, macOS och App Store är varumärken som tillhör Apple Inc. Google Play, Android och Firebase är varumärken som tillhör Google LLC. Microsoft, Windows och Microsoft Store är varumärken som tillhör Microsoft-koncernen. A1 Evo, AcoustiX och REW är verktyg från oberoende utvecklare. Alla namn används enbart för att ange vilka filer NexusDeck läser och vilka receivrar och plattformar appen fungerar med.</div>
+  </div>
+</footer>
+
+<script defer src="/assets/search.js"></script>
+<script defer src="/assets/lightbox.js"></script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>
